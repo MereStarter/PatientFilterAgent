@@ -12,6 +12,7 @@ BME1322 人工智能（2026 秋）期末项目。计划书见 [`proposal.md`](pr
 | [`docs/CONTRACT.md`](docs/CONTRACT.md) | 全员（**唯一契约**） | SQLite schema、工具签名、Protocol/AgentOutput/GroundTruth JSON、指标定义 |
 | [`docs/DATA_REQUIREMENTS.md`](docs/DATA_REQUIREMENTS.md) | 数据方 | 按 P0→P1→P2 交付什么、验收标准 |
 | [`docs/AGENT_PLAN.md`](docs/AGENT_PLAN.md) | Agent 方（我） | 模块、七步算法、工具实现、消融开关、里程碑 |
+| [`docs/JEV_INTEGRATION.md`](docs/JEV_INTEGRATION.md) | Agent 方（我） | Jev（TypeSafe System One 决策模型）接入评估与结论 |
 | [`data.md`](data.md) | 数据方 | 数据来源/版本/split/seed（课程要求） |
 | [`ai-usage.md`](ai-usage.md) | 全员 | AI 使用声明（课程要求） |
 
