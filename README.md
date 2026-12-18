@@ -1,1 +1,60 @@
-# PatientFilterAgent
+# PatientFilterAgent — 医疗资格预筛 Agent
+
+临床研究入组预筛：给定**方案条款** + **患者可见病历库(SQLite)**，agent 逐条拆解、映射术语、检索证据、逐条裁决，并在**覆盖未穷尽时禁止说「不存在」**，最终输出三态——**入组 / 排除 / 待复核（资料不足·需补件）**，每条裁决附来源与时间。
+
+BME1322 人工智能（2026 秋）期末项目。计划书见 [`proposal.md`](proposal.md)。
+
+## 文档导航
+
+| 文档 | 给谁 | 内容 |
+|---|---|---|
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | 全员 | 系统架构、7 步闭环、三态判定、四臂消融 |
+| [`docs/CONTRACT.md`](docs/CONTRACT.md) | 全员（**唯一契约**） | SQLite schema、工具签名、Protocol/AgentOutput/GroundTruth JSON、指标定义 |
+| [`docs/DATA_REQUIREMENTS.md`](docs/DATA_REQUIREMENTS.md) | 数据方 | 按 P0→P1→P2 交付什么、验收标准 |
+| [`docs/AGENT_PLAN.md`](docs/AGENT_PLAN.md) | Agent 方（我） | 模块、七步算法、工具实现、消融开关、里程碑 |
+| [`data.md`](data.md) | 数据方 | 数据来源/版本/split/seed（课程要求） |
+| [`ai-usage.md`](ai-usage.md) | 全员 | AI 使用声明（课程要求） |
+
+## 目录结构（映射课程要求）
+
+```
+project/                # 本仓库即课程 project/ 目录
+├── README.md           # 复现说明（课程 4.2）
+├── proposal.md         # 计划书（12-09）
+├── report.md           # 书面报告（12-23，≤4000 字）
+├── video.mp4           # 演示视频（12-27，≤3min）
+├── src/                # 全部源码：agent/ tools/ eval/
+├── data.md             # 数据来源/许可/获取方式（不提交原始数据）
+├── results/            # results.csv + figures/
+└── ai-usage.md         # AI 使用声明
+```
+
+## 三方分工
+
+- **Agent/工具**（本侧）：`src/agent/`、`src/tools/`
+- **数据/真值**：`data/`、`protocols/`、`data/ground_truth.json`
+- **评估/写作**：`src/eval/`、`results/`、`report.md`
+
+协作只通过 [`docs/CONTRACT.md`](docs/CONTRACT.md) 对接，改字段先提 issue。
+
+## 模型与 API
+
+- 走阿里云百炼 (DashScope) OpenAI 兼容接口：`https://dashscope.aliyuncs.com/compatible-mode/v1`。
+- key 与模型名放在 `.env`（已 `.gitignore`，见 `.env.example`）；默认 `qwen-turbo`。
+- 注意：免费额度下**仅 `qwen-turbo` 已开通**，qwen3.x（如 `qwen3.8-flash`）需在百炼控制台「开通」后才能用；免费层 RPM 很低，代码里需加退避重试。
+
+## 快速开始（实现阶段补全后可用）
+
+```bash
+pip install -r requirements.txt
+python -m src.agent.run --patient <id> --protocol <id> --arm D   # 单例
+python -m src.eval.harness --arms A B C D E                      # 整批评估
+```
+
+## 状态
+
+- [x] 架构 / 接口契约 / 数据需求 / agent 方案 已设计（2026-12-18）
+- [ ] `src/tools/` 工具层实现
+- [ ] `src/agent/` 七步闭环实现
+- [ ] 数据侧 P0 烟测包
+- [ ] 消融实验 + 报告

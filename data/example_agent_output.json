@@ -1,0 +1,57 @@
+{
+  "patient_id": "P-DEMO-003",
+  "protocol_id": "PROTO-DM-001",
+  "arm": "D",
+  "model": "qwen2.5-72b",
+  "decision": "pending_review",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "status": "met",
+      "reason": "出生日期换算年龄 55 岁，≥ 18 岁成立",
+      "evidence": [
+        {
+          "table": "patients",
+          "code": null,
+          "code_system": null,
+          "description": "birthdate",
+          "value": "1969-03-11",
+          "value_numeric": null,
+          "units": null,
+          "date": "1969-03-11",
+          "query": "SELECT birthdate FROM patients WHERE patient_id='P-DEMO-003'",
+          "row_ref": "patients.patient_id=P-DEMO-003"
+        }
+      ],
+      "coverage": {
+        "codes_searched": [],
+        "tables_queried": ["patients"],
+        "exhaustive": true,
+        "gap_note": ""
+      }
+    },
+    {
+      "criterion_id": "INC-03",
+      "status": "insufficient",
+      "reason": "覆盖已穷尽（LOINC 4548-4 及别名编码 × observations 表均已查），近 6 个月内无任何 HbA1c 记录，资料不足需补件",
+      "evidence": [],
+      "coverage": {
+        "codes_searched": ["4548-4", "59261-8"],
+        "tables_queried": ["observations"],
+        "exhaustive": true,
+        "gap_note": ""
+      }
+    }
+  ],
+  "missing_docs": [
+    "近 6 个月内 HbA1c 检测记录（LOINC 4548-4）"
+  ],
+  "trace": {
+    "steps": [
+      { "step": 1, "name": "decompose", "summary": "拆出 5 条原子条款" },
+      { "step": 2, "name": "ground", "summary": "HbA1c → LOINC 4548-4 / 59261-8" },
+      { "step": 6, "name": "coverage_check", "summary": "INC-03 未穷尽 → 补查后仍无记录 → insufficient" }
+    ],
+    "token_usage": { "prompt": 4200, "completion": 1300 }
+  }
+}

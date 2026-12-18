@@ -1,0 +1,47 @@
+{
+  "protocol_id": "PROTO-DM-001",
+  "title": "2 型糖尿病降糖药 II 期入组（示例）",
+  "version": "1.0",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "年龄 ≥ 18 岁",
+      "time_window": null,
+      "predicate": { "op": ">=", "value": 18, "unit": "year", "field": "age" }
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "condition",
+      "text": "确诊 2 型糖尿病",
+      "time_window": null,
+      "predicate": null
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "近 6 个月内 HbA1c < 7.5%",
+      "time_window": { "field": "date", "relative": "last_6_months" },
+      "predicate": { "op": "<", "value": 7.5, "unit": "%", "field": "value_numeric" }
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "condition",
+      "text": "无 1 型糖尿病史",
+      "time_window": null,
+      "predicate": null
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "observation",
+      "text": "eGFR ≥ 45 mL/min/1.73m2",
+      "time_window": { "field": "date", "relative": "last_6_months" },
+      "predicate": { "op": ">=", "value": 45, "unit": "mL/min/1.73m2", "field": "value_numeric" }
+    }
+  ]
+}

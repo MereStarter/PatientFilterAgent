@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# 原始数据不提交（课程要求：不提交原始数据）
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/synthea/
+data/raw/
+*.csv
+!data/schema.sql
+
+# 中间产物
+results/tmp/
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db

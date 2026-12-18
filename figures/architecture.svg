@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#374151"/>
+    </marker>
+    <marker id="arrow-back" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#1a56db"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="760" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="480" y="30" font-size="20" font-weight="bold" text-anchor="middle" fill="#111827">医疗资格预筛 Agent — 证据覆盖与待复核（7 步闭环 + 三张清单）</text>
+
+  <!-- ============ LEFT: 7-step loop ============ -->
+  <text x="210" y="62" font-size="14" font-weight="bold" fill="#1a56db">7 步闭环</text>
+
+  <!-- step boxes -->
+  <g>
+    <rect x="60" y="74" width="300" height="44" rx="8" fill="#e8f0fe" stroke="#1a56db" stroke-width="1.5"/>
+    <text x="78" y="101" font-size="14" font-weight="bold" fill="#1a56db">① 拆条</text>
+    <text x="200" y="101" font-size="12" fill="#374151">条款 → 原子条件（入组/排除）</text>
+  </g>
+  <g>
+    <rect x="60" y="134" width="300" height="44" rx="8" fill="#e8f0fe" stroke="#1a56db" stroke-width="1.5"/>
+    <text x="78" y="161" font-size="14" font-weight="bold" fill="#1a56db">② 概念落地表</text>
+    <text x="200" y="161" font-size="12" fill="#374151">概念 → SNOMED/RxNorm/LOINC</text>
+  </g>
+  <g>
+    <rect x="60" y="194" width="300" height="44" rx="8" fill="#e8f0fe" stroke="#1a56db" stroke-width="1.5"/>
+    <text x="78" y="221" font-size="14" font-weight="bold" fill="#1a56db">③ 检索</text>
+    <text x="200" y="221" font-size="12" fill="#374151">条款 → 只读 SQL（含时间窗）</text>
+  </g>
+  <g>
+    <rect x="60" y="254" width="300" height="44" rx="8" fill="#e8f0fe" stroke="#1a56db" stroke-width="1.5"/>
+    <text x="78" y="281" font-size="14" font-weight="bold" fill="#1a56db">④ 证据表</text>
+    <text x="200" y="281" font-size="12" fill="#374151">登记来源/值/时间/查询</text>
+  </g>
+  <g>
+    <rect x="60" y="314" width="300" height="44" rx="8" fill="#e8f0fe" stroke="#1a56db" stroke-width="1.5"/>
+    <text x="78" y="341" font-size="14" font-weight="bold" fill="#1a56db">⑤ 判定</text>
+    <text x="200" y="341" font-size="12" fill="#374151">满足/不满足/过期/资料不足</text>
+  </g>
+  <!-- coverage gate highlighted -->
+  <g>
+    <rect x="60" y="374" width="300" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="78" y="401" font-size="14" font-weight="bold" fill="#b45309">⑥ 覆盖自检·回退（无 LLM）</text>
+    <text x="60" y="434" font-size="11" fill="#b45309">账本未穷尽 → 禁止说「不存在」→ 回退</text>
+  </g>
+  <g>
+    <rect x="60" y="448" width="300" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="78" y="475" font-size="14" font-weight="bold" fill="#6d28d9">⑦ 输出三态 + 证据 + 缺件清单</text>
+  </g>
+
+  <!-- forward arrows -->
+  <line x1="210" y1="118" x2="210" y2="134" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="210" y1="178" x2="210" y2="194" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="210" y1="238" x2="210" y2="254" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="210" y1="298" x2="210" y2="314" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="210" y1="358" x2="210" y2="374" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="210" y1="418" x2="210" y2="448" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- back arrow from coverage to ground -->
+  <path d="M360,396 C 420,396 420,156 360,156" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrow-back)"/>
+  <text x="430" y="280" font-size="11" fill="#b45309" transform="rotate(90 430 280)">未穷尽 → 补术语 / 补查</text>
+
+  <!-- ============ RIGHT: state checklists + output ============ -->
+  <text x="660" y="62" font-size="14" font-weight="bold" fill="#059669">状态 = 三张清单（可序列化/可审计）</text>
+  <g>
+    <rect x="540" y="78" width="240" height="70" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+    <text x="556" y="100" font-size="13" font-weight="bold" fill="#065f46">裁决表 adjudication[]</text>
+    <text x="556" y="118" font-size="11" fill="#065f46">每条款：状态 + 判定理由</text>
+    <text x="556" y="136" font-size="11" fill="#065f46">met / not_met / expired / insufficient</text>
+  </g>
+  <g>
+    <rect x="540" y="158" width="240" height="58" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+    <text x="556" y="180" font-size="13" font-weight="bold" fill="#065f46">证据表 evidence[]</text>
+    <text x="556" y="198" font-size="11" fill="#065f46">来源表/编码/值/时间/查询</text>
+  </g>
+  <g>
+    <rect x="540" y="226" width="240" height="70" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="556" y="248" font-size="13" font-weight="bold" fill="#b45309">覆盖账本 coverage[]</text>
+    <text x="556" y="266" font-size="11" fill="#b45309">已查编码 × 已查表（账本）</text>
+    <text x="556" y="284" font-size="11" fill="#b45309">exhaustive 标志 → 覆盖门依据</text>
+  </g>
+
+  <!-- output three states -->
+  <text x="660" y="330" font-size="14" font-weight="bold" fill="#6d28d9">患者级三态</text>
+  <g>
+    <rect x="540" y="342" width="240" height="32" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="556" y="363" font-size="13" fill="#166534">eligible 入组</text>
+  </g>
+  <g>
+    <rect x="540" y="380" width="240" height="32" rx="6" fill="#fee2e2" stroke="#dc2626"/>
+    <text x="556" y="401" font-size="13" fill="#991b1b">ineligible 排除</text>
+  </g>
+  <g>
+    <rect x="540" y="418" width="240" height="32" rx="6" fill="#fef3c7" stroke="#d97706"/>
+    <text x="556" y="439" font-size="13" fill="#b45309">pending_review 待复核（资料不足）</text>
+  </g>
+  <text x="660" y="476" font-size="11" fill="#6b7280">insufficient ≠ not_met：查遍了确实无记录才转人工</text>
+
+  <!-- ============ BOTTOM: tools + DB ============ -->
+  <text x="210" y="520" font-size="14" font-weight="bold" fill="#4b5563">只读工具（无 LLM、确定性）</text>
+  <g>
+    <rect x="60" y="536" width="300" height="52" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+    <text x="78" y="558" font-size="13" font-weight="bold" fill="#1f2937">terminology.search(term)</text>
+    <text x="78" y="576" font-size="11" fill="#4b5563">术语 → 编码（terminology 表 + 同义词表）</text>
+  </g>
+  <g>
+    <rect x="60" y="598" width="300" height="52" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+    <text x="78" y="620" font-size="13" font-weight="bold" fill="#1f2937">db.query(SELECT only)</text>
+    <text x="78" y="638" font-size="11" fill="#4b5563">只读 SQLite · 强制 LIMIT · 超时</text>
+  </g>
+  <g>
+    <rect x="60" y="672" width="300" height="56" rx="8" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+    <text x="78" y="696" font-size="13" font-weight="bold" fill="#111827">可见病历库 ehr.sqlite</text>
+    <text x="78" y="714" font-size="11" fill="#374151">patients/conditions/medications/observations/…</text>
+  </g>
+
+  <!-- arrows tools -> db, tools -> loop -->
+  <line x1="210" y1="588" x2="210" y2="598" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="210" y1="650" x2="210" y2="672" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- link terminology -> ground, db -> retrieve -->
+  <path d="M360,562 C 410,562 410,156 360,156" fill="none" stroke="#1a56db" stroke-width="1.4" stroke-dasharray="4,4" marker-end="url(#arrow-blue)"/>
+  <path d="M360,624 C 460,624 460,216 360,216" fill="none" stroke="#1a56db" stroke-width="1.4" stroke-dasharray="4,4" marker-end="url(#arrow-blue)"/>
+
+  <!-- link evidence/adjudication to state tables -->
+  <line x1="360" y1="276" x2="540" y2="190" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,4"/>
+  <line x1="360" y1="336" x2="540" y2="110" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,4"/>
+
+  <!-- legend -->
+  <g transform="translate(540,520)">
+    <text x="0" y="14" font-size="11" fill="#6b7280">图例</text>
+    <rect x="0" y="22" width="14" height="10" fill="#e8f0fe" stroke="#1a56db"/>
+    <text x="20" y="31" font-size="11" fill="#374151">LLM 决策步</text>
+    <rect x="0" y="40" width="14" height="10" fill="#fef3c7" stroke="#d97706"/>
+    <text x="20" y="49" font-size="11" fill="#374151">覆盖门 / 账本（无 LLM）</text>
+    <rect x="0" y="58" width="14" height="10" fill="#ecfdf5" stroke="#059669"/>
+    <text x="20" y="67" font-size="11" fill="#374151">状态清单</text>
+    <rect x="0" y="76" width="14" height="10" fill="#f3f4f6" stroke="#4b5563"/>
+    <text x="20" y="85" font-size="11" fill="#374151">只读工具 / 数据</text>
+  </g>
+</svg>
