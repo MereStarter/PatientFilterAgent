@@ -42,3 +42,13 @@
 ## 5. 本地已备好的替代
 
 用 master jar 重跑得到的 `synthea_tmp/regen_{full,visible}.sqlite`（57 人 / 25 例真值：24 eligible 其中 2 缺证据、1 ineligible）可直接用于 M1 联调；但**不可替代队友的 P0 真值做验收**。
+
+
+## 6. 数据侧解决状态（2026-12-19）
+
+以上第 1、2、5 节记录的是评审当时的阻断状态。现已提供 [P0 数据交接说明](P0_DATA_DELIVERY.md)：
+
+- 两份与仓库 `data/ground_truth.json` 匹配的 SQLite 已通过 GitHub Release 附件分发；下载地址、各文件 SHA-256、放置位置和验证方法见交接说明。它们没有进入 Git 历史。
+- `scripts/pilot.properties` 已入库；`data.md` 已改为引用它的路径，并写明完整 Synthea 源码提交。
+- 原始 P0 使用 `0857400eacbbecc5a67c7d05740efa227d22db39`；滚动版 jar 得到的 57 人替代集仍仅供临时联调，不应与原始 28 例真值混用。
+- `data/p0_import_report.json` 的机器专属绝对路径已改为可复现的相对来源说明。
