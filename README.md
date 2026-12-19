@@ -44,10 +44,14 @@ project/                # 本仓库即课程 project/ 目录
 - key 与模型名放在 `.env`（已 `.gitignore`，见 `.env.example`）；默认 `qwen-turbo`。
 - 注意：免费额度下**仅 `qwen-turbo` 已开通**，qwen3.x（如 `qwen3.8-flash`）需在百炼控制台「开通」后才能用；免费层 RPM 很低，代码里需加退避重试。
 
-## 快速开始（实现阶段补全后可用）
+## 快速开始（工具层已可用）
 
 ```bash
-pip install -r requirements.txt
+# 依赖：M0 仅用标准库，无需安装
+python scripts/build_toy_db.py          # 生成 data/toy_ehr.sqlite（自测用，不依赖真实数据）
+python -m unittest discover -s tests     # 运行单元测试（29 个）
+
+# 后续（M1 实现后）
 python -m src.agent.run --patient <id> --protocol <id> --arm D   # 单例
 python -m src.eval.harness --arms A B C D E                      # 整批评估
 ```
@@ -55,7 +59,7 @@ python -m src.eval.harness --arms A B C D E                      # 整批评估
 ## 状态
 
 - [x] 架构 / 接口契约 / 数据需求 / agent 方案 已设计（2026-12-18）
-- [ ] `src/tools/` 工具层实现
-- [ ] `src/agent/` 七步闭环实现
+- [x] `src/tools/` 工具层实现（terminology / db / sql_guard + toy DB + 单测）
+- [ ] `src/agent/` 七步闭环实现（拆条/落地/检索/判定/覆盖门/循环）
 - [ ] 数据侧 P0 烟测包
 - [ ] 消融实验 + 报告

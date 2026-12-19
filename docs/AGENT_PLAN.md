@@ -194,8 +194,8 @@ def search(term, code_system=None, limit=20):
 
 ## 9. 本侧交付清单
 
-- [ ] `src/tools/`：terminology、db、sql_guard（含单测）
-- [ ] `src/agent/`：state、decompose、ground、retrieve、adjudicate、coverage、loop、run
+- [x] `src/tools/`：terminology、db、sql_guard（含单测）
+- [ ] `src/agent/`：state（✓ 已完成）、decompose、ground、retrieve、adjudicate、coverage、loop、run
 - [ ] 四臂 + 大模型对照的 arm_config
 - [ ] toy SQLite 自测夹具（不依赖数据侧，先行验证工具）
 - [ ] `requirements.txt` + `README` 运行说明
