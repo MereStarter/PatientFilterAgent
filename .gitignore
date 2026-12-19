@@ -13,7 +13,7 @@ data/*.sqlite
 data/*.sqlite3
 data/synthea/
 data/raw/
-*.csv
+data/*.csv
 !data/schema.sql
 
 # 中间产物
