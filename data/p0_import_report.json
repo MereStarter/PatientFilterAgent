@@ -1,5 +1,5 @@
 {
-  "source": "C:\\Users\\醒\\Documents\\Codex\\2026-12-07\\referenced-chatgpt-conversation-this-is-an\\work\\synthea\\output\\csv",
+  "source": "synthea/output/csv (Synthea commit 0857400eacbbecc5a67c7d05740efa227d22db39)",
   "database": "data/ehr_full.sqlite",
   "row_counts": {
     "patients": 53,
