@@ -113,6 +113,18 @@ db.schema() -> {"tables": [{"name": str, "columns": [{"name": str, "type": str}]
 ```
 
 **判定一致性硬约束**（评估侧据此校验）：
+
+**status 语义约定**：`status` 表示「该条 `text` 的陈述对本患者是否成立」（**不区分 inclusion/exclusion**）。
+因此 **exclusion 条款的 text 必须写成「排除条件本身」（正向陈述）**，例如「近 12 个月内最新收缩压 ≥ 140」而不是「无高血压」。
+在此约定下：`met` = 陈述成立（对 exclusion 即「命中排除条件」）；`not_met` = 陈述不成立；`expired` = 有记录但超出时间窗；`insufficient` = 穷尽后无证据。
+
+**患者级 decision 规则**（由上到下第一条命中）：
+1. 任一条 `status == "insufficient"` → `pending_review`；
+2. 任一 exclusion 条 `status == "met"`，或任一 inclusion 条 `status ∈ {"not_met","expired"}` → `ineligible`；
+3. 否则 → `eligible`。
+（exclusion 条为 `expired`/`not_met` 均视为「未命中排除」，不单独导致 `ineligible`。）
+
+硬约束：
 - `decision == "pending_review"` ⟺ 至少一条 `status == "insufficient"`。
 - `status == "insufficient"` ⟹ `coverage.exhaustive == true`（覆盖门已放行但确实无记录）。**任何 `insufficient` 且 `exhaustive=false` 的输出都判为非法**。
 - `status ∈ {"not_met","expired"}` ⟹ `coverage.exhaustive == true`（只有穷尽后才允许说「不满足/过期」）。这条是覆盖门的核心，评估会单独统计违反率。

@@ -20,6 +20,7 @@ Agent 侧只要拿到下面三样就能开始写/测工具和闭环，不需要�
 ### P0.2 一个示例协议 `protocols/PROTO-DM-001.json`
 
 - 用 [`CONTRACT.md §5`](CONTRACT.md) 的 schema 写 **1 个协议**，建议贴合 Synthea 能生成的字段，例如「2 型糖尿病 + 近 6 个月 HbA1c < 7.5% + 年龄 ≥ 18」，含 2~3 条 inclusion、1~2 条 exclusion。
+  - **exclusion 条款的 `text` 必须写成「排除条件本身」的正向陈述**（如「舒张压 ≥ 90」/「确诊 1 型糖尿病」），不要写「无高血压」这类双重否定。因为逐条 `status` 统一表示「`text` 陈述是否成立」：对 exclusion 条 `met` = 命中排除。详见 CONTRACT §4。
 - 每条尽量填 `category`、`predicate`、`time_window` 结构化字段（降低解析歧义）。
 - **验收**：agent 侧能按 schema 逐条 parse，且每条 `criterion_id` 全局唯一。
 

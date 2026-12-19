@@ -11,7 +11,7 @@
         "INC-01": "met",
         "INC-02": "met",
         "INC-03": "met",
-        "EXC-01": "met",
+        "EXC-01": "not_met",
         "EXC-02": "met"
       },
       "missing_reason": ""
@@ -25,7 +25,7 @@
         "INC-01": "met",
         "INC-02": "met",
         "INC-03": "not_met",
-        "EXC-01": "met",
+        "EXC-01": "not_met",
         "EXC-02": "met"
       },
       "missing_reason": "HbA1c 记录存在但值 >= 7.5"
@@ -39,7 +39,7 @@
         "INC-01": "met",
         "INC-02": "met",
         "INC-03": "insufficient",
-        "EXC-01": "met",
+        "EXC-01": "not_met",
         "EXC-02": "met"
       },
       "missing_reason": "近 6 个月内无任何 HbA1c 检测记录（LOINC 4548-4）——正确 agent 行为应为 pending_review"

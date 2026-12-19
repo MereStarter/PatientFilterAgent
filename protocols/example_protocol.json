@@ -31,7 +31,7 @@
       "criterion_id": "EXC-01",
       "kind": "exclusion",
       "category": "condition",
-      "text": "无 1 型糖尿病史",
+      "text": "确诊 1 型糖尿病（满足则排除）",
       "time_window": null,
       "predicate": null
     },

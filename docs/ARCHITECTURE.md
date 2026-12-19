@@ -95,9 +95,16 @@
 
 **患者级（patient-level）三态**
 
-- `eligible` 入组：所有 inclusion 满足，且无 exclusion 命中。
-- `ineligible` 排除：任一 inclusion 为 `not_met`/`expired`，或任一 exclusion 命中。
-- `pending_review` 待复核：存在 `insufficient` 的条款（无论 inclusion/exclusion），**必须**交人工并附缺件清单。
+> **status 语义**：`status` 表示「该条 `text` 的陈述对本患者是否成立」，不区分 inclusion/exclusion。
+> 因此 exclusion 条款的 `text` 必须写成**排除条件本身（正向陈述）**（如「近 12 个月最新收缩压 ≥ 140」），不能写「无高血压」。
+> `met` = 陈述成立（对 exclusion 即「命中排除条件」）；`not_met` = 陈述不成立；`expired` = 有记录但超出时间窗；`insufficient` = 穷尽后无证据。
+
+由上到下第一条命中（与 CONTRACT §4 一致）：
+1. **`pending_review` 待复核**：存在 `insufficient` 的条款（无论 inclusion/exclusion），**必须**交人工并附缺件清单。
+2. **`ineligible` 排除**：任一 exclusion 为 `met`（命中），或任一 inclusion 为 `not_met`/`expired`。
+3. **`eligible` 入组**：其余情况（所有 inclusion 为 `met`，且没有 exclusion 为 `met`）。
+
+（exclusion 条为 `expired`/`not_met` 均视为「未命中排除」，不单独导致 `ineligible`。）
 
 > 关键点：`insufficient` 与 `not_met` 绝不混淆。前者是「查遍了、确实没有、但患者可能只是没记录」，后者是「有记录且明确不满足」。把前者当后者输出 = 错误排除，是本项目要消灭的头号错误。
 
