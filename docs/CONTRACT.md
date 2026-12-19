@@ -91,7 +91,8 @@ db.schema() -> {"tables": [{"name": str, "columns": [{"name": str, "type": str}]
           "value": "7.2", "value_numeric": 7.2, "units": "%",
           "date": "2023-06-01",
           "query": "SELECT ... WHERE ...",   // 产生该证据的 SQL（可追溯）
-          "row_ref": "observations.observation_id=123"  // 定位到具体行
+          "row_ref": "observations.observation_id=123",  // 定位到具体行
+          "extra": {"birthdate": "1970-01-01", "age": 56}   // 可选：原始结果行（审计/判定用，评估可忽略）
         }
       ],
       "coverage": {                // * 覆盖账本（覆盖门判定的依据）

@@ -43,23 +43,28 @@ project/                # 本仓库即课程 project/ 目录
 - 走阿里云百炼 (DashScope) OpenAI 兼容接口：`https://dashscope.aliyuncs.com/compatible-mode/v1`。
 - key 与模型名放在 `.env`（已 `.gitignore`，见 `.env.example`）；默认 `qwen-turbo`。
 - 注意：免费额度下**仅 `qwen-turbo` 已开通**，qwen3.x（如 `qwen3.8-flash`）需在百炼控制台「开通」后才能用；免费层 RPM 很低，代码里需加退避重试。
+- 2026-12-20 联调时百炼 `qwen-turbo` 持续返回 `429 limit_requests`（多次等待重试仍 429）——需在控制台确认免费额度/实名认证/模型开通；M1 的 LLM 联调用 `LLM_API_KEY/LLM_BASE_URL/LLM_MODEL` 环境变量临时指向 DeepSeek-Flash 完成（不影响默认百炼配置）。
 
-## 快速开始（工具层已可用）
+## 快速开始
 
 ```bash
-# 依赖：M0 仅用标准库，无需安装
+# 依赖：仅用 Python 标准库，无需安装
 python scripts/build_toy_db.py          # 生成 data/toy_ehr.sqlite（自测用，不依赖真实数据）
-python -m unittest discover -s tests     # 运行单元测试（29 个）
+python -m unittest discover -s tests     # 运行单元测试（61 个）
 
-# 后续（M1 实现后）
-python -m src.agent.run --patient <id> --protocol <id> --arm D   # 单例
-python -m src.eval.harness --arms A B C D E                      # 整批评估
+# 用 P0 数据跑 D 臂（需要 .env 里的百炼 key；或临时用环境变量覆盖 LLM_*）
+python -m src.agent.run --protocol protocols/PROTO-BP-001.json --arm D \
+    --truth data/ground_truth.json --out results/p0_D.jsonl
+# 用评估 harness 打分
+python -m src.eval.harness --truth data/ground_truth.json \
+    --outputs results/p0_D.jsonl --results results/results_p0_D.csv
 ```
 
 ## 状态
 
 - [x] 架构 / 接口契约 / 数据需求 / agent 方案 已设计（2026-12-18）
 - [x] `src/tools/` 工具层实现（terminology / db / sql_guard + toy DB + 单测）
-- [ ] `src/agent/` 七步闭环实现（拆条/落地/检索/判定/覆盖门/循环）
+- [x] `src/agent/` 七步闭环实现（decompose / ground / retrieve / adjudicate / coverage / loop / run）
 - [x] 数据侧 P0 烟测包（53 人 Synthea 导入；28 例收缩压联调真值，非正式实验）
-- [ ] 消融实验 + 报告
+- [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑
+- [ ] 真实 Qwen（百炼）重跑 + 消融实验 + 报告

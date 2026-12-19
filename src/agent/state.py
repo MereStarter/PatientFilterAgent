@@ -21,6 +21,19 @@ class Criterion:
 
 
 @dataclass
+class Intent:          # 拆条产物：一条条款的检索意图（decompose 步）
+    criterion_id: str
+    table: str
+    search_terms: list[str] = field(default_factory=list)
+    code_system: Optional[str] = None
+    time_window: Optional[dict] = None
+    value_filter: Optional[dict] = None
+    units: Optional[str] = None
+    numeric_only: bool = False
+    aggregate: Optional[str] = None   # any | latest | all | null
+
+
+@dataclass
 class Concept:         # 概念落地表一行
     criterion_id: str
     term: str
@@ -40,6 +53,13 @@ class Evidence:        # 证据表一行
     value_numeric: Optional[float] = None
     units: Optional[str] = None
     date: Optional[str] = None
+    extra: Optional[dict] = None
+
+    def to_output(self) -> dict[str, Any]:
+        """CONTRACT §4 evidence[] 的单条（去掉 criterion_id）。"""
+        d = asdict(self)
+        d.pop("criterion_id", None)
+        return d
 
 
 @dataclass
@@ -57,10 +77,20 @@ class Coverage:        # 覆盖账本一行
     tables_queried: set[str] = field(default_factory=set)
     gap_note: str = ""
 
+    def to_output(self) -> dict[str, Any]:
+        """CONTRACT §4 coverage block（codes_searched 为代码字符串列表）。"""
+        return {
+            "codes_searched": sorted({c for c, _ in self.codes_searched}),
+            "tables_queried": sorted(self.tables_queried),
+            "exhaustive": self.exhaustive,
+            "gap_note": self.gap_note,
+        }
+
 
 @dataclass
 class State:
     criteria: list[Criterion] = field(default_factory=list)
+    intents: list[Intent] = field(default_factory=list)
     concepts: list[Concept] = field(default_factory=list)
     evidence: dict[str, list[Evidence]] = field(default_factory=dict)      # criterion_id -> rows
     adjudications: list[Adjudication] = field(default_factory=list)
@@ -72,19 +102,11 @@ class State:
         """序列化为 JSON 友好结构（set → 有序 list）。"""
         return {
             "criteria": [asdict(c) for c in self.criteria],
+            "intents": [asdict(i) for i in self.intents],
             "concepts": [asdict(c) for c in self.concepts],
-            "evidence": {k: [asdict(e) for e in v] for k, v in self.evidence.items()},
+            "evidence": {k: [e.to_output() for e in v] for k, v in self.evidence.items()},
             "adjudications": [asdict(a) for a in self.adjudications],
-            "coverage": {
-                k: {
-                    "criterion_id": v.criterion_id,
-                    "exhaustive": v.exhaustive,
-                    "codes_searched": sorted([list(x) for x in v.codes_searched]),
-                    "tables_queried": sorted(v.tables_queried),
-                    "gap_note": v.gap_note,
-                }
-                for k, v in self.coverage.items()
-            },
+            "coverage": {k: v.to_output() for k, v in self.coverage.items()},
             "decision": self.decision,
             "missing_docs": self.missing_docs,
         }

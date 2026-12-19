@@ -195,8 +195,18 @@ def search(term, code_system=None, limit=20):
 ## 9. 本侧交付清单
 
 - [x] `src/tools/`：terminology、db、sql_guard（含单测）
-- [ ] `src/agent/`：state（✓ 已完成）、decompose、ground、retrieve、adjudicate、coverage、loop、run
-- [ ] 四臂 + 大模型对照的 arm_config
-- [ ] toy SQLite 自测夹具（不依赖数据侧，先行验证工具）
-- [ ] `requirements.txt` + `README` 运行说明
-- [ ] 与评估侧对接 `src/eval/` harness 的输入输出
+- [x] `src/agent/`：state、decompose、ground、retrieve、adjudicate、coverage、loop、run（2026-12-20 完成）
+- [x] 四臂开关的 arm_config（已实现 D=带覆盖门 / C=无覆盖门；A/B/S/E 待补）
+- [x] toy SQLite 自测夹具（不依赖数据侧，先行验证工具）
+- [x] `requirements.txt` + `README` 运行说明
+- [x] 与评估侧对接 `src/eval/` harness 的输入输出（P0 28 例跑通）
+
+## 10. M1 联调记录（2026-12-20）
+
+- 已实现完整七步闭环：`decompose → ground → retrieve → adjudicate → coverage gate → output`；协议级计划（decompose/SQL）预计算一次，逐患者只跑 SQL + 判定。
+- 覆盖门是确定性规则（`coverage.py`）：`not_met/expired/insufficient ⟹ exhaustive=True`，未穷尽就回退补查（`retrieve.supplemental_sql`）。
+- SQL 生成加了业务层校验（`retrieve.validate_generated_sql`）：`aggregate=latest` 的 SQL 不得把 `value_filter` 写进 WHERE（否则会把更早的合格记录误当最新），且必须 `ORDER BY ... LIMIT 1`。
+- 真实 LLM 联调（2026-12-20：百炼 qwen-turbo 持续 429，临时用 DeepSeek-Flash 跑通；模型名由 env 覆盖）：
+  - D 臂（带覆盖门）：P0 28 例 28/28 正确 → harness `unsupported=0, false_exclusion=0, review=2/28`；重跑一次仍 28/28。
+  - C 臂（同流水线无覆盖门）：P0 上结果与 D 相同（P0 覆盖本身就穷尽，覆盖门不触发；需要 P1 的「未穷尽」场景才能区分）。
+- 测试：61 个 unittest 全通过（含 FakeLLM 在 P0 数据上跑通 D 臂 + harness 指标断言）。

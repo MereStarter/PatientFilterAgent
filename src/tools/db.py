@@ -52,14 +52,18 @@ class Database:
         return conn
 
     def _run(
-        self, sql: str, row_cap: Optional[int], apply_limit: bool = True
+        self, sql: str, row_cap: Optional[int], apply_limit: bool = True,
+        params: Optional[dict | tuple] = None,
     ) -> dict[str, Any]:
         stmt = validate(sql)
         if apply_limit:
             stmt = ensure_limit(stmt, self.default_limit)
         conn = self._connect()
         try:
-            cur = conn.execute(stmt)
+            if params is not None:
+                cur = conn.execute(stmt, params)
+            else:
+                cur = conn.execute(stmt)
             columns = [d[0] for d in cur.description] if cur.description else []
             if row_cap is None:
                 rows = cur.fetchall()
@@ -78,13 +82,16 @@ class Database:
             conn.close()
 
     # ---- public (CONTRACT) ----
-    def query(self, sql: str) -> dict[str, Any]:
-        """db.query(sql)：只读查询，强制 LIMIT，结果截断到 max_rows。"""
-        return self._run(sql, self.max_rows, apply_limit=True)
+    def query(self, sql: str, params: Optional[dict | tuple] = None) -> dict[str, Any]:
+        """db.query(sql[, params])：只读查询，强制 LIMIT，结果截断到 max_rows。
 
-    def fetch_all(self, sql: str) -> dict[str, Any]:
+        params 为可选命名参数（SQL 中用 :name 占位）。
+        """
+        return self._run(sql, self.max_rows, apply_limit=True, params=params)
+
+    def fetch_all(self, sql: str, params: Optional[dict | tuple] = None) -> dict[str, Any]:
         """内部用：带守卫但不截断、不加默认 LIMIT（术语表/配置加载）。不进 CONTRACT 工具面。"""
-        return self._run(sql, None, apply_limit=False)
+        return self._run(sql, None, apply_limit=False, params=params)
 
     def schema(self) -> dict[str, Any]:
         """db.schema()：返回所有表及其列。"""
