@@ -1,6 +1,6 @@
 # 数据说明（data.md）
 
-> 课程要求：数据来源、许可、获取方式（不提交原始数据）。此处记录版本/split/seed，保证可复现。
+> 课程要求：数据来源、许可、获取方式。原始 CSV 不提交；两份合成 P0 SQLite 为团队联调例外。此处记录版本/split/seed，保证可复现。
 
 ## 1. 数据来源与许可
 
@@ -36,13 +36,13 @@ P0 删减规则、具体行号见第 8 节与 `data/p0_removed.json`。正式实
 
 ## 7. 原始数据
 
-- 原始 CSV / SQLite **不提交**到仓库（`.gitignore` 已排除），本地路径与生成命令记录于此。
+- 原始 CSV 和正式实验数据库不提交。团队需要直接运行 P0，故仅 `data/ehr.sqlite`、`data/ehr_full.sqlite` 两份合成联调库作为例外纳入 Git；生成方法和哈希见第 8 节及 `docs/P0_DATA_DELIVERY.md`。
 
 ## 8. P0 标准联调包（2026-12-19）
 
 此节使用契约所列标准文件名。Synthea 在上述固定提交下运行，生成参数为 `-s 20261215 -p 50 -r 20261215 -c <PatientFilterAgent>/scripts/pilot.properties`，其中 CSV 导出开启、FHIR 导出关闭；生成 50 位存活患者及 3 位死亡患者，原始 CSV 在本机 `synthea/output/csv/`。它是 Synthea 生成的联调集，不是 ≥100 人的正式主实验，也不含真实 Agent 成绩。
 
-- 完整库 `data/ehr_full.sqlite`、Agent 可见库 `data/ehr.sqlite`；均由 `.gitignore` 排除，通过 P0 数据交接包分发，见 `docs/P0_DATA_DELIVERY.md`。协议 `protocols/PROTO-BP-001.json`，真值 `data/ground_truth.json`，删减明细 `data/p0_removed.json`，导入报告 `data/p0_import_report.json`。由于此 seed 中 2 型糖尿病例只有 1 位，改用能产生正反例的收缩压协议；协议 ID 与真值一致。
+- 完整库 `data/ehr_full.sqlite`、Agent 可见库 `data/ehr.sqlite`；已直接纳入仓库 `data/`；另有 [Release 备份](https://github.com/MereStarter/PatientFilterAgent/releases/tag/p0-synthea-0857400)，校验值见 `docs/P0_DATA_DELIVERY.md`。协议 `protocols/PROTO-BP-001.json`，真值 `data/ground_truth.json`，删减明细 `data/p0_removed.json`，导入报告 `data/p0_import_report.json`。由于此 seed 中 2 型糖尿病例只有 1 位，改用能产生正反例的收缩压协议；协议 ID 与真值一致。
 - 先在 Synthea 源码目录运行生成命令，CSV 导出配置见 `scripts/pilot.properties`。重建完整库：`python scripts/build_synthea_db.py --csv-dir <CSV目录> --schema data/schema.sql --output data/ehr_full.sqlite --report data/p0_import_report.json`。重建可见库和真值：`python scripts/build_bp_pilot.py --full data/ehr_full.sqlite --visible data/ehr.sqlite --truth data/ground_truth.json --manifest data/p0_removed.json`。两个脚本拒绝覆盖已有产物，复跑须先另选输出路径或移走旧文件。
 - 为遵守 `CONTRACT.md` 的 observations=LOINC，导入时排除 1,511 条非 LOINC 源行，逐码计数见报告；并未伪装其编码体系。导入结果：53 位患者，2,076 条就诊、1,459 条诊断、879 条用药、5,583 条操作、19,062 条 LOINC 观察、839 条免疫记录，外键错误 0。可见库只额外删去清单所列的 2 条收缩压记录。
 - 评测分母是 28 位独立患者（本协议各 1 组）：完整库真值合格 25、排除 3；可见库证据不足 2。`true_decision` 取自完整库，`criteria` 表示可见库的正确逐条状态。两例删减均从完整库中有足够证据的合格者选取，避免把自然缺失猜作真值。

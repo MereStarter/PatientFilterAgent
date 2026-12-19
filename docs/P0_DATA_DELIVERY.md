@@ -1,14 +1,14 @@
 # P0 Synthea 数据交接
 
-## 下载与版本
+## 获取与版本
 
-- [下载两份 SQLite 的压缩包](https://github.com/MereStarter/PatientFilterAgent/releases/download/p0-synthea-0857400/P0_Synthea_0857400_databases.zip)（2,392,986 字节；SHA-256 `b8fa4a558eea6da4790d9be2eae3a66d1eaafaa3da575eb47d65ecac1afd19e0`）。此文件是 GitHub Release 附件，不进入 Git 历史。
+- 两份 SQLite 已直接提交至仓库的 `data/`；拉取 `main` 后即可使用。也可从 [P0 Release 备份下载两份 SQLite 的压缩包](https://github.com/MereStarter/PatientFilterAgent/releases/download/p0-synthea-0857400/P0_Synthea_0857400_databases.zip)（2,392,986 字节；SHA-256 `b8fa4a558eea6da4790d9be2eae3a66d1eaafaa3da575eb47d65ecac1afd19e0`）。此压缩包是额外的 GitHub Release 备份；两份 SQLite 本体已按数据侧要求纳入 Git。
 - **本项目 P0 所用的 Synthea 版本是源码提交 [`0857400eacbbecc5a67c7d05740efa227d22db39`](https://github.com/synthetichealth/synthea/commit/0857400eacbbecc5a67c7d05740efa227d22db39)**（提交日期 2026-11-25）。`master-branch-latest` 是滚动版名称，不能替代这个固定提交；队友用滚动版 jar 重跑得到的 57 人库不对应本项目 53 人真值。
 - 生成参数：seed `20261215`；参考日期 `2026-12-15`；目标 50 位存活患者；配置文件 [`scripts/pilot.properties`](../scripts/pilot.properties) 只开启 CSV、关闭 FHIR。本次 CSV 共 53 位患者（50 存活、3 死亡）。本机生成使用 JDK 21。
 
 ## 安装与核对
 
-解压后将 `data/ehr.sqlite` 和 `data/ehr_full.sqlite` 放在本仓库的 `data/`。两份文件各 7,917,568 字节；压缩包内 `MANIFEST.json` 记录了逐文件 SHA-256：
+通过 Git 拉取时两份库已在 `data/`；使用 Release 备份时，解压后将 `data/ehr.sqlite` 和 `data/ehr_full.sqlite` 放在本仓库的 `data/`。两份文件各 7,917,568 字节；压缩包内 `MANIFEST.json` 记录了逐文件 SHA-256：
 
 | 文件 | SHA-256 | 用途 |
 |---|---|---|

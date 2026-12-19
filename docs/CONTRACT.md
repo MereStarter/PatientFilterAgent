@@ -226,4 +226,4 @@ PatientFilterAgent/
 └── docs/            # 本文档集
 ```
 
-原始数据（`*.sqlite`/`*.csv`）不提交（课程要求 + 体积）；`data.md` 记录来源、版本、获取方式、split 与 seed。
+原始 CSV 与正式实验数据库不提交；两份合成 P0 联调 SQLite 已按团队交接需要作为例外纳入仓库；`data.md` 记录来源、版本、获取方式、split 与 seed。

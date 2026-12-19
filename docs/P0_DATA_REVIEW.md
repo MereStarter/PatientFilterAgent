@@ -52,3 +52,8 @@
 - `scripts/pilot.properties` 已入库；`data.md` 已改为引用它的路径，并写明完整 Synthea 源码提交。
 - 原始 P0 使用 `0857400eacbbecc5a67c7d05740efa227d22db39`；滚动版 jar 得到的 57 人替代集仍仅供临时联调，不应与原始 28 例真值混用。
 - `data/p0_import_report.json` 的机器专属绝对路径已改为可复现的相对来源说明。
+
+
+## 7. 仓库直取（数据侧补充）
+
+应数据侧要求，两份合成 P0 SQLite 也已直接纳入仓库 `data/`；队友拉取最新 `main` 即可得到，不必再单独下载 Release。Release 保留为带 SHA-256 清单的备份。该例外只针对 P0 联调库，原始 CSV 和后续正式实验数据仍按数据管理规则处理。
