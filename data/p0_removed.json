@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-12-15",
+  "window_start": "2025-12-15",
+  "rule": "Remove all in-window systolic observations for the two smallest eligible patient IDs",
+  "removed": [
+    {
+      "patient_id": "14ba0fc6-8445-95c0-aae5-fe04dba8b826",
+      "observation_id": 1590,
+      "date": "2026-05-08",
+      "value_numeric": 135.0
+    },
+    {
+      "patient_id": "170829e3-3a75-115e-0957-42e9c1939f5c",
+      "observation_id": 15241,
+      "date": "2026-05-30",
+      "value_numeric": 126.0
+    }
+  ]
+}

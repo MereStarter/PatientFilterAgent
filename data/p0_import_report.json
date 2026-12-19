@@ -1,0 +1,29 @@
+{
+  "source": "C:\\Users\\醒\\Documents\\Codex\\2026-12-07\\referenced-chatgpt-conversation-this-is-an\\work\\synthea\\output\\csv",
+  "database": "data/ehr_full.sqlite",
+  "row_counts": {
+    "patients": 53,
+    "encounters": 2076,
+    "conditions": 1459,
+    "medications": 879,
+    "procedures": 5583,
+    "observations": 19062,
+    "immunizations": 839,
+    "terminology": 686
+  },
+  "excluded_non_loinc_observation_codes": {
+    "413077008": 3,
+    "413078003": 3,
+    "DALY": 501,
+    "QALY": 501,
+    "QOLS": 501,
+    "X9999-1": 1,
+    "X9999-2": 1
+  },
+  "terminology_description_conflicts": {
+    "RxNorm:1000126": 4,
+    "RxNorm:312961": 3
+  },
+  "foreign_key_failures": 0,
+  "status": "p0_import_unlabeled"
+}

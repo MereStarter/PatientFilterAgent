@@ -1,0 +1,24 @@
+{
+  "protocol_id": "PROTO-BP-001",
+  "title": "成年人收缩压筛选（P0 联调）",
+  "version": "1.0",
+  "criteria": [
+    {
+      "criterion_id": "INC-01", "kind": "inclusion", "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 18 岁且仍存活",
+      "time_window": null, "predicate": {"op": ">=", "value": 18, "unit": "year", "field": "age"}
+    },
+    {
+      "criterion_id": "INC-02", "kind": "inclusion", "category": "observation",
+      "text": "2025-12-15 至 2026-12-15 至少有一条数值型收缩压记录（LOINC 8480-6，单位 mm[Hg]）",
+      "time_window": {"field": "date", "start": "2025-12-15", "end": "2026-12-15"},
+      "predicate": null
+    },
+    {
+      "criterion_id": "EXC-01", "kind": "exclusion", "category": "observation",
+      "text": "上述时间窗内最新一条数值型收缩压记录达到 140 mm[Hg] 或更高；同日多条记录按 observation_id 最大者为最新",
+      "time_window": {"field": "date", "start": "2025-12-15", "end": "2026-12-15"},
+      "predicate": {"op": ">=", "value": 140, "unit": "mm[Hg]", "field": "value_numeric"}
+    }
+  ]
+}

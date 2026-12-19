@@ -8,6 +8,7 @@ from __future__ import annotations
 import os
 import sqlite3
 import time
+from pathlib import Path
 from typing import Any, Optional
 
 from .sql_guard import validate, ensure_limit, DEFAULT_LIMIT, MAX_ROWS
@@ -37,7 +38,7 @@ class Database:
     # ---- internal ----
     def _connect(self) -> sqlite3.Connection:
         # mode=ro：文件层只读；uri=True 允许 file:...?mode=ro
-        conn = sqlite3.connect(f"file:{self.path}?mode=ro", uri=True)
+        conn = sqlite3.connect(f"{Path(self.path).as_uri()}?mode=ro", uri=True)
         conn.execute("PRAGMA query_only = ON;")
         # 超时：progress handler 每 1000 条 VM 指令检查一次耗时
         deadline = time.monotonic() + self.timeout_ms / 1000.0

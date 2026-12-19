@@ -61,5 +61,5 @@ python -m src.eval.harness --arms A B C D E                      # 整批评估
 - [x] 架构 / 接口契约 / 数据需求 / agent 方案 已设计（2026-12-18）
 - [x] `src/tools/` 工具层实现（terminology / db / sql_guard + toy DB + 单测）
 - [ ] `src/agent/` 七步闭环实现（拆条/落地/检索/判定/覆盖门/循环）
-- [ ] 数据侧 P0 烟测包
+- [x] 数据侧 P0 烟测包（53 人 Synthea 导入；28 例收缩压联调真值，非正式实验）
 - [ ] 消融实验 + 报告

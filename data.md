@@ -11,7 +11,7 @@
 
 ## 2. 版本
 
-- Synthea 版本：_待填（生成后记录）_
+- Synthea 版本：源码提交 `0857400`（P0）
 - CAB commit / 版本：_待填_
 - schema 版本：`data/schema.sql` v0.1
 
@@ -22,7 +22,7 @@
 
 ## 4. 缺证据注入（复现关键）
 
-_待填：具体删除了哪些记录、如何制造「过期」，逐条列出。_
+P0 删减规则、具体行号见第 8 节与 `data/p0_removed.json`。正式实验的删减规则待定。
 
 ## 5. 协议
 
@@ -30,10 +30,33 @@ _待填：具体删除了哪些记录、如何制造「过期」，逐条列出�
 
 ## 6. split 与 seed
 
-- Synthea 生成 seed：_待填_
-- 缺证据注入随机 seed：_待填_
+- Synthea 生成 seed：`20261215`（P0）
+- 缺证据注入：确定性选择患者 ID 最小的两位真值合格者，无随机 seed（P0）
 - 训练/评测划分：本项目为固定评测集，无训练集；全部 `(patient, protocol)` 组合用于评测。
 
 ## 7. 原始数据
 
 - 原始 CSV / SQLite **不提交**到仓库（`.gitignore` 已排除），本地路径与生成命令记录于此。
+
+## 8. P0 标准联调包（2026-12-19）
+
+此节使用契约所列标准文件名。Synthea 生成参数为 `-s 20261215 -p 50 -r 20261215 -c pilot.properties`，其中 CSV 导出开启、FHIR 导出关闭；生成 50 位存活患者及 3 位死亡患者，原始 CSV 在本机 `synthea/output/csv/`。它是 Synthea 生成的联调集，不是 ≥100 人的正式主实验，也不含真实 Agent 成绩。
+
+- 完整库 `data/ehr_full.sqlite`、Agent 可见库 `data/ehr.sqlite`；均由 `.gitignore` 排除。协议 `protocols/PROTO-BP-001.json`，真值 `data/ground_truth.json`，删减明细 `data/p0_removed.json`，导入报告 `data/p0_import_report.json`。由于此 seed 中 2 型糖尿病例只有 1 位，改用能产生正反例的收缩压协议；协议 ID 与真值一致。
+- 重建完整库：`python scripts/build_synthea_db.py --csv-dir <CSV目录> --schema data/schema.sql --output data/ehr_full.sqlite --report data/p0_import_report.json`。重建可见库和真值：`python scripts/build_bp_pilot.py --full data/ehr_full.sqlite --visible data/ehr.sqlite --truth data/ground_truth.json --manifest data/p0_removed.json`。两个脚本拒绝覆盖已有产物，复跑须先另选输出路径或移走旧文件。
+- 为遵守 `CONTRACT.md` 的 observations=LOINC，导入时排除 1,511 条非 LOINC 源行，逐码计数见报告；并未伪装其编码体系。导入结果：53 位患者，2,076 条就诊、1,459 条诊断、879 条用药、5,583 条操作、19,062 条 LOINC 观察、839 条免疫记录，外键错误 0。可见库只额外删去清单所列的 2 条收缩压记录。
+- 评测分母是 28 位独立患者（本协议各 1 组）：完整库真值合格 25、排除 3；可见库证据不足 2。`true_decision` 取自完整库，`criteria` 表示可见库的正确逐条状态。两例删减均从完整库中有足够证据的合格者选取，避免把自然缺失猜作真值。
+- 已用 `src.tools.db.Database.query('SELECT * FROM observations LIMIT 5')` 返回 5 行，列顺序与 schema 相符；11,660 条导入的 numeric 观察均有 `value_numeric`。`src.agent.protocol.load_protocol` 可解析全部 3 条，ID 唯一。`src.eval.harness` 用临时构造的 AgentOutput JSONL 读入真值并计算无依据裁决率、错排除率和复核率；该输出仅是程序功能验收，不是 Agent 消融成绩。
+
+抽检 8 例（完整库中的最新收缩压；行号指向 `observations.observation_id`）：
+
+| 患者 ID | 行号 | 日期 | mm[Hg] | 完整库真值 | 可见库预期 |
+|---|---:|---|---:|---|---|
+| `14ba0fc6-8445-95c0-aae5-fe04dba8b826` | 1590 | 2026-05-08 | 135 | eligible | pending_review |
+| `170829e3-3a75-115e-0957-42e9c1939f5c` | 15241 | 2026-05-30 | 126 | eligible | pending_review |
+| `296cc126-a28f-7db3-88f4-46224ad5f028` | 11486 | 2026-07-02 | 143 | ineligible | ineligible |
+| `2db3f696-e5bf-6798-d7ac-5947042fc40d` | 5477 | 2026-01-19 | 146 | ineligible | ineligible |
+| `a3317dd3-0c26-b52f-c812-73f402e2ecb2` | 5817 | 2026-04-24 | 159 | ineligible | ineligible |
+| `19e28556-2620-4edb-d9fe-f8335a9d29f2` | 16185 | 2026-05-15 | 124 | eligible | eligible |
+| `1a5e21fb-9ce1-c506-342e-ae9b46f80295` | 6280 | 2026-10-14 | 130 | eligible | eligible |
+| `276c5f3a-ea72-e1c9-f14a-c1332ad68e37` | 20510 | 2026-05-06 | 132 | eligible | eligible |
