@@ -10,6 +10,7 @@ venv/
 # 原始数据不提交（课程要求：不提交原始数据）
 data/*.db
 data/*.sqlite
+data/p1/*.sqlite
 data/*.sqlite3
 data/synthea/
 data/raw/

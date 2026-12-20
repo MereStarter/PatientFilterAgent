@@ -68,5 +68,6 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] `src/agent/` 七步闭环实现（decompose / ground / retrieve / adjudicate / coverage / loop / run）
 - [x] 消融臂开关：D（带覆盖门）/ C（无盖门）/ S（固定 SQL）；E = D + `--model`
 - [x] 数据侧 P0 烟测包（53 人 Synthea 导入；28 例收缩压联调真值，非正式实验）
+- [x] 数据侧 P1 主实验包（126 位独立患者、4 个协议、40 位缺证据患者；见 `docs/P1_DATA_DELIVERY.md`）
 - [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
 - [ ] 真实 Qwen（百炼）重跑 + 正式实验（评估方）+ 报告

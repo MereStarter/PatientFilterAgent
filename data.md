@@ -60,3 +60,10 @@ P0 删减规则、具体行号见第 8 节与 `data/p0_removed.json`。正式实
 | `19e28556-2620-4edb-d9fe-f8335a9d29f2` | 16185 | 2026-05-15 | 124 | eligible | eligible |
 | `1a5e21fb-9ce1-c506-342e-ae9b46f80295` | 6280 | 2026-10-14 | 130 | eligible | eligible |
 | `276c5f3a-ea72-e1c9-f14a-c1332ad68e37` | 20510 | 2026-05-06 | 132 | eligible | eligible |
+
+
+## 9. P1 主实验数据（2026-12-20）
+
+完整生成、协议来源、split、删减清单、校验结果和交付链接见 [`docs/P1_DATA_DELIVERY.md`](docs/P1_DATA_DELIVERY.md)。P1 与 P0 分开存放：`data/p1/ehr_full.sqlite` / `data/p1/ehr.sqlite` / `data/p1/ground_truth.json`；Agent 需显式传入 P1 的 `--db` 与 `--truth`。P1 Synthea 仍固定源码提交 `0857400eacbbecc5a67c7d05740efa227d22db39`，seed `20261220`，参考日期 `2026-12-15`，配置为 `scripts/p1.properties`。
+
+生成 193 位患者（160 存活），固定评测队列 126 位独立患者（开发 20、测试 106），4 个协议共 504 组合；40 位独立患者的证据被按确定性规则删去，其中测试集 36 位。原始 CSV 不提交；正式 P1 SQLite 通过独立数据包交付，不进入 Git 历史。保险协议只评估 CMS NCD 210.12 的可观察患者条件，不能代替 Medicare 权益核验或实际理赔决定。

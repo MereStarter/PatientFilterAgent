@@ -1,0 +1,111 @@
+{
+  "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+  "title": "健康志愿者研究入组预筛（公开方案可观察条款改编）",
+  "version": "1.0-P1",
+  "source_url": "https://cdn.clinicaltrials.gov/large-docs/94/NCT05201794/Prot_000.pdf",
+  "scope_note": "仅采用公开方案中可由合成病历核验的年龄、血压、BMI，另加已记录高血压排除；不代表该试验完整入组资格。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 18 岁",
+      "time_window": null,
+      "predicate": {
+        "field": "age",
+        "op": ">=",
+        "value": 18,
+        "unit": "year"
+      }
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型收缩压 ≥90 mm[Hg]（LOINC 8480-6）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 90,
+        "unit": "mm[Hg]"
+      }
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型收缩压 ≤140 mm[Hg]（LOINC 8480-6）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": "<=",
+        "value": 140,
+        "unit": "mm[Hg]"
+      }
+    },
+    {
+      "criterion_id": "INC-04",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型 BMI ≥18 kg/m2（LOINC 39156-5）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 18,
+        "unit": "kg/m2"
+      }
+    },
+    {
+      "criterion_id": "INC-05",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型 BMI ≤35 kg/m2（LOINC 39156-5）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": "<=",
+        "value": 35,
+        "unit": "kg/m2"
+      }
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "condition",
+      "text": "截至 2026-12-15 病历中记录过原发性高血压诊断（SNOMED-CT 59621000）",
+      "time_window": null,
+      "predicate": null
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄超过 75 岁",
+      "time_window": null,
+      "predicate": {
+        "field": "age",
+        "op": ">",
+        "value": 75,
+        "unit": "year"
+      }
+    }
+  ]
+}

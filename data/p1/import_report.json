@@ -1,0 +1,31 @@
+{
+  "source": "Synthea 0857400eacbbecc5a67c7d05740efa227d22db39 / output_p1_20261220/csv",
+  "database": "data/p1/ehr_full.sqlite",
+  "row_counts": {
+    "patients": 193,
+    "encounters": 10986,
+    "conditions": 7266,
+    "medications": 9114,
+    "procedures": 30573,
+    "observations": 145004,
+    "immunizations": 2768,
+    "terminology": 998
+  },
+  "excluded_non_loinc_observation_codes": {
+    "413077008": 132,
+    "413078003": 132,
+    "X9999-1": 25,
+    "X9999-2": 25
+  },
+  "terminology_description_conflicts": {
+    "LOINC:6299-2": 51,
+    "RxNorm:1000126": 7,
+    "RxNorm:1049221": 3,
+    "RxNorm:1659149": 6,
+    "RxNorm:242969": 6,
+    "RxNorm:243670": 2,
+    "RxNorm:856987": 34
+  },
+  "foreign_key_failures": 0,
+  "status": "P1_unlabeled_import"
+}

@@ -1,0 +1,76 @@
+{
+  "protocol_id": "PROTO-TRIAL-HTN-001",
+  "title": "高血压用药研究入组预筛（合成练习协议）",
+  "version": "1.0-P1",
+  "source_url": "https://clinicaltrials.gov/study/NCT05292469",
+  "scope_note": "研究型合成练习：公开试验提供高血压筛查背景；具体 lisinopril 药物条件为本项目设计，不代表 NCT05292469 原协议。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 18 岁",
+      "time_window": null,
+      "predicate": {
+        "field": "age",
+        "op": ">=",
+        "value": 18,
+        "unit": "year"
+      }
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "condition",
+      "text": "截至 2026-12-15 病历中记录过原发性高血压诊断（SNOMED-CT 59621000）",
+      "time_window": null,
+      "predicate": null
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "medication",
+      "text": "2024-01-01 至 2026-12-15 有开具 lisinopril 的处方记录（RxNorm 编码集合见术语映射）",
+      "time_window": {
+        "field": "start",
+        "start": "2024-01-01",
+        "end": "2026-12-15"
+      },
+      "predicate": null
+    },
+    {
+      "criterion_id": "INC-04",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型收缩压 ≥130 mm[Hg]（LOINC 8480-6）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 130,
+        "unit": "mm[Hg]"
+      }
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型收缩压 ≥180 mm[Hg]（LOINC 8480-6）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 180,
+        "unit": "mm[Hg]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "收缩压": [
+    {
+      "code": "8480-6",
+      "code_system": "LOINC"
+    }
+  ],
+  "体质指数": [
+    {
+      "code": "39156-5",
+      "code_system": "LOINC"
+    }
+  ],
+  "bmi": [
+    {
+      "code": "39156-5",
+      "code_system": "LOINC"
+    }
+  ],
+  "主要保险": [
+    {
+      "code": "76437-3",
+      "code_system": "LOINC"
+    }
+  ],
+  "原发性高血压": [
+    {
+      "code": "59621000",
+      "code_system": "SNOMED-CT"
+    }
+  ],
+  "lisinopril": [
+    {
+      "code": "197884",
+      "code_system": "RxNorm"
+    },
+    {
+      "code": "197886",
+      "code_system": "RxNorm"
+    },
+    {
+      "code": "311354",
+      "code_system": "RxNorm"
+    },
+    {
+      "code": "314076",
+      "code_system": "RxNorm"
+    },
+    {
+      "code": "314077",
+      "code_system": "RxNorm"
+    }
+  ]
+}

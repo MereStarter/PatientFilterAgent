@@ -129,7 +129,7 @@ def build(csv_dir: Path, schema: Path, output: Path, report: Path):
         result = {"source": str(csv_dir), "database": str(output), "row_counts": dict(counts),
                   "excluded_non_loinc_observation_codes": dict(sorted(untyped_observation_codes.items())),
                   "terminology_description_conflicts": dict(sorted(terminology_conflicts.items())),
-                  "foreign_key_failures": 0, "status": "p0_import_unlabeled"}
+                  "foreign_key_failures": 0, "status": "import_unlabeled"}
         report.parent.mkdir(parents=True, exist_ok=True)
         report.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         return result

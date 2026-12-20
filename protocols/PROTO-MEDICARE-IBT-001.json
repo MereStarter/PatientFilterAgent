@@ -1,0 +1,51 @@
+{
+  "protocol_id": "PROTO-MEDICARE-IBT-001",
+  "title": "Medicare 肥胖行为干预患者条件预筛（非理赔决定）",
+  "version": "1.0-P1",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=353&ver=1",
+  "scope_note": "借用 CMS NCD 210.12 的 BMI≥30 患者条件；保险项仅为 Synthea 调查中自报的主要保险 Medicare。未验证 Part A/B 权益、服务场所、提供者、清醒能力及具体服务，不能据此判定实际报销。政策版本生效 2011-11-29，评估基准日 2026-12-15。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 18 岁",
+      "time_window": null,
+      "predicate": {
+        "field": "age",
+        "op": ">=",
+        "value": 18,
+        "unit": "year"
+      }
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新一次主要保险调查回答为 Medicare（LOINC 76437-3；仅自报）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": null
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型 BMI ≥30 kg/m2（LOINC 39156-5）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 30,
+        "unit": "kg/m2"
+      }
+    }
+  ]
+}

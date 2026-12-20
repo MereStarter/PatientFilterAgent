@@ -1,0 +1,34 @@
+{
+  "cohort": 126,
+  "development": 20,
+  "test": 106,
+  "missing_patients": 40,
+  "removed_rows": 123,
+  "records": 504,
+  "by_protocol": {
+    "PROTO-TRIAL-HEALTHY-001": {
+      "ineligible": 49,
+      "eligible": 77
+    },
+    "PROTO-TRIAL-OBESITY-001": {
+      "eligible": 31,
+      "ineligible": 95
+    },
+    "PROTO-TRIAL-HTN-001": {
+      "eligible": 4,
+      "ineligible": 122
+    },
+    "PROTO-MEDICARE-IBT-001": {
+      "ineligible": 109,
+      "eligible": 17
+    }
+  },
+  "missing_records": 96,
+  "lisinopril_codes": [
+    "197884",
+    "197886",
+    "311354",
+    "314076",
+    "314077"
+  ]
+}
