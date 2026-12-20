@@ -45,3 +45,16 @@ python scripts/build_p1.py --full data/p1/ehr_full.sqlite --outdir data/p1 --pro
 ```
 
 `scripts/build_p1.py` 在 `data/p1/` 中生成真值、split、删减清单、术语与同义词；仓库根目录 `data/terminology.csv`、`data/synonyms.json` 是供 Agent 直接使用的副本。Agent 运行时须显式指定 `--db data/p1/ehr.sqlite --truth data/p1/ground_truth.json`，不能混用 P0 的根目录库或真值。固定 SQL S 臂目前只实现了 P0 协议；P1 新协议的该臂需开发侧另加规则处理器。
+
+
+## 原始行抽检
+
+以下 5 例由完整库的具体行及可见库删减结果人工核对；行号可直接用 `SELECT * FROM <表> WHERE <主键>=...` 复查：
+
+| 患者 ID | 协议/情况 | 原始行与核对结论 |
+|---|---|---|
+| `0d49acc5-6834-756a-bb92-ca9a21103254` | Medicare 患者条件合格 | `observations.observation_id=21325` 为 2026-06-15 自报 Medicare；`21310` 的 BMI 为 30.3，均在窗口内。 |
+| `02bc2eec-59bc-ef10-66c6-06b3a634e342` | Medicare 患者条件排除 | `observations.observation_id=32876` 最新保险回答是 Private insurance，虽 `32849` 的 BMI 为 30.4，保险条款仍不满足。 |
+| `15bda93e-8fe4-d6bb-2e2c-063f97e232f2` | 健康志愿者排除 | `conditions.condition_id=1856` 记录原发性高血压，触发 `EXC-01=met`。 |
+| `00b0e0d4-2bd1-bcaa-153c-468f45ccb7ea` | 肥胖研究待复核 | 完整库 `observations.observation_id=14902` 的 BMI 为 30.2；可见库删除了此患者窗口内全部 BMI 行，`INC-02=insufficient`。 |
+| `20919ab9-abba-d859-1152-e01116610d4e` | 用药时间窗过期 | `medications.medication_id=3310` 的 lisinopril 处方始于 2007-02-14；窗口从 2024-01-01 开始，`INC-03=expired`。 |
