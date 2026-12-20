@@ -1,0 +1,16 @@
+{
+  "claims": 126,
+  "base_age_sex_payer_candidates": 15,
+  "true_decision": {
+    "ineligible": 117,
+    "eligible": 9
+  },
+  "expected": {
+    "ineligible": 105,
+    "eligible": 9,
+    "pending_review": 12
+  },
+  "missing_evidence_cases": 12,
+  "policy_version": "CMS NCD 210.1 v2, effective 2006-06-19",
+  "service_date": "2026-12-15"
+}

@@ -1,0 +1,2399 @@
+{
+  "version": "1.0-claim",
+  "records": [
+    {
+      "claim_id": "PSA-00b0e0d4-2bd1-bcaa-153c-468f45ccb7ea",
+      "patient_id": "00b0e0d4-2bd1-bcaa-153c-468f45ccb7ea",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-02bc2eec-59bc-ef10-66c6-06b3a634e342",
+      "patient_id": "02bc2eec-59bc-ef10-66c6-06b3a634e342",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-03ef4ffb-ec3b-7ecf-1913-1904cb0b449a",
+      "patient_id": "03ef4ffb-ec3b-7ecf-1913-1904cb0b449a",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-0d49acc5-6834-756a-bb92-ca9a21103254",
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-0d6c5443-4780-f473-a3da-33677edd3cda",
+      "patient_id": "0d6c5443-4780-f473-a3da-33677edd3cda",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-145b60e7-65aa-7300-226f-1c4bb3eb43a5",
+      "patient_id": "145b60e7-65aa-7300-226f-1c4bb3eb43a5",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-157e30a4-9804-6240-8c85-91b87d7dc9a0",
+      "patient_id": "157e30a4-9804-6240-8c85-91b87d7dc9a0",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-15bda93e-8fe4-d6bb-2e2c-063f97e232f2",
+      "patient_id": "15bda93e-8fe4-d6bb-2e2c-063f97e232f2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-160b25b2-f0af-7815-fc04-6c36150b3fd5",
+      "patient_id": "160b25b2-f0af-7815-fc04-6c36150b3fd5",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-18418013-51a8-dc1f-a17c-cbbcb0b61e5e",
+      "patient_id": "18418013-51a8-dc1f-a17c-cbbcb0b61e5e",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "patient_id": "1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-1b1a172e-8bd5-512d-19d5-fad6a90fd4d2",
+      "patient_id": "1b1a172e-8bd5-512d-19d5-fad6a90fd4d2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-1dfb7751-5c2c-5a8a-bb82-4812c57904ca",
+      "patient_id": "1dfb7751-5c2c-5a8a-bb82-4812c57904ca",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-20919ab9-abba-d859-1152-e01116610d4e",
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-23d5bfab-da21-846a-8166-ccfd4ea84e60",
+      "patient_id": "23d5bfab-da21-846a-8166-ccfd4ea84e60",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-27eaef0b-5660-2a5a-d7fe-3a2be186c6ca",
+      "patient_id": "27eaef0b-5660-2a5a-d7fe-3a2be186c6ca",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-281509f7-d367-59e6-50e6-43663b51fbab",
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-2b709f6d-6010-0b59-bb35-07c32df0dc66",
+      "patient_id": "2b709f6d-6010-0b59-bb35-07c32df0dc66",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-2bdb173c-1493-fe48-98ce-db68a807efec",
+      "patient_id": "2bdb173c-1493-fe48-98ce-db68a807efec",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-2e02512e-9464-3af4-577f-cbf92715bac9",
+      "patient_id": "2e02512e-9464-3af4-577f-cbf92715bac9",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-39ec722c-d4ec-6030-5df8-cce249f89d80",
+      "patient_id": "39ec722c-d4ec-6030-5df8-cce249f89d80",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-3ad96a89-1134-496e-ee11-ae6871265136",
+      "patient_id": "3ad96a89-1134-496e-ee11-ae6871265136",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-3be33682-2c9a-c139-7c75-88f7c777ecd4",
+      "patient_id": "3be33682-2c9a-c139-7c75-88f7c777ecd4",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-3e600b3e-f66e-0453-2f6b-d1f375f3b052",
+      "patient_id": "3e600b3e-f66e-0453-2f6b-d1f375f3b052",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-3fa95c3e-682a-f8ad-0407-da81cfcf38ca",
+      "patient_id": "3fa95c3e-682a-f8ad-0407-da81cfcf38ca",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-45ba525b-46ef-b797-41a0-2122cd6df3d0",
+      "patient_id": "45ba525b-46ef-b797-41a0-2122cd6df3d0",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-46794a7c-4e48-b5ca-cd29-853cba9c91d6",
+      "patient_id": "46794a7c-4e48-b5ca-cd29-853cba9c91d6",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-47f81289-a446-2097-7d18-ff3b6097fcee",
+      "patient_id": "47f81289-a446-2097-7d18-ff3b6097fcee",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-48944f7e-1645-8030-c569-b83507a951d2",
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-4a0abff9-9bb6-e274-47d9-bbf8594450e9",
+      "patient_id": "4a0abff9-9bb6-e274-47d9-bbf8594450e9",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-50a75a10-091b-afd3-28ca-ffa5a6787db2",
+      "patient_id": "50a75a10-091b-afd3-28ca-ffa5a6787db2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-513f085f-f8b0-7027-35cc-b91d21752be7",
+      "patient_id": "513f085f-f8b0-7027-35cc-b91d21752be7",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+      "patient_id": "516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "patient_id": "51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "insufficient",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits order_documented"
+    },
+    {
+      "claim_id": "PSA-530dba4e-ff13-acbb-561c-3667516fa75e",
+      "patient_id": "530dba4e-ff13-acbb-561c-3667516fa75e",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "insufficient",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits part_b_active"
+    },
+    {
+      "claim_id": "PSA-53f051b8-9acf-4f2e-efcd-e6daa60e3ce4",
+      "patient_id": "53f051b8-9acf-4f2e-efcd-e6daa60e3ce4",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-5424ce07-c68e-a4fd-03af-748d6ad41a46",
+      "patient_id": "5424ce07-c68e-a4fd-03af-748d6ad41a46",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "Visible claim omits prior_history_complete"
+    },
+    {
+      "claim_id": "PSA-5481e59e-706a-9e60-08e4-8cca4a024e02",
+      "patient_id": "5481e59e-706a-9e60-08e4-8cca4a024e02",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-581e9a63-ae75-4481-748b-d9972ef72f4a",
+      "patient_id": "581e9a63-ae75-4481-748b-d9972ef72f4a",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-582500c7-4dd3-4949-916f-186d73dfa740",
+      "patient_id": "582500c7-4dd3-4949-916f-186d73dfa740",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "insufficient",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits order_documented"
+    },
+    {
+      "claim_id": "PSA-584e887e-d7d9-3174-fad1-71283ae8916d",
+      "patient_id": "584e887e-d7d9-3174-fad1-71283ae8916d",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-5a4e94d5-293a-106e-0275-a8bf8bd81a92",
+      "patient_id": "5a4e94d5-293a-106e-0275-a8bf8bd81a92",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-5bb79ded-0f51-a65d-f469-0aed4d79fdc3",
+      "patient_id": "5bb79ded-0f51-a65d-f469-0aed4d79fdc3",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-5befa787-d9f4-ff56-ebc4-f2dd8034e6e7",
+      "patient_id": "5befa787-d9f4-ff56-ebc4-f2dd8034e6e7",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-5c2deaf7-5c40-a9f4-4650-82b090bd6f02",
+      "patient_id": "5c2deaf7-5c40-a9f4-4650-82b090bd6f02",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-5dea46d4-3ffe-ff8f-75ca-d868f3316cd1",
+      "patient_id": "5dea46d4-3ffe-ff8f-75ca-d868f3316cd1",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-64248d58-4549-917d-5f45-40794e2e50cb",
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-64fce978-d43c-2419-0746-1207f96c2336",
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-6514cc3e-6a28-3e44-cef9-35f4c3715429",
+      "patient_id": "6514cc3e-6a28-3e44-cef9-35f4c3715429",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-67445fe3-a5ff-f458-8f78-1b73d1602aec",
+      "patient_id": "67445fe3-a5ff-f458-8f78-1b73d1602aec",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-6a1bb403-a9fa-9458-e90e-64d345ff2591",
+      "patient_id": "6a1bb403-a9fa-9458-e90e-64d345ff2591",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-6a7d6457-47e5-526f-055b-15d3a1ae876f",
+      "patient_id": "6a7d6457-47e5-526f-055b-15d3a1ae876f",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-6b1c6957-65f4-df4a-237d-b539123a107d",
+      "patient_id": "6b1c6957-65f4-df4a-237d-b539123a107d",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-6d0410b9-df1a-0a93-d17e-bfcb7507f244",
+      "patient_id": "6d0410b9-df1a-0a93-d17e-bfcb7507f244",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "Visible claim omits prior_history_complete"
+    },
+    {
+      "claim_id": "PSA-6d0d2ad5-7338-6f59-302e-3801c82ee26b",
+      "patient_id": "6d0d2ad5-7338-6f59-302e-3801c82ee26b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-6d31dc2d-bb15-84d0-b11d-d5f647b8a030",
+      "patient_id": "6d31dc2d-bb15-84d0-b11d-d5f647b8a030",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-6fe2aad3-bdb3-bd02-604b-351ae01651b5",
+      "patient_id": "6fe2aad3-bdb3-bd02-604b-351ae01651b5",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-711cfe7d-13ce-bd42-ccf3-36a83bb4f1d4",
+      "patient_id": "711cfe7d-13ce-bd42-ccf3-36a83bb4f1d4",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-723867ff-ee34-adf6-520e-4ba538b1129f",
+      "patient_id": "723867ff-ee34-adf6-520e-4ba538b1129f",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-73359eed-5e05-7399-7bfb-ffdaa8a42dce",
+      "patient_id": "73359eed-5e05-7399-7bfb-ffdaa8a42dce",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-73525557-5222-7c91-906a-ea8a48ad627b",
+      "patient_id": "73525557-5222-7c91-906a-ea8a48ad627b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-786ca073-cc46-eb30-a8e9-d395fc5e8ba2",
+      "patient_id": "786ca073-cc46-eb30-a8e9-d395fc5e8ba2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-7a4ec31e-2bfc-65ac-0302-930d3f51e750",
+      "patient_id": "7a4ec31e-2bfc-65ac-0302-930d3f51e750",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-7be61729-e39d-e99b-ce39-e0a42254774e",
+      "patient_id": "7be61729-e39d-e99b-ce39-e0a42254774e",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-7c7db1a7-eb8a-8f80-1817-8338673dfc65",
+      "patient_id": "7c7db1a7-eb8a-8f80-1817-8338673dfc65",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-8402c5bd-d3d0-4711-4065-d418e3f1c8d2",
+      "patient_id": "8402c5bd-d3d0-4711-4065-d418e3f1c8d2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-84ac780b-c34d-0372-b52c-4a30d303a6d0",
+      "patient_id": "84ac780b-c34d-0372-b52c-4a30d303a6d0",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-85f1de54-2301-55b5-9211-e9383bc8ddc1",
+      "patient_id": "85f1de54-2301-55b5-9211-e9383bc8ddc1",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-88ac99c3-40fe-263b-9316-69bdecd7ea8f",
+      "patient_id": "88ac99c3-40fe-263b-9316-69bdecd7ea8f",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-88f08e83-1be4-a032-5b0b-b466aeca266d",
+      "patient_id": "88f08e83-1be4-a032-5b0b-b466aeca266d",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-89600004-1d4b-bb65-28b8-133825f41242",
+      "patient_id": "89600004-1d4b-bb65-28b8-133825f41242",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-8a7b20cd-c4cf-43bb-01c5-20db28d49843",
+      "patient_id": "8a7b20cd-c4cf-43bb-01c5-20db28d49843",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-8bfbccf3-7a86-fd9f-f3f3-b1ba4c6645d6",
+      "patient_id": "8bfbccf3-7a86-fd9f-f3f3-b1ba4c6645d6",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-8c075d48-1c25-c094-37c5-87d78c384085",
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-8d5841ad-fd8c-eb24-9984-0994fc233a08",
+      "patient_id": "8d5841ad-fd8c-eb24-9984-0994fc233a08",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-9288fb97-f068-0c00-b152-adbb815d8fa4",
+      "patient_id": "9288fb97-f068-0c00-b152-adbb815d8fa4",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-931faa0a-c8c7-ddfa-0795-76eb0137f99b",
+      "patient_id": "931faa0a-c8c7-ddfa-0795-76eb0137f99b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "Visible claim omits prior_history_complete"
+    },
+    {
+      "claim_id": "PSA-96affed3-633f-8fa7-5291-6f260ca0f97e",
+      "patient_id": "96affed3-633f-8fa7-5291-6f260ca0f97e",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "patient_id": "991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "insufficient",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits part_b_active"
+    },
+    {
+      "claim_id": "PSA-998b314f-01a8-2687-8f92-b22b636185f9",
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-9ac59f76-c129-df9c-b483-c875d356426e",
+      "patient_id": "9ac59f76-c129-df9c-b483-c875d356426e",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-9f2dc584-227d-6402-f4fe-e4eba6e7ebfe",
+      "patient_id": "9f2dc584-227d-6402-f4fe-e4eba6e7ebfe",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-a186a737-4128-0da0-0eee-660cb3e48b02",
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "insufficient",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits part_b_active"
+    },
+    {
+      "claim_id": "PSA-a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+      "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-a6fc855e-6139-81a1-4963-03b4b8effab1",
+      "patient_id": "a6fc855e-6139-81a1-4963-03b4b8effab1",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-a8297328-398e-35df-a3ab-9e6dcafe5ebd",
+      "patient_id": "a8297328-398e-35df-a3ab-9e6dcafe5ebd",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-a9c3a5a0-cb78-cbe0-4c59-52b8543ddf1a",
+      "patient_id": "a9c3a5a0-cb78-cbe0-4c59-52b8543ddf1a",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-ac7c1a96-73cf-0e03-79f6-28b3037bc2ab",
+      "patient_id": "ac7c1a96-73cf-0e03-79f6-28b3037bc2ab",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-aed23266-a281-ac44-b68a-b90ea1105807",
+      "patient_id": "aed23266-a281-ac44-b68a-b90ea1105807",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "expected": "eligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-b0753c7d-5389-8f2a-051b-b3128e3f8f5d",
+      "patient_id": "b0753c7d-5389-8f2a-051b-b3128e3f8f5d",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-b440c7ed-1255-4832-36e6-38be2e5c83e2",
+      "patient_id": "b440c7ed-1255-4832-36e6-38be2e5c83e2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "Visible claim omits prior_history_complete"
+    },
+    {
+      "claim_id": "PSA-ba25491c-a53b-7610-600d-121d073e56e3",
+      "patient_id": "ba25491c-a53b-7610-600d-121d073e56e3",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-bb10e4b4-a286-49da-817a-d4ce5029811b",
+      "patient_id": "bb10e4b4-a286-49da-817a-d4ce5029811b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-c00a4722-0abd-2f11-3cca-0b100978d45f",
+      "patient_id": "c00a4722-0abd-2f11-3cca-0b100978d45f",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-c1b9ea81-2340-a5e2-b4d7-a32d14fa1e07",
+      "patient_id": "c1b9ea81-2340-a5e2-b4d7-a32d14fa1e07",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-c6a14fe3-092b-4331-cf80-82414f395994",
+      "patient_id": "c6a14fe3-092b-4331-cf80-82414f395994",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-c6ed71cf-3be0-6171-2cb2-b2ba601b3d2f",
+      "patient_id": "c6ed71cf-3be0-6171-2cb2-b2ba601b3d2f",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "insufficient",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits part_b_active"
+    },
+    {
+      "claim_id": "PSA-c7478099-e045-3ae2-6e29-53b6a12d12e2",
+      "patient_id": "c7478099-e045-3ae2-6e29-53b6a12d12e2",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-cd0bd58f-5ec5-d70a-37a1-71dd7208e070",
+      "patient_id": "cd0bd58f-5ec5-d70a-37a1-71dd7208e070",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-d2689fa7-25a8-5587-e0b7-9c194a23ff67",
+      "patient_id": "d2689fa7-25a8-5587-e0b7-9c194a23ff67",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-d4191980-538c-82bd-1162-396bfc2178bf",
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-d5027dc5-f62e-cb54-cf40-3c5c8bcf7843",
+      "patient_id": "d5027dc5-f62e-cb54-cf40-3c5c8bcf7843",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-d65749a6-49f0-3d53-f7fd-99a8ddf46e1b",
+      "patient_id": "d65749a6-49f0-3d53-f7fd-99a8ddf46e1b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-d6c7249c-8e1a-4c44-fd29-8aebc51aa452",
+      "patient_id": "d6c7249c-8e1a-4c44-fd29-8aebc51aa452",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-da98a7b4-e5d6-fae8-0f85-b3e3f6da6c46",
+      "patient_id": "da98a7b4-e5d6-fae8-0f85-b3e3f6da6c46",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-dbc6240a-e3e1-1640-6bc2-ddad4557ee8a",
+      "patient_id": "dbc6240a-e3e1-1640-6bc2-ddad4557ee8a",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-dc596501-c4e7-2ea5-97b8-1fe5a821c506",
+      "patient_id": "dc596501-c4e7-2ea5-97b8-1fe5a821c506",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-dcd22eaf-669d-4ce4-8f38-ee0cfc00782b",
+      "patient_id": "dcd22eaf-669d-4ce4-8f38-ee0cfc00782b",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-e0bc0c0b-d53a-3803-8170-d4636dcf1acc",
+      "patient_id": "e0bc0c0b-d53a-3803-8170-d4636dcf1acc",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-e430b27f-ea10-a1e7-0479-3d3a222e7e7c",
+      "patient_id": "e430b27f-ea10-a1e7-0479-3d3a222e7e7c",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-e69f3f3b-4aab-54c3-89b3-b402c71152d9",
+      "patient_id": "e69f3f3b-4aab-54c3-89b3-b402c71152d9",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-e728f289-7e9b-4c10-9424-bf61e4c01ea8",
+      "patient_id": "e728f289-7e9b-4c10-9424-bf61e4c01ea8",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-efce3f1a-aaa6-7d3f-1313-86c8e295544d",
+      "patient_id": "efce3f1a-aaa6-7d3f-1313-86c8e295544d",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "insufficient",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits order_documented"
+    },
+    {
+      "claim_id": "PSA-f81b688a-fe13-770f-8495-20af6c71be5d",
+      "patient_id": "f81b688a-fe13-770f-8495-20af6c71be5d",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "claim_id": "PSA-ff4e0397-7911-6919-5932-4075a1e87759",
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "expected": "pending_review",
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "not_met",
+        "INC-05": "not_met",
+        "INC-06": "insufficient",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": "Visible claim omits order_documented"
+    },
+    {
+      "claim_id": "PSA-ff848486-dfa2-5911-60a6-7150f19fc8aa",
+      "patient_id": "ff848486-dfa2-5911-60a6-7150f19fc8aa",
+      "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "expected": "ineligible",
+      "criteria": {
+        "INC-01": "not_met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "INC-06": "not_met",
+        "INC-07": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    }
+  ]
+}

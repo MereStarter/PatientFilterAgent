@@ -1,0 +1,27 @@
+{
+  "protocol_id": "PROTO-MEDICARE-PSA-CLAIM-001",
+  "title": "Medicare Part B 前列腺 PSA 筛查费用报销规则审查（模拟申报）",
+  "version": "1.0",
+  "schema_version": "claim_review_v1",
+  "unit_of_analysis": "claim_id",
+  "service_date": "2026-12-15",
+  "policy": {
+    "ncd": "CMS NCD 210.1 version 2",
+    "effective_date": "2006-06-19",
+    "ncd_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=268&ncdver=2",
+    "billing_manual_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c18.pdf",
+    "scope": "G0103 前列腺 PSA 筛查申报的覆盖规则审查；不计算支付金额，也不替代真实 Medicare 权益核验、承包商编辑或人工审单。"
+  },
+  "data_provenance": "患者出生日期和性别来自 Synthea P1；基准日 payer transition 被明确作为模拟 Part B 权益假设；申报编码、医嘱、服务完成及既往已支付 PSA 日期为固定规则生成的合成申报情景。",
+  "criteria": [
+    {"criterion_id":"INC-01","kind":"inclusion","category":"claim_code","text":"本笔申报的服务编码为前列腺 PSA 筛查 HCPCS G0103","fields":["hcpcs_code"],"rule":{"op":"eq","value":"G0103"}},
+    {"criterion_id":"INC-02","kind":"inclusion","category":"claim_code","text":"本笔申报使用前列腺恶性肿瘤筛查诊断 ICD-10-CM Z12.5","fields":["diagnosis_code"],"rule":{"op":"eq","value":"Z12.5"}},
+    {"criterion_id":"INC-03","kind":"inclusion","category":"demographic","text":"受益人为男性","fields":["sex"],"rule":{"op":"eq","value":"M"}},
+    {"criterion_id":"INC-04","kind":"inclusion","category":"demographic","text":"服务日在受益人 50 岁生日之后","fields":["birthdate","service_date"],"rule":{"op":"after_50th_birthday"}},
+    {"criterion_id":"INC-05","kind":"inclusion","category":"coverage","text":"服务日有有效的 Medicare Part B 权益证据","fields":["part_b_active"],"rule":{"op":"is_true"}},
+    {"criterion_id":"INC-06","kind":"inclusion","category":"order","text":"筛查由合格执业者开具医嘱，医嘱有记录，且开具者负责使用检查结果","fields":["order_provider_type","order_documented","orderer_manages_result"],"rule":{"op":"qualified_documented_order","allowed_roles":["MD","DO","PA","NP","CNS","CNM"]}},
+    {"criterion_id":"INC-07","kind":"inclusion","category":"claim_service","text":"申报的 PSA 筛查服务已实际提供","fields":["service_performed"],"rule":{"op":"is_true"}},
+    {"criterion_id":"EXC-01","kind":"exclusion","category":"frequency","text":"在本笔服务所在月份之前不到 12 个日历月，已有一次 Medicare 覆盖的 G0103 筛查","fields":["prior_history_complete","prior_covered_g0103_date","service_date"],"rule":{"op":"prior_covered_screening_within_calendar_months","months":12}}
+  ],
+  "decision_rule": "任何条款证据不足 -> pending_review；否则任一 inclusion 不成立或 EXC-01 成立 -> ineligible；否则 eligible（仅表示符合本模拟 G0103 覆盖规则）。"
+}

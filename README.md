@@ -71,3 +71,7 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] 数据侧 P1 主实验包（126 位独立患者、4 个协议、40 位缺证据患者；见 `docs/P1_DATA_DELIVERY.md`）
 - [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
 - [ ] 真实 Qwen（百炼）重跑 + 正式实验（评估方）+ 报告
+
+## 医保费用申报审查补充包
+
+数据侧另提供 [Medicare G0103 PSA 筛查费用申报审查](docs/PSA_CLAIM_REVIEW.md)：126 笔合成申报、逐条协议、可见/完整证据及真值。该包以申报为单位，现有患者级 Agent 和评估器尚未接入，不能混入 P1 四协议主实验的指标。

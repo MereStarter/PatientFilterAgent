@@ -58,3 +58,7 @@ python scripts/build_p1.py --full data/p1/ehr_full.sqlite --outdir data/p1 --pro
 | `15bda93e-8fe4-d6bb-2e2c-063f97e232f2` | 健康志愿者排除 | `conditions.condition_id=1856` 记录原发性高血压，触发 `EXC-01=met`。 |
 | `00b0e0d4-2bd1-bcaa-153c-468f45ccb7ea` | 肥胖研究待复核 | 完整库 `observations.observation_id=14902` 的 BMI 为 30.2；可见库删除了此患者窗口内全部 BMI 行，`INC-02=insufficient`。 |
 | `20919ab9-abba-d859-1152-e01116610d4e` | 用药时间窗过期 | `medications.medication_id=3310` 的 lisinopril 处方始于 2007-02-14；窗口从 2024-01-01 开始，`INC-03=expired`。 |
+
+## 补充：Medicare 费用申报审查
+
+另交付 [`PSA_CLAIM_REVIEW.md`](PSA_CLAIM_REVIEW.md) 所述的 G0103 前列腺 PSA 筛查费用申报审查示例。它以 `claim_id` 为单位，含模拟申报字段、可见/完整证据、独立真值和缺证据案例。其数据格式为 `claim_review_v1`，**不属于上文四个患者级协议的 504 条主实验真值**，也未接入现有患者级 Agent；当前仅供数据侧交付和后续接口扩展。

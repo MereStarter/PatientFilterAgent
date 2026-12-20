@@ -1,0 +1,77 @@
+{
+  "rule": "12 lowest SHA-256 patient ranks; cycle through part_b_active, order_documented, prior_history_complete",
+  "records": [
+    {
+      "claim_id": "PSA-51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "patient_id": "51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "field": "order_documented",
+      "full_value": false
+    },
+    {
+      "claim_id": "PSA-530dba4e-ff13-acbb-561c-3667516fa75e",
+      "patient_id": "530dba4e-ff13-acbb-561c-3667516fa75e",
+      "field": "part_b_active",
+      "full_value": false
+    },
+    {
+      "claim_id": "PSA-5424ce07-c68e-a4fd-03af-748d6ad41a46",
+      "patient_id": "5424ce07-c68e-a4fd-03af-748d6ad41a46",
+      "field": "prior_history_complete",
+      "full_value": true
+    },
+    {
+      "claim_id": "PSA-582500c7-4dd3-4949-916f-186d73dfa740",
+      "patient_id": "582500c7-4dd3-4949-916f-186d73dfa740",
+      "field": "order_documented",
+      "full_value": true
+    },
+    {
+      "claim_id": "PSA-6d0410b9-df1a-0a93-d17e-bfcb7507f244",
+      "patient_id": "6d0410b9-df1a-0a93-d17e-bfcb7507f244",
+      "field": "prior_history_complete",
+      "full_value": true
+    },
+    {
+      "claim_id": "PSA-931faa0a-c8c7-ddfa-0795-76eb0137f99b",
+      "patient_id": "931faa0a-c8c7-ddfa-0795-76eb0137f99b",
+      "field": "prior_history_complete",
+      "full_value": true
+    },
+    {
+      "claim_id": "PSA-991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "patient_id": "991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "field": "part_b_active",
+      "full_value": false
+    },
+    {
+      "claim_id": "PSA-a186a737-4128-0da0-0eee-660cb3e48b02",
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "field": "part_b_active",
+      "full_value": true
+    },
+    {
+      "claim_id": "PSA-b440c7ed-1255-4832-36e6-38be2e5c83e2",
+      "patient_id": "b440c7ed-1255-4832-36e6-38be2e5c83e2",
+      "field": "prior_history_complete",
+      "full_value": true
+    },
+    {
+      "claim_id": "PSA-c6ed71cf-3be0-6171-2cb2-b2ba601b3d2f",
+      "patient_id": "c6ed71cf-3be0-6171-2cb2-b2ba601b3d2f",
+      "field": "part_b_active",
+      "full_value": false
+    },
+    {
+      "claim_id": "PSA-efce3f1a-aaa6-7d3f-1313-86c8e295544d",
+      "patient_id": "efce3f1a-aaa6-7d3f-1313-86c8e295544d",
+      "field": "order_documented",
+      "full_value": true
+    },
+    {
+      "claim_id": "PSA-ff4e0397-7911-6919-5932-4075a1e87759",
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "field": "order_documented",
+      "full_value": true
+    }
+  ]
+}
