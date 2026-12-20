@@ -55,11 +55,12 @@ def build_plan(protocol: dict, db: Database, terminology: Terminology,
         Criterion(
             criterion_id=c["criterion_id"], kind=c["kind"],
             category=c["category"], text=c["text"],
+            time_window=c.get("time_window"), predicate=c.get("predicate"),
         )
         for c in protocol["criteria"]
     ]
     intents = decompose_protocol(protocol, llm)
-    concepts = ground_protocol(intents, terminology, llm)
+    concepts = ground_protocol(intents, terminology)
     intent_by_id = {i.criterion_id: i for i in intents}
     concept_by_id = {c.criterion_id: c for c in concepts}
 

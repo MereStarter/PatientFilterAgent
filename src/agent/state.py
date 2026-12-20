@@ -18,6 +18,8 @@ class Criterion:
     kind: str          # "inclusion" | "exclusion"
     category: str      # demographic|condition|medication|observation|procedure|temporal
     text: str
+    time_window: Optional[dict] = None   # 协议里可选的结构化提示（仅作 prompt 参考）
+    predicate: Optional[dict] = None
 
 
 @dataclass

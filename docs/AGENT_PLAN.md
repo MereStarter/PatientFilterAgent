@@ -25,13 +25,16 @@
 src/
 ├── agent/
 │   ├── state.py          # 三张清单的数据结构 + 序列化
-│   ├── decompose.py      # 步骤①：条款 → 原子条件（LLM）
-│   ├── ground.py         # 步骤②：概念落地表（LLM 提议 → 术语工具确认）
+│   ├── protocol.py       # 协议 JSON 加载与校验
+│   ├── llm.py            # OpenAI 兼容 LLM 封装（.env / 重试 / JSON 解析）
+│   ├── decompose.py      # 步骤①：条款 → 检索意图（LLM）
+│   ├── ground.py         # 步骤②：概念落地表（search_terms → 术语工具确认编码）
 │   ├── retrieve.py       # 步骤③：条款 → SQL → 证据（LLM 生成 SQL → db.query）
 │   ├── adjudicate.py     # 步骤⑤：逐条判定（LLM，基于证据表）
 │   ├── coverage.py       # 步骤⑥：覆盖账本 + 覆盖门（**无 LLM**，纯规则）
-│   ├── loop.py           # 编排 7 步闭环 + 回退控制
-│   └── run.py            # CLI 入口：run(patient_id, protocol_id, arm)
+│   ├── loop.py           # 编排 7 步闭环 + 回退控制 + ArmConfig
+│   ├── fixed_sql.py      # S 臂：固定 SQL 基线（无 LLM）
+│   └── run.py            # CLI 入口：--arm D|C|S、--protocol、--truth、--out
 ├── tools/
 │   ├── terminology.py    # terminology.search（无 LLM）
 │   ├── db.py             # db.query / db.schema（只读 SQLite，无 LLM）
@@ -159,10 +162,12 @@ def search(term, code_system=None, limit=20):
 | **D** 全套+覆盖门 | ✅ | ✅ | ✅ | ✅ | **本系统（H2 主线）** |
 | **E** 换更大模型 | = D 的模型换成更大 | | | | H2 第二问：门 vs 大模型 |
 
-- **S 固定 SQL**：单独维护 `protocols/<id>.sql`（每条款一条确定性 SQL + 固定三态规则），不进 agent 循环，证明任务可被确定性求解——它是「手写 SQL 不可泛化/复用」的对照组。
+- **S 固定 SQL**：单独维护每个协议手写 SQL + 固定三态规则（`src/agent/fixed_sql.py`，当前覆盖 PROTO-BP-001），不进 agent 循环。
 - A 臂用「无清单的通用 ReAct」：同一组工具，模型自带 scratchpad，不强制三张表、不强制覆盖门。
 - E 臂只是换 `model` 参数，逻辑与 D 相同。
 - 消融干净：**唯一变量是被启用的状态/覆盖机制**（S 除外，它连 LLM 都不用），工具与数据完全一致。
+
+**实现状态（2026-12-20）**：`--arm D`（全套+覆盖门）、`--arm C`（同流水线无盖门）、`--arm S`（固定 SQL，PROTO-BP-001）已可跑；E = D + `--model <大模型>`；A/B（通用 ReAct 阶梯）未实现，留给实验方按需补。
 
 ---
 
@@ -209,4 +214,5 @@ def search(term, code_system=None, limit=20):
 - 真实 LLM 联调（2026-12-20：百炼 qwen-turbo 持续 429，临时用 DeepSeek-Flash 跑通；模型名由 env 覆盖）：
   - D 臂（带覆盖门）：P0 28 例 28/28 正确 → harness `unsupported=0, false_exclusion=0, review=2/28`；重跑一次仍 28/28。
   - C 臂（同流水线无覆盖门）：P0 上结果与 D 相同（P0 覆盖本身就穷尽，覆盖门不触发；需要 P1 的「未穷尽」场景才能区分）。
-- 测试：61 个 unittest 全通过（含 FakeLLM 在 P0 数据上跑通 D 臂 + harness 指标断言）。
+- 测试：63 个 unittest 全通过（含 FakeLLM 在 P0 数据上跑通 D 臂 + harness 指标断言 + S 臂）。
+- S 臂（固定 SQL，无 LLM）在 P0 28 例上 28/28 正确。

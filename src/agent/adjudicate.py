@@ -103,7 +103,3 @@ def adjudicate_criterion(criterion: Criterion, intent: Intent, evidence: list[Ev
         status=data["status"],
         reason=str(data.get("reason") or "")[:200],
     )
-
-
-def missing_doc_text(criterion: Criterion) -> str:
-    return f"需补件以判定 {criterion.criterion_id}：{criterion.text}"

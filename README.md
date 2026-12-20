@@ -55,6 +55,7 @@ python -m unittest discover -s tests     # 运行单元测试（61 个）
 # 用 P0 数据跑 D 臂（需要 .env 里的百炼 key；或临时用环境变量覆盖 LLM_*）
 python -m src.agent.run --protocol protocols/PROTO-BP-001.json --arm D \
     --truth data/ground_truth.json --out results/p0_D.jsonl
+# 消融臂：--arm C（同流水线无覆盖门）/ --arm S（固定 SQL 基线，无 LLM）；E = D + --model <大模型>
 # 用评估 harness 打分
 python -m src.eval.harness --truth data/ground_truth.json \
     --outputs results/p0_D.jsonl --results results/results_p0_D.csv
@@ -65,6 +66,7 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] 架构 / 接口契约 / 数据需求 / agent 方案 已设计（2026-12-18）
 - [x] `src/tools/` 工具层实现（terminology / db / sql_guard + toy DB + 单测）
 - [x] `src/agent/` 七步闭环实现（decompose / ground / retrieve / adjudicate / coverage / loop / run）
+- [x] 消融臂开关：D（带覆盖门）/ C（无盖门）/ S（固定 SQL）；E = D + `--model`
 - [x] 数据侧 P0 烟测包（53 人 Synthea 导入；28 例收缩压联调真值，非正式实验）
-- [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑
-- [ ] 真实 Qwen（百炼）重跑 + 消融实验 + 报告
+- [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
+- [ ] 真实 Qwen（百炼）重跑 + 正式实验（评估方）+ 报告

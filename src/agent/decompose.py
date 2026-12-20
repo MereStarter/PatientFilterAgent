@@ -84,8 +84,8 @@ def _prompt(criterion: Criterion, protocol: dict) -> str:
         kind=criterion.kind,
         category=criterion.category,
         text=criterion.text,
-        tw=criterion.__dict__.get("time_window"),
-        pred=criterion.__dict__.get("predicate"),
+        tw=criterion.time_window,
+        pred=criterion.predicate,
         others=others,
     )
 
@@ -161,9 +161,8 @@ def decompose_protocol(protocol: dict, llm: LLMClient) -> list[Intent]:
             kind=raw["kind"],
             category=raw["category"],
             text=raw["text"],
+            time_window=raw.get("time_window"),
+            predicate=raw.get("predicate"),
         )
-        # 把协议自带的结构化字段挂到 criterion 上做提示（不改变 dataclass 定义）
-        crit.__dict__["time_window"] = raw.get("time_window")
-        crit.__dict__["predicate"] = raw.get("predicate")
         out.append(decompose_criterion(crit, protocol, llm))
     return out

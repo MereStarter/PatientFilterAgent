@@ -27,7 +27,6 @@ def ground_intent(intent: Intent, terminology: Terminology, max_per_term: int = 
     )
 
 
-def ground_protocol(intents: list[Intent], terminology: Terminology,
-                    llm: LLMClient | None = None) -> list[Concept]:
-    """对全部条款做术语落地。llm 参数保留（当前落地表查找是确定性的）。"""
+def ground_protocol(intents: list[Intent], terminology: Terminology) -> list[Concept]:
+    """对全部条款做术语落地（确定性：search_terms → codes）。"""
     return [ground_intent(i, terminology) for i in intents]
