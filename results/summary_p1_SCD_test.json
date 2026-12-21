@@ -1,0 +1,78 @@
+{
+  "split": "test",
+  "n_cases_per_arm": 424,
+  "metrics": {
+    "C": {
+      "n": 424,
+      "n_missing": 84,
+      "n_eligible": 109,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.19811320754716982
+    },
+    "D": {
+      "n": 424,
+      "n_missing": 84,
+      "n_eligible": 109,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.19811320754716982
+    },
+    "S": {
+      "n": 424,
+      "n_missing": 84,
+      "n_eligible": 109,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.19811320754716982
+    }
+  },
+  "detail": {
+    "S": {
+      "decisions": {
+        "pending_review": 84,
+        "eligible": 95,
+        "ineligible": 245
+      },
+      "criterion_status_errors": 0,
+      "nonexhaustive_criteria": 0,
+      "usage": {
+        "calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "case_seconds": 0
+      }
+    },
+    "C": {
+      "decisions": {
+        "pending_review": 84,
+        "eligible": 95,
+        "ineligible": 245
+      },
+      "criterion_status_errors": 0,
+      "nonexhaustive_criteria": 0,
+      "usage": {
+        "calls": 1773,
+        "prompt_tokens": 936167,
+        "completion_tokens": 78217,
+        "case_seconds": 2065.320000000001
+      }
+    },
+    "D": {
+      "decisions": {
+        "pending_review": 84,
+        "eligible": 95,
+        "ineligible": 245
+      },
+      "criterion_status_errors": 0,
+      "nonexhaustive_criteria": 0,
+      "usage": {
+        "calls": 1773,
+        "prompt_tokens": 936167,
+        "completion_tokens": 78110,
+        "case_seconds": 1865.8500000000013
+      }
+    }
+  },
+  "C_D_decision_disagreements": 0
+}

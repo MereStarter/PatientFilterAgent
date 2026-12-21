@@ -9,6 +9,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from datetime import date
+import re
 from typing import Any, Optional
 
 from .adjudicate import adjudicate_criterion
@@ -63,6 +65,22 @@ def build_plan(protocol: dict, db: Database, terminology: Terminology,
     concepts = ground_protocol(intents, terminology)
     intent_by_id = {i.criterion_id: i for i in intents}
     concept_by_id = {c.criterion_id: c for c in concepts}
+
+    # Protocol text is authoritative when it names exact terminology codes.
+    # Do not let a failed English synonym search silently create an empty ledger.
+    for crit in criteria:
+        explicit = re.findall(r"\b(LOINC|SNOMED-CT|RxNorm|CVX)\s+([A-Za-z0-9][A-Za-z0-9.-]*)",
+                              crit.text, flags=re.IGNORECASE)
+        if explicit:
+            codes = []
+            for system, code in explicit:
+                canonical = {"loinc": "LOINC", "snomed-ct": "SNOMED-CT",
+                             "rxnorm": "RxNorm", "cvx": "CVX"}[system.lower()]
+                matches = terminology.search(code, code_system=canonical, limit=20)
+                if not any(row["code"] == code for row in matches):
+                    raise ValueError(f"协议明示编码不在术语表中: {crit.criterion_id} {canonical} {code}")
+                codes.append((code, canonical))
+            concept_by_id[crit.criterion_id].codes = list(dict.fromkeys(codes))
 
     plans: list[CriterionPlan] = []
     for crit in criteria:
@@ -124,6 +142,41 @@ def _coverage_summary(plans, coverage_map) -> str:
     return f"未穷尽条款: {bad if bad else '无'}"
 
 
+def _adjudicate_one(plan: CriterionPlan, evidence: list[Evidence],
+                    coverage: Coverage, db: Database, patient_id: str,
+                    llm: LLMClient) -> Adjudication:
+    """Resolve documented-record absence after the complete coded search.
+
+    These P1 clauses ask whether a coded record exists in the visible EHR.
+    Observation absence remains insufficient because measurements can be missing.
+    """
+    criterion = plan.criterion
+    if not evidence and coverage.exhaustive and plan.concept.codes:
+        if criterion.category in ("condition", "procedure"):
+            return Adjudication(criterion.criterion_id, "not_met",
+                                "已检索完整编码集合，病历中未记录该诊断或操作")
+        if criterion.category == "medication":
+            window = plan.intent.time_window or criterion.time_window or {}
+            start = window.get("start")
+            if start:
+                start = date.fromisoformat(start).isoformat()
+                codes = ",".join("'" + code.replace("'", "''") + "'" for code, _ in plan.concept.codes)
+                sql = ("SELECT medication_id, patient_id, encounter_id, start, stop, code, "
+                       "description FROM medications WHERE patient_id = :patient_id "
+                       f"AND code IN ({codes}) AND start < '{start}' "
+                       "ORDER BY start DESC, medication_id DESC LIMIT 1")
+                result = run_sql(db, sql, patient_id)
+                old = rows_to_evidence(criterion.criterion_id, plan.intent, plan.concept,
+                                       result["columns"], result["rows"], sql)
+                if old:
+                    evidence.extend(old)
+                    return Adjudication(criterion.criterion_id, "expired",
+                                        "仅找到时间窗之前的相关处方记录")
+            return Adjudication(criterion.criterion_id, "not_met",
+                                "已检索完整编码集合，病历中未记录窗口内相关处方")
+    return adjudicate_criterion(criterion, plan.intent, evidence, llm)
+
+
 def run_patient(patient_id: str, protocol_id: str, plan_res: PlanResult,
                 db: Database, llm: LLMClient,
                 arm: Optional[ArmConfig] = None) -> dict[str, Any]:
@@ -149,8 +202,8 @@ def run_patient(patient_id: str, protocol_id: str, plan_res: PlanResult,
     # ⑤ 判定
     for p in plans:
         cid = p.criterion.criterion_id
-        adjudications[cid] = adjudicate_criterion(
-            p.criterion, p.intent, evidence_map[cid], llm,
+        adjudications[cid] = _adjudicate_one(
+            p, evidence_map[cid], coverage_map[cid], db, patient_id, llm,
         )
 
     # ⑥ 覆盖自检（覆盖门 + 回退；无门臂跳过）
@@ -174,12 +227,19 @@ def run_patient(patient_id: str, protocol_id: str, plan_res: PlanResult,
                     coverage_map[cid] = build_coverage(
                         p.criterion, p.intent, p.concept, tables_map[cid], codes_map[cid],
                     )
-                    adjudications[cid] = adjudicate_criterion(
-                        p.criterion, p.intent, evidence_map[cid], llm,
+                    adjudications[cid] = _adjudicate_one(
+                        p, evidence_map[cid], coverage_map[cid], db, patient_id, llm,
                     )
             backtracks += 1
             if not changed:
                 break
+
+    if arm.use_gate:
+        unresolved = [p.criterion.criterion_id for p in plans
+                      if not gate_ok(adjudications[p.criterion.criterion_id].status,
+                                     coverage_map[p.criterion.criterion_id])]
+        if unresolved:
+            raise RuntimeError(f"覆盖门未通过，禁止输出未穷尽裁决: {unresolved}")
 
     # ⑦ 输出三态
     criteria = [p.criterion for p in plans]

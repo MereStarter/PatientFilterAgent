@@ -61,7 +61,12 @@ class Terminology:
             seen.add(key)
             out.append({"code": code, "description": desc, "code_system": cs})
 
-        # 1) 同义词精确命中（最高优先）
+        # 0) 编码精确命中：协议正文可以直接指定 LOINC/SNOMED/RxNorm/CVX。
+        for code, desc, cs in self._rows:
+            if code.lower() == t:
+                _emit(code, desc, cs)
+
+        # 1) 同义词精确命中（高优先）
         for code, cs in self._synonyms.get(t, []):
             desc = self._by_code.get((code, cs))
             if desc is not None:

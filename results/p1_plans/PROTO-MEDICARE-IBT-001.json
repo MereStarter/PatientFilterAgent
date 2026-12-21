@@ -1,0 +1,143 @@
+{
+  "protocol_id": "PROTO-MEDICARE-IBT-001",
+  "model": "qwen3.8-flash",
+  "enable_thinking": false,
+  "build_seconds": 7.59,
+  "build_calls": 6,
+  "build_usage": {
+    "prompt": 5466,
+    "completion": 514
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 18 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": {
+          "start": "2026-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 最新一次主要保险调查回答为 Medicare（LOINC 76437-3；仅自报）",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "primary insurance payer"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest"
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "primary insurance payer",
+        "codes": [
+          [
+            "76437-3",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, patient_id, encounter_id, date, category, code, description, value, value_numeric, units, value_type FROM observations WHERE patient_id = :patient_id AND code IN ('76437-3') AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 最新数值型 BMI ≥30 kg/m2（LOINC 39156-5）",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "body mass index"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest"
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "body mass index",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    }
+  ]
+}

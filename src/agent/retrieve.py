@@ -231,7 +231,7 @@ def supplemental_sql(intent: Intent, missing_codes: list[tuple[str, str]]) -> Op
             where.append("value_numeric IS NOT NULL")
         if intent.units:
             where.append("units = '" + intent.units.replace("'", "''") + "'")
-        if intent.value_filter:
+        if intent.value_filter and intent.aggregate != "latest":
             vf = intent.value_filter
             op = vf.get("op", "=")
             val = vf.get("value")
@@ -252,4 +252,5 @@ def supplemental_sql(intent: Intent, missing_codes: list[tuple[str, str]]) -> Op
     if cols is None:
         return None
     order = " ORDER BY date DESC, observation_id DESC" if t == "observations" else ""
-    return f"SELECT {cols} FROM {t} WHERE " + " AND ".join(where) + order
+    limit = " LIMIT 1" if t == "observations" and intent.aggregate == "latest" else ""
+    return f"SELECT {cols} FROM {t} WHERE " + " AND ".join(where) + order + limit

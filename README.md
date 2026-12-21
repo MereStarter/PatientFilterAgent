@@ -40,17 +40,16 @@ project/                # 本仓库即课程 project/ 目录
 
 ## 模型与 API
 
-- 走阿里云百炼 (DashScope) OpenAI 兼容接口：`https://dashscope.aliyuncs.com/compatible-mode/v1`。
-- key 与模型名放在 `.env`（已 `.gitignore`，见 `.env.example`）；默认 `qwen-turbo`。
-- 注意：免费额度下**仅 `qwen-turbo` 已开通**，qwen3.x（如 `qwen3.8-flash`）需在百炼控制台「开通」后才能用；免费层 RPM 很低，代码里需加退避重试。
-- 2026-12-20 联调时百炼 `qwen-turbo` 持续返回 `429 limit_requests`（多次等待重试仍 429）——需在控制台确认免费额度/实名认证/模型开通；M1 的 LLM 联调用 `LLM_API_KEY/LLM_BASE_URL/LLM_MODEL` 环境变量临时指向 DeepSeek-Flash 完成（不影响默认百炼配置）。
+- `src/agent/llm.py` 使用 OpenAI 兼容接口。将密钥、接口地址、模型名写入本机 `.env`（已忽略，不提交）；支持 `LLM_API_KEY` / `LLM_BASE_URL` / `LLM_MODEL`，也支持 `BAILIAN_API_KEY` / `DASHSCOPE_BASE_URL` / `BAILIAN_MODEL`。未指定时默认百炼接口及 `qwen-turbo`。
+- P1 正式患者级实验使用千问 AI 平台的 `qwen3.8-flash`、`LLM_ENABLE_THINKING=false`。测试集结果、真实调用量及覆盖门探针见 [`docs/P1_EXPERIMENT_STATUS.md`](docs/P1_EXPERIMENT_STATUS.md)。
+- 早期 P0 联调用默认百炼 `qwen-turbo` 曾遇到 429 限流；这是历史记录，不代表本次 P1 的接口状态。
 
 ## 快速开始
 
 ```bash
 # 依赖：仅用 Python 标准库，无需安装
 python scripts/build_toy_db.py          # 生成 data/toy_ehr.sqlite（自测用，不依赖真实数据）
-python -m unittest discover -s tests     # 运行单元测试（61 个）
+python -m unittest discover -s tests     # 运行单元测试
 
 # 用 P0 数据跑 D 臂（需要 .env 里的百炼 key；或临时用环境变量覆盖 LLM_*）
 python -m src.agent.run --protocol protocols/PROTO-BP-001.json --arm D \
@@ -70,7 +69,8 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] 数据侧 P0 烟测包（53 人 Synthea 导入；28 例收缩压联调真值，非正式实验）
 - [x] 数据侧 P1 主实验包（126 位独立患者、4 个协议、40 位缺证据患者；见 `docs/P1_DATA_DELIVERY.md`）
 - [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
-- [ ] 真实 Qwen（百炼）重跑 + 正式实验（评估方）+ 报告
+- [x] 真实千问患者级 P1 正式实验：S/C/D 三组测试集各 424 条；三项指标持平，覆盖门在自然样本中未触发；见 `docs/P1_EXPERIMENT_STATUS.md`
+- [ ] 课程书面报告与演示
 
 ## 医保费用申报审查补充包
 

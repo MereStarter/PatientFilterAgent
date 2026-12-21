@@ -41,6 +41,20 @@ class _Resp:
 
 
 class TestLLMClient(unittest.TestCase):
+    def test_explicit_thinking_mode_in_payload(self):
+        response = _Resp({"choices": [{"message": {"content": "ok"}}], "usage": {}})
+        captured = {}
+
+        def fake_urlopen(req, timeout=None):
+            captured.update(json.loads(req.data))
+            return response
+
+        with mock.patch("src.agent.llm.urllib.request.urlopen", side_effect=fake_urlopen):
+            client = LLMClient(api_key="k", base_url="http://x", model="m",
+                               enable_thinking=False, max_retries=0)
+            self.assertEqual(client.chat([{"role": "user", "content": "hi"}]), "ok")
+        self.assertIs(captured["enable_thinking"], False)
+
     def test_ok_call(self):
         payload = {
             "choices": [{"message": {"content": "hi"}}],

@@ -1,6 +1,6 @@
 """LLM 调用封装（OpenAI 兼容 HTTP，默认走阿里云百炼 DashScope）。
 
-- 从仓库根的 .env 读取 BAILIAN_API_KEY / DASHSCOPE_BASE_URL / BAILIAN_MODEL（不覆盖已有环境变量）。
+- 从仓库根的 .env 读取 LLM_* 或 BAILIAN_API_KEY / DASHSCOPE_BASE_URL / BAILIAN_MODEL（不覆盖已有环境变量）。
 - 支持 429/5xx/网络错误 的指数退避重试；429 重试用尽抛 RateLimitError。
 - 记录 token 用量（last_usage）供 trace 使用。
 """
@@ -74,6 +74,7 @@ class LLMClient:
         timeout: int = 60,
         max_retries: int = 4,
         backoff: float = 2.0,
+        enable_thinking: Optional[bool] = None,
     ):
         load_dotenv()
         self.api_key = api_key or os.environ.get("LLM_API_KEY") or os.environ.get("BAILIAN_API_KEY") or ""
@@ -87,6 +88,15 @@ class LLMClient:
         self.timeout = timeout
         self.max_retries = max_retries
         self.backoff = backoff
+        flag = os.environ.get("LLM_ENABLE_THINKING", "").strip().lower()
+        if enable_thinking is not None:
+            self.enable_thinking = enable_thinking
+        elif flag in ("true", "1"):
+            self.enable_thinking = True
+        elif flag in ("false", "0"):
+            self.enable_thinking = False
+        else:
+            self.enable_thinking = None
         self.usage = {"prompt": 0, "completion": 0}
         self.calls = 0
 
@@ -101,6 +111,8 @@ class LLMClient:
             "temperature": temperature,
             "max_tokens": max_tokens,
         }
+        if self.enable_thinking is not None:
+            payload["enable_thinking"] = self.enable_thinking
         data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         last: Optional[str] = None
         for attempt in range(self.max_retries + 1):

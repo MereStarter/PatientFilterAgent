@@ -1,7 +1,7 @@
 """retrieve 业务校验（validate_generated_sql）单元测试。"""
 import unittest
 
-from src.agent.retrieve import validate_generated_sql
+from src.agent.retrieve import supplemental_sql, validate_generated_sql
 from src.agent.state import Intent
 
 
@@ -43,6 +43,15 @@ class TestValidateGeneratedSql(unittest.TestCase):
     def test_any_plain_passes(self):
         sql = "SELECT observation_id, date FROM observations WHERE patient_id = :patient_id"
         self.assertEqual(validate_generated_sql(sql, _intent("any")), "")
+
+    def test_supplemental_latest_preserves_latest_measurement(self):
+        intent = _intent("latest", {"op": ">=", "value": 140})
+        intent.numeric_only = True
+        intent.units = "mm[Hg]"
+        sql = supplemental_sql(intent, [("8480-6", "LOINC")])
+        self.assertIn("code IN ('8480-6')", sql)
+        self.assertNotIn("value_numeric >= 140", sql)
+        self.assertIn("ORDER BY date DESC, observation_id DESC LIMIT 1", sql)
 
 
 if __name__ == "__main__":

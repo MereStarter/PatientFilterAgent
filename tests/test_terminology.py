@@ -50,6 +50,10 @@ class TestTerminology(unittest.TestCase):
     def test_no_match(self):
         self.assertEqual(self.term.search("zzz_nonexistent"), [])
 
+    def test_exact_code_lookup(self):
+        r = self.term.search("4548-4", code_system="LOINC")
+        self.assertEqual([x["code"] for x in r], ["4548-4"])
+
 
 if __name__ == "__main__":
     unittest.main()

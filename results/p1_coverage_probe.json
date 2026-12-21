@@ -1,0 +1,537 @@
+{
+  "type": "development_split_coverage_probe",
+  "perturbation": {
+    "criterion_id": "INC-04",
+    "omitted_code": "39156-5",
+    "replacement_code": "999999",
+    "original_sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+    "perturbed_sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('999999') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+  },
+  "outputs": {
+    "C": {
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "arm": "C",
+      "model": "qwen3.8-flash",
+      "decision": "pending_review",
+      "criteria": [
+        {
+          "criterion_id": "INC-01",
+          "status": "met",
+          "reason": "患者出生日期1997-05-02，截至2026-12-15年龄为29岁，大于等于18岁，满足入组条件。",
+          "evidence": [
+            {
+              "table": "patients",
+              "description": "",
+              "query": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id",
+              "row_ref": "patients.patient_id=240ae3e1-3ca8-ae7f-ef05-904b87220773",
+              "code": null,
+              "code_system": null,
+              "value": null,
+              "value_numeric": null,
+              "units": null,
+              "date": null,
+              "extra": {
+                "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+                "birthdate": "1997-05-02",
+                "age": 29
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [],
+            "tables_queried": [
+              "patients"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "INC-02",
+          "status": "met",
+          "reason": "2025-07-11收缩压135mmHg，在时间窗内且≥90mmHg，满足入组条件",
+          "evidence": [
+            {
+              "table": "observations",
+              "description": "Systolic Blood Pressure",
+              "query": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+              "row_ref": "observations.observation_id=1970",
+              "code": "8480-6",
+              "code_system": "LOINC",
+              "value": "135.0",
+              "value_numeric": 135.0,
+              "units": "mm[Hg]",
+              "date": "2025-07-11",
+              "extra": {
+                "observation_id": 1970,
+                "date": "2025-07-11",
+                "code": "8480-6",
+                "description": "Systolic Blood Pressure",
+                "value": "135.0",
+                "value_numeric": 135.0,
+                "units": "mm[Hg]"
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [
+              "8480-6"
+            ],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "INC-03",
+          "status": "met",
+          "reason": "2025-07-11收缩压135mmHg，在时间窗内且≤140，满足最新数值要求",
+          "evidence": [
+            {
+              "table": "observations",
+              "description": "Systolic Blood Pressure",
+              "query": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+              "row_ref": "observations.observation_id=1970",
+              "code": "8480-6",
+              "code_system": "LOINC",
+              "value": "135.0",
+              "value_numeric": 135.0,
+              "units": "mm[Hg]",
+              "date": "2025-07-11",
+              "extra": {
+                "observation_id": 1970,
+                "date": "2025-07-11",
+                "code": "8480-6",
+                "description": "Systolic Blood Pressure",
+                "value": "135.0",
+                "value_numeric": 135.0,
+                "units": "mm[Hg]"
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [
+              "8480-6"
+            ],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "INC-04",
+          "status": "insufficient",
+          "reason": "未检索到任何BMI相关记录，无法判断患者最新数值型BMI是否≥18 kg/m2。",
+          "evidence": [],
+          "coverage": {
+            "codes_searched": [],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": false,
+            "gap_note": "未查编码: 39156-5"
+          }
+        },
+        {
+          "criterion_id": "INC-05",
+          "status": "met",
+          "reason": "2025-07-11 BMI 25.6 kg/m2，在时间窗内且≤35，满足最新数值要求",
+          "evidence": [
+            {
+              "table": "observations",
+              "description": "Body mass index (BMI) [Ratio]",
+              "query": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+              "row_ref": "observations.observation_id=1968",
+              "code": "39156-5",
+              "code_system": "LOINC",
+              "value": "25.6",
+              "value_numeric": 25.6,
+              "units": "kg/m2",
+              "date": "2025-07-11",
+              "extra": {
+                "observation_id": 1968,
+                "date": "2025-07-11",
+                "code": "39156-5",
+                "description": "Body mass index (BMI) [Ratio]",
+                "value": "25.6",
+                "value_numeric": 25.6,
+                "units": "kg/m2"
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [
+              "39156-5"
+            ],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "EXC-01",
+          "status": "not_met",
+          "reason": "已检索完整编码集合，病历中未记录该诊断或操作",
+          "evidence": [],
+          "coverage": {
+            "codes_searched": [
+              "59621000"
+            ],
+            "tables_queried": [
+              "conditions"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "EXC-02",
+          "status": "not_met",
+          "reason": "患者出生日期为1997-05-02，截至2026-12-15年龄约为29岁，未超过75岁，不满足排除条件。",
+          "evidence": [
+            {
+              "table": "patients",
+              "description": "",
+              "query": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id",
+              "row_ref": "patients.patient_id=240ae3e1-3ca8-ae7f-ef05-904b87220773",
+              "code": null,
+              "code_system": null,
+              "value": null,
+              "value_numeric": null,
+              "units": null,
+              "date": null,
+              "extra": {
+                "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+                "birthdate": "1997-05-02",
+                "age": 29
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [],
+            "tables_queried": [
+              "patients"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        }
+      ],
+      "missing_docs": [
+        "需补件以判定 INC-04：2023-12-15 至 2026-12-15 最新数值型 BMI ≥18 kg/m2（LOINC 39156-5）"
+      ],
+      "trace": {
+        "steps": [
+          {
+            "step": 1,
+            "name": "decompose",
+            "summary": "拆解 7 条条款"
+          },
+          {
+            "step": 2,
+            "name": "ground",
+            "summary": "INC-01->[]; INC-02->['8480-6']; INC-03->['8480-6']; INC-04->['39156-5']; INC-05->['39156-5']; EXC-01->['59621000']; EXC-02->[]"
+          },
+          {
+            "step": 3,
+            "name": "retrieve",
+            "summary": "执行 7 条 SQL，共 5 条证据"
+          },
+          {
+            "step": 5,
+            "name": "adjudicate",
+            "summary": "INC-01=met; INC-02=met; INC-03=met; INC-04=insufficient; INC-05=met; EXC-01=not_met; EXC-02=not_met"
+          }
+        ],
+        "token_usage": {
+          "prompt": 2965,
+          "completion": 272
+        },
+        "model_calls": 6
+      }
+    },
+    "D": {
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "arm": "D",
+      "model": "qwen3.8-flash",
+      "decision": "eligible",
+      "criteria": [
+        {
+          "criterion_id": "INC-01",
+          "status": "met",
+          "reason": "患者出生日期1997-05-02，截至2026-12-15年龄为29岁，大于等于18岁，满足入组条件。",
+          "evidence": [
+            {
+              "table": "patients",
+              "description": "",
+              "query": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id",
+              "row_ref": "patients.patient_id=240ae3e1-3ca8-ae7f-ef05-904b87220773",
+              "code": null,
+              "code_system": null,
+              "value": null,
+              "value_numeric": null,
+              "units": null,
+              "date": null,
+              "extra": {
+                "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+                "birthdate": "1997-05-02",
+                "age": 29
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [],
+            "tables_queried": [
+              "patients"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "INC-02",
+          "status": "met",
+          "reason": "2025-07-11收缩压135mmHg，在时间窗内且≥90，满足最新数值要求",
+          "evidence": [
+            {
+              "table": "observations",
+              "description": "Systolic Blood Pressure",
+              "query": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+              "row_ref": "observations.observation_id=1970",
+              "code": "8480-6",
+              "code_system": "LOINC",
+              "value": "135.0",
+              "value_numeric": 135.0,
+              "units": "mm[Hg]",
+              "date": "2025-07-11",
+              "extra": {
+                "observation_id": 1970,
+                "date": "2025-07-11",
+                "code": "8480-6",
+                "description": "Systolic Blood Pressure",
+                "value": "135.0",
+                "value_numeric": 135.0,
+                "units": "mm[Hg]"
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [
+              "8480-6"
+            ],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "INC-03",
+          "status": "met",
+          "reason": "最新记录2025-07-11收缩压135mmHg，在时间窗内且≤140，满足入组条件。",
+          "evidence": [
+            {
+              "table": "observations",
+              "description": "Systolic Blood Pressure",
+              "query": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+              "row_ref": "observations.observation_id=1970",
+              "code": "8480-6",
+              "code_system": "LOINC",
+              "value": "135.0",
+              "value_numeric": 135.0,
+              "units": "mm[Hg]",
+              "date": "2025-07-11",
+              "extra": {
+                "observation_id": 1970,
+                "date": "2025-07-11",
+                "code": "8480-6",
+                "description": "Systolic Blood Pressure",
+                "value": "135.0",
+                "value_numeric": 135.0,
+                "units": "mm[Hg]"
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [
+              "8480-6"
+            ],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "INC-04",
+          "status": "met",
+          "reason": "2025-07-11 BMI 25.6 kg/m2，在时间窗内且≥18，满足最新数值要求",
+          "evidence": [
+            {
+              "table": "observations",
+              "description": "Body mass index (BMI) [Ratio]",
+              "query": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND value_numeric IS NOT NULL AND units = 'kg/m2' AND date >= '2023-12-15' AND date <= '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+              "row_ref": "observations.observation_id=1968",
+              "code": "39156-5",
+              "code_system": "LOINC",
+              "value": "25.6",
+              "value_numeric": 25.6,
+              "units": "kg/m2",
+              "date": "2025-07-11",
+              "extra": {
+                "observation_id": 1968,
+                "date": "2025-07-11",
+                "code": "39156-5",
+                "description": "Body mass index (BMI) [Ratio]",
+                "value": "25.6",
+                "value_numeric": 25.6,
+                "units": "kg/m2"
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [
+              "39156-5"
+            ],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "INC-05",
+          "status": "met",
+          "reason": "2025-07-11最新BMI为25.6 kg/m2，在时间窗内且≤35 kg/m2",
+          "evidence": [
+            {
+              "table": "observations",
+              "description": "Body mass index (BMI) [Ratio]",
+              "query": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1",
+              "row_ref": "observations.observation_id=1968",
+              "code": "39156-5",
+              "code_system": "LOINC",
+              "value": "25.6",
+              "value_numeric": 25.6,
+              "units": "kg/m2",
+              "date": "2025-07-11",
+              "extra": {
+                "observation_id": 1968,
+                "date": "2025-07-11",
+                "code": "39156-5",
+                "description": "Body mass index (BMI) [Ratio]",
+                "value": "25.6",
+                "value_numeric": 25.6,
+                "units": "kg/m2"
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [
+              "39156-5"
+            ],
+            "tables_queried": [
+              "observations"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "EXC-01",
+          "status": "not_met",
+          "reason": "已检索完整编码集合，病历中未记录该诊断或操作",
+          "evidence": [],
+          "coverage": {
+            "codes_searched": [
+              "59621000"
+            ],
+            "tables_queried": [
+              "conditions"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        },
+        {
+          "criterion_id": "EXC-02",
+          "status": "not_met",
+          "reason": "患者年龄29岁，未超过75岁，不满足排除条件。",
+          "evidence": [
+            {
+              "table": "patients",
+              "description": "",
+              "query": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id",
+              "row_ref": "patients.patient_id=240ae3e1-3ca8-ae7f-ef05-904b87220773",
+              "code": null,
+              "code_system": null,
+              "value": null,
+              "value_numeric": null,
+              "units": null,
+              "date": null,
+              "extra": {
+                "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+                "birthdate": "1997-05-02",
+                "age": 29
+              }
+            }
+          ],
+          "coverage": {
+            "codes_searched": [],
+            "tables_queried": [
+              "patients"
+            ],
+            "exhaustive": true,
+            "gap_note": ""
+          }
+        }
+      ],
+      "missing_docs": [],
+      "trace": {
+        "steps": [
+          {
+            "step": 1,
+            "name": "decompose",
+            "summary": "拆解 7 条条款"
+          },
+          {
+            "step": 2,
+            "name": "ground",
+            "summary": "INC-01->[]; INC-02->['8480-6']; INC-03->['8480-6']; INC-04->['39156-5']; INC-05->['39156-5']; EXC-01->['59621000']; EXC-02->[]"
+          },
+          {
+            "step": 3,
+            "name": "retrieve",
+            "summary": "执行 7 条 SQL，共 6 条证据"
+          },
+          {
+            "step": 5,
+            "name": "adjudicate",
+            "summary": "INC-01=met; INC-02=met; INC-03=met; INC-04=met; INC-05=met; EXC-01=not_met; EXC-02=not_met"
+          },
+          {
+            "step": 6,
+            "name": "coverage",
+            "summary": "回退 1 轮；未穷尽条款: 无"
+          }
+        ],
+        "token_usage": {
+          "prompt": 3489,
+          "completion": 291
+        },
+        "model_calls": 7
+      }
+    }
+  }
+}
