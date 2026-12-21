@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY
+
+Patient ID: ba8e3b55-5fb0-41b3-0894-2c1b2298dd93    Age: 61    Sex: M    Date of service: 2024-02-09
+
+Admission: 2024-02-09. Discharge: 2024-02-10. The admission record describes Admission to ward.
+
+During the admission, recorded procedures include Postoperative procedure education; Walking exercise test; Stair-climbing test.

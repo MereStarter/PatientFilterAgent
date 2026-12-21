@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 64248d58-4549-917d-5f45-40794e2e50cb    Age: 19    Sex: M    Date of service: 2024-07-08
+
+This ambulatory visit was documented as Encounter for symptom.
+
+Charted conditions at this encounter include Streptococcal sore throat; Adolescent idiopathic scoliosis.
+
+Medication orders associated with this encounter include Penicillin V Potassium 500 MG Oral Tablet.
+
+The procedure record includes Throat culture.

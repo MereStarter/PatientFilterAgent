@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: d4191980-538c-82bd-1162-396bfc2178bf    Age: 28    Sex: M    Date of service: 2025-02-01
+
+This wellness visit was documented as General examination of patient.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include BMI 29.9 kg/m2.
+
+The procedure record includes Assessment of health and social care needs; Assessment of anxiety; Screening for domestic abuse.

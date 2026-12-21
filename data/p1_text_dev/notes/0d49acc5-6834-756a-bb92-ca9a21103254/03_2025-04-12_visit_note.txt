@@ -1,0 +1,7 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 0d49acc5-6834-756a-bb92-ca9a21103254    Age: 47    Sex: M    Date of service: 2025-04-12
+
+This ambulatory visit was documented as Encounter for symptom.
+
+Charted conditions at this encounter include Viral sinusitis; Osteoarthritis of knee; Body mass index 30+ - obesity.

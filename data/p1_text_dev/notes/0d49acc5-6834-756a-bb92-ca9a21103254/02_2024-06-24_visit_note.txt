@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 0d49acc5-6834-756a-bb92-ca9a21103254    Age: 46    Sex: M    Date of service: 2024-06-24
+
+This ambulatory visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Osteoarthritis of knee; Body mass index 30+ - obesity; Seizure disorder.
+
+Medication orders associated with this encounter include sodium fluoride 0.0272 MG/MG Oral Gel.
+
+The procedure record includes Dental consultation and report; Dental care; Removal of supragingival plaque and calculus from all teeth using dental instrument.

@@ -1,0 +1,9 @@
+CLINICAL VISIT NOTE
+
+Patient ID: aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b    Age: 72    Sex: M    Date of service: 2026-07-29
+
+This ambulatory visit was documented as Follow-up encounter.
+
+Charted conditions at this encounter include Hyperlipidemia; Ischemic heart disease; Body mass index 30+ - obesity.
+
+Medication orders associated with this encounter include Simvastatin 10 MG Oral Tablet.

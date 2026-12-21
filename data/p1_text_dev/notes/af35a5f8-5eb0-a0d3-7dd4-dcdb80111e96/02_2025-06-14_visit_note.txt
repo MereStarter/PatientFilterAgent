@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96    Age: 19    Sex: F    Date of service: 2025-06-14
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Aortic valve regurgitation; Loss of teeth.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 110.0 mmHg; BMI 24.8 kg/m2.
+
+Medication orders associated with this encounter include tramadol hydrochloride 50 MG Oral Tablet.
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

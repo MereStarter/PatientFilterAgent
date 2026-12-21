@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 8c075d48-1c25-c094-37c5-87d78c384085    Age: 35    Sex: M    Date of service: 2025-04-19
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Body mass index 30+ - obesity.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 115.0 mmHg; BMI 29.3 kg/m2.
+
+Medication orders associated with this encounter include Ibuprofen 400 MG Oral Tablet [Ibu].
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

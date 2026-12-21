@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 20919ab9-abba-d859-1152-e01116610d4e    Age: 65    Sex: M    Date of service: 2023-12-23
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Ischemic heart disease; Acute non-ST segment elevation myocardial infarction.
+
+At registration, the recorded primary insurance response was 'Medicare'.
+
+Measurements recorded on this encounter include Systolic blood pressure 107.0 mmHg; BMI 27.2 kg/m2.
+
+Medication orders associated with this encounter include Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+The procedure record includes Assessment of health and social care needs; Assessment of anxiety; Assessment using Morse Fall Scale.

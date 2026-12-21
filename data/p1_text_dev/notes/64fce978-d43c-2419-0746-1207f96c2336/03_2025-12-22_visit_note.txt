@@ -1,0 +1,9 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 64fce978-d43c-2419-0746-1207f96c2336    Age: 76    Sex: F    Date of service: 2025-12-22
+
+This emergency visit was documented as Emergency room admission.
+
+Charted conditions at this encounter include Sprain of ankle; Microalbuminuria due to type 2 diabetes mellitus; Chronic kidney disease stage 2.
+
+Medication orders associated with this encounter include Ibuprofen 200 MG Oral Tablet.

@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: ff4e0397-7911-6919-5932-4075a1e87759    Age: 30    Sex: M    Date of service: 2025-08-07
+
+This outpatient visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Gingivitis; Asthma; Anemia.
+
+Measurements recorded on this encounter include Hemoglobin A1c 5.9 %.
+
+Medication orders associated with this encounter include albuterol 0.83 MG/ML Inhalation Solution; budesonide 0.25 MG/ML Inhalation Suspension.

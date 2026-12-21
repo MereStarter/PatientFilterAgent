@@ -1,0 +1,9 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 20919ab9-abba-d859-1152-e01116610d4e    Age: 67    Sex: M    Date of service: 2026-01-17
+
+This ambulatory visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include History of autologous bone marrow transplant; Leukemia  disease; Ischemic heart disease.
+
+The procedure record includes Dental consultation and report; Dental care; Removal of supragingival plaque and calculus from all teeth using dental instrument.

@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: ba8e3b55-5fb0-41b3-0894-2c1b2298dd93    Age: 61    Sex: M    Date of service: 2024-01-15
+
+This ambulatory visit was documented as Follow-up encounter.
+
+Charted conditions at this encounter include Gingivitis; Ischemic heart disease; Anemia.
+
+Measurements recorded on this encounter include Hemoglobin A1c 6.2 %.
+
+The procedure record includes Pre-surgery testing; Blood group typing; Electrocardiographic procedure.

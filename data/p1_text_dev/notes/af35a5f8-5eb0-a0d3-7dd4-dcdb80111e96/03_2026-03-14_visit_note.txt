@@ -1,0 +1,9 @@
+CLINICAL VISIT NOTE
+
+Patient ID: af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96    Age: 19    Sex: F    Date of service: 2026-03-14
+
+This outpatient visit was documented as Consultation for treatment.
+
+Charted conditions at this encounter include Aortic valve regurgitation; Loss of teeth.
+
+Medication orders associated with this encounter include {7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique].

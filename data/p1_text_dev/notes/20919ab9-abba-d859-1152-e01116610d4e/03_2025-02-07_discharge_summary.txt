@@ -1,0 +1,11 @@
+DISCHARGE SUMMARY
+
+Patient ID: 20919ab9-abba-d859-1152-e01116610d4e    Age: 66    Sex: M    Date of service: 2025-02-07
+
+Admission: 2025-02-07. Discharge: 2025-02-21. The admission record describes Admission to surgical transplant department.
+
+Charted conditions at this encounter include History of autologous bone marrow transplant.
+
+Medication orders associated with this encounter include Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+During the admission, recorded procedures include Autologous bone marrow transplant; Postoperative care; Hematologic disorder medication review.

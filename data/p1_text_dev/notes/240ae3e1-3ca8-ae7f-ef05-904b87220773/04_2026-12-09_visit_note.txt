@@ -1,0 +1,9 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 240ae3e1-3ca8-ae7f-ef05-904b87220773    Age: 29    Sex: F    Date of service: 2026-12-09
+
+This ambulatory visit was documented as Prenatal visit.
+
+Charted conditions at this encounter include Complete miscarriage; Miscarriage in first trimester; Dependent drug abuse.
+
+The procedure record includes Physical examination procedure; Depression screening.

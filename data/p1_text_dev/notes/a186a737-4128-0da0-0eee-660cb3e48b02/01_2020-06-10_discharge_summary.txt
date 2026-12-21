@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY
+
+Patient ID: a186a737-4128-0da0-0eee-660cb3e48b02    Age: 25    Sex: F    Date of service: 2020-06-10
+
+Admission: 2020-06-10. Discharge: 2020-06-11. The admission record describes Admission to surgical department.
+
+During the admission, recorded procedures include Ligation of bilateral fallopian tubes; Postoperative care.

@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: a186a737-4128-0da0-0eee-660cb3e48b02    Age: 30    Sex: F    Date of service: 2025-08-17
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Pulmonary emphysema; Body mass index 30+ - obesity; Recurrent urinary tract infection.
+
+At registration, the recorded primary insurance response was 'Medicare'.
+
+Measurements recorded on this encounter include BMI 39.0 kg/m2.
+
+Medication orders associated with this encounter include 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler; Acetaminophen 325 MG Oral Tablet [Tylenol]; albuterol 5 MG/ML Inhalation Solution.
+
+The procedure record includes Spirometry; Medication reconciliation; Assessment of health and social care needs.

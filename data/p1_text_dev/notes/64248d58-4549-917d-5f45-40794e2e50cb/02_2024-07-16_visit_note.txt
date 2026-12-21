@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 64248d58-4549-917d-5f45-40794e2e50cb    Age: 19    Sex: M    Date of service: 2024-07-16
+
+This outpatient visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Streptococcal sore throat; Adolescent idiopathic scoliosis.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 126.0 mmHg; BMI 21.0 kg/m2.
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Depression screening.

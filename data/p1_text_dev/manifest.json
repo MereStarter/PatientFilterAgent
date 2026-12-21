@@ -1,0 +1,790 @@
+{
+  "version": "p1-text-dev-v1",
+  "source": "P1 visible Synthea SQLite only",
+  "source_db_sha256": "ddd460c41d7cc379ef2d496326287ebf6bc4f8c79dd590702aac1cddc292e81e",
+  "cohort_sha256": "bd50f47c479ea5b84b772353470cf2c7ab0046aa24cee82102ae55b879dc089e",
+  "as_of": "2026-12-15",
+  "split": "development",
+  "patient_count": 20,
+  "note_count": 86,
+  "by_kind": {
+    "visit_note": 80,
+    "discharge_summary": 6
+  },
+  "notes": [
+    {
+      "note_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b:0547b8b3-8fc9-b430-a08c-fd341ad9f407",
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "encounter_id": "0547b8b3-8fc9-b430-a08c-fd341ad9f407",
+      "kind": "visit_note",
+      "date": "2022-01-11",
+      "path": "notes/0547b8b3-8fc9-b430-366e-81e1817dc14b/01_2022-01-11_visit_note.txt",
+      "sha256": "cc88f48cab2d453d31d28619cc686ac2122b05b7c537ac0fe9343a3694e86520"
+    },
+    {
+      "note_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b:0547b8b3-8fc9-b430-3f9c-529468066b9b",
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "encounter_id": "0547b8b3-8fc9-b430-3f9c-529468066b9b",
+      "kind": "visit_note",
+      "date": "2023-12-26",
+      "path": "notes/0547b8b3-8fc9-b430-366e-81e1817dc14b/02_2023-12-26_visit_note.txt",
+      "sha256": "ac77220f44c7706fdb2b3d705dfb710680f368aeadf4113a8efdda40584cccb7"
+    },
+    {
+      "note_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b:0547b8b3-8fc9-b430-31e0-eb7ddd6930ed",
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "encounter_id": "0547b8b3-8fc9-b430-31e0-eb7ddd6930ed",
+      "kind": "visit_note",
+      "date": "2025-12-30",
+      "path": "notes/0547b8b3-8fc9-b430-366e-81e1817dc14b/03_2025-12-30_visit_note.txt",
+      "sha256": "5720c9f2709d03fd7b1cd4cf63be51439a2f08aa5509a6187db0364f9fde7320"
+    },
+    {
+      "note_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b:0547b8b3-8fc9-b430-e5fb-16cacf69f945",
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "encounter_id": "0547b8b3-8fc9-b430-e5fb-16cacf69f945",
+      "kind": "visit_note",
+      "date": "2026-01-13",
+      "path": "notes/0547b8b3-8fc9-b430-366e-81e1817dc14b/04_2026-01-13_visit_note.txt",
+      "sha256": "18a61b5b96e49881d4c27251a1e417c8a68b1248bd3aea84a81c1fb8578c3e98"
+    },
+    {
+      "note_id": "0d49acc5-6834-756a-bb92-ca9a21103254:0d49acc5-6834-756a-de48-b018bb27f617",
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "encounter_id": "0d49acc5-6834-756a-de48-b018bb27f617",
+      "kind": "visit_note",
+      "date": "2024-06-10",
+      "path": "notes/0d49acc5-6834-756a-bb92-ca9a21103254/01_2024-06-10_visit_note.txt",
+      "sha256": "f9554f1ad294ed92d1ffe2c9a94aa8517d91aa9890d86aa968a85b8c9b1ce252"
+    },
+    {
+      "note_id": "0d49acc5-6834-756a-bb92-ca9a21103254:0d49acc5-6834-756a-3e5b-314aea9a4d41",
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "encounter_id": "0d49acc5-6834-756a-3e5b-314aea9a4d41",
+      "kind": "visit_note",
+      "date": "2024-06-24",
+      "path": "notes/0d49acc5-6834-756a-bb92-ca9a21103254/02_2024-06-24_visit_note.txt",
+      "sha256": "335197e385af3c97dd0b199ccc12c3e03e6798dbcc430a09e161cfbe013e8911"
+    },
+    {
+      "note_id": "0d49acc5-6834-756a-bb92-ca9a21103254:0d49acc5-6834-756a-3dbe-901fbe51847a",
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "encounter_id": "0d49acc5-6834-756a-3dbe-901fbe51847a",
+      "kind": "visit_note",
+      "date": "2025-04-12",
+      "path": "notes/0d49acc5-6834-756a-bb92-ca9a21103254/03_2025-04-12_visit_note.txt",
+      "sha256": "34b287529fa5c8dfbdabca66fa0f567c21216b991b0b67417da4c2a9565c3016"
+    },
+    {
+      "note_id": "0d49acc5-6834-756a-bb92-ca9a21103254:0d49acc5-6834-756a-8c4d-d4942b392765",
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "encounter_id": "0d49acc5-6834-756a-8c4d-d4942b392765",
+      "kind": "visit_note",
+      "date": "2026-06-15",
+      "path": "notes/0d49acc5-6834-756a-bb92-ca9a21103254/04_2026-06-15_visit_note.txt",
+      "sha256": "96d9885cdb7fc1b6bd4db4f116b3e4ebb8a82890ff171d1953f4bf582aaf831b"
+    },
+    {
+      "note_id": "20919ab9-abba-d859-1152-e01116610d4e:20919ab9-abba-d859-2da4-503b4be499ab",
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "encounter_id": "20919ab9-abba-d859-2da4-503b4be499ab",
+      "kind": "visit_note",
+      "date": "2023-12-23",
+      "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/01_2023-12-23_visit_note.txt",
+      "sha256": "13e055992643f6f66801a9dad13c9656a49d7c51ccaf26b454d6cd42e63db110"
+    },
+    {
+      "note_id": "20919ab9-abba-d859-1152-e01116610d4e:20919ab9-abba-d859-cfcf-42bc2067416d",
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "encounter_id": "20919ab9-abba-d859-cfcf-42bc2067416d",
+      "kind": "visit_note",
+      "date": "2024-12-28",
+      "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/02_2024-12-28_visit_note.txt",
+      "sha256": "d567f3c4408bf41fa328dc7aa3cd4797781b8715507c31353c7f68752b3c0d04"
+    },
+    {
+      "note_id": "20919ab9-abba-d859-1152-e01116610d4e:20919ab9-abba-d859-a3b1-8c38f6cf9d6d",
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "encounter_id": "20919ab9-abba-d859-a3b1-8c38f6cf9d6d",
+      "kind": "discharge_summary",
+      "date": "2025-02-07",
+      "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/03_2025-02-07_discharge_summary.txt",
+      "sha256": "a2140bdc1c58a62323145a6a08e94fbc01a9ad60b7561aa661a4d31ca611ae68"
+    },
+    {
+      "note_id": "20919ab9-abba-d859-1152-e01116610d4e:20919ab9-abba-d859-c362-842aa0e6d9b4",
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "encounter_id": "20919ab9-abba-d859-c362-842aa0e6d9b4",
+      "kind": "visit_note",
+      "date": "2026-01-03",
+      "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/04_2026-01-03_visit_note.txt",
+      "sha256": "ccaa51249c6e369cc364000b6a661b5640cac072ec989b83886a707fa5e64c41"
+    },
+    {
+      "note_id": "20919ab9-abba-d859-1152-e01116610d4e:20919ab9-abba-d859-3907-f92933105b20",
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "encounter_id": "20919ab9-abba-d859-3907-f92933105b20",
+      "kind": "visit_note",
+      "date": "2026-01-17",
+      "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/05_2026-01-17_visit_note.txt",
+      "sha256": "1d6d7274e2d9ca7dfde78faec7690d92b281bea52f2618e17a91697dd8836e55"
+    },
+    {
+      "note_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773:240ae3e1-3ca8-ae7f-67d1-b3f725b42cd7",
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "encounter_id": "240ae3e1-3ca8-ae7f-67d1-b3f725b42cd7",
+      "kind": "visit_note",
+      "date": "2024-02-02",
+      "path": "notes/240ae3e1-3ca8-ae7f-ef05-904b87220773/01_2024-02-02_visit_note.txt",
+      "sha256": "65e7caaa551213156f83794f72db4fa09309a470f37e5e6a46f00a95cb898cc7"
+    },
+    {
+      "note_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773:240ae3e1-3ca8-ae7f-0971-29b79513fc13",
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "encounter_id": "240ae3e1-3ca8-ae7f-0971-29b79513fc13",
+      "kind": "visit_note",
+      "date": "2025-07-11",
+      "path": "notes/240ae3e1-3ca8-ae7f-ef05-904b87220773/02_2025-07-11_visit_note.txt",
+      "sha256": "0f513e3d6e7e0f7a5d2fd18386909011afd5377e17dfaa9c6f30023f423588a7"
+    },
+    {
+      "note_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773:240ae3e1-3ca8-ae7f-4a67-5bcf543ac5c3",
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "encounter_id": "240ae3e1-3ca8-ae7f-4a67-5bcf543ac5c3",
+      "kind": "visit_note",
+      "date": "2026-11-20",
+      "path": "notes/240ae3e1-3ca8-ae7f-ef05-904b87220773/03_2026-11-20_visit_note.txt",
+      "sha256": "b9719b9ca7e457b67af5958328ab9f1e70faf8dd6aaf45442bad9aa8df08198d"
+    },
+    {
+      "note_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773:240ae3e1-3ca8-ae7f-499a-2917e830a2c1",
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "encounter_id": "240ae3e1-3ca8-ae7f-499a-2917e830a2c1",
+      "kind": "visit_note",
+      "date": "2026-12-09",
+      "path": "notes/240ae3e1-3ca8-ae7f-ef05-904b87220773/04_2026-12-09_visit_note.txt",
+      "sha256": "71072ad99f852149d4a0b7624a734409c0e8c10e51ab87491fce1f27944dee95"
+    },
+    {
+      "note_id": "281509f7-d367-59e6-50e6-43663b51fbab:281509f7-d367-59e6-8c37-50261fe6a8a7",
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "encounter_id": "281509f7-d367-59e6-8c37-50261fe6a8a7",
+      "kind": "visit_note",
+      "date": "2023-11-30",
+      "path": "notes/281509f7-d367-59e6-50e6-43663b51fbab/01_2023-11-30_visit_note.txt",
+      "sha256": "4a885eefe5259cc133f2068e3eac5d0deebfcf57c89f00886b5f5648e370f5ee"
+    },
+    {
+      "note_id": "281509f7-d367-59e6-50e6-43663b51fbab:281509f7-d367-59e6-2034-67169a253097",
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "encounter_id": "281509f7-d367-59e6-2034-67169a253097",
+      "kind": "visit_note",
+      "date": "2024-11-21",
+      "path": "notes/281509f7-d367-59e6-50e6-43663b51fbab/02_2024-11-21_visit_note.txt",
+      "sha256": "8261bd37f5795862f4cbb2017d014bc7cbb47c766ff68a9ed4d4a196c616df07"
+    },
+    {
+      "note_id": "281509f7-d367-59e6-50e6-43663b51fbab:281509f7-d367-59e6-8cb1-573a31c8449a",
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "encounter_id": "281509f7-d367-59e6-8cb1-573a31c8449a",
+      "kind": "visit_note",
+      "date": "2025-11-27",
+      "path": "notes/281509f7-d367-59e6-50e6-43663b51fbab/03_2025-11-27_visit_note.txt",
+      "sha256": "644996f2a7273cb0f426b6ac80148c3bff62d53c13831a30c6ba13b48f532e57"
+    },
+    {
+      "note_id": "281509f7-d367-59e6-50e6-43663b51fbab:281509f7-d367-59e6-3b9f-5863d6419c9f",
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "encounter_id": "281509f7-d367-59e6-3b9f-5863d6419c9f",
+      "kind": "visit_note",
+      "date": "2026-12-03",
+      "path": "notes/281509f7-d367-59e6-50e6-43663b51fbab/04_2026-12-03_visit_note.txt",
+      "sha256": "10b5dbf4ddbd42dd4fca5ce8f81ce488aeb18f947d72bedcc901aabf12f68433"
+    },
+    {
+      "note_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d:35b368e3-ea33-217c-cbaa-6dc13372af12",
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "encounter_id": "35b368e3-ea33-217c-cbaa-6dc13372af12",
+      "kind": "visit_note",
+      "date": "2021-04-04",
+      "path": "notes/35b368e3-ea33-217c-bdf9-a26e6fb0be2d/01_2021-04-04_visit_note.txt",
+      "sha256": "2c68a6d2ef5593a19de02a0cc3002b0de0aa4aad25bd5e1bbcd941ee60befde0"
+    },
+    {
+      "note_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d:35b368e3-ea33-217c-4014-18116168487c",
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "encounter_id": "35b368e3-ea33-217c-4014-18116168487c",
+      "kind": "visit_note",
+      "date": "2022-10-30",
+      "path": "notes/35b368e3-ea33-217c-bdf9-a26e6fb0be2d/02_2022-10-30_visit_note.txt",
+      "sha256": "9f8b22f743230f176382b201f2e63cb3c1d29d6be90f71725602a2a3a7880cef"
+    },
+    {
+      "note_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d:35b368e3-ea33-217c-e1d8-7224c5b03e5e",
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "encounter_id": "35b368e3-ea33-217c-e1d8-7224c5b03e5e",
+      "kind": "visit_note",
+      "date": "2024-11-03",
+      "path": "notes/35b368e3-ea33-217c-bdf9-a26e6fb0be2d/03_2024-11-03_visit_note.txt",
+      "sha256": "af2fa839cf2e3c226b9c7c213b61c60ca9d129c9f45018866eab372e3013a751"
+    },
+    {
+      "note_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d:35b368e3-ea33-217c-9ff0-6cc34b1db8a3",
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "encounter_id": "35b368e3-ea33-217c-9ff0-6cc34b1db8a3",
+      "kind": "visit_note",
+      "date": "2026-11-08",
+      "path": "notes/35b368e3-ea33-217c-bdf9-a26e6fb0be2d/04_2026-11-08_visit_note.txt",
+      "sha256": "953081468d2ef34cdb25527ee66db42ca9cab81a3d4aee69fcc5d8d0f153217a"
+    },
+    {
+      "note_id": "48944f7e-1645-8030-c569-b83507a951d2:48944f7e-1645-8030-ebd1-47b1a94dd884",
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "encounter_id": "48944f7e-1645-8030-ebd1-47b1a94dd884",
+      "kind": "visit_note",
+      "date": "2023-12-29",
+      "path": "notes/48944f7e-1645-8030-c569-b83507a951d2/01_2023-12-29_visit_note.txt",
+      "sha256": "304fbcb3ca96647b56f454c8e3557da466fbb036f629c8fa14797c7cc5f765fd"
+    },
+    {
+      "note_id": "48944f7e-1645-8030-c569-b83507a951d2:48944f7e-1645-8030-600d-3ae837a2ae9a",
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "encounter_id": "48944f7e-1645-8030-600d-3ae837a2ae9a",
+      "kind": "visit_note",
+      "date": "2025-01-03",
+      "path": "notes/48944f7e-1645-8030-c569-b83507a951d2/02_2025-01-03_visit_note.txt",
+      "sha256": "d3ebe0aa74f77fe4076f804505e868083eb912993d32e30ed81a8563afb7d254"
+    },
+    {
+      "note_id": "48944f7e-1645-8030-c569-b83507a951d2:48944f7e-1645-8030-4402-f112aadcfd2b",
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "encounter_id": "48944f7e-1645-8030-4402-f112aadcfd2b",
+      "kind": "visit_note",
+      "date": "2026-01-09",
+      "path": "notes/48944f7e-1645-8030-c569-b83507a951d2/03_2026-01-09_visit_note.txt",
+      "sha256": "e3d9919fc30d6dd16d9bfc830645fe489f61fe1ab2b8e02c15e931c11dbb73ec"
+    },
+    {
+      "note_id": "48944f7e-1645-8030-c569-b83507a951d2:48944f7e-1645-8030-b04d-5ee03dfeec55",
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "encounter_id": "48944f7e-1645-8030-b04d-5ee03dfeec55",
+      "kind": "visit_note",
+      "date": "2026-01-16",
+      "path": "notes/48944f7e-1645-8030-c569-b83507a951d2/04_2026-01-16_visit_note.txt",
+      "sha256": "1104ba1e72ecfa93dc23ff05eee09f8938c4878b4b46c4da9b32866e371f3613"
+    },
+    {
+      "note_id": "4e5c99af-2e75-9df7-977a-fa30b2790560:4e5c99af-2e75-9df7-6122-f3f4d109cf3f",
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "encounter_id": "4e5c99af-2e75-9df7-6122-f3f4d109cf3f",
+      "kind": "discharge_summary",
+      "date": "2018-04-01",
+      "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/01_2018-04-01_discharge_summary.txt",
+      "sha256": "c245f97ebca1aae8290fad7154a972b69d04560c5d66344461fec63a5b786e06"
+    },
+    {
+      "note_id": "4e5c99af-2e75-9df7-977a-fa30b2790560:4e5c99af-2e75-9df7-169d-5499c6999e0a",
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "encounter_id": "4e5c99af-2e75-9df7-169d-5499c6999e0a",
+      "kind": "visit_note",
+      "date": "2023-12-25",
+      "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/02_2023-12-25_visit_note.txt",
+      "sha256": "c7777fe47333e7725c4a824313a7d91ebf3621383c52afc01b96180017116d6d"
+    },
+    {
+      "note_id": "4e5c99af-2e75-9df7-977a-fa30b2790560:4e5c99af-2e75-9df7-1252-2d6bfaf74532",
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "encounter_id": "4e5c99af-2e75-9df7-1252-2d6bfaf74532",
+      "kind": "visit_note",
+      "date": "2024-12-30",
+      "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/03_2024-12-30_visit_note.txt",
+      "sha256": "0ef61d8a1fc8a42545e0d14438a452d40a7f358bcab04bfacc4eeb8e8143e6eb"
+    },
+    {
+      "note_id": "4e5c99af-2e75-9df7-977a-fa30b2790560:4e5c99af-2e75-9df7-9f22-efc4776e91dc",
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "encounter_id": "4e5c99af-2e75-9df7-9f22-efc4776e91dc",
+      "kind": "visit_note",
+      "date": "2026-01-05",
+      "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/04_2026-01-05_visit_note.txt",
+      "sha256": "e87ff0290ae00031249dbd5e3fc143643b2449aa2b3cc3ba3d2d700656e1a6fe"
+    },
+    {
+      "note_id": "4e5c99af-2e75-9df7-977a-fa30b2790560:4e5c99af-2e75-9df7-873e-00eba974a9df",
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "encounter_id": "4e5c99af-2e75-9df7-873e-00eba974a9df",
+      "kind": "visit_note",
+      "date": "2026-01-19",
+      "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/05_2026-01-19_visit_note.txt",
+      "sha256": "135b23563a23df704721f96acfbdfed1078282d4b577474b180c879d5ac95b5d"
+    },
+    {
+      "note_id": "64248d58-4549-917d-5f45-40794e2e50cb:64248d58-4549-917d-752d-a2a977e941e1",
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "encounter_id": "64248d58-4549-917d-752d-a2a977e941e1",
+      "kind": "visit_note",
+      "date": "2024-07-08",
+      "path": "notes/64248d58-4549-917d-5f45-40794e2e50cb/01_2024-07-08_visit_note.txt",
+      "sha256": "2e5c8abc4348c59e640f14c7c00192b79cc9397c179a5db9f928d86b0d0744b8"
+    },
+    {
+      "note_id": "64248d58-4549-917d-5f45-40794e2e50cb:64248d58-4549-917d-cf11-a40303a141e8",
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "encounter_id": "64248d58-4549-917d-cf11-a40303a141e8",
+      "kind": "visit_note",
+      "date": "2024-07-16",
+      "path": "notes/64248d58-4549-917d-5f45-40794e2e50cb/02_2024-07-16_visit_note.txt",
+      "sha256": "492898e14879cec2f04c92ab0c8beecdbbe9434a91347675f6d9c04a5200a969"
+    },
+    {
+      "note_id": "64248d58-4549-917d-5f45-40794e2e50cb:64248d58-4549-917d-c9e5-4fc1120aac9c",
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "encounter_id": "64248d58-4549-917d-c9e5-4fc1120aac9c",
+      "kind": "visit_note",
+      "date": "2024-07-23",
+      "path": "notes/64248d58-4549-917d-5f45-40794e2e50cb/03_2024-07-23_visit_note.txt",
+      "sha256": "92c00bbde9107e82d26fd827e4f8d9d0f795157aa51ca0c21cadcfbf992924d7"
+    },
+    {
+      "note_id": "64248d58-4549-917d-5f45-40794e2e50cb:64248d58-4549-917d-41fc-2cfd0ec04118",
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "encounter_id": "64248d58-4549-917d-41fc-2cfd0ec04118",
+      "kind": "visit_note",
+      "date": "2024-07-30",
+      "path": "notes/64248d58-4549-917d-5f45-40794e2e50cb/04_2024-07-30_visit_note.txt",
+      "sha256": "b725697c21fc3d727dec0bda115f6f7cb862e0268cb2ed0fffb2485b8e314bce"
+    },
+    {
+      "note_id": "64fce978-d43c-2419-0746-1207f96c2336:64fce978-d43c-2419-7842-acc2921c6a15",
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "encounter_id": "64fce978-d43c-2419-7842-acc2921c6a15",
+      "kind": "discharge_summary",
+      "date": "2017-03-01",
+      "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/01_2017-03-01_discharge_summary.txt",
+      "sha256": "32e8a64e0a351bdd3b1712e627bae5d0abae547468c82aa0240c0cd55aa6798f"
+    },
+    {
+      "note_id": "64fce978-d43c-2419-0746-1207f96c2336:64fce978-d43c-2419-7cac-c317db82cfce",
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "encounter_id": "64fce978-d43c-2419-7cac-c317db82cfce",
+      "kind": "visit_note",
+      "date": "2025-08-06",
+      "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/02_2025-08-06_visit_note.txt",
+      "sha256": "8da678f8a29d5965a2847dc5619b39568900ad35c38304d8f0de057975aaa829"
+    },
+    {
+      "note_id": "64fce978-d43c-2419-0746-1207f96c2336:64fce978-d43c-2419-bbce-00b4bab5b86a",
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "encounter_id": "64fce978-d43c-2419-bbce-00b4bab5b86a",
+      "kind": "visit_note",
+      "date": "2025-12-22",
+      "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/03_2025-12-22_visit_note.txt",
+      "sha256": "491290815b001ef023720089ec485227e434c1d06ed663d435652d38cf875ccb"
+    },
+    {
+      "note_id": "64fce978-d43c-2419-0746-1207f96c2336:64fce978-d43c-2419-4c6a-0cd97db0efcd",
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "encounter_id": "64fce978-d43c-2419-4c6a-0cd97db0efcd",
+      "kind": "visit_note",
+      "date": "2026-04-15",
+      "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/04_2026-04-15_visit_note.txt",
+      "sha256": "8c3672f5db6ef5b57502bcb892c27c309960077a13d645c277b9aa6961fd177b"
+    },
+    {
+      "note_id": "64fce978-d43c-2419-0746-1207f96c2336:64fce978-d43c-2419-d075-199cbd225cc7",
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "encounter_id": "64fce978-d43c-2419-d075-199cbd225cc7",
+      "kind": "visit_note",
+      "date": "2026-08-26",
+      "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/05_2026-08-26_visit_note.txt",
+      "sha256": "2a1e1ee7e556d058121e15d3abdec41274e99117e7523ad193f8320a201fa4a2"
+    },
+    {
+      "note_id": "8722029a-2fac-0850-88d5-2e9c65eeee39:8722029a-2fac-0850-41b7-b553202959b7",
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "encounter_id": "8722029a-2fac-0850-41b7-b553202959b7",
+      "kind": "visit_note",
+      "date": "2025-05-02",
+      "path": "notes/8722029a-2fac-0850-88d5-2e9c65eeee39/01_2025-05-02_visit_note.txt",
+      "sha256": "22085987573044a89f9761fbf34dbe8f61df610dfc8f88835580b09c2f3d71f4"
+    },
+    {
+      "note_id": "8722029a-2fac-0850-88d5-2e9c65eeee39:8722029a-2fac-0850-3e48-993673ce5c75",
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "encounter_id": "8722029a-2fac-0850-3e48-993673ce5c75",
+      "kind": "visit_note",
+      "date": "2026-05-08",
+      "path": "notes/8722029a-2fac-0850-88d5-2e9c65eeee39/02_2026-05-08_visit_note.txt",
+      "sha256": "34e84456c963d7447619e8ea0062d3c71ee8137b60588785cbb90cb2143008f8"
+    },
+    {
+      "note_id": "8722029a-2fac-0850-88d5-2e9c65eeee39:8722029a-2fac-0850-3f47-1d7136178179",
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "encounter_id": "8722029a-2fac-0850-3f47-1d7136178179",
+      "kind": "visit_note",
+      "date": "2026-07-17",
+      "path": "notes/8722029a-2fac-0850-88d5-2e9c65eeee39/03_2026-07-17_visit_note.txt",
+      "sha256": "6b111026b2e7009d4e30bc5e2130d70dd4f9a6485797041da3f6b735812df9c0"
+    },
+    {
+      "note_id": "8722029a-2fac-0850-88d5-2e9c65eeee39:8722029a-2fac-0850-7438-ca465a75ab4d",
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "encounter_id": "8722029a-2fac-0850-7438-ca465a75ab4d",
+      "kind": "visit_note",
+      "date": "2026-07-31",
+      "path": "notes/8722029a-2fac-0850-88d5-2e9c65eeee39/04_2026-07-31_visit_note.txt",
+      "sha256": "dde9dfbe76e96e573567e87d153682e31ab3202b4e78b6311351722fd11f79b6"
+    },
+    {
+      "note_id": "8c075d48-1c25-c094-37c5-87d78c384085:8c075d48-1c25-c094-52e0-d6b39c1484a7",
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "encounter_id": "8c075d48-1c25-c094-52e0-d6b39c1484a7",
+      "kind": "visit_note",
+      "date": "2024-04-13",
+      "path": "notes/8c075d48-1c25-c094-37c5-87d78c384085/01_2024-04-13_visit_note.txt",
+      "sha256": "cdbe547d795aec3d4b28e4b26880db6f266d9440ed9f93dbadd541b5e1d6b9db"
+    },
+    {
+      "note_id": "8c075d48-1c25-c094-37c5-87d78c384085:8c075d48-1c25-c094-f113-3ba95b0d6ad3",
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "encounter_id": "8c075d48-1c25-c094-f113-3ba95b0d6ad3",
+      "kind": "visit_note",
+      "date": "2024-04-27",
+      "path": "notes/8c075d48-1c25-c094-37c5-87d78c384085/02_2024-04-27_visit_note.txt",
+      "sha256": "ab517d7b917aec64b26fcd390a055785d68fac820946507fc5433923174c83c4"
+    },
+    {
+      "note_id": "8c075d48-1c25-c094-37c5-87d78c384085:8c075d48-1c25-c094-a16f-103d6742ddbf",
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "encounter_id": "8c075d48-1c25-c094-a16f-103d6742ddbf",
+      "kind": "visit_note",
+      "date": "2025-04-19",
+      "path": "notes/8c075d48-1c25-c094-37c5-87d78c384085/03_2025-04-19_visit_note.txt",
+      "sha256": "3173d5733d1910814f83ff855108965f4bbfa0b23b12fb3b9299f211e459588f"
+    },
+    {
+      "note_id": "8c075d48-1c25-c094-37c5-87d78c384085:8c075d48-1c25-c094-a6a1-e819d5db4c30",
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "encounter_id": "8c075d48-1c25-c094-a6a1-e819d5db4c30",
+      "kind": "visit_note",
+      "date": "2026-04-25",
+      "path": "notes/8c075d48-1c25-c094-37c5-87d78c384085/04_2026-04-25_visit_note.txt",
+      "sha256": "5819133b021737abe19ca2b3c78b5ac333bdfe743a47e0e62c3a24a75f01c353"
+    },
+    {
+      "note_id": "998b314f-01a8-2687-8f92-b22b636185f9:998b314f-01a8-2687-74db-c5f8aaa5ec4a",
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "encounter_id": "998b314f-01a8-2687-74db-c5f8aaa5ec4a",
+      "kind": "discharge_summary",
+      "date": "2017-04-24",
+      "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/01_2017-04-24_discharge_summary.txt",
+      "sha256": "5d6430195b4e72dd654f776a14c0736cc2735d0305b730e996c3cff42a13f87d"
+    },
+    {
+      "note_id": "998b314f-01a8-2687-8f92-b22b636185f9:998b314f-01a8-2687-76d0-7ab508c05010",
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "encounter_id": "998b314f-01a8-2687-76d0-7ab508c05010",
+      "kind": "visit_note",
+      "date": "2026-09-10",
+      "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/02_2026-09-10_visit_note.txt",
+      "sha256": "f772a9425b7e7284bfc1ca158ad3d37cf02db33c57aa52e32148931aa1ec91a1"
+    },
+    {
+      "note_id": "998b314f-01a8-2687-8f92-b22b636185f9:998b314f-01a8-2687-3de7-cc022d056133",
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "encounter_id": "998b314f-01a8-2687-3de7-cc022d056133",
+      "kind": "visit_note",
+      "date": "2026-10-01",
+      "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/03_2026-10-01_visit_note.txt",
+      "sha256": "910d54a30a7f019dad49a8cde6073168f8fb01462de4b24c1a251254ca849d0c"
+    },
+    {
+      "note_id": "998b314f-01a8-2687-8f92-b22b636185f9:998b314f-01a8-2687-c759-b6993c8c6230",
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "encounter_id": "998b314f-01a8-2687-c759-b6993c8c6230",
+      "kind": "visit_note",
+      "date": "2026-11-21",
+      "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/04_2026-11-21_visit_note.txt",
+      "sha256": "7f32d87128e0293ee4b100d0580cd2333cdae76682c3e3d0e501403f5d4db0ab"
+    },
+    {
+      "note_id": "998b314f-01a8-2687-8f92-b22b636185f9:998b314f-01a8-2687-bc4a-d7c8343a744d",
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "encounter_id": "998b314f-01a8-2687-bc4a-d7c8343a744d",
+      "kind": "visit_note",
+      "date": "2026-12-03",
+      "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/05_2026-12-03_visit_note.txt",
+      "sha256": "d17eb91cebd3f28aa2db85fbed62d474203ca76f5161d2843c78e0395c7e7e84"
+    },
+    {
+      "note_id": "a186a737-4128-0da0-0eee-660cb3e48b02:a186a737-4128-0da0-b7b4-0dcde4416d19",
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "encounter_id": "a186a737-4128-0da0-b7b4-0dcde4416d19",
+      "kind": "discharge_summary",
+      "date": "2020-06-10",
+      "path": "notes/a186a737-4128-0da0-0eee-660cb3e48b02/01_2020-06-10_discharge_summary.txt",
+      "sha256": "dc5ec9340b155fd0d702adb56c69b3f17532c2af9db93ecc164b55235d952890"
+    },
+    {
+      "note_id": "a186a737-4128-0da0-0eee-660cb3e48b02:a186a737-4128-0da0-5c39-61f5d3efe7bf",
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "encounter_id": "a186a737-4128-0da0-5c39-61f5d3efe7bf",
+      "kind": "visit_note",
+      "date": "2025-08-17",
+      "path": "notes/a186a737-4128-0da0-0eee-660cb3e48b02/02_2025-08-17_visit_note.txt",
+      "sha256": "4655e83e446d2ac8c8cf338aa767090cd123a2a1bde7bd6b33b3e810499006e6"
+    },
+    {
+      "note_id": "a186a737-4128-0da0-0eee-660cb3e48b02:a186a737-4128-0da0-ef36-914feb5726d8",
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "encounter_id": "a186a737-4128-0da0-ef36-914feb5726d8",
+      "kind": "visit_note",
+      "date": "2026-08-23",
+      "path": "notes/a186a737-4128-0da0-0eee-660cb3e48b02/03_2026-08-23_visit_note.txt",
+      "sha256": "aecae1eb5079cb35ad6d419bc4e4a5b6b23769681b61fb5a932289b731edf928"
+    },
+    {
+      "note_id": "a186a737-4128-0da0-0eee-660cb3e48b02:a186a737-4128-0da0-36d8-390a23c33903",
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "encounter_id": "a186a737-4128-0da0-36d8-390a23c33903",
+      "kind": "visit_note",
+      "date": "2026-09-13",
+      "path": "notes/a186a737-4128-0da0-0eee-660cb3e48b02/04_2026-09-13_visit_note.txt",
+      "sha256": "c1c7a4ac7d649ee6b8f58cfb02226ae075ec3feaac489ea887484647970e1213"
+    },
+    {
+      "note_id": "a186a737-4128-0da0-0eee-660cb3e48b02:a186a737-4128-0da0-3863-2fefbc119680",
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "encounter_id": "a186a737-4128-0da0-3863-2fefbc119680",
+      "kind": "visit_note",
+      "date": "2026-09-27",
+      "path": "notes/a186a737-4128-0da0-0eee-660cb3e48b02/05_2026-09-27_visit_note.txt",
+      "sha256": "b91198e2bda8bf4837f75345013026ed55764161862a654dfd998f8b59773022"
+    },
+    {
+      "note_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b:aea7f3a0-b4f8-42fd-1eab-c51798f473e0",
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "encounter_id": "aea7f3a0-b4f8-42fd-1eab-c51798f473e0",
+      "kind": "visit_note",
+      "date": "2024-06-26",
+      "path": "notes/aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b/01_2024-06-26_visit_note.txt",
+      "sha256": "67ea0e97934cbb7f20d8c8666be1491fd943c103dc4307277842f9808f911fcd"
+    },
+    {
+      "note_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b:aea7f3a0-b4f8-42fd-4565-7602c08fa93f",
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "encounter_id": "aea7f3a0-b4f8-42fd-4565-7602c08fa93f",
+      "kind": "visit_note",
+      "date": "2025-07-02",
+      "path": "notes/aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b/02_2025-07-02_visit_note.txt",
+      "sha256": "6f3460727191ebf960589d06304b04578501c7d8d4c825bac1f125fbb33a4726"
+    },
+    {
+      "note_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b:aea7f3a0-b4f8-42fd-522d-11506564e5e8",
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "encounter_id": "aea7f3a0-b4f8-42fd-522d-11506564e5e8",
+      "kind": "visit_note",
+      "date": "2026-07-08",
+      "path": "notes/aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b/03_2026-07-08_visit_note.txt",
+      "sha256": "59efa937b1e292942b2f03a77a42a470787bc0948a061280583aad5083647d1f"
+    },
+    {
+      "note_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b:aea7f3a0-b4f8-42fd-20f9-0fc3fa9880db",
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "encounter_id": "aea7f3a0-b4f8-42fd-20f9-0fc3fa9880db",
+      "kind": "visit_note",
+      "date": "2026-07-29",
+      "path": "notes/aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b/04_2026-07-29_visit_note.txt",
+      "sha256": "dea601f2c63838952e2fd40c390187bf7014e7360e9058ca496fde576d8ccf3a"
+    },
+    {
+      "note_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96:af35a5f8-5eb0-a0d3-c3b9-214ac2a5198e",
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "encounter_id": "af35a5f8-5eb0-a0d3-c3b9-214ac2a5198e",
+      "kind": "visit_note",
+      "date": "2024-06-08",
+      "path": "notes/af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96/01_2024-06-08_visit_note.txt",
+      "sha256": "8e582342e26b61bcab92fd59046f2fdf70424095d69708be93b109c9ae9c94fc"
+    },
+    {
+      "note_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96:af35a5f8-5eb0-a0d3-fb5e-2a89cebd4fbe",
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "encounter_id": "af35a5f8-5eb0-a0d3-fb5e-2a89cebd4fbe",
+      "kind": "visit_note",
+      "date": "2025-06-14",
+      "path": "notes/af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96/02_2025-06-14_visit_note.txt",
+      "sha256": "e68bb034e3225745652d80ca60264f60109ac7af8bf55a1df736dd1cfda91602"
+    },
+    {
+      "note_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96:af35a5f8-5eb0-a0d3-9c71-74e33060607e",
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "encounter_id": "af35a5f8-5eb0-a0d3-9c71-74e33060607e",
+      "kind": "visit_note",
+      "date": "2026-03-14",
+      "path": "notes/af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96/03_2026-03-14_visit_note.txt",
+      "sha256": "27e3c61fa212b9c1af25b81d84c9b53ba24aac27bb3b88a01c337a4821fcbc99"
+    },
+    {
+      "note_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96:af35a5f8-5eb0-a0d3-1907-a88bf0c7c6c2",
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "encounter_id": "af35a5f8-5eb0-a0d3-1907-a88bf0c7c6c2",
+      "kind": "visit_note",
+      "date": "2026-06-20",
+      "path": "notes/af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96/04_2026-06-20_visit_note.txt",
+      "sha256": "5e7a6b17cc7b7df0fbcd336a9c4563ac5a502bad3341b53076450a127f529033"
+    },
+    {
+      "note_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93:ba8e3b55-5fb0-41b3-c38a-c3355e2790d9",
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "encounter_id": "ba8e3b55-5fb0-41b3-c38a-c3355e2790d9",
+      "kind": "visit_note",
+      "date": "2024-01-15",
+      "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/01_2024-01-15_visit_note.txt",
+      "sha256": "1d1777917de70a784751c1e0ff5e2844b0507d7c4f5120ef676b18c43f2873e9"
+    },
+    {
+      "note_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93:ba8e3b55-5fb0-41b3-0611-b1d647d17685",
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "encounter_id": "ba8e3b55-5fb0-41b3-0611-b1d647d17685",
+      "kind": "discharge_summary",
+      "date": "2024-02-09",
+      "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/02_2024-02-09_discharge_summary.txt",
+      "sha256": "d1d1d36b57c918b53003188bd325dcdbded5de6b795790b65168825d07efbfe6"
+    },
+    {
+      "note_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93:ba8e3b55-5fb0-41b3-4a89-87e17721f6c4",
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "encounter_id": "ba8e3b55-5fb0-41b3-4a89-87e17721f6c4",
+      "kind": "visit_note",
+      "date": "2025-01-06",
+      "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/03_2025-01-06_visit_note.txt",
+      "sha256": "32d7830ba8581e69f6076f980a6d27156159d1a42b83529555dda6daf1c78908"
+    },
+    {
+      "note_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93:ba8e3b55-5fb0-41b3-3d5c-89bb21b57015",
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "encounter_id": "ba8e3b55-5fb0-41b3-3d5c-89bb21b57015",
+      "kind": "visit_note",
+      "date": "2026-01-12",
+      "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/04_2026-01-12_visit_note.txt",
+      "sha256": "098a3e148a82920c1d048e21217ad6e373ff3182afe3ee0d24e1aef320e3d29e"
+    },
+    {
+      "note_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93:ba8e3b55-5fb0-41b3-9675-144cff652f04",
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "encounter_id": "ba8e3b55-5fb0-41b3-9675-144cff652f04",
+      "kind": "visit_note",
+      "date": "2026-01-26",
+      "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/05_2026-01-26_visit_note.txt",
+      "sha256": "3adf48c2f728a5411b04f73f065ee912ad54619001fa0c7d38863e9020e53383"
+    },
+    {
+      "note_id": "d4191980-538c-82bd-1162-396bfc2178bf:d4191980-538c-82bd-2731-bd1c9f7ed0fd",
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "encounter_id": "d4191980-538c-82bd-2731-bd1c9f7ed0fd",
+      "kind": "visit_note",
+      "date": "2022-01-29",
+      "path": "notes/d4191980-538c-82bd-1162-396bfc2178bf/01_2022-01-29_visit_note.txt",
+      "sha256": "46d36117099f43e7dd40724429ce49183c190dbbc6d89e131524e473e5b950cc"
+    },
+    {
+      "note_id": "d4191980-538c-82bd-1162-396bfc2178bf:d4191980-538c-82bd-bf1e-f84aff61736b",
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "encounter_id": "d4191980-538c-82bd-bf1e-f84aff61736b",
+      "kind": "visit_note",
+      "date": "2023-01-16",
+      "path": "notes/d4191980-538c-82bd-1162-396bfc2178bf/02_2023-01-16_visit_note.txt",
+      "sha256": "94f5ac03c22357dcfee0b07dc213fba5d508b91e8e37c8698c2d5f088e730bbc"
+    },
+    {
+      "note_id": "d4191980-538c-82bd-1162-396bfc2178bf:d4191980-538c-82bd-7bf3-5fbfad4ea416",
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "encounter_id": "d4191980-538c-82bd-7bf3-5fbfad4ea416",
+      "kind": "visit_note",
+      "date": "2023-05-01",
+      "path": "notes/d4191980-538c-82bd-1162-396bfc2178bf/03_2023-05-01_visit_note.txt",
+      "sha256": "cc0176c62b8caa79820c6c682ff38c20745e16478b27deafd177821765d7c834"
+    },
+    {
+      "note_id": "d4191980-538c-82bd-1162-396bfc2178bf:d4191980-538c-82bd-5afd-4f85d9089d08",
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "encounter_id": "d4191980-538c-82bd-5afd-4f85d9089d08",
+      "kind": "visit_note",
+      "date": "2025-02-01",
+      "path": "notes/d4191980-538c-82bd-1162-396bfc2178bf/04_2025-02-01_visit_note.txt",
+      "sha256": "803d8663175ef1aacbab924562141bc3a913796fa3d320a44e8e33669be3a4be"
+    },
+    {
+      "note_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772:da39f7fb-e1f9-52b4-f7be-89988f6c37cc",
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "encounter_id": "da39f7fb-e1f9-52b4-f7be-89988f6c37cc",
+      "kind": "visit_note",
+      "date": "2024-04-10",
+      "path": "notes/da39f7fb-e1f9-52b4-500d-1bfed1464772/01_2024-04-10_visit_note.txt",
+      "sha256": "cfc14a9e94441c3d20d92731abb0f8c92fe2b647b69084d3448bd78616eb4706"
+    },
+    {
+      "note_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772:da39f7fb-e1f9-52b4-c78c-1feee50dd8a4",
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "encounter_id": "da39f7fb-e1f9-52b4-c78c-1feee50dd8a4",
+      "kind": "visit_note",
+      "date": "2025-04-16",
+      "path": "notes/da39f7fb-e1f9-52b4-500d-1bfed1464772/02_2025-04-16_visit_note.txt",
+      "sha256": "ba509fcfd65dc3672844e849625e57c64e168faa364cd6efaa0972a882b71a74"
+    },
+    {
+      "note_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772:da39f7fb-e1f9-52b4-4fb3-38caa6c71a7c",
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "encounter_id": "da39f7fb-e1f9-52b4-4fb3-38caa6c71a7c",
+      "kind": "visit_note",
+      "date": "2026-01-07",
+      "path": "notes/da39f7fb-e1f9-52b4-500d-1bfed1464772/03_2026-01-07_visit_note.txt",
+      "sha256": "7aa64e2f10775e2c30affd4e4ca0d998ac79d7c6e791ca560b0bcdf58b7bc3d8"
+    },
+    {
+      "note_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772:da39f7fb-e1f9-52b4-9e37-34dd820dd87d",
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "encounter_id": "da39f7fb-e1f9-52b4-9e37-34dd820dd87d",
+      "kind": "visit_note",
+      "date": "2026-04-22",
+      "path": "notes/da39f7fb-e1f9-52b4-500d-1bfed1464772/04_2026-04-22_visit_note.txt",
+      "sha256": "c95be639d3778a6563e22233a896dd204418f472ee0fdd3daa58d3128658bf52"
+    },
+    {
+      "note_id": "ff4e0397-7911-6919-5932-4075a1e87759:ff4e0397-7911-6919-3a36-f20ed9073858",
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "encounter_id": "ff4e0397-7911-6919-3a36-f20ed9073858",
+      "kind": "visit_note",
+      "date": "2025-08-07",
+      "path": "notes/ff4e0397-7911-6919-5932-4075a1e87759/01_2025-08-07_visit_note.txt",
+      "sha256": "19ec498bfea0abb4f7308b69c81201083077377c27e2f14c3aea1d0ffd6748d1"
+    },
+    {
+      "note_id": "ff4e0397-7911-6919-5932-4075a1e87759:ff4e0397-7911-6919-6005-8f0337327cc9",
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "encounter_id": "ff4e0397-7911-6919-6005-8f0337327cc9",
+      "kind": "visit_note",
+      "date": "2025-10-16",
+      "path": "notes/ff4e0397-7911-6919-5932-4075a1e87759/02_2025-10-16_visit_note.txt",
+      "sha256": "6ac1b3e77d0f7e910bbee485ebaca10be1747dae929880ab231b2244f8d11cef"
+    },
+    {
+      "note_id": "ff4e0397-7911-6919-5932-4075a1e87759:ff4e0397-7911-6919-e4c9-7618448f1cac",
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "encounter_id": "ff4e0397-7911-6919-e4c9-7618448f1cac",
+      "kind": "visit_note",
+      "date": "2026-10-22",
+      "path": "notes/ff4e0397-7911-6919-5932-4075a1e87759/03_2026-10-22_visit_note.txt",
+      "sha256": "9f3f9ebd725dabcfe4e903a224c62c16939b1c6c45acbdd1749c67399c1712d0"
+    },
+    {
+      "note_id": "ff4e0397-7911-6919-5932-4075a1e87759:ff4e0397-7911-6919-df13-56bb0189cb30",
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "encounter_id": "ff4e0397-7911-6919-df13-56bb0189cb30",
+      "kind": "visit_note",
+      "date": "2026-12-10",
+      "path": "notes/ff4e0397-7911-6919-5932-4075a1e87759/04_2026-12-10_visit_note.txt",
+      "sha256": "9bded3ae660f4d4c92f14a175c319f908916f64abc25ab398bdc09f2a3714f46"
+    }
+  ]
+}

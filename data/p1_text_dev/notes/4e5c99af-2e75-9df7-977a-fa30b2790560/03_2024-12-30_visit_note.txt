@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 4e5c99af-2e75-9df7-977a-fa30b2790560    Age: 42    Sex: F    Date of service: 2024-12-30
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Essential hypertension.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 109.0 mmHg; BMI 27.3 kg/m2.
+
+Medication orders associated with this encounter include amLODIPine 2.5 MG Oral Tablet; Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet.
+
+The procedure record includes Assessment of health and social care needs; Depression screening.

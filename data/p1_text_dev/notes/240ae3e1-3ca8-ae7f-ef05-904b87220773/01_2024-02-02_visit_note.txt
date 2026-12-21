@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 240ae3e1-3ca8-ae7f-ef05-904b87220773    Age: 26    Sex: F    Date of service: 2024-02-02
+
+This outpatient visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Streptococcal sore throat; Dependent drug abuse; Impacted molars.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 134.0 mmHg; BMI 24.5 kg/m2.
+
+The procedure record includes Assessment of health and social care needs.

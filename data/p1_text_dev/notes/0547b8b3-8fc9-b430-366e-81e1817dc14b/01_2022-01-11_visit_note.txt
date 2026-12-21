@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 0547b8b3-8fc9-b430-366e-81e1817dc14b    Age: 40    Sex: M    Date of service: 2022-01-11
+
+This ambulatory visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Primary dental caries; Gingivitis; Anemia.
+
+Medication orders associated with this encounter include sodium fluoride 0.0272 MG/MG Oral Gel.
+
+The procedure record includes Dental consultation and report; Dental care; Removal of supragingival plaque and calculus from all teeth using dental instrument.

@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b    Age: 70    Sex: M    Date of service: 2024-06-26
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Hyperlipidemia; Polyp of colon; Ischemic heart disease.
+
+At registration, the recorded primary insurance response was 'Medicaid'.
+
+Measurements recorded on this encounter include Systolic blood pressure 99.0 mmHg; BMI 29.9 kg/m2.
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Screening for domestic abuse.

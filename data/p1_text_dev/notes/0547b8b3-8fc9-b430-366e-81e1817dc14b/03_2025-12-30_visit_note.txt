@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 0547b8b3-8fc9-b430-366e-81e1817dc14b    Age: 44    Sex: M    Date of service: 2025-12-30
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Anemia; Prediabetes.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 140.0 mmHg; BMI 29.5 kg/m2; Hemoglobin A1c 6.3 %.
+
+Medication orders associated with this encounter include 24 HR nicotine 0.292 MG/HR Transdermal System.
+
+The procedure record includes Assessment of health and social care needs; Assessment of anxiety; Screening for domestic abuse.

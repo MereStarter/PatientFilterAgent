@@ -1,0 +1,7 @@
+CLINICAL VISIT NOTE
+
+Patient ID: d4191980-538c-82bd-1162-396bfc2178bf    Age: 26    Sex: M    Date of service: 2023-01-16
+
+This ambulatory visit was documented as Domiciliary or rest home patient evaluation and management.
+
+The procedure record includes Information gathering.

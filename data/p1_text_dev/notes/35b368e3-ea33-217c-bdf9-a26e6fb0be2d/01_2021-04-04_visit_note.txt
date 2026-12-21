@@ -1,0 +1,7 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 35b368e3-ea33-217c-bdf9-a26e6fb0be2d    Age: 40    Sex: M    Date of service: 2021-04-04
+
+This outpatient visit was documented as Administration of vaccine to produce active immunity.
+
+Charted conditions at this encounter include Body mass index 30+ - obesity; Anemia; Prediabetes.

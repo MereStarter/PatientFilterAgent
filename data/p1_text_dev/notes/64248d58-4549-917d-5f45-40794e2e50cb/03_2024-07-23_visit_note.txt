@@ -1,0 +1,7 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 64248d58-4549-917d-5f45-40794e2e50cb    Age: 19    Sex: M    Date of service: 2024-07-23
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Adolescent idiopathic scoliosis.

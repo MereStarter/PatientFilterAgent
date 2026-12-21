@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 998b314f-01a8-2687-8f92-b22b636185f9    Age: 73    Sex: F    Date of service: 2026-09-10
+
+This outpatient visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Nonproliferative diabetic retinopathy due to type II diabetes mellitus; Proteinuria due to type 2 diabetes mellitus; Chronic kidney disease stage 3.
+
+Measurements recorded on this encounter include Hemoglobin A1c 4.0 %.
+
+Medication orders associated with this encounter include 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet; insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin].
+
+The procedure record includes Medication reconciliation.

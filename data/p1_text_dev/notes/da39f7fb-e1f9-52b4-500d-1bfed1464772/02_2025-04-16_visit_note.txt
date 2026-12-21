@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: da39f7fb-e1f9-52b4-500d-1bfed1464772    Age: 46    Sex: M    Date of service: 2025-04-16
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Anemia; Prediabetes.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 109.0 mmHg; BMI 28.0 kg/m2; Hemoglobin A1c 6.1 %.
+
+Medication orders associated with this encounter include Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet; 72 HR Fentanyl 0.025 MG/HR Transdermal System; Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin].
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Assessment of substance use.

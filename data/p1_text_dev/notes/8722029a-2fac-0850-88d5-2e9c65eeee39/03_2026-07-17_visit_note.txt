@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 8722029a-2fac-0850-88d5-2e9c65eeee39    Age: 81    Sex: F    Date of service: 2026-07-17
+
+This outpatient visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Gingivitis; Acute bronchitis; Ischemic heart disease.
+
+At registration, the recorded primary insurance response was 'Medicare'.
+
+Measurements recorded on this encounter include Systolic blood pressure 86.0 mmHg; BMI 28.9 kg/m2.
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Patient referral for dental care.

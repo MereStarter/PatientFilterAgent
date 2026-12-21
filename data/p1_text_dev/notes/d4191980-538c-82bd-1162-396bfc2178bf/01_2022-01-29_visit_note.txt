@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: d4191980-538c-82bd-1162-396bfc2178bf    Age: 25    Sex: M    Date of service: 2022-01-29
+
+This wellness visit was documented as General examination of patient.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 130.0 mmHg; BMI 28.8 kg/m2.
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

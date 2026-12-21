@@ -1,0 +1,9 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 8c075d48-1c25-c094-37c5-87d78c384085    Age: 34    Sex: M    Date of service: 2024-04-27
+
+This ambulatory visit was documented as Encounter for check up.
+
+Charted conditions at this encounter include Body mass index 30+ - obesity.
+
+The procedure record includes Dental consultation and report; Dental care; Removal of supragingival plaque and calculus from all teeth using dental instrument.

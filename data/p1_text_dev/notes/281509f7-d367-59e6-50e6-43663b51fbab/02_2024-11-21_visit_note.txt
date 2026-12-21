@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 281509f7-d367-59e6-50e6-43663b51fbab    Age: 53    Sex: F    Date of service: 2024-11-21
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Osteoarthritis of hip; Body mass index 30+ - obesity; Anemia.
+
+At registration, the recorded primary insurance response was 'None/uninsured'.
+
+Measurements recorded on this encounter include Systolic blood pressure 123.0 mmHg; BMI 28.2 kg/m2; Hemoglobin A1c 5.9 %.
+
+Medication orders associated with this encounter include Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

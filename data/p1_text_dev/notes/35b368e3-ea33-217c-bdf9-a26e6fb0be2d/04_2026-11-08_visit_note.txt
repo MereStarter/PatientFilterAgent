@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 35b368e3-ea33-217c-bdf9-a26e6fb0be2d    Age: 46    Sex: M    Date of service: 2026-11-08
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Body mass index 30+ - obesity; Anemia; Prediabetes.
+
+At registration, the recorded primary insurance response was 'Medicare'.
+
+Measurements recorded on this encounter include BMI 27.8 kg/m2; Hemoglobin A1c 6.1 %.
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs.

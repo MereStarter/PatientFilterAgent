@@ -1,0 +1,7 @@
+DISCHARGE SUMMARY
+
+Patient ID: 64fce978-d43c-2419-0746-1207f96c2336    Age: 67    Sex: F    Date of service: 2017-03-01
+
+Admission: 2017-03-01. Discharge: 2017-03-02. The admission record describes Admission to ward.
+
+During the admission, recorded procedures include Postoperative procedure education; Walking exercise test; Stair-climbing test.

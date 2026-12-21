@@ -1,0 +1,15 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 64fce978-d43c-2419-0746-1207f96c2336    Age: 76    Sex: F    Date of service: 2026-04-15
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Microalbuminuria due to type 2 diabetes mellitus; Chronic kidney disease stage 2; Ischemic heart disease.
+
+At registration, the recorded primary insurance response was 'I choose not to answer this question'.
+
+Measurements recorded on this encounter include Systolic blood pressure 99.0 mmHg; BMI 27.5 kg/m2; Hemoglobin A1c 3.0 %.
+
+Medication orders associated with this encounter include Alendronic acid 10 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet; insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin].
+
+The procedure record includes Medication reconciliation; Assessment of health and social care needs; Assessment using Morse Fall Scale.

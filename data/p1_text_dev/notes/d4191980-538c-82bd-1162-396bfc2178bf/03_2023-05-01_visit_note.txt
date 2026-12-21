@@ -1,0 +1,7 @@
+CLINICAL VISIT NOTE
+
+Patient ID: d4191980-538c-82bd-1162-396bfc2178bf    Age: 26    Sex: M    Date of service: 2023-05-01
+
+This ambulatory visit was documented as Encounter for symptom.
+
+Charted conditions at this encounter include Viral sinusitis.

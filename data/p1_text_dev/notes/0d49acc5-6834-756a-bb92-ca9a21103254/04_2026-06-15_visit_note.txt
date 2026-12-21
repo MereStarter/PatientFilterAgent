@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 0d49acc5-6834-756a-bb92-ca9a21103254    Age: 48    Sex: M    Date of service: 2026-06-15
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Osteoarthritis of knee; Body mass index 30+ - obesity; Seizure disorder.
+
+At registration, the recorded primary insurance response was 'Medicare'.
+
+Measurements recorded on this encounter include BMI 30.3 kg/m2.
+
+The procedure record includes Assessment of health and social care needs; Assessment of anxiety; Assessment of substance use.

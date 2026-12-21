@@ -1,0 +1,13 @@
+CLINICAL VISIT NOTE
+
+Patient ID: ba8e3b55-5fb0-41b3-0894-2c1b2298dd93    Age: 62    Sex: M    Date of service: 2025-01-06
+
+This wellness visit was documented as General examination of patient.
+
+Charted conditions at this encounter include Gingivitis; Ischemic heart disease; Anemia.
+
+At registration, the recorded primary insurance response was 'Private insurance'.
+
+Measurements recorded on this encounter include Systolic blood pressure 127.0 mmHg; BMI 27.3 kg/m2; Hemoglobin A1c 6.3 %.
+
+The procedure record includes Assessment of health and social care needs; Depression screening; Patient referral for dental care.

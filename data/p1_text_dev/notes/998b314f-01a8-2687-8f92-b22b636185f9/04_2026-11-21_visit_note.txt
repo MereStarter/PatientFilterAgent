@@ -1,0 +1,11 @@
+CLINICAL VISIT NOTE
+
+Patient ID: 998b314f-01a8-2687-8f92-b22b636185f9    Age: 73    Sex: F    Date of service: 2026-11-21
+
+This ambulatory visit was documented as Ophthalmic examination and evaluation.
+
+Charted conditions at this encounter include Nonproliferative diabetic retinopathy due to type II diabetes mellitus; Proteinuria due to type 2 diabetes mellitus; Chronic kidney disease stage 3.
+
+Medication orders associated with this encounter include tropicamide 5 MG/ML Ophthalmic Solution.
+
+The procedure record includes Visual acuity testing; Intraocular pressure test; Ocular slit lamp examination.
