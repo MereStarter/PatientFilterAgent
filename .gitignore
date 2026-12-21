@@ -25,3 +25,6 @@ results/tmp/
 # OS
 .DS_Store
 Thumbs.db
+
+# CAB P2 downloaded source and SQLite (not committed)
+data/cab_source/

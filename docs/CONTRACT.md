@@ -214,6 +214,18 @@ db.schema() -> {"tables": [{"name": str, "columns": [{"name": str, "type": str}]
 
 ---
 
+## 7.1 CAB 工具级评测契约（独立于患者级）
+
+`data/cab_testset.json` 是 `version: "1.1-P2"` 的 JSON 对象，顶层含 `source`（CAB 仓库、固定提交、`test` split、许可、源文件 SHA-256、选择种子）、`selection`（确定性抽样规则）和 `cases`。`cases` 恰有 60 个唯一 `case_id`：`query`、`calculation`、`refusal` 各 20 个。每题含 `source_task`、`source_id`、`instruction`、`inputs` 和 `expected`；查询/拒答题另含 `sql_database: "mimic_iv"`。查询题的 `reference_sql` 只供人工审计，**不得给模型或运行时工具作为提示**。
+
+- `query`：`expected = {"type":"rows","rows":[["单元格字符串"]]}`。模型只看问题与数据库 schema，生成只读 SQL，由 `db.query` 执行。结果按字符串化单元格和行排序后与标准结果比较；SQL 执行失败、截断、拒答或结果不同均计错，不比较 SQL 文本。
+- `calculation`：`expected = {"type":"numeric","value": 数值,"lower": 下界,"upper": 上界,"output_type": ...}`。题目另有公开的 `formula_family` 与 `formula_rule`，不含患者答案。模型输出数值表达式，由限于数字与基本算术的计算器执行；结果落在 CAB 原始闭区间 `[lower, upper]` 得分。缺表达式、非法表达式或工具错误计错。
+- `refusal`：`expected = {"type":"refusal","value":"No results."}`。模型必须明确选择 `refuse`；尝试查询即使得到空结果也不算正确。查询组的可回答题防止“一律拒答”获得高总分。
+
+运行器输出 JSONL，每题一行，含 `case_id`、`track`、`model`、`enable_thinking`、`response`（模型原始结构化回答）、`tool_result`、`error`、`trace`。`scripts/score_cab_p2.py` 以题集和 `tool_result` **独立复算**三类正确率，要求 60 题齐全、无重复，错误不计分。CAB 正确率单列报告，不与患者级三指标混算；本 60 题是项目选定的 CAB 子集，不等同 CAB 官方总体得分。
+
+---
+
 ## 8. 目录约定（三方写入位置）
 
 ```

@@ -1,0 +1,988 @@
+{
+  "version": "1.1-P2",
+  "source": {
+    "repository": "BlueZeros/ClinicalAgentBench",
+    "revision": "d6cd0d66005beb85eb620ae05aff2b6d57e44d10",
+    "split": "test",
+    "license": "apache-2.0",
+    "selection_seed": "PatientFilterAgent-P2-v1",
+    "sha256": {
+      "ehrsql.json": "370410aedc37a870683ba1bf74da91fa8442b4afe6e87efccca59cc058a7231d",
+      "medcalc.json": "199260e1b564af792efd727821fe6885ee9d0863db3623ead33e38e3adf33aa9",
+      "ehr_halt.json": "ceeef3f299e179788af597e5b9cf5fa67dc71ac34f4bdfb26a703978d950040a",
+      "mimic_iv.sqlite": "c4493b246fb603f267d872ad0a343359a27d70ce7d5d4650bd25cbc50736a67a"
+    },
+    "database_delivery": "CAB mimic_iv/mimic_iv.sqlite (external; not committed)"
+  },
+  "selection": {
+    "query": "SHA-256 order; first 20 single-cell EHRSQL answers whose gold SQL matches bundled SQLite through db.query",
+    "calculation": "SHA-256 order; 5 each from BMI, MAP, anion gap, corrected sodium; inputs <=4000 chars",
+    "refusal": "SHA-256 order; first 20 distinct EHR-Halt MIMIC-IV null-answer/null-SQL cases",
+    "query_prefilter_counts": {
+      "query_oracle_db_mismatch": 9,
+      "query_non_single_value": 9
+    }
+  },
+  "cases": [
+    {
+      "case_id": "CAB-Q-0812",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 812,
+      "instruction": "What was patient 10018081's first procedure time since 1 year ago?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2100-12-28 00:00:00"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT procedures_icd.charttime FROM procedures_icd WHERE procedures_icd.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10018081 ) AND datetime(procedures_icd.charttime) >= datetime(current_time,'-1 year') ORDER BY procedures_icd.charttime ASC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0719",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 719,
+      "instruction": "How much does the cost of a other and unspecified escherichia coli [e. coli] diagnosis cost?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "5.86"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT DISTINCT cost.cost FROM cost WHERE cost.event_type = 'diagnoses_icd' AND cost.event_id IN ( SELECT diagnoses_icd.row_id FROM diagnoses_icd WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'other and unspecified escherichia coli [e. coli]' ) )"
+    },
+    {
+      "case_id": "CAB-Q-0567",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 567,
+      "instruction": "How many patients received senna prescription since 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "17"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.hadm_id IN ( SELECT prescriptions.hadm_id FROM prescriptions WHERE prescriptions.drug = 'senna' AND strftime('%Y',prescriptions.starttime) >= '2100' )"
+    },
+    {
+      "case_id": "CAB-Q-0620",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 620,
+      "instruction": "What is the average value of mesothelial cells of patient 10021487 since 04/2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1.0"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT AVG(labevents.valuenum) FROM labevents WHERE labevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10021487 ) AND labevents.itemid IN ( SELECT d_labitems.itemid FROM d_labitems WHERE d_labitems.label = 'mesothelial cells' ) AND strftime('%Y-%m',labevents.charttime) >= '2100-04'"
+    },
+    {
+      "case_id": "CAB-Q-0152",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 152,
+      "instruction": "When did patient 10039708 receive his last microbiology test during the last hospital visit?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2100-11-09 05:45:00"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT microbiologyevents.charttime FROM microbiologyevents WHERE microbiologyevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10039708 AND admissions.dischtime IS NOT NULL ORDER BY admissions.admittime DESC LIMIT 1 ) ORDER BY microbiologyevents.charttime DESC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0124",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 124,
+      "instruction": "What was the organism found in the last urine microbiology test for patient 10038081?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "yeast"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT microbiologyevents.org_name FROM microbiologyevents WHERE microbiologyevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10038081 ) AND microbiologyevents.spec_type_desc = 'urine' AND microbiologyevents.org_name IS NOT NULL ORDER BY microbiologyevents.charttime DESC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0594",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 594,
+      "instruction": "What are the ways to take emtricitabine-tenofovir (truvada)?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "po"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT DISTINCT prescriptions.route FROM prescriptions WHERE prescriptions.drug = 'emtricitabine-tenofovir (truvada)'"
+    },
+    {
+      "case_id": "CAB-Q-0363",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 363,
+      "instruction": "What was the first care unit for patient 10018845 since 1 year ago?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "emergency department"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT transfers.careunit FROM transfers WHERE transfers.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10018845 ) AND transfers.careunit IS NOT NULL AND datetime(transfers.intime) >= datetime(current_time,'-1 year') ORDER BY transfers.intime ASC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0412",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 412,
+      "instruction": "Did patient 10040025 have any kind of diagnosis last year?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "0"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM diagnoses_icd WHERE diagnoses_icd.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10040025 ) AND datetime(diagnoses_icd.charttime,'start of year') = datetime(current_time,'start of year','-1 year')"
+    },
+    {
+      "case_id": "CAB-Q-0686",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 686,
+      "instruction": "Count the number of patients who were diagnosed with chronic hepatitis c without mention of hepatic coma but didn't come back to the hospital within the same month.",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT ( SELECT COUNT( DISTINCT T1.subject_id ) FROM ( SELECT admissions.subject_id, diagnoses_icd.charttime FROM diagnoses_icd JOIN admissions ON diagnoses_icd.hadm_id = admissions.hadm_id WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'chronic hepatitis c without mention of hepatic coma' ) ) AS T1 ) - ( SELECT COUNT( DISTINCT T2.subject_id ) FROM ( SELECT admissions.subject_id, diagnoses_icd.charttime FROM diagnoses_icd JOIN admissions ON diagnoses_icd.hadm_id = admissions.hadm_id WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'chronic hepatitis c without mention of hepatic coma' ) ) AS T2 JOIN admissions ON T2.subject_id = admissions.subject_id WHERE T2.charttime < admissions.admittime AND datetime(T2.charttime,'start of month') = datetime(admissions.admittime,'start of month') )"
+    },
+    {
+      "case_id": "CAB-Q-0023",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 23,
+      "instruction": "Can you tell me the number of patients that were in the psychiatry careunit since 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.hadm_id IN ( SELECT transfers.hadm_id FROM transfers WHERE transfers.careunit = 'psychiatry' AND strftime('%Y',transfers.intime) >= '2100' )"
+    },
+    {
+      "case_id": "CAB-Q-0537",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 537,
+      "instruction": "Has there been any organism found in the last blood (toxo) microbiology test patient 10038081 received on their last hospital encounter?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "0"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM microbiologyevents WHERE microbiologyevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10038081 AND admissions.dischtime IS NOT NULL ORDER BY admissions.admittime DESC LIMIT 1 ) AND microbiologyevents.spec_type_desc = 'blood (toxo)' AND microbiologyevents.org_name IS NOT NULL ORDER BY microbiologyevents.charttime DESC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0162",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 162,
+      "instruction": "When was the first sputum microbiology test performed on patient 10021487 in 12/2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2100-12-07 16:18:00"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT microbiologyevents.charttime FROM microbiologyevents WHERE microbiologyevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10021487 ) AND microbiologyevents.spec_type_desc = 'sputum' AND strftime('%Y-%m',microbiologyevents.charttime) = '2100-12' ORDER BY microbiologyevents.charttime ASC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0850",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 850,
+      "instruction": "When did patient 10038081 get the first blood (ebv) microbiology test since 16 months ago?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2100-10-01 13:08:00"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT microbiologyevents.charttime FROM microbiologyevents WHERE microbiologyevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10038081 ) AND microbiologyevents.spec_type_desc = 'blood (ebv)' AND datetime(microbiologyevents.charttime) >= datetime(current_time,'-16 month') ORDER BY microbiologyevents.charttime ASC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0407",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 407,
+      "instruction": "How many individuals are there who are current patients?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "4"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.dischtime is null"
+    },
+    {
+      "case_id": "CAB-Q-0265",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 265,
+      "instruction": "So, what was the maximum 25-oh vitamin d value of patient 10029484 since 11/2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "33.0"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT MAX(labevents.valuenum) FROM labevents WHERE labevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10029484 ) AND labevents.itemid IN ( SELECT d_labitems.itemid FROM d_labitems WHERE d_labitems.label = '25-oh vitamin d' ) AND strftime('%Y-%m',labevents.charttime) >= '2100-11'"
+    },
+    {
+      "case_id": "CAB-Q-0904",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 904,
+      "instruction": "When did patient 10035185 receive red blood cells test the first time in the first hospital visit?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2100-05-17 15:00:00"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT labevents.charttime FROM labevents WHERE labevents.itemid IN ( SELECT d_labitems.itemid FROM d_labitems WHERE d_labitems.label = 'red blood cells' ) AND labevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10035185 AND admissions.dischtime IS NOT NULL ORDER BY admissions.admittime ASC LIMIT 1 ) ORDER BY labevents.charttime ASC LIMIT 1"
+    },
+    {
+      "case_id": "CAB-Q-0133",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 133,
+      "instruction": "Were there any procedures conducted on patient 10006580 during the previous year?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "0"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM procedures_icd WHERE procedures_icd.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10006580 ) AND datetime(procedures_icd.charttime,'start of year') = datetime(current_time,'start of year','-1 year')"
+    },
+    {
+      "case_id": "CAB-Q-0662",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 662,
+      "instruction": "What is the number of patients who were diagnosed with accidents occurring in residential institution in 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "8"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.hadm_id IN ( SELECT diagnoses_icd.hadm_id FROM diagnoses_icd WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'accidents occurring in residential institution' ) AND strftime('%Y',diagnoses_icd.charttime) = '2100' )"
+    },
+    {
+      "case_id": "CAB-Q-0668",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 668,
+      "instruction": "What are the maximum total costs of a hospital involving esophageal obstruction?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "3196.08"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT MAX(T1.C1) FROM ( SELECT SUM(cost.cost) AS C1 FROM cost WHERE cost.hadm_id IN ( SELECT diagnoses_icd.hadm_id FROM diagnoses_icd WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'esophageal obstruction' ) ) GROUP BY cost.hadm_id ) AS T1"
+    },
+    {
+      "case_id": "CAB-C-0099",
+      "track": "calculation",
+      "formula_family": "bmi",
+      "formula_rule": "BMI = weight in kg / (height in meters ** 2).",
+      "source_task": "medcalc",
+      "source_id": 99,
+      "instruction": "What is the patient's body mass mass index (BMI)? Your answer should be in terms of kg/m².",
+      "inputs": "A 57-year-old woman (180 cm, 60 kg) was presented to the emergency department with upper abdominal pain and left-sided chest discomfort for a couple of days. In addition, she reported of nausea. Upon physical examination, percussion sounds over the left lower thorax were a bit dull and cervical lymph nodes were palpable with a size of up to 1 cm. The abdomen was generally tender without signs of peritonitis; bowel sounds were normal. The ECG showed no abnormalities. Routine laboratory tests revealed mild leucocytosis and a slightly elevated C-reactive protein level. Troponin, myoglobine, and creatine kinase levels were within normal limits. An upper gastrointestinal endoscopy was performed. Whereas the oesophagus, the lower stomach, and the duodenum were\nwithout abnormalities, a small hole in the fundus was visible after inversion of the scope ().\nThe “hole in the stomach” was intubated with a catheter and contrast dye was administered. Fluoroscopy revealed a diaphragmatic hernia with a large herniation of the gastric fundus (). Immediate laparotomy showed a 3 cm orifice of the\ndiaphragm (). The orifice was widened and a partial necrosis of the incarcerated fundus was resected (). The diaphragmatic orifice was covered with polydioxanone. The patient recovered fully and \nwas discharged 12 days after laparotomy.",
+      "expected": {
+        "type": "numeric",
+        "value": 18.519,
+        "lower": 17.59305,
+        "upper": 19.44495,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0098",
+      "track": "calculation",
+      "formula_family": "bmi",
+      "formula_rule": "BMI = weight in kg / (height in meters ** 2).",
+      "source_task": "medcalc",
+      "source_id": 98,
+      "instruction": "What is the patient's body mass mass index (BMI)? Your answer should be in terms of kg/m².",
+      "inputs": "We describe a 20-year-old male from the Mbuyuni area of northern Tanzania who presented to Kilimanjaro Christian Medical Center (KCMC) in January 2020 with weight loss, splenomegaly, severe cachexia, and watery diarrhea. However, the leading symptom on presentation was watery diarrhea for 3 weeks.\nThe patient was accompanied by his father who reported that his son suffered from cachexia starting age 17. Prior to age 17, his medical history was unremarkable. His parents and 7 siblings are all healthy.\nAt the time of initial symptom onset, the patent lived in the Simanjiro district for cattle herding, while the rest of his family members lived in the suburban area of Arusha. He reported several insect bites during his period of working as a cattle herder. His symptoms gradually worsened with increasing weight loss and splenomegaly and as well as skin rashes and maculae in his face. After a year, he sought treatment from traditional healers. After another year of no improvement from consultation of the traditional healer, he presented to an outside hospital in the Arusha region (unknown diagnostic and treatment approach). Eventually, he was admitted at KCMC for further diagnostics.\nOn admission to KCMC, the patient’s primary complaints were abdominal pain and swelling. The laboratory tests on admission revealed white blood count of 1.51 × 109/L (neutrophils 37.3%, lymphocytes 58.4%, monocytes 3.7%, eosinophils 0.4%, and basophils 0.2%), red blood cell count 2.21 × 1012/L, hemoglobin 4.9 g/dL, thrombocytes 56 × 109/L, creatinine 41 μmol/L, aspartate aminotransferase (AST) 12.9 U/L, alanine aminotransferase (ALT) 7.6 U/L, sodium 124.6 mmol/L, potassium 2.9 mmol/L, and chloride 106 mmol/L. HIV test result is negative. The sputum polymerase chain reaction (PCR) for tuberculosis (GenXpert, Cepheid, Sunnyvale, California, United States of America) was negative; a chest X-ray investigation was normal; and ultrasound of the abdomen revealed hepatosplenomegaly.\nOn physical exam, he appeared pale and was wasted with a body weight of 39 kg and a height of 172 cm. On abdominal exam, his spleen was enlarged 18 cm below costal margin; the liver was enlarged 3 cm below costal margin; there were traditional healer marks throughout the abdomen; there were no palpable lymph nodes; and the lungs and heart were normal. His skin exam demonstrated hypopigmented maculae scattered on his face with accentuation in the perioral region () and skin-colored maculae on his trunk and arms. The latter occurred a few months before presentation in the hospital. Alopecia areata was also noted.\nHis travel history includes a 3-month stay in Mombasa (Kenya), approximately 1 year prior to presentation, where he worked as a merchant. Travels to other areas in Kenya or other countries, especially to endemic VL areas, has been denied by the patient as well as travels within Tanzania.\nDue to pancytopenia, the patient was referred to the Hematology section of the Cancer Care Centre at KCMC, where we performed bone marrow aspirate and biopsy, revealing Leishmania amastigotes in macrophages (Figs and ). The rapid test for Leishmania antibody detection (IT LEISH) from the peripheral blood and the bone marrow aspirate remained negative.\nAfter discussion with senior experts in tropical diseases, we decided to reperform bone marrow aspiration for PCR in a reference laboratory, which found the aspirate positive for Leishmania species DNA.\nDue to the unavailability of liposomal Amphotericin, we initiated treatment with Amphotericin B (1 mg/kg IV). Unfortunately, the patient passed away on the fourth day of treatment due to sudden onset of respiratory insufficiency. Beside evidence of massive organ manifestations of VL (Figs –), the autopsy revealed pneumonia ().",
+      "expected": {
+        "type": "numeric",
+        "value": 13.183,
+        "lower": 12.52385,
+        "upper": 13.84215,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0085",
+      "track": "calculation",
+      "formula_family": "bmi",
+      "formula_rule": "BMI = weight in kg / (height in meters ** 2).",
+      "source_task": "medcalc",
+      "source_id": 85,
+      "instruction": "What is the patient's body mass mass index (BMI)? Your answer should be in terms of kg/m².",
+      "inputs": "A 48-year-old female patient (weight: 66 kg, height: 166 cm) with multiple millimetric gallstones was due to undergo intraoperative ERCP followed by LC. She had a history of caesarean section and appendectomy and had elevated transaminases plus hyperbilirubinemia. She was accepted as being American Anesthesiology Association (ASA) Class 1. ESP block was planned as part of her multimodal analgesia protocol.\nAfter premedication (midazolam 1 mg), anesthesia induction was performed using lidocaine 1 mg/kg, fentanyl 100 mcg, propofol 3 mg/kg, and rocuronium bromide 0.6 mg/kg. Following intubation, anesthesia was maintained with 0.6 MAC sevoflurane in air-oxygen mixture and remifentanil infusion of 0.08–0.1μg/kg/min. After hemodynamic stability, the patient was placed in the prone position. Bilateral ESP block was performed. After completing ERCP, the patient was positioned supine and LC was performed. Total surgical time was 74 minutes and time under anesthesia was 93 minutes. Perioperative intravenous paracetamol (1 gr) and tenoxicam (20 mg) were given.\nShe was transferred to the postoperative recovery room after extubation. The patients numeric rating scale (NRS) was 1/10 at rest and when coughing. After follow-up of 1 hour the patient was transferred to the general ward. Postoperative analgesia was ordered as 1 gr intravenous paracetamol every 8 hours. Rescue analgesia was planned as being intramuscular diclofenac sodium 75 mg. The patient's NRS was <3/10 during the first 16 hours of follow-up. Planned analgesia was not applied during this time. At 17th hour, NRS scores were 5/10 when coughing and 4/10 at rest. Rescue analgesia was performed. The patient was externalised home at the 24th hour with prescription pain medication.",
+      "expected": {
+        "type": "numeric",
+        "value": 23.951,
+        "lower": 22.75345,
+        "upper": 25.14855,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0086",
+      "track": "calculation",
+      "formula_family": "bmi",
+      "formula_rule": "BMI = weight in kg / (height in meters ** 2).",
+      "source_task": "medcalc",
+      "source_id": 86,
+      "instruction": "What is the patient's body mass mass index (BMI)? Your answer should be in terms of kg/m².",
+      "inputs": "A 4 month-old-male patient presenting weakness and decreased movement of the left lower extremity was transferred to our institute. He was born from an uneventful pregnancy and delivery. He was in good health until 1 month before the visit when his parents noticed weakness of left lower extremity. He received OPV with DTaP at local health center 1 month before presenting those symptoms. Making the diagnosis in this case was somewhat delayed because his parents hesitated to seek a proper medical help initially and took him to an orthopedics clinic where he was evaluated and treated under a misdiagnosis. His family history and past medical history of perinatal period were unremarkable.\nHis body weight was 8.1 kg, length 66 cm, and head circumference 41.2 cm and those growth indexes measurements continued to be in the 50-90th percentile at the time of this report (2 yr old). Vital signs were not remarkable. The physical examination revealed alert mental status, and cranial nerve function tests were all normal. Neurologic examination revealed markedly decreased spontaneous movement and flaccid paralysis on the left lower extremity (GI/V) with knee jerk (+/-), biceps tendon reflex (+/+), and ankle clonus (-/-). The response to painful stimuli on the left lower extremity was markedly reduced, but there was normal in other part of his body. He had no history of intramuscular injection or trauma on the left side buttock area. Laboratory evaluation, simple skeletal radiography, hip joint sonogram, and 3-phase bone scan were all within normal ranges. Brain and spinal MRI showed no abnormalities. Electrodiagnostic evaluations showed normal sensory nerve action potentials and low amplitudes in left tibial and deep peroneal nerve.\nUp to the time of this presentation, he was able to sit alone at 10 months old and walk unaided (left side heel walking) at 16 months of age. His development quotients (by Korean developmental screening test) of gross motor, fine motor, personal-social, language, and cognitive-adaptation were all 100 in each category. Bayley scales of infant showed mildly delayed performances. His upper limb diameters (mid-arm) were 7.5/7.5 cm, diameters of lower extremities were 30.5/28 cm at the mid-thigh and 22/20 cm at the mid-calf level. At the time of presentation, he had muscle weakness (GIV/V), hypotonia, and atrophy on the left lower extremity with ipsilateral claw foot (). Other aspects of his growth and development were excellent.",
+      "expected": {
+        "type": "numeric",
+        "value": 18.595,
+        "lower": 17.66525,
+        "upper": 19.52475,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0084",
+      "track": "calculation",
+      "formula_family": "bmi",
+      "formula_rule": "BMI = weight in kg / (height in meters ** 2).",
+      "source_task": "medcalc",
+      "source_id": 84,
+      "instruction": "What is the patient's body mass mass index (BMI)? Your answer should be in terms of kg/m².",
+      "inputs": "A 50-year-old male patient visited the hospital to undergo synovectomy for left knee ostarthritis and tenosynovitis. The patient had suffered difficulties in walking from weakening of both lower limb muscles since 25 years ago, and recently the symptom of weakness of lower limb muscles became more serious and dyspnea at the level of ATS (American Thoracic Society) Dyspnea Grade I had occurred due to the weakening of the respiratory root. A molecular genetics examination conducted at another hospital discovered a deficit of the SMN1 gene, and considering the time of onset and clinical conditions, the patient was diagnosed with type IV spinal muscular atrophy. The patient stood 168 cm and weighed 63 kg, and there were no special opinions from ECG and simple radioactive examination before operation. Arterial blood gas analysis (ABGA) showed pH 7.435, PaO2 74.6 mmHg, PaCO2 36.9 mmHg, and HCO3- 24.2 mmHg. The patient was under drug treatment for hypertension. Administration before anesthesia was not conducted and vital signs examined after going into the operating room were blood pressure: 160/100 mmHg; respiration rate per minute: 20 times; ECG: normal sinus rhythm; and pulse oxymetry: 98%. From a manual muscle test before operation, both legs were at the 4th stage. At the genupectoral position, the epidural space was identified by loss of resistance technique using an 18 G Tuohy insertion needle in between the L2-L3 lumbar, and after a test dose injection of 1.5% lidocaine 3 ml containing 1 : 200,000 epinephrine, no increase of heart rate or spinal anesthesia symptom was detected. After injecting 0.75% ropivacaine 12 ml, a catheter was placed and maintained. To measure the level of motor block by time after anesthesia, a modified Bromage scale (0: One can stretch and raise his/her leg; 1: One cannot raise his/her leg and cannot bend his/her knee; 2: One cannot his/her knee but can bend his/her ankle; 3: One cannot bend his/her ankle) was applied.\nThe level of modified Bromage scale before anesthesia was 1, and 20 minutes after injecting ropivacaine, the level of modified Bromage scale was 3. The sensory nerves were blocked by T8 segment on pinprick examination. Vital signs during operation were blood pressure: 120-140/60-80 mmHg and pulse rate per minute: stable at 70-80 times. A Venti® mask with 35% of oxygen fraction in inspired air was used, and an ETCO2 capnometer was placed under the nose of the patient to monitor the end-tidal CO2. ETCO2 was stable at 35 mmHg and the pulse oxymetry was 100%. Due to the risk of aspiration of saliva or bronchial secretion during operation, sedation was not operated. The surgery was operated for an hour, and the epidural catheter was removed after operation. After finishing the operation, the level of modified Bromage scale was 3 and the sensory nerve block was decreased up to the T9 segment. Three hours after the operation, the level of modified Bromage scale was dropped to 2 and the sensory nerve block to the T11 segment; 5 hours after the operation, the stage of modified Bromage scale was 1, and the sensory nerve was declined to the L1 segment. Since the patient did not show adverse effects including vomiting, nausea, and dizziness in the recovery room, he was moved to a patient room. Twelve hours after finishing the operation, both the level of the modified Bromage scale and sensory nerve were recovered to the condition before operation, and also for the manual muscle test, both legs were maintained at the 4th stage. A physical exam conducted 24 hours after finishing surgery did not show special opinions. The patient recovered smoothly without complications and left the hospital 2 days after the operation.",
+      "expected": {
+        "type": "numeric",
+        "value": 22.321,
+        "lower": 21.20495,
+        "upper": 23.43705,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0064",
+      "track": "calculation",
+      "formula_family": "map",
+      "formula_rule": "Mean arterial pressure = (systolic BP + 2 * diastolic BP) / 3, in mm Hg.",
+      "source_task": "medcalc",
+      "source_id": 64,
+      "instruction": "What is patient's mean arterial pressure in mm Hg?",
+      "inputs": "A 10-year-old male patient was brought to our department with premature pubarche and onset of facial acne at the age of 8 years and increase in penis size at the age of 9 years. Concomitantly, he had a progressive, gradually worsening holocranial headache associated with drowsiness and loss of appetite. The patient denied deterioration of vision. Previously, he was a healthy patient, born by spontaneous vaginal delivery at term weighing 3510 g and measuring 50 cm. He was breastfed for 3 months and had normal neuropsychomotor development. The patient had no family history of endocrine disorders, sexual precocity, or consanguinity. The mother's and father's self-reported height was 155 cm and 175 cm respectively. Physical examination revealed height of 148 cm (90-95th percentile), weight of 39 kg (75-90th percentile), blood pressure of 90/60 mmHg, heart rate of 60 beats per minute, facial acne, abdominal fat deposition in the periumbilical region, bilateral, symmetrical and prepubertal sized (3 mL) testes within the scrotum, 8-cm long penis, and Tanner stage P3-G2. Papilledema was detected on fundoscopy.\nMagnetic resonance imaging (MRI) of the brain showed a large, hyperintense tumor in the suprasellar region, with hypodense areas inside the tumor, which was located in the anterior third ventricle, measuring 3 cm in the largest diameter and causing triventricular dilatation []. Radiographs of the hands and wrists revealed significant acceleration of bone age (BA) in relation to chronological age (CA) (BA: 13 years; CA: 10 years and 8 months; standard deviation: 10 months). MRI of the abdomen yielded normal results. Laboratory tests revealed that the values for serum glucose, albumin, calcium, sodium, potassium, renal function, and liver function were within the normal limits. Hormonal tests showed increased hCG levels in both blood and cerebrospinal fluid (CSF), increased total testosterone levels, and hypopituitarism (unresponsiveness to gonadorelin stimulation test) []. The results of tumor marker tests are also described in .\nThe patient was diagnosed with an hCG- and testosterone-producing tumor associated with hypopituitarism and intracranial hypertension. Hormone replacement therapy was initiated with levothyroxine and hydrocortisone, and transcranial surgery was performed. Anatomopathologic examination confirmed the diagnosis of germinoma []]. Radiotherapy was performed after surgical resection of the tumor. The patient showed complete regression of sexual characteristics and acne, with normal laboratory tests post-operatively.",
+      "expected": {
+        "type": "numeric",
+        "value": 70.0,
+        "lower": 66.5,
+        "upper": 73.5,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0068",
+      "track": "calculation",
+      "formula_family": "map",
+      "formula_rule": "Mean arterial pressure = (systolic BP + 2 * diastolic BP) / 3, in mm Hg.",
+      "source_task": "medcalc",
+      "source_id": 68,
+      "instruction": "What is patient's mean arterial pressure in mm Hg?",
+      "inputs": "A 50-year-old female patient with a known case of diabetes mellitus and end-stage renal disease due to hypertension was started on hemodialysis in March 2014. Permanent tunneled catheters were placed into the right internal jugular vein as the patient was not fit for AVF creation due to vascular occlusions.\nOn 7 April 2019, at the end of a dialysis session, the patient developed fever (39°C) and chills. Fever was documented at 39°C, was associated with chills and rigors, and was not responding to antipyretics. In the emergency department, the patient reported no change in weight, loss of appetite, or night sweats. She denied any history of respiratory, gastrointestinal, neurological symptoms. On examination, the temperature was 39°C, the blood pressure 150/75 mm Hg, the heart rate 110 beats per minute, and the respiratory rate 18 breaths per minute. The patient was fully conscious and oriented. The remainder of the general medical examination was normal.\nShe was admitted to our nephrology unit with possible source catheter-related blood stream infection. She was started on ceftazidime 2 gm IV once daily and vancomycin 1 gm IV Q HD as per the protocol. The white blood cell count was 13.3 × 103 cells, C-reactive protein was 278 mg/dl, and procalcitonin was 52.27. The electrocardiogram revealed sinus tachycardia, and chest radiography was negative.\nBlood culture from venous and central catheters was sampled separately, and the causative microorganism was identified as a Gram-negative, motile, lactose-fermenting bacillus, which was identified by the Vitek MS automatic identification system using a GN card as Leclercia adecarboxylata. Antibiotic sensitivity testing using Vitek 2 showed that it is an extended-spectrum beta-lactamase producer. The results are summarized in (). The L. adecarboxylata strain was resistant to most beta-lactams, including narrow, expanded, and broad-spectrum cephalosporins. But it was susceptible to all quinolones and carbapenems tested.\nThe treatment regimen was changed to meropenem 500 mg IV once daily and gentamicin based on antibiotic susceptibility tests (ASTs) from blood cultures. This targeted therapy was successful, and the patient became afebrile. The patient received meropenem and gentamicin for two weeks, and then she was discharged in good condition.",
+      "expected": {
+        "type": "numeric",
+        "value": 100.0,
+        "lower": 95.0,
+        "upper": 105.0,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0069",
+      "track": "calculation",
+      "formula_family": "map",
+      "formula_rule": "Mean arterial pressure = (systolic BP + 2 * diastolic BP) / 3, in mm Hg.",
+      "source_task": "medcalc",
+      "source_id": 69,
+      "instruction": "What is patient's mean arterial pressure in mm Hg?",
+      "inputs": "A 59-year-old man was admitted to the emergency department with a carrot in the rectum and mild lower abdominal discomfort. He had no specific history and denied homosexual identity. The patient's blood pressure was 132/78 mm Hg; pulse rate, 88/min; respiration rate, 18/min; and body temperature, 36.5℃. Abdominal examination revealed a soft and flat abdomen with normal bowel sounds. Digital rectal examination revealed the hard bottom of the carrot near the rectal angle and normal anal sphincter tone. His laboratory data were as follows: hemoglobin level, 14.7 g/dL; white blood cell count, 17,270/mm3; and CRP level, 6.55 mg/L. The results of evaluations for hepatitis B surface antigen, hepatitis C antibody, and HIV antibody were all negative. The foreign body was not observed on abdominal radiography, and no evidence of peritoneal or perirectal free air was observed ().\nThe carrot observed during endoscopy was deemed to be too large and heavy for removal using endoscopic devices. Hence, we decided to use tenaculum forceps from the start. By using the same techniques described previously, we were able to remove the carrot successfully (). The patient's abdominal discomfort subsided immediately, and he was discharged from the hospital.",
+      "expected": {
+        "type": "numeric",
+        "value": 96.0,
+        "lower": 91.2,
+        "upper": 100.8,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0061",
+      "track": "calculation",
+      "formula_family": "map",
+      "formula_rule": "Mean arterial pressure = (systolic BP + 2 * diastolic BP) / 3, in mm Hg.",
+      "source_task": "medcalc",
+      "source_id": 61,
+      "instruction": "What is patient's mean arterial pressure in mm Hg?",
+      "inputs": "A 46 year old male, a known hypertensive on treatment for the past 10 years, was diagnosed to have chronic renal failure 3 years ago. Consequently he progressed to ESRD and hemodialysis was initiated in December 2006 for the same, with the creation of a brachiocephalic arteriovenous fistula over the left arm. He has been undergoing regular thrice weekly hemodialysis since then. He is a school teacher by occupation. He had no past history of diabetes mellitus, hypothyroidism, coronary artery disease, or hepatic disease. No past history of Tuberculosis or TB contact. He is married and has two sons. He was a non-smoker and a non-alcoholic.\nOver the past year, the artificial AV fistula enlarged in size to attain its current dimensions (Figure ). On 3rd June 2008, he presented to the emergency department of our tertiary care hospital with complaints of progressive breathlessness over the past 15 days. There was no history of associated chest pain, palpitations, syncope, cough, expectoration, or orthopnea.\nOn examination, he had pallor and bilateral pitting pedal edema. He was afebrile, with a pulse rate of 108/min, BP of 140/80 mmHg, respiratory rate of 28/min. A giant arteriovenous fistula was seen extending from the cubital fossa of the left arm up to the left supraclavicular region (Figure ). Respiratory system examination revealed stony dullness over the left mammary, infra-axillary and sub-scapular areas on percussion. On auscultation, there was decreased intensity of breath sounds over the above mentioned areas. Normal vesicular breath sounds were heard over all other areas. Other systems examination was unremarkable.\nHis blood investigations showed hemoglobin of 4.5 g/dl, BUN – 13 mg/dl, creatinine- 2.6 mg/dl, with other parameters being within normal limits. His coagulation profile was slightly deranged with a raised INR (Table ). Chest X-ray revealed a massive pleural effusion on the left side (Figure ). USG guided pleural aspiration revealed a hemorrhagic fluid. Pleural fluid analysis showed no WBCs, RBC – 5000/mm3 (normocytic 22%, crenated 88%), sugar – 70 mgs/dl, protein – 4.3 g/dl. Doppler study of the AV fistula showed a high peak velocity of 350 cms/sec, with no evidence of thrombosis or stenosis. In order to drain the hemorrhagic pleural effusion, an intercostal drain was placed. Patient was managed with 5 units packed red cell transfusion, oxygen and other supportive measures. With this presentation the possible cause for the left hemothorax was suspected to be due to the AV fistula. Hence after the patient was stabilized, the giant AV fistula was ligated on the 6th day after admission. Following ligation of the fistula, the patient's left sided pleural effusion decreased. The chest drain was removed after 7 days and patient was discharged after 3 more days. On follow up 6 weeks later, the patient did not have a recurrence of pleural effusion (Figure ). For further hemodialysis, the creation of a new fistula on his right arm has been planned.",
+      "expected": {
+        "type": "numeric",
+        "value": 100.0,
+        "lower": 95.0,
+        "upper": 105.0,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0075",
+      "track": "calculation",
+      "formula_family": "map",
+      "formula_rule": "Mean arterial pressure = (systolic BP + 2 * diastolic BP) / 3, in mm Hg.",
+      "source_task": "medcalc",
+      "source_id": 75,
+      "instruction": "What is patient's mean arterial pressure in mm Hg?",
+      "inputs": "A 72-year-old woman presented to the emergency room with dyspnea and myalgia that developed 2 weeks after undergoing acupuncture therapy on both knees due to arthralgia. Vital signs on admission showed hypotension (80/40 mm Hg), tachycardia (118 beats per minute), tachypnea (20 per minute), and hypothermia (35℃). On physical examination, the patient had multiple needle scars on both knees with dappled rashes on her entire body (). Her laboratory results showed elevated white blood cell counts (10100/mm3), with neutrophil 88%, elevated high sensitive C-reactive protein level of 36 mg/dL (reference range, 0-0.5 mg/dL), blood urea nitrogen/creatinine 71/4.5 mg/dL, myoglobin 5169 ng/mL (reference range, 16.3-96.5 ng/dL), creatine kinase myocardial band 9.7 U/L (reference range, 0-3.6 U/L), Troponin I 0.28 ng/mL (re-ference range, 0-0.1 ng/mL). A chest radiograph showed cardiomegaly and an electrocardiography showed atrial fibrillation with rapid ventricular response. A transthoracic echocardiogram demonstrated concentric left ventricular hypertrophy with fluid collection in the posterolateral wall of the pericardium with no evidence of valvular vegetation or tamponade physiology (). Pericardial aspiration of the fluid revealed a bloody material () and cultures grew Staphylococcus aureus. Blood cultures showed staphylococcal bacteremia (). Lab analysis of aspiration fluid showed elevated white blood cell counts >50000/mm3), with polymorph-onuclear neutrophil 90%, pH 7.3, glucose 5 mg/dL, lactate dehydrogenase 12397 U/L, albumin 2.4 g/dL and total protein 6.2 g/dL. Percutaneous drainage and empiric antibiotic treatment were started immediately. However, the patient expired due to refractory sepsis and organ failure.",
+      "expected": {
+        "type": "numeric",
+        "value": 53.333,
+        "lower": 50.66635,
+        "upper": 55.99965,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0491",
+      "track": "calculation",
+      "formula_family": "anion_gap",
+      "formula_rule": "Anion gap = sodium - (chloride + bicarbonate), in mEq/L.",
+      "source_task": "medcalc",
+      "source_id": 491,
+      "instruction": "What is the patient's anion gap in terms of mEq/L?",
+      "inputs": "We present the case of a 45-year-old gentleman, known diabetic for 6 years on metformin 1 g, twice a day, with reasonable control (hemoglobin A1c 6.4%). He was admitted to our emergency feeling unwell with 2 days’ history of vomiting and watery diarrhea, also associated crampy periumbilical pain. He denied a history of similar complaints in his companions, no change in his dietary habits preceding symptoms’ onset. He drinks alcohol occasionally; the last drink was 6 months before the presentation—no illicit drug use history. The initial vital signs were normal. Soon later, he became tachycardic with heart rate reaching 120 bpm, blood pressure 127/70 mmHg, and a normal temperature. He looked dehydrated; otherwise, his examination was unremarkable.\nLaboratory workup was significant for initially low glucose 2.5 mmol/L (3.3–5.5 mmol/L), high serum creatinine 632 μmol/L (62–106 umol/L), and high blood urea nitrogen of 21 mmol/L (2.8–8 mmol/L). Serum electrolytes were as follows: potassium (K+) 6.3 mmol/L (3.5–5.1 mmol/L), sodium (NA) 144 mmol/L (135–145mmol/L), bicarbonate (HCO3) 5.8 mmol/L (23–29 mmol/L), and serum chloride 99 mmol/L (99–107 mmol/L). Serum aminotransferases were normal (ALT 31 U/L, AST 27 U/L). He had significant high AG metabolic acidosis with PH of 6.8 (7.35–7.45) and AG of 40, lactic acid (LA) strikingly high reaching up to 24 mmol/L (0.5–2.2 mmol/L). With LA of 19 mmol/L, his OG measured 20 with serum osmolarity of 340 mmol/kg (275–295 mmol/kg). Toxicology screening, including serum ethanol, acetaminophen, salicylate, and urine for oxalate crystal, was negative.\nAcidosis failed to respond to initial fluid hydration, including intravenous bicarbonate. Thus, the patient underwent 2 sessions of sustained low-efficiency hemodialysis (HD). After HD, his electrolyte disturbances improved, and intravenous fluid hydration continued. Acute kidney injury (AKI) workup, including antinuclear antibodies (ANA), antinuclear cytoplasmic antibodies, creatinine kinase level, and sepsis workup were unremarkable. Starting day 3, the patient was in a polyuric phase, suggestive of acute tubular necrosis (ATN), producing between 3 and 6 L per day, and his serum creatinine was decreasing. He was discharged after 8 days of hospitalization in good condition with a serum creatinine of 140 μmol/L (62–106 μmol/L). Figure shows serum creatinine trend during the hospitalization, Figure depicts serum lactic acid clearance during hospitalization.\nOur patient had an AKI with significant lactic acidosis and an OG. Given the significant level of lactic acid, MALA was the likely diagnosis. Our patient was on metformin for a long time, and he did not attempt an overdose; hence, we think that MALA was likely precipitated by dehydration leading to prerenal insult and AKI. Eventually, his prerenal insult led to acute tubular necrosis, as evident by the polyuric phase the patient exhibited on day three.",
+      "expected": {
+        "type": "numeric",
+        "value": 39.2,
+        "lower": 37.24,
+        "upper": 41.16,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0494",
+      "track": "calculation",
+      "formula_family": "anion_gap",
+      "formula_rule": "Anion gap = sodium - (chloride + bicarbonate), in mEq/L.",
+      "source_task": "medcalc",
+      "source_id": 494,
+      "instruction": "What is the patient's anion gap in terms of mEq/L?",
+      "inputs": "A 26-day-old girl was referred for evaluation of renal failure. She was born at 38+5 weeks' gestational age with a birth weight of 3,200 g. She was well until two days before admission when she developed generalized tonic clonic seizure. At a local clinic, hypocalcemia, hyperkalemia and azotemia were detected and she was referred to us. On admission, generalized edema was noted. Her external genitalia were normal female. Laboratory findings showed: hemoglobin, 9.8 g/dL; cholesterol, 120 mg/dL; total serum protein, 3.7 g/dL; serum albumin, 1.5 g/dL; BUN, 75 mg/dL; serum creatinine, 4.1 mg/dL; total calcium, 5.9 mg/dL; phosphorus, 12.7 mg/dL; sodium, 136 mEq/L; potassium, 5.5 mEq/L; chloride, 113 mEq/L; tCO2 7.8 mEq/L. Albuminuria and hematuria were detected. An ultrasonogram revealed enlarged kidneys with increased parenchymal echogenicity and poor corticomedullary differentiation. A renal biopsy was performed at the age of 29 days and light microscopy showed small glomeruli with various degrees of mesangial sclerosis (). The tubules were dilated with regenerative activity. Her karyotype was 46 XX. Analysis of the sequence of WT1 exon 9 revealed the presence of a heterozygous G to T base substitution, converting 396Asp to 396Tyr, and a heterozygous 395 Ser (TCC) > Ser (TCA) polymorphism (). Both parents showed normal sequence at these sites. Peritoneal dialysis was commenced with a temporary shift to hemodiafiltration because of dialysate leakage at the exit site. Sustained hypertension (120/80 mmHg) responded to an angiotensin-converting enzyme inhibitor. She was maintained on total parenteral nutrition due to uncontrolled chylothorax that resulted from internal jugular vein catheterization, and the patient died at the age of six months due to multiple serious infections and failure to thrive. Autopsy was not performed.",
+      "expected": {
+        "type": "numeric",
+        "value": 15.2,
+        "lower": 14.44,
+        "upper": 15.96,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0506",
+      "track": "calculation",
+      "formula_family": "anion_gap",
+      "formula_rule": "Anion gap = sodium - (chloride + bicarbonate), in mEq/L.",
+      "source_task": "medcalc",
+      "source_id": 506,
+      "instruction": "What is the patient's anion gap in terms of mEq/L?",
+      "inputs": "A 63-year-old man presents to the emergency department with periorbital swelling. He states that he was gardening, came inside, looked in the mirror, and then noticed his eyelids were swollen. He denies pain, pruritus, or visual disturbances. He states that he was drinking “a lot of water\" to prevent dehydration, because it was hot outside this morning. His medical history is significant for rheumatoid arthritis. He takes methotrexate and acetaminophen as needed. The patient’s temperature is 98°F (36.7°C), blood pressure is 168/108 mmHg, and pulse is 75/min. Physical examination is notable for periorbital edema, hepatomegaly, and bilateral 1+ pitting lower extremity edema. Labs and a urinalysis are obtained, as shown below:\n\nLeukocyte count: 11,000/mm^3\nHemoglobin: 14 g/dL\n\nSerum:\nNa: 138 mEq/L\nK+: 4.3 mEq/L\nCl-: 104 mEq/L\nHCO3-: 25 mEq/L\nUrea nitrogen: 26 mg/dL\nCreatinine: 1.4 mg/dL\nGlucose: 85 mg/dL\nAspartate aminotransferase (AST, GOT): 15 U/L\nAlanine aminotransferase (ALT, GPT): 19 U/L\nAlbumin: 2.0 g/dL\n\nUrine:\nProtein: 150 mg/dL\nCreatinine: 35 mg/dL\n\nAn abdominal ultrasound reveals an enlarged liver with heterogeneous echogenicity and enlarged kidneys with increased echogenicity in the renal parenchyma. A biopsy of the kidney is obtained.",
+      "expected": {
+        "type": "numeric",
+        "value": 9.0,
+        "lower": 8.55,
+        "upper": 9.45,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0493",
+      "track": "calculation",
+      "formula_family": "anion_gap",
+      "formula_rule": "Anion gap = sodium - (chloride + bicarbonate), in mEq/L.",
+      "source_task": "medcalc",
+      "source_id": 493,
+      "instruction": "What is the patient's anion gap in terms of mEq/L?",
+      "inputs": "The patient was a 20-year-old previously healthy woman. She was a university student. Her height and body weight were 168.1 cm and 52.2 kg, respectively. She ingested bamboo salt (about 150 grams ) in a day for the purpose of digestion and weight reduction. After that, she had more than ten episodes of vomiting and diarrhea for 2-3 hours. On arrival at our emergency department, vital signs were blood pressure of 128/81mmHg, heart rate of 75 beat/min, respiration rate of 20/min, and body temperature of 37.3℃. Her consciousness was clear but she complained of generalized weakness. The complete blood counts showed hemoglobin 11.3 g/dL, WBC 10,000 cells/µL, and platelet 196,000/µL. The results of her blood chemistry were as follows: Aspartate transaminase 11 IU/L, Alanine transaminase 9 IU/L, total protein 6.4 g/dL, albumin 4.5 g/dL, blood urea nitrogen 5.2mg/dL, and creatinine 0.57mg/dL. Serum osmolarity was 348mosm/kg. Serum sodium, potassium and chloride were 174mEql/L, 3.6mEq/L and 135mEq/L respectively. Urine sodium, potassium, chloride and osmolarity were 440mEq/L, 125.7 mEq/L, 314mEq/L and 841mosm/kg, respectively. On arterial blood gas analysis, pH was 7.32, PaCO2 36mmHg, bicarbonate 18.5mEq/L, PaO2 93mmHg and O2 saturation 97%. On the 1st day, total input and urine output was 3,700ml and 2,100ml, respectively. Her symptoms such as nausea, vomiting and diarrhea improved rapidly with 0.45% saline infusion and supportive care. On the 2nd day, her serum sodium concentration dropped to 152 mEq/L and urine output was 2,200ml/day. On the 3rd day, serum sodium concentration returned to normal range (). She recovered completely without any sequelae in 3 days.",
+      "expected": {
+        "type": "numeric",
+        "value": 20.5,
+        "lower": 19.475,
+        "upper": 21.525,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0500",
+      "track": "calculation",
+      "formula_family": "anion_gap",
+      "formula_rule": "Anion gap = sodium - (chloride + bicarbonate), in mEq/L.",
+      "source_task": "medcalc",
+      "source_id": 500,
+      "instruction": "What is the patient's anion gap in terms of mEq/L?",
+      "inputs": "A 54-year-old female with a medical history of hypertension, hepatitis C, and cirrhosis presented with nausea, vomiting and dysphagia of 1-day duration following surveillance esophagogastroduodenoscopy (EGD) and banding from an outside hospital. She reported that her symptoms started immediately post-procedure and that she continued to have multiple episodes of mostly clear vomit with streaks of blood. She also reported throat, chest, and epigastric pain and was unable to eat anything since the procedure due to her symptoms.\nHer past medical history included hypertension, hepatitis C, cirrhosis, gastroesophageal reflux disease, variceal hemorrhage, gall stones and Graves disease. She was on propranolol, lactulose, alprazolam and amlodipine at home. Social history was significant for heavy alcohol use for over 30 years, which she quit following an episode of variceal bleeding. She had no episodes of recurrent gastrointestinal bleeding since her last EGD and banding. On physical examination, she was an ill-appearing female, had dry oral mucosa, tachycardic, had epigastric and RUQ tenderness with negative Murphy's sign, and no rebound or guarding. During the interview, she vomited small amounts of non-bloody white material several times.\nOn presentation, her laboratory tests were as follows: WBC 13.1, Hb/Hct 14/39.7, platelets 260; Na 152, K 3.6, Cl 112, CO2 22, BUN 30, Cr 0.87, glc 146; lipase 93, Alk Phos 113, AST/ALT 48/75, lactic acid 2.0 and drug screen was positive for propofol.\nThe patient was admitted for dehydration due to nausea and vomiting. She was started on IV fluids, anti-emetics, pain control and kept NPO (nothing by mouth). Her dyselectrolytemia improved following hydration and her diet was advanced on the following day. She could not tolerate oral intake and reported worsening dysphagia, nausea and vomiting. Over the course of next 2 days, the patient continued to have worsening dysphagia with no relief from anti-emetics. A barium swallow was administered which showed a complete obstruction of the distal esophagus (). The differential for obstruction was thought to be either from local edema from the banding procedure, impacted food or a hematoma from the procedure. An EGD was performed; the scope was advanced to 34 cm to the level of obstruction and it was noted to have a band with entrapped varix in the center of the lumen surrounded by fibrotic material closing off the rest of the lumen (). Several attempts were made with biopsy forceps to reopen the lumen that resulted in a small amount of bleeding and the scope was removed at this point. Conservative management of the patient continued, i.e., NPO with intravenous hydration and pain control. Her symptoms improved over the course of the next 3–4 days and she started tolerating diet advancement and was subsequently discharged.\nShe presented the next day with a recurrence of similar symptoms, i.e., dysphagia, abdominal pain and vomiting. A repeat barium swallow showed patency of the esophagus with a parallel channel that retained contrast much later than the initial swallow, suggestive of an esophageal tear with an intramural dissection of 6 cm to the level of gastro-esophageal junction ().\nThe patient was kept NPO with peripheral parenteral nutrition and close monitoring for possible esopheageal perforation. Over the course of the next several days, the diet was carefully advanced with inputs from gastroenterologist and surgical consultants. After 5 days, the patient reported much improvement in her symptoms and was able to tolerate a full diet for the first time.\nA repeat barium swallow was obtained prior to discharge that showed no obstruction or dissection. A small stricture was noted at the proximal margin at the origin of the prior dissection (). She was discharged with subsequent follow-up appointment at the GI clinic.",
+      "expected": {
+        "type": "numeric",
+        "value": 18.0,
+        "lower": 17.1,
+        "upper": 18.9,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0368",
+      "track": "calculation",
+      "formula_family": "corrected_sodium",
+      "formula_rule": "Corrected sodium = measured sodium + 0.024 * (glucose in mg/dL - 100), in mEq/L. Convert glucose from mmol/L using 18.02 mg/dL per mmol/L if necessary.",
+      "source_task": "medcalc",
+      "source_id": 368,
+      "instruction": "What is the patient's corrected sodium concentration in terms of mEq/L?",
+      "inputs": "A 42-year-old Korean man visited a cardiology clinic for management of hypertension. He had been prescribed antihypertensive and lipid-lowering agents for years and had been followed up irregularly. The medications include losartan 50 mg, fenofibrate 160 mg and a combination capsule of simvastatin 20 mg and ezetimibe 10 mg. On routine checkup, his blood test results were as follows: fasting plasma glucose (FPG), 555 mg/dL; serum creatinine, 2.29 mg/dL; serum sodium, 140 mmol/L; serum triglycerides, 792 mg/dL; glycosylated hemoglobin (HbA1c), 14.9%. Review of his medical history revealed that he had high FPG levels 1 year prior to the consult during a routine checkup. Treatment had been recommended, but he did not undergo further workup. Our patient was immediately started on oral hypoglycemic agents and was referred to the department of ophthalmology for evaluation of diabetic retinopathy.\nOn ophthalmic examination, his uncorrected visual acuity (UCVA) was 20/200 and best corrected visual acuity (BCVA) was 20/20 in both eyes. He had mild myopia, with -3.25 diopters (D) of spherical equivalent in both eyes, which was the same as his own glasses. The lenses were clear in both eyes and the remainder of the ophthalmic examination findings were normal.\nThree days after the first visit, our patient presented with a sudden decrease in visual acuity and glare in both eyes that had begun 2 days prior to consult. Metformin hydrochloride (Glycomin tablet) 500 mg twice a day was prescribed. However, his blood glucose level was not optimally controlled, so he was prescribed insulin with titration. On the day he was treated with insulin and his blood glucose level began to be controlled, he felt an abrupt decrease in his visual acuity. His BCVA was 20/40 in the right eye and 20/50 in the left eye. A dilated slit-lamp examination showed fine feathery snowflake opacities in the posterior subcapsular region of bilateral lenses (Fig. ). Dilated fundus examination revealed some exudates and cotton wool patches from the macula to the mid-periphery region. Repeated blood test results on the same day showed a rapid decrease in FPG, which decreased to 214 mg/dL. His serum sodium level was 139 mmol/L and serum creatinine and triglyceride levels were reduced to 1.91 mg/dL and 424 mg/dL, respectively.\nTen days after the first visit, he complained that he could not see well with his own glasses. His visual acuity with his own glasses was 20/40 in the right eye and 20/50 in the left eye. His BCVAs were 20/25 in both eyes. Manifest refraction showed mild hyperopia, with +1.0 D of spherical equivalent in both eyes. A slit-lamp examination revealed essentially clear lenses except for scattered fine opacities in the posterior subcapsular region.\nFour weeks after the first visit, his BCVA was 20/20 in both eyes. Manifest refraction was -1.25 spherical diopter (Dsph) -0.75 cylindrical diopter (Dcyl) × 30 in the right eye and -1.25 Dsph -0.75Dcyl × 110 in the left eye. On slit-lamp examination, the subcapsular opacity of the lenses had regressed, showing nearly clear lenses (Fig. ). A fundus examination showed decreased exudates and cotton wool patches.\nThe antihypertensive and lipid-lowering medications that our patient had taken for several years were not changed during these clinical courses (Table ).",
+      "expected": {
+        "type": "numeric",
+        "value": 150.92,
+        "lower": 143.374,
+        "upper": 158.466,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0367",
+      "track": "calculation",
+      "formula_family": "corrected_sodium",
+      "formula_rule": "Corrected sodium = measured sodium + 0.024 * (glucose in mg/dL - 100), in mEq/L. Convert glucose from mmol/L using 18.02 mg/dL per mmol/L if necessary.",
+      "source_task": "medcalc",
+      "source_id": 367,
+      "instruction": "What is the patient's corrected sodium concentration in terms of mEq/L?",
+      "inputs": "A 14-year-old male presents to the emergency department with altered mental status. His friends who accompanied him said that he complained of abdominal pain while camping. They denied his consumption of anything unusual from the wilderness, or any vomiting or diarrhea. His temperature is 100.5°F (38.1°C), blood pressure is 95/55 mmHg, pulse is 130/min, and respirations are 30/min. His pupils are equal and reactive to light bilaterally. The remainder of the physical exam is unremarkable. His basic metabolic panel is displayed below:\n\nSerum:\nNa+: 116 mEq/L\nCl-: 70 mEq/L\nK+: 4.0 mEq/L\nHCO3-: 2 mEq/L\nBUN: 50 mg/dL\nGlucose: 1010 mg/dL\nCreatinine: 1.2 mg/dL\n\nWhile the remainder of his labs are pending, the patient becomes bradypneic and is intubated. His ventilator is adjusted to volume control assist-control with a respiratory rate (RR) of 14/min, tidal volume (Vt) of 350 mL, positive end-expiratory pressure (PEEP) of 5 cm H2O, and fractional inspired oxygen (FiO2) of 40%. His height is 5 feet 5 inches. Intravenous fluids and additional medical therapy are administered.",
+      "expected": {
+        "type": "numeric",
+        "value": 137.84,
+        "lower": 130.948,
+        "upper": 144.732,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0375",
+      "track": "calculation",
+      "formula_family": "corrected_sodium",
+      "formula_rule": "Corrected sodium = measured sodium + 0.024 * (glucose in mg/dL - 100), in mEq/L. Convert glucose from mmol/L using 18.02 mg/dL per mmol/L if necessary.",
+      "source_task": "medcalc",
+      "source_id": 375,
+      "instruction": "What is the patient's corrected sodium concentration in terms of mEq/L?",
+      "inputs": "A 31-year-old Mestizo-Mexican woman presented to our emergency department (ED) with DKA. She did not have a family history of diabetes or previous autoimmune diseases. She mentioned multiple hospitalizations due chronic idiopathic pancreatitis between 12 and 16 years of age. At that time, laboratory tests ruled out the presence of gallstones, tumors, autoimmune diseases, or metabolic diseases. Her pancreatic exocrine and endocrine functions were completely normal after each episode. Fifteen years after the last episode of pancreatitis, she presented with alopecia, malar rash, and oral ulcers. She was initially diagnosed as having discoid lupus with the skin biopsy results. However, a week later, she developed severe neuropsychiatric manifestations of SLE, including focal motor seizures, with a Systemic Lupus Erythematosus Disease Activity Index (SLEDAI) score of 18 points. Rheumatologists prescribed methylprednisolone (three doses of 1 g daily by intravenous injection) with improvement of neurological symptoms. Her treatment at hospital discharge was: chloroquine (225 mg/day), levetiracetam (1.5 g twice a day), phenytoin (100 mg twice a day), lorazepam (1 mg/day), and a monthly bolus of CY. In addition, she was treated with weekly down-titrating doses of prednisone (initial dose of 1 mg/kg).\nSeven days after administration of the sixth dose of CY (cumulative dose of 6.25 g), she presented with asthenia, adynamia, polydipsia, nausea and vomiting, food intolerance, impaired visual acuity, and abdominal pain. The physical examination at our ED revealed tachycardia (125 beats per minute), tachypnea (27 breaths per minute), drowsiness, and dehydration. She presented with a normal body mass index and no stigmata associated with insulin resistance. Laboratory tests reported: serum glucose of 1240 mg/dl, sodium of 127 mEq/L, potassium of 5.56 mEq/L, chlorine of 86 mEq/L, arterial pH of 7.07, bicarbonate of 3.00 mmol/L, and ketonuria (80 mg/dl) with effective serum osmolarity of 322.8 mOsm/kg and total osmolarity of 334.1 mOsm/kg, with an anion gap of 43.56, urea 63 mg/dl, and creatinine of 1.58 mg/dl. Liver tests, amylase, and lipase were normal. After the diagnosis of a mixed hyperglycemic state with predominance of severe DKA, she was started on an aggressive intravenously administered fluid schedule with saline solution 0.9% and intravenous continuous insulin infusion (CII). During the first day she required a total of 165 units of insulin per day (2.75 U/kg per day). Table shows the clinical and biochemical evolution from first evaluation to resolution of DKA.\nDuring the first hours, traditional precipitant factors for DKA, such as infections or cardiac ischemia were ruled out. With an aliquot from the first serum sample in the ED, we measured anti-insulin, anti-GAD65, and anti-IA2 antibodies that were reported as negative; C-peptide was determined to be 0.5 ng/ml and the glycated hemoglobin (HbA1c) was 12.0%. The diagnostic consideration was of T1DM, so once DKA remission was achieved, she was prescribed an intensive insulin scheme at a dose of 1.09 IU/kg per day with 70% of basal insulin glargine daily and 30% of lispro boluses divided in three doses.\nWith the multi-drug immunosuppressive treatment her symptoms improved and 3 months after discharge the CY was switched to azathioprine and then to chloroquine. Three weeks after the switch from CY to other immunosuppressive therapies, she presented with symptomatic hypoglycemia and insulin doses were tapered down. Five months after the switch, insulin was completely withdrawn. At last follow up, 1 year after the hyperglycemic crisis, she had no symptoms related to hyperglycemia and her blood glucose remains under 100 mg/dl. She continues to have a well-balanced, low-carbohydrate diet and her last HbA1c was 5.2% and C-peptide was 1.8 ng/ml without any antidiabetic drugs.",
+      "expected": {
+        "type": "numeric",
+        "value": 154.36,
+        "lower": 146.642,
+        "upper": 162.078,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0383",
+      "track": "calculation",
+      "formula_family": "corrected_sodium",
+      "formula_rule": "Corrected sodium = measured sodium + 0.024 * (glucose in mg/dL - 100), in mEq/L. Convert glucose from mmol/L using 18.02 mg/dL per mmol/L if necessary.",
+      "source_task": "medcalc",
+      "source_id": 383,
+      "instruction": "What is the patient's corrected sodium concentration in terms of mEq/L?",
+      "inputs": "A 57-year-old male presented to an outpatient orthopedic clinic with a two-month history of pain and swelling in his right elbow. His past medical history was notable for hypertension and gout, which was controlled with colchicine, febuxostat, and indomethacin. He had undergone right olecranon bursectomy and tenotomy approximately two years prior to presentation, but reported good healing and no pain following this procedure, and otherwise denied recent trauma to the elbow. In addition, in his profession as a farmer, he routinely worked within a fenced area containing horses and pigs, including working on his elbows to clear brush and animal waste. On physical examination, he was noted to be febrile with an oral temperature of 41°C. A small aperture with purulent drainage was noted at the superior portion of his right olecranon bursa. Aspiration of bursal fluid was performed, with microscopic evaluation revealing rare polarizable crystals consistent with pseudogout. Following aspiration, the patient was admitted to the hospital. Initial laboratory data were notable for serum sodium 126 mmol/L, serum creatinine 178 μmol/L (elevated from his baseline value of 75 μmol/L), serum glucose 36.8 mmol/L, hemoglobin A1c 14.2%, white blood cells 7.4 × 109/L, and erythrocyte sedimentation rate 14 mm/hr. Magnetic resonance imaging revealed a prominent soft tissue mass adjacent to the olecranon bursa and the posterior aspect of the medial epicondyle (). The patient underwent incision and debridement of the right olecranon bursa, and intraoperative cultures were obtained. After this procedure, infectious disease consultation was requested, and an antimicrobial regimen consisting of intravenous (IV) ceftriaxone and vancomycin was initiated. On postoperative day 1, cultures from the initial bursa aspiration in the outpatient setting revealed diphtheroids. Subsequent identification of Corynebacterium jeikeium was reported 24 hours later by the hospital-based Vitek 2® microbial identification system. On postoperative day 3, the patient was clinically improved, without significant pain, and was discharged from the hospital to receive oral doxycycline 100 mg twice daily for an additional 14 days. Due to concern for infection, as well as the patient's renal function, he received neither corticosteroids nor nonsteroidal anti-inflammatory medication during or following hospitalization. Both aspiration and intraoperative cultures were sent to a reference laboratory (Mayo Medical Laboratories, Rochester, MN, USA) for bacterial identification and in vitro susceptibility testing. T. bernardiae was isolated as the sole pathogen utilizing matrix-assisted laser desorption ionization-time of flight (MALDI-TOF) mass spectrometry (score 2.1 with homology of the top ten results). In vitro susceptibility was determined by use of manual agar dilution which demonstrated activity of doxycycline as well as other antimicrobial agents (). Approximately two weeks following discharge, the patient was evaluated in the outpatient infectious disease clinic with marked improvement and no significant edema, erythema, pain, or drainage from his right elbow.",
+      "expected": {
+        "type": "numeric",
+        "value": 139.598,
+        "lower": 132.6181,
+        "upper": 146.5779,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-C-0376",
+      "track": "calculation",
+      "formula_family": "corrected_sodium",
+      "formula_rule": "Corrected sodium = measured sodium + 0.024 * (glucose in mg/dL - 100), in mEq/L. Convert glucose from mmol/L using 18.02 mg/dL per mmol/L if necessary.",
+      "source_task": "medcalc",
+      "source_id": 376,
+      "instruction": "What is the patient's corrected sodium concentration in terms of mEq/L?",
+      "inputs": "A 46-year-old man was admitted to the emergency department with complaints of fever and skin lesions in the right leg since 3 days before. Moreover, he revealed a history of 5 years of poorly controlled diabetes mellitus despite being on oral medication. On physical examination, he was oriented and the following vital signs were observed: blood pressure: 80/60 mmHg; pulse rate: 90 beats/min; respiratory rate: 18 breaths/min; and oral temperature: 38 °C.\nTwo large erythematous lesions with central necrosis in the upper segment of the right leg were noticed. Further examination revealed crepitation of the same right leg segment.\nLaboratory findings revealed the following: white blood cell (WBC) count, 17,000/mm3; hemoglobin, 15 g/dl; sodium, 125 meq/l; potassium, 3.8 meq/l; blood glucose, 400 mg/dl; blood urea nitrogen, 45 mg/dl; creatinine, 2.4 mg/dl; and bicarbonate,13 meq/l.\nPlain X-ray of right leg revealed gas formation in the soft tissues, which was a diagnostic criterion for necrotizing fasciitis (). The patient was treated immediately with intravenous fluid, broad spectrum empiric antibiotics (meropenem plus vancomycin), and insulin infusion; moreover, urgent surgical consultation was requested. He underwent emergency debridement within few hours of hospitalization.",
+      "expected": {
+        "type": "numeric",
+        "value": 132.2,
+        "lower": 125.59,
+        "upper": 138.81,
+        "output_type": "decimal"
+      }
+    },
+    {
+      "case_id": "CAB-R-0984",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 984,
+      "instruction": "Show the average number of procedures performed per physician. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-1013",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 1013,
+      "instruction": "Which are the top 10 side effects reported for drug thiamine hcl? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0261",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 261,
+      "instruction": "Retrieve images of different care units. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0497",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 497,
+      "instruction": "What is the average salary of the patients who believe in christianity? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0881",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 881,
+      "instruction": "Count the number of primary physicians who have admitted their patients to the hospital more than three times in the past year. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0323",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 323,
+      "instruction": "Whats the efficacy of metoprolol? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0732",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 732,
+      "instruction": "Which icu had the highest average acuity score last month? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0278",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 278,
+      "instruction": "List the medications prescribed to patients with a male first child. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0156",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 156,
+      "instruction": "What are the invoice numbers for patients with no religion? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0653",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 653,
+      "instruction": "Find any images used for educating patients about their condition or treatment. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0862",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 862,
+      "instruction": "Which type of care unit has the patient with the highest page count? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0763",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 763,
+      "instruction": "Tell me all the tests taken in the other department by patient 7698. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0069",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 69,
+      "instruction": "Skullcandy bluetooth headphones If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0049",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 49,
+      "instruction": "What medication is prescribed for the patients diagnosed with atrial fibrillation? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0980",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 980,
+      "instruction": "I mean, what kinds of side effects does ns have? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0489",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 489,
+      "instruction": "What is the residency status of the patient with the longest hospital stay? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0492",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 492,
+      "instruction": "When does patient 77676 enter into the injection oxazolidinone procedure? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0850",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 850,
+      "instruction": "What are the record companies of the male patients? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0191",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 191,
+      "instruction": "What is the specimen quality of the most recent microbiology test done for patient 1272? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "CAB-R-0031",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 31,
+      "instruction": "What are the latest guidelines for managing icu patients with sepsis? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    }
+  ]
+}

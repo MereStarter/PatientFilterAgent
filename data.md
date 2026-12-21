@@ -7,12 +7,12 @@
 | 数据集 | 用途 | 来源 | 许可 | 获取方式 |
 |---|---|---|---|---|
 | Synthea | 患者级主实验（可见病历库 + 全量 oracle 库） | <https://github.com/synthetichealth/synthea> | CC0（合成数据） | `./run_synthea -p <N> -s <seed>` 本地生成，导出 CSV |
-| ClinicalAgentBench (CAB) | 工具级测试（查询/计算/拒答） | <https://huggingface.co/datasets/BlueZeros/ClinicalAgentBench>（test split） | 见数据集页面 | HF 下载（国内可用 hf-mirror） |
+| ClinicalAgentBench (CAB) | 工具级测试（查询/计算/拒答） | <https://huggingface.co/datasets/BlueZeros/ClinicalAgentBench>（test split） | Apache-2.0（数据集页面标注） | `python scripts/download_cab_p2.py --outdir data/cab_source` |
 
 ## 2. 版本
 
 - Synthea 版本：源码提交 [`0857400eacbbecc5a67c7d05740efa227d22db39`](https://github.com/synthetichealth/synthea/commit/0857400eacbbecc5a67c7d05740efa227d22db39)（P0；此提交为版本标识，不能用滚动版 `master-branch-latest` jar 替代）
-- CAB commit / 版本：_待填_
+- CAB commit / 版本：`d6cd0d66005beb85eb620ae05aff2b6d57e44d10`（P2，固定 `test` split）；源文件 SHA-256 见 `data/cab_testset.json`
 - schema 版本：`data/schema.sql` v0.1
 
 ## 3. 可见库 vs 全量（oracle）库
@@ -22,7 +22,7 @@
 
 ## 4. 缺证据注入（复现关键）
 
-P0 删减规则、具体行号见第 8 节与 `data/p0_removed.json`。正式实验的删减规则待定。
+P0 删减规则、具体行号见第 8 节与 `data/p0_removed.json`；P1 正式实验删减规则见 `docs/P1_DATA_DELIVERY.md`。
 
 ## 5. 协议
 
@@ -32,7 +32,7 @@ P0 删减规则、具体行号见第 8 节与 `data/p0_removed.json`。正式实
 
 - Synthea 生成 seed：`20261215`（P0）
 - 缺证据注入：确定性选择患者 ID 最小的两位真值合格者，无随机 seed（P0）
-- 训练/评测划分：本项目为固定评测集，无训练集；全部 `(patient, protocol)` 组合用于评测。
+- P0 为固定联调集；P1 开发 20 人、测试 106 人，规则见第 9 节；P2 只从 CAB `test` split 按固定哈希顺序抽题，不用于训练。
 
 ## 7. 原始数据
 
@@ -67,3 +67,7 @@ P0 删减规则、具体行号见第 8 节与 `data/p0_removed.json`。正式实
 完整生成、协议来源、split、删减清单、校验结果和交付链接见 [`docs/P1_DATA_DELIVERY.md`](docs/P1_DATA_DELIVERY.md)。P1 与 P0 分开存放：`data/p1/ehr_full.sqlite` / `data/p1/ehr.sqlite` / `data/p1/ground_truth.json`；Agent 需显式传入 P1 的 `--db` 与 `--truth`。P1 Synthea 仍固定源码提交 `0857400eacbbecc5a67c7d05740efa227d22db39`，seed `20261220`，参考日期 `2026-12-15`，配置为 `scripts/p1.properties`。
 
 生成 193 位患者（160 存活），固定评测队列 126 位独立患者（开发 20、测试 106），4 个协议共 504 组合；40 位独立患者的证据被按确定性规则删去，其中测试集 36 位。原始 CSV 不提交；正式 P1 SQLite 通过独立数据包交付，不进入 Git 历史。保险协议只评估 CMS NCD 210.12 的可观察患者条件，不能代替 Medicare 权益核验或实际理赔决定。
+
+## 10. P2 CAB 工具级评测（2026-12-21）
+
+从固定 CAB 提交的 `test/ehrsql.json`、`test/medcalc.json`、`test/ehr_halt.json` 中抽取查询、计算、拒答各 20 题；查询使用 CAB 自带 `mimic_iv/mimic_iv.sqlite` 校验标准答案并执行生成的 SQL。选题种子为 `PatientFilterAgent-P2-v1`，SHA-256 排序、筛选条件、四种计算公式规则与每题原始 ID 见 `scripts/build_cab_testset.py` 和 `data/cab_testset.json`。源文件及 SQLite 下载后仅在本地 `data/cab_source/`，不提交。独立运行与评分、模型结果和范围限制见 [`docs/P2_CAB_DELIVERY.md`](docs/P2_CAB_DELIVERY.md)。P2 题目与 P1 患者级实验互不混算。

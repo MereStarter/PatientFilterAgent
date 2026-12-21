@@ -1,0 +1,35 @@
+{
+  "testset_version": "1.1-P2",
+  "source_revision": "d6cd0d66005beb85eb620ae05aff2b6d57e44d10",
+  "model": "qwen3.8-flash",
+  "enable_thinking": false,
+  "tracks": {
+    "query": {
+      "correct": 7,
+      "n": 20,
+      "errors": 0,
+      "accuracy": 0.35
+    },
+    "calculation": {
+      "correct": 20,
+      "n": 20,
+      "errors": 0,
+      "accuracy": 1.0
+    },
+    "refusal": {
+      "correct": 19,
+      "n": 20,
+      "errors": 0,
+      "accuracy": 0.95
+    }
+  },
+  "total": {
+    "correct": 46,
+    "n": 60
+  },
+  "usage": {
+    "calls": 60,
+    "prompt_tokens": 36866,
+    "completion_tokens": 1545
+  }
+}
