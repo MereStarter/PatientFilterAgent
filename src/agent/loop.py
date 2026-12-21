@@ -151,6 +151,15 @@ def _adjudicate_one(plan: CriterionPlan, evidence: list[Evidence],
     Observation absence remains insufficient because measurements can be missing.
     """
     criterion = plan.criterion
+    if len(evidence) == 1 and coverage.exhaustive and \
+            (criterion.predicate or {}).get("field") in ("last_two_mean", "latest_vs_previous"):
+        return Adjudication(criterion.criterion_id, "not_met",
+                            "已查完整时间窗，只有一次有效测量，不满足至少两次要求")
+    if not evidence and coverage.exhaustive and criterion.category == "temporal" \
+            and plan.intent.table == "encounters" \
+            and (criterion.predicate or {}).get("field") == "encounter_class":
+        return Adjudication(criterion.criterion_id, "not_met",
+                            "已检索完整时间窗，病历中未记录该就诊类别")
     if not evidence and coverage.exhaustive and plan.concept.codes:
         if criterion.category in ("condition", "procedure"):
             return Adjudication(criterion.criterion_id, "not_met",

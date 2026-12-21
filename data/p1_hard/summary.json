@@ -1,0 +1,26 @@
+{
+  "patients": 126,
+  "test": 106,
+  "protocols": [
+    "PROTO-HARD-BP-TREND-001",
+    "PROTO-HARD-METABOLIC-001",
+    "PROTO-HARD-INSURANCE-001"
+  ],
+  "test_cases": 318,
+  "test_missing": 60,
+  "test_eligible": 82,
+  "by_protocol": {
+    "PROTO-HARD-BP-TREND-001": {
+      "eligible": 8,
+      "ineligible": 98
+    },
+    "PROTO-HARD-METABOLIC-001": {
+      "ineligible": 43,
+      "eligible": 63
+    },
+    "PROTO-HARD-INSURANCE-001": {
+      "ineligible": 95,
+      "eligible": 11
+    }
+  }
+}

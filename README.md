@@ -15,6 +15,7 @@ BME1322 人工智能（2026 秋）期末项目。计划书见 [`proposal.md`](pr
 | [`docs/JEV_INTEGRATION.md`](docs/JEV_INTEGRATION.md) | Agent 方（我） | Jev（TypeSafe System One 决策模型）接入评估与结论 |
 | [`data.md`](data.md) | 数据方 | 数据来源/版本/split/seed（课程要求） |
 | [`docs/P2_CAB_DELIVERY.md`](docs/P2_CAB_DELIVERY.md) | 数据/评估方 | CAB 工具级 60 题的来源、评分、结果与复现 |
+| [`docs/P1_HARD_EXPERIMENT.md`](docs/P1_HARD_EXPERIMENT.md) | 数据/评估方 | 独立 P1 困难集、S/C/D 复测与误差分析 |
 | [`ai-usage.md`](ai-usage.md) | 全员 | AI 使用声明（课程要求） |
 
 ## 目录结构（映射课程要求）
@@ -71,6 +72,7 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] 数据侧 P1 主实验包（126 位独立患者、4 个协议、40 位缺证据患者；见 `docs/P1_DATA_DELIVERY.md`）
 - [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
 - [x] 真实千问患者级 P1 正式实验：S/C/D 三组测试集各 424 条；三项指标持平，覆盖门在自然样本中未触发；见 `docs/P1_EXPERIMENT_STATUS.md`
+- [x] P1 困难集独立复测：3 份合成协议、S/C/D 各 318 条；平均血压条款暴露模型裁决错误，覆盖门仍未自然触发；见 `docs/P1_HARD_EXPERIMENT.md`
 - [x] P2 CAB 工具级固定子集：查询/计算/拒答各 20 题，真实千问运行与独立评分已完成；见 `docs/P2_CAB_DELIVERY.md`
 - [ ] 课程书面报告与演示
 

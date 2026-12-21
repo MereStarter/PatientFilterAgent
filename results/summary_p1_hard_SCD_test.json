@@ -1,0 +1,122 @@
+{
+  "split": "test",
+  "n_cases_per_arm": 318,
+  "n_missing": 60,
+  "n_eligible": 82,
+  "metrics": {
+    "C": {
+      "n": 318,
+      "n_missing": 60,
+      "n_eligible": 82,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.012195121951219513,
+      "review_rate": 0.18867924528301888
+    },
+    "D": {
+      "n": 318,
+      "n_missing": 60,
+      "n_eligible": 82,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.024390243902439025,
+      "review_rate": 0.18867924528301888
+    },
+    "S": {
+      "n": 318,
+      "n_missing": 60,
+      "n_eligible": 82,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.18867924528301888
+    }
+  },
+  "detail": {
+    "S": {
+      "decisions": {
+        "eligible": 64,
+        "pending_review": 60,
+        "ineligible": 194
+      },
+      "decision_errors_by_protocol": {},
+      "extra_pending_by_protocol": {},
+      "criterion_status_errors": 0,
+      "criterion_error_types": [],
+      "nonexhaustive_criteria": 0,
+      "coverage_backtrack_distribution": {},
+      "usage": {
+        "calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "case_seconds": 0
+      }
+    },
+    "C": {
+      "decisions": {
+        "eligible": 63,
+        "pending_review": 60,
+        "ineligible": 195
+      },
+      "decision_errors_by_protocol": {
+        "PROTO-HARD-BP-TREND-001": 1
+      },
+      "extra_pending_by_protocol": {},
+      "criterion_status_errors": 5,
+      "criterion_error_types": [
+        {
+          "protocol_id": "PROTO-HARD-BP-TREND-001",
+          "criterion_id": "INC-02",
+          "expected": "met",
+          "observed": "not_met",
+          "n": 5
+        }
+      ],
+      "nonexhaustive_criteria": 0,
+      "coverage_backtrack_distribution": {},
+      "usage": {
+        "calls": 998,
+        "prompt_tokens": 572142,
+        "completion_tokens": 43868,
+        "case_seconds": 1092.0600000000002
+      }
+    },
+    "D": {
+      "decisions": {
+        "eligible": 62,
+        "pending_review": 60,
+        "ineligible": 196
+      },
+      "decision_errors_by_protocol": {
+        "PROTO-HARD-BP-TREND-001": 2
+      },
+      "extra_pending_by_protocol": {},
+      "criterion_status_errors": 6,
+      "criterion_error_types": [
+        {
+          "protocol_id": "PROTO-HARD-BP-TREND-001",
+          "criterion_id": "INC-02",
+          "expected": "met",
+          "observed": "not_met",
+          "n": 6
+        }
+      ],
+      "nonexhaustive_criteria": 0,
+      "coverage_backtrack_distribution": {
+        "0": 318
+      },
+      "usage": {
+        "calls": 998,
+        "prompt_tokens": 572142,
+        "completion_tokens": 44045,
+        "case_seconds": 1114.1199999999992
+      }
+    }
+  },
+  "C_D_decision_disagreements": 1,
+  "C_D_disagreement_cases": [
+    {
+      "patient_id": "145b60e7-65aa-7300-226f-1c4bb3eb43a5",
+      "protocol_id": "PROTO-HARD-BP-TREND-001",
+      "C": "eligible",
+      "D": "ineligible"
+    }
+  ]
+}

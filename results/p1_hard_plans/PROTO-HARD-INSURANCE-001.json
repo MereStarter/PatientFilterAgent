@@ -1,0 +1,196 @@
+{
+  "protocol_id": "PROTO-HARD-INSURANCE-001",
+  "model": "qwen3.8-flash",
+  "enable_thinking": false,
+  "build_seconds": 10.5,
+  "build_calls": 8,
+  "build_usage": {
+    "prompt": 7959,
+    "completion": 790
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 最新主要保险调查（LOINC 76437-3）回答为 Medicare（仅自报）",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "observations",
+        "search_terms": [
+          "primary insurance"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": "=",
+          "value": "Medicare",
+          "unit": null
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest"
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "primary insurance",
+        "codes": [
+          [
+            "76437-3",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('76437-3') AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 最新数值型 BMI（LOINC 39156-5，kg/m2）≥30 kg/m2",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "body mass index"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest"
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "body mass index",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 至少两次数值型 BMI（LOINC 39156-5，kg/m2）；按 date、observation_id 倒序的最近一次 BMI 不低于前一次",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "latest_vs_previous",
+          "op": ">=",
+          "value": 0,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "body mass index"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "all"
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "body mass index",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 2"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "temporal",
+        "text": "2024-12-15 至 2026-12-15 有至少一次 encounter_class=inpatient 的住院就诊记录",
+        "time_window": {
+          "field": "start",
+          "start": "2024-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "encounter_class",
+          "op": "=",
+          "value": "inpatient"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "encounters",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": {
+          "start": "2024-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any"
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT encounter_id, patient_id, start, stop, encounter_class, code, description, reason_code, reason_description FROM encounters WHERE patient_id = :patient_id AND encounter_class = 'inpatient' AND start BETWEEN '2024-12-15' AND '2026-12-15'"
+    }
+  ]
+}

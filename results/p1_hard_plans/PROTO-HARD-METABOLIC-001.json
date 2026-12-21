@@ -1,0 +1,242 @@
+{
+  "protocol_id": "PROTO-HARD-METABOLIC-001",
+  "model": "qwen3.8-flash",
+  "enable_thinking": false,
+  "build_seconds": 15.06,
+  "build_calls": 10,
+  "build_usage": {
+    "prompt": 9935,
+    "completion": 854
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 18 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": {
+          "start": "1900-01-01",
+          "end": "2008-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate)) / 365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 最新数值型 BMI（LOINC 39156-5，kg/m2）≥27 kg/m2",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 27,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "body mass index"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 27,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest"
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "body mass index",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 最新数值型收缩压（LOINC 8480-6，mm[Hg]）<150 mm[Hg]",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": "<",
+          "value": 150,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": "<",
+          "value": 150,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest"
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "condition",
+        "text": "截至 2026-12-15 病历中记录过原发性高血压（SNOMED-CT 59621000）",
+        "time_window": null,
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "conditions",
+        "search_terms": [
+          "primary hypertension"
+        ],
+        "code_system": "SNOMED-CT",
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any"
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "primary hypertension",
+        "codes": [
+          [
+            "59621000",
+            "SNOMED-CT"
+          ]
+        ]
+      },
+      "sql": "SELECT condition_id, patient_id, encounter_id, start, stop, code, description FROM conditions WHERE patient_id = :patient_id AND code IN ('59621000')"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "medication",
+        "text": "2024-01-01 至 2026-12-15 开具过 lisinopril：RxNorm 197884、RxNorm 197886、RxNorm 311354、RxNorm 314076、RxNorm 314077，任一编码即可",
+        "time_window": {
+          "field": "start",
+          "start": "2024-01-01",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril"
+        ],
+        "code_system": "RxNorm",
+        "time_window": {
+          "start": "2024-01-01",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any"
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "lisinopril",
+        "codes": [
+          [
+            "197884",
+            "RxNorm"
+          ],
+          [
+            "197886",
+            "RxNorm"
+          ],
+          [
+            "311354",
+            "RxNorm"
+          ],
+          [
+            "314076",
+            "RxNorm"
+          ],
+          [
+            "314077",
+            "RxNorm"
+          ]
+        ]
+      },
+      "sql": "SELECT medication_id, patient_id, encounter_id, start, stop, code, description, reason_code, reason_description FROM medications WHERE patient_id = :patient_id AND code IN ('197884', '197886', '311354', '314076', '314077') AND start BETWEEN '2024-01-01' AND '2026-12-15'"
+    }
+  ]
+}

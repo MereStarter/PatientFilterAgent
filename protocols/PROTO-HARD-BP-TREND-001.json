@@ -1,0 +1,71 @@
+{
+  "protocol_id": "PROTO-HARD-BP-TREND-001",
+  "title": "重复血压与急诊史研究预筛（合成挑战）",
+  "version": "1.0-P1-hard",
+  "source_url": "https://github.com/synthetichealth/synthea",
+  "scope_note": "项目设计的合成预筛规则，不对应真实临床试验；检验最近两次数值聚合、最新值与急诊时间窗。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 40 岁",
+      "time_window": null,
+      "predicate": {
+        "field": "age",
+        "op": ">=",
+        "value": 40
+      }
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 至少两次数值型收缩压（LOINC 8480-6，mm[Hg]），按 date、observation_id 倒序取最近两次，算术平均值 ≥130 mm[Hg]",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "last_two_mean",
+        "op": ">=",
+        "value": 130,
+        "unit": "mm[Hg]"
+      }
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型收缩压（LOINC 8480-6，mm[Hg]）≥180 mm[Hg]",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 180,
+        "unit": "mm[Hg]"
+      }
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "temporal",
+      "text": "2024-12-15 至 2026-12-15 有至少一次 encounter_class=emergency 的急诊就诊记录",
+      "time_window": {
+        "field": "start",
+        "start": "2024-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "encounter_class",
+        "op": "=",
+        "value": "emergency"
+      }
+    }
+  ]
+}

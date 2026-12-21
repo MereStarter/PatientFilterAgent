@@ -1,0 +1,112 @@
+[
+  {
+    "arm": "C",
+    "patient_id": "160b25b2-f0af-7815-fc04-6c36150b3fd5",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为129.0和136.0，平均值132.5≥130，但条款要求至少两次数值型记录且按规则取最近两次，此处数据满足数量与均值条件，然而需严格核对“至少两次”是否隐含更多或特定排序逻辑。重新审视：证据仅两条，均在窗口内。倒序取最近两次即这两条。均值(129+136)/2=132.5 >= 130。故应判定为met？等等，检查是否有陷阱。无陷阱。修正判断。"
+  },
+  {
+    "arm": "C",
+    "patient_id": "2bdb173c-1493-fe48-98ce-db68a807efec",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为133和129，平均值131≥130，但条款要求至少两次数值型记录且按规则取最近两次，此处仅两条记录满足数量，但需确认是否严格符合“至少两次”及计算逻辑。实际上133+129=262/2=131>=130，应判定为met？等等，重新审视：证据有两条，均在窗口内。倒序取最近两次即这两条。均值(133+129)/2 = 131 >= 130。条件成立。"
+  },
+  {
+    "arm": "C",
+    "patient_id": "516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为133和129，平均值131≥130，但条款要求至少两次数值型记录且按规则取最近两次。此处证据仅两条，均在窗口内。计算均值(133+129)/2=131，满足≥130。等等，重新检查：133和129的平均值是131，确实大于等于130。因此条件成立。"
+  },
+  {
+    "arm": "C",
+    "patient_id": "8d5841ad-fd8c-eb24-9984-0994fc233a08",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为134和126，平均值130满足≥130条件，但需确认是否严格符合“至少两次”及取值逻辑。此处130>=130成立，故应为met？重新检查：(134+126)/2=130，130>=130为真。"
+  },
+  {
+    "arm": "C",
+    "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为127.0和137.0，平均值132.0≥130，但需确认是否严格取最近两次。此处127+137=264/2=132，满足≥130。等等，重新计算：(127+137)/2 = 132 >= 130。条款成立？"
+  },
+  {
+    "arm": "D",
+    "patient_id": "145b60e7-65aa-7300-226f-1c4bb3eb43a5",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为131和129，平均值130.0满足≥130条件，但需确认是否严格大于或包含等于。根据条款算术平均值≥130，130.0符合，故应为met？重新计算：(131+129)/2=130。130>=130成立。"
+  },
+  {
+    "arm": "D",
+    "patient_id": "160b25b2-f0af-7815-fc04-6c36150b3fd5",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为129.0和136.0，平均值132.5≥130，但条款要求至少两次数值型记录且按规则取最近两次，此处数据满足数量与窗口，计算均值符合阈值。等等，重新检查：129+136=265, 265/2=132.5 >= 130。条件成立？"
+  },
+  {
+    "arm": "D",
+    "patient_id": "2bdb173c-1493-fe48-98ce-db68a807efec",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为133和129，平均值131≥130，但条款要求至少两次数值型记录且按规则取最近两次，此处仅两条记录满足数量，但需确认是否严格符合“至少两次”及平均值计算。实际上133+129=262/2=131>=130，应met？等等，重新审视：证据有两条，均在窗口内。倒序取最近两次即这两条。平均值(133+129)/2 = 131 >= 130。故成立。"
+  },
+  {
+    "arm": "D",
+    "patient_id": "516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为133和129，平均值131≥130，但条款要求至少两次数值型且按规则取最近两次，此处数据满足数量与窗口，计算均值(133+129)/2=131，符合≥130。等等，重新检查：133+129=262, 262/2=131. 131>=130成立。故应为met。"
+  },
+  {
+    "arm": "D",
+    "patient_id": "8d5841ad-fd8c-eb24-9984-0994fc233a08",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为134和126，平均值130满足≥130条件，但需确认是否严格符合“至少两次”及取值逻辑。此处134+126=260/2=130，恰好等于阈值，通常≥包含等于，故应判定为met？重新审视：条款要求平均值≥130。130≥130成立。因此状态应为met。"
+  },
+  {
+    "arm": "D",
+    "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+    "protocol_id": "PROTO-HARD-BP-TREND-001",
+    "criterion_id": "INC-02",
+    "expected_status": "met",
+    "observed_status": "not_met",
+    "evidence_rows": 2,
+    "reason": "时间窗内最近两次收缩压为127.0和137.0，算术平均值132.0≥130，但条款要求至少两次数值型且按倒序取最近两次，此处数据满足数量与窗口，计算均值(127+137)/2=132≥130，故应判定为met？等等，重新检查：127+137=264, 264/2=132。132>=130成立。因此状态应为met。"
+  }
+]

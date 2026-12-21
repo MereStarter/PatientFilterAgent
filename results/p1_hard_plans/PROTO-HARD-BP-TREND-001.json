@@ -1,0 +1,189 @@
+{
+  "protocol_id": "PROTO-HARD-BP-TREND-001",
+  "model": "qwen3.8-flash",
+  "enable_thinking": false,
+  "build_seconds": 10.91,
+  "build_calls": 8,
+  "build_usage": {
+    "prompt": 7847,
+    "completion": 734
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 40 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 40
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": {
+          "start": "1986-12-15",
+          "end": "1986-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 40,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 至少两次数值型收缩压（LOINC 8480-6，mm[Hg]），按 date、observation_id 倒序取最近两次，算术平均值 ≥130 mm[Hg]",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "last_two_mean",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "all"
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 2"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 最新数值型收缩压（LOINC 8480-6，mm[Hg]）≥180 mm[Hg]",
+        "time_window": {
+          "field": "date",
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest"
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "temporal",
+        "text": "2024-12-15 至 2026-12-15 有至少一次 encounter_class=emergency 的急诊就诊记录",
+        "time_window": {
+          "field": "start",
+          "start": "2024-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "encounter_class",
+          "op": "=",
+          "value": "emergency"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "encounters",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": {
+          "start": "2024-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any"
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT encounter_id, patient_id, start, stop, encounter_class, code, description, reason_code, reason_description FROM encounters WHERE patient_id = :patient_id AND encounter_class = 'emergency' AND start BETWEEN '2024-12-15' AND '2026-12-15'"
+    }
+  ]
+}

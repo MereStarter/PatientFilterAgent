@@ -44,6 +44,7 @@ _TEMPLATE = """{mark}
 - 条款写明时间窗时用 date BETWEEN 'start' AND 'end'（conditions 用 start 列）
 - aggregate=latest 时：WHERE 中【不要】加入 value_filter 的阈值比较（如 value_numeric >= 140）；只按 code/units/时间窗过滤，然后 ORDER BY date DESC, observation_id DESC LIMIT 1；阈值比较留给裁决步骤。否则会取到「更早的合格记录」误当最新
 - aggregate=any 时：可以把 value_filter 的阈值写进 WHERE（也允许不加，交给裁决）
+- 条款要求“最近两次”的均值或变化时：不在 WHERE 中套数值阈值；按 date DESC, observation_id DESC 排序并 LIMIT 2，返回两条原始测量供裁决
 - 示例里的日期/编码/数值只是示意，必须换成本条款的实际值
 
 【当前条款】
@@ -96,13 +97,20 @@ def build_sql_prompt(criterion: Criterion, intent: Intent, concept: Concept, sch
     )
 
 
-def validate_generated_sql(sql: str, intent: Intent) -> str:
+def validate_generated_sql(sql: str, intent: Intent, criterion: Criterion | None = None) -> str:
     """业务层校验：返回错误描述（空串=通过）。
 
     - aggregate=latest 时，SQL 不得把 value_filter 阈值写进 WHERE（否则会取到更早的合格记录）；
       并且必须带 LIMIT 1（只取最新一条）。
     - aggregate=any 无额外限制。
     """
+    if criterion and (criterion.predicate or {}).get("field") in ("last_two_mean", "latest_vs_previous"):
+        if re.search(r"value_numeric\s*(>=|<=|>|<|=)\s*[0-9.]+", sql, re.IGNORECASE):
+            return "最近两次聚合不能先在 WHERE 中按数值阈值过滤"
+        if not re.search(r"\bLIMIT\s+2\b", sql, re.IGNORECASE) or not re.search(
+            r"order\s+by\s+date\s+desc\s*,\s*observation_id\s+desc", sql, re.IGNORECASE
+        ):
+            return "最近两次聚合必须 ORDER BY date DESC, observation_id DESC LIMIT 2"
     if intent.aggregate == "latest":
         m = re.search(r"value_numeric\s*(>=|<=|>|<|=)\s*[0-9.]+", sql)
         if m and intent.value_filter:
@@ -150,7 +158,7 @@ def generate_sql(criterion: Criterion, intent: Intent, concept: Concept,
             last_err = "SQL 缺少 patient_id 过滤"
             messages.append({"role": "user", "content": "必须包含 WHERE patient_id = :patient_id。请重写，只输出 JSON。"})
             continue
-        biz_err = validate_generated_sql(sql, intent)
+        biz_err = validate_generated_sql(sql, intent, criterion)
         if biz_err:
             last_err = biz_err
             messages.append({"role": "user", "content": f"{biz_err}。请修正后只输出 JSON。"})

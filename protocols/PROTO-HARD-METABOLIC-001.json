@@ -1,0 +1,75 @@
+{
+  "protocol_id": "PROTO-HARD-METABOLIC-001",
+  "title": "代谢风险与多编码用药研究预筛（合成挑战）",
+  "version": "1.0-P1-hard",
+  "source_url": "https://github.com/synthetichealth/synthea",
+  "scope_note": "项目设计的合成预筛规则，不对应真实临床试验；检验多表证据、最新数值与多 RxNorm 编码并集。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 18 岁",
+      "time_window": null,
+      "predicate": {
+        "field": "age",
+        "op": ">=",
+        "value": 18
+      }
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型 BMI（LOINC 39156-5，kg/m2）≥27 kg/m2",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 27,
+        "unit": "kg/m2"
+      }
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型收缩压（LOINC 8480-6，mm[Hg]）<150 mm[Hg]",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": "<",
+        "value": 150,
+        "unit": "mm[Hg]"
+      }
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "condition",
+      "text": "截至 2026-12-15 病历中记录过原发性高血压（SNOMED-CT 59621000）",
+      "time_window": null,
+      "predicate": null
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "medication",
+      "text": "2024-01-01 至 2026-12-15 开具过 lisinopril：RxNorm 197884、RxNorm 197886、RxNorm 311354、RxNorm 314076、RxNorm 314077，任一编码即可",
+      "time_window": {
+        "field": "start",
+        "start": "2024-01-01",
+        "end": "2026-12-15"
+      },
+      "predicate": null
+    }
+  ]
+}

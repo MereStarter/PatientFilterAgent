@@ -136,9 +136,17 @@ def decompose_criterion(criterion: Criterion, protocol: dict, llm: LLMClient) ->
     if isinstance(terms, str):
         terms = [terms]
     terms = [str(t).strip() for t in terms if str(t).strip()]
+    if (criterion.predicate or {}).get("field") == "encounter_class":
+        # encounter_class is a literal column value, not a terminology code.
+        terms = []
+        cs = None
     agg = data.get("aggregate")
     if agg not in ("any", "latest", "all"):
         agg = None
+    # A two-measurement predicate cannot be evaluated from one latest row.
+    # Keep the protocol's structured predicate authoritative on this point.
+    if (criterion.predicate or {}).get("field") in ("last_two_mean", "latest_vs_previous"):
+        agg = "all"
     return Intent(
         criterion_id=criterion.criterion_id,
         table=_norm_table(data.get("table"), fallback_table),

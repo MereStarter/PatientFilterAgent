@@ -1,0 +1,75 @@
+{
+  "protocol_id": "PROTO-HARD-INSURANCE-001",
+  "title": "Medicare 自报保险与 BMI 变化患者预筛（合成挑战）",
+  "version": "1.0-P1-hard",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=353&ver=1",
+  "scope_note": "借用 NCD 210.12 的 BMI≥30 患者条件，其余趋势及住院条款由项目设计；保险仅取 Synthea 自报值。不核验 Part B、具体服务或理赔，不可判定报销。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新主要保险调查（LOINC 76437-3）回答为 Medicare（仅自报）",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value",
+        "op": "=",
+        "value": "Medicare"
+      }
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 最新数值型 BMI（LOINC 39156-5，kg/m2）≥30 kg/m2",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "value_numeric",
+        "op": ">=",
+        "value": 30,
+        "unit": "kg/m2"
+      }
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 至少两次数值型 BMI（LOINC 39156-5，kg/m2）；按 date、observation_id 倒序的最近一次 BMI 不低于前一次",
+      "time_window": {
+        "field": "date",
+        "start": "2023-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "latest_vs_previous",
+        "op": ">=",
+        "value": 0,
+        "unit": "kg/m2"
+      }
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "temporal",
+      "text": "2024-12-15 至 2026-12-15 有至少一次 encounter_class=inpatient 的住院就诊记录",
+      "time_window": {
+        "field": "start",
+        "start": "2024-12-15",
+        "end": "2026-12-15"
+      },
+      "predicate": {
+        "field": "encounter_class",
+        "op": "=",
+        "value": "inpatient"
+      }
+    }
+  ]
+}
