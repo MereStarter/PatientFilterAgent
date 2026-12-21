@@ -18,6 +18,7 @@
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sqlite3
 from collections import Counter, defaultdict
@@ -26,12 +27,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AS_OF = "2026-12-15"
 START = "2023-12-15"
-TEXT_DIR = ROOT / "data/p1_clinical_text_dev"
 DB = ROOT / "data/p1/ehr.sqlite"
 COHORT = ROOT / "data/p1/cohort.json"
 GT = ROOT / "data/p1/ground_truth.json"
-PROV = TEXT_DIR / "provenance.json"
-OUT = TEXT_DIR / "text_truth_dev.json"
 
 OBS = {"8480-6": ("mm[Hg]", True), "39156-5": ("kg/m2", True), "76437-3": (None, False)}
 
@@ -138,8 +136,14 @@ def status_text(conn, pid: str, birth: str, protocol_id: str, cid: str,
     return "met" if ok else "not_met"
 
 
-def build() -> dict:
-    prov = json.loads(PROV.read_text(encoding="utf-8"))
+def build(text_dir: Path, out: Path) -> dict:
+    text_dir = Path(text_dir)
+    if not text_dir.is_absolute():
+        text_dir = ROOT / text_dir
+    out = Path(out)
+    if not out.is_absolute():
+        out = ROOT / out
+    prov = json.loads((text_dir / "provenance.json").read_text(encoding="utf-8"))
     cohort = json.loads(COHORT.read_text(encoding="utf-8"))
     dev = sorted(cohort["development"])
     gt = json.loads(GT.read_text(encoding="utf-8"))
@@ -196,17 +200,18 @@ def build() -> dict:
                 }
                 diffs.append((pid, protocol_id, record["differences_from_structured_visible"]))
             records.append(record)
-    out = {
-        "version": "p1-clinical-text-dev-truth-v1",
-        "derivation": "provenance.json source_rows + data/p1/ehr.sqlite + build_p1 oracle 规则；"
-                      "仅 development 20 人 × 4 协议，供文本病历模式开发评估使用；"
-                      "正式文本实验仍需独立标注/封存测试集。",
+    payload = {
+        "version": f"{text_dir.name}-truth-v1",
+        "derivation": f"provenance.json source_rows + data/p1/ehr.sqlite + build_p1 oracle 规则；"
+                      f"语料 {text_dir.relative_to(ROOT)}，development 20 人 × 4 协议，"
+                      f"供文本病历模式开发评估使用；正式文本实验仍需独立标注/封存测试集。",
         "as_of": AS_OF,
         "window_start": START,
         "patient_count": len(dev),
         "records": records,
     }
-    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     summary = {
         "records": len(records),
         "insufficient_records": sum(not r["evidence_sufficient"] for r in records),
@@ -217,7 +222,7 @@ def build() -> dict:
                             for r in records if r["protocol_id"] == p))
             for p in sorted({r["protocol_id"] for r in records})
         },
-        "out": str(OUT.relative_to(ROOT)),
+        "out": str(out.relative_to(ROOT)) if out.is_relative_to(ROOT) else str(out),
     }
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     for pid, protocol_id, d in diffs:
@@ -225,5 +230,15 @@ def build() -> dict:
     return out
 
 
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--text-dir", type=Path, default=ROOT / "data/p1_clinical_text_dev")
+    ap.add_argument("--out", type=Path, default=None)
+    args = ap.parse_args()
+    out = args.out or (args.text_dir / "text_truth_dev.json")
+    build(args.text_dir, out)
+    return 0
+
+
 if __name__ == "__main__":
-    build()
+    raise SystemExit(main())

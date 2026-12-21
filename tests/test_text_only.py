@@ -8,8 +8,10 @@ from pathlib import Path
 
 from src.agent.decompose import norm_predicate, predicate_from_value_filter
 from src.agent.loop import CriterionPlan, PlanResult, build_semantic_plan
-from src.agent.notes import (list_note_patients, load_patient_docs,
-                             run_text_patient, verify_evidence, _locate_quote)
+from src.agent.notes import (MAX_LATEST_CANDIDATES, age_evidence_and_status,
+                             list_note_patients, load_patient_docs,
+                             retrieve_candidates, run_text_patient,
+                             verify_evidence, _locate_quote)
 from src.agent.protocol import load_protocol
 from src.agent.retrieve import validate_generated_sql
 from src.agent.state import Concept, Criterion, Evidence, Intent
@@ -304,6 +306,144 @@ class TestTextNotesMode(unittest.TestCase):
         self.assertEqual(validate_generated_sql(ok, intent, crit), "")
         bad = (base + "AND value = 'Medicare' ORDER BY date DESC, observation_id DESC LIMIT 1")
         self.assertIn("文本取值", validate_generated_sql(bad, intent, crit))
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+V2_NOTE1 = """ENCOUNTER RECORD
+
+Patient P9. Date of birth: 1980-01-01. Age at encounter: 44 y/o. Sex: F.
+
+Encounter e1 began 2024-05-01T10:00:00Z; class: wellness.
+
+Diagnosis entry 7: Essential hypertension (disorder) (SNOMED 59621000); onset 2019-01-01; no end recorded by assessment date.
+
+Medication order 9: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2019-01-01T00:00:00Z; reason Essential hypertension (disorder) (code 59621000).
+
+Observations and measurements
+
+Observation entry 1 on 2024-05-01: Systolic Blood Pressure (LOINC 8480-6) = 120.0 mm[Hg]; type numeric; parsed numeric 120.0; category vital-signs.
+
+Observation entry 2 on 2024-05-01: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 33.0 kg/m2; type numeric; parsed numeric 33.0; category vital-signs.
+"""
+V2_NOTE2 = """ENCOUNTER RECORD
+
+Patient P9. Date of birth: 1980-01-01. Age at encounter: 42 y/o. Sex: F.
+
+Encounter e0 began 2022-05-01T10:00:00Z; class: wellness.
+
+Observations and measurements
+
+Observation entry 0 on 2022-05-01: Systolic Blood Pressure (LOINC 8480-6) = 170.0 mm[Hg]; type numeric; parsed numeric 170.0; category vital-signs.
+
+Observation entry 3 on 2022-05-01: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 35.0 kg/m2; type numeric; parsed numeric 35.0; category vital-signs.
+"""
+
+
+class V2FakeLLM(FakeTextLLM):
+    @staticmethod
+    def _extract():
+        f1 = "notes/P9/002_2024-05-01_visit_record.txt"
+        return {"criteria": {
+            "C-AGE": {"evidence": []},
+            "C-BMI": {"evidence": [
+                {"file": f1,
+                 "quote": "Body mass index (BMI) [Ratio] (LOINC 39156-5) = 33.0 kg/m2",
+                 "line": 17, "date": "2024-05-01", "record_type": "observation",
+                 "value": "33.0", "value_numeric": 33.0, "units": "kg/m2"}]},
+            "C-SBP": {"evidence": [
+                {"file": f1,
+                 "quote": "Systolic Blood Pressure (LOINC 8480-6) = 120.0 mm[Hg]",
+                 "line": 15, "date": "2024-05-01", "record_type": "observation",
+                 "value": "120.0", "value_numeric": 120.0, "units": "mmHg"}]},
+            "C-HTN": {"evidence": [
+                {"file": f1,
+                 "quote": "Diagnosis entry 7: Essential hypertension (disorder) (SNOMED 59621000)",
+                 "line": 7, "date": "2019-01-01", "record_type": "condition",
+                 "description": "Essential hypertension"}]},
+        }}
+
+
+class TestCompleteCorpusSupport(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.TemporaryDirectory()
+        root = Path(cls.tmp.name)
+        (root / "notes/P9").mkdir(parents=True)
+        (root / "notes/P9/001_2022-05-01_visit_record.txt").write_text(V2_NOTE2, encoding="utf-8")
+        (root / "notes/P9/002_2024-05-01_visit_record.txt").write_text(V2_NOTE1, encoding="utf-8")
+        cls.docs = load_patient_docs(root, "P9")
+        cls.llm = FakeTextLLM()
+        if DB_PATH.is_file():
+            db = Database(str(DB_PATH))
+            cls.term = Terminology(db, synonyms=load_synonyms(str(ROOT / "data/synonyms.json")))
+        else:
+            cls.term = None
+        cls.plan = build_semantic_plan(TEXT_PROTOCOL, cls.term, cls.llm)
+        cls.by = {p.criterion.criterion_id: p for p in cls.plan.plans}
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.tmp.cleanup()
+
+    def test_candidates_filter_record_type_window_and_limit(self):
+        cands, stats = retrieve_candidates(self.plan.plans, self.docs, "2026-12-15", self.term)
+        self.assertEqual(stats["documents_scanned"], 2)
+        # 最新数值条款：只要时间窗内候选（2022 的 170 被剔除；只剩 2024-05-01 的 120）
+        sbp = cands["C-SBP"]
+        self.assertEqual([c[3] for c in sbp], ["2024-05-01"])
+        self.assertIn("120.0", sbp[0][2])
+        bmi = cands["C-BMI"]
+        self.assertEqual([c[3] for c in bmi], ["2024-05-01"])
+        self.assertIn("33.0", bmi[0][2])
+        # 诊断条款：只留 Diagnosis entry，不含药物行 reason 的提及
+        htn = cands["C-HTN"]
+        self.assertEqual(len(htn), 1)
+        self.assertIn("Diagnosis entry 7", htn[0][2])
+        self.assertNotIn("Medication order", htn[0][2])
+
+    def test_dob_exact_age(self):
+        out = run_text_patient("P9", TEXT_PROTOCOL["protocol_id"], self.plan,
+                               self.tmp.name, V2FakeLLM(), as_of="2026-12-15",
+                               terminology=self.term)
+        age = next(c for c in out["criteria"] if c["criterion_id"] == "C-AGE")
+        self.assertEqual(age["status"], "met")
+        self.assertIn("1980-01-01", age["reason"])
+        self.assertIn("46 岁", age["reason"])
+        self.assertNotIn("区间", age["reason"])
+        # 其余判定与旧格式一致：BMI 33（2024）≥30 met；SBP 120 未命中排除；高血压 met
+        status = {c["criterion_id"]: c["status"] for c in out["criteria"]}
+        self.assertEqual(status, {"C-AGE": "met", "C-BMI": "met",
+                                  "C-SBP": "not_met", "C-HTN": "met"})
+        self.assertEqual(out["decision"], "ineligible")
+        # 2022 的窗外高值（SBP 170 / BMI 35）不得进入数值条款证据
+        for c in out["criteria"]:
+            if c["criterion_id"] in ("C-BMI", "C-SBP"):
+                for e in c["evidence"]:
+                    self.assertNotEqual(e["date"], "2022-05-01")
+                    self.assertNotIn("170.0", e.get("value") or "")
+                    self.assertNotIn("35.0", e.get("value") or "")
+
+    def test_many_docs_candidates_stay_bounded(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "notes/P10").mkdir(parents=True)
+            for i in range(1, 41):
+                d = f"2023-{2 + i // 12:02d}-{1 + i % 28:02d}" if i < 13 else                     f"{2023 + (i // 12)}-{1 + i % 12:02d}-{1 + i % 28:02d}"
+                text = (f"ENCOUNTER RECORD\n\nPatient P10. Date of birth: 1970-01-01.\n\n"
+                        f"Observation entry {i} on {d}: Systolic Blood Pressure (LOINC 8480-6) "
+                        f"= {100 + i}.0 mm[Hg]; type numeric; parsed numeric {100 + i}.0.\n")
+                (root / f"notes/P10/{i:03d}_{d}_visit_record.txt").write_text(text, encoding="utf-8")
+            docs = load_patient_docs(root, "P10")
+            cands, stats = retrieve_candidates(self.plan.plans, docs, "2026-12-15", self.term)
+            self.assertEqual(stats["documents_scanned"], 40)
+            sbp = cands["C-SBP"]
+            self.assertLessEqual(len(sbp), MAX_LATEST_CANDIDATES)
+            dates = [c[3] for c in sbp]
+            self.assertEqual(dates, sorted(dates, reverse=True))  # 从新到旧
+            self.assertIn("140.0", sbp[0][2])  # 最新一条是 i=40 → 140.0
 
 
 if __name__ == "__main__":

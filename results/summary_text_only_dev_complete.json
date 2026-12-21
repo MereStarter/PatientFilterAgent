@@ -1,0 +1,27 @@
+{
+  "model": "deepseek-flash",
+  "patients": 20,
+  "protocols": 4,
+  "T-SQL": {
+    "n": 80,
+    "n_missing": 12,
+    "n_eligible": 20,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.15,
+    "decision_accuracy": 1.0,
+    "criterion_accuracy": 1.0,
+    "decision_mismatches": []
+  },
+  "T-NOTES": {
+    "n": 80,
+    "n_missing": 12,
+    "n_eligible": 20,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.15,
+    "decision_accuracy": 1.0,
+    "criterion_accuracy": 1.0,
+    "decision_mismatches": []
+  }
+}

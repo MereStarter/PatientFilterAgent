@@ -42,8 +42,7 @@ PROTOCOLS = [
 TEXT_DB = ROOT / "data/p1/ehr.sqlite"
 COHORT = ROOT / "data/p1/cohort.json"
 STRUCTURED_GT = ROOT / "data/p1/ground_truth.json"
-NOTES_DIR = ROOT / "data/p1_clinical_text_dev"
-TEXT_TRUTH = NOTES_DIR / "text_truth_dev.json"
+DEFAULT_NOTES_DIR = ROOT / "data/p1_clinical_text_dev"
 
 
 def get_plan(path: Path, protocol: dict, terminology: Terminology, client: LLMClient,
@@ -95,10 +94,10 @@ def _run_sql_case(pid: str, protocol_id: str, plan: PlanResult, db_path: str,
 
 
 def _run_notes_case(pid: str, protocol_id: str, plan: PlanResult, as_of: str,
-                    terminology: Terminology, arm: str) -> dict:
+                    terminology: Terminology, arm: str, notes_dir: str) -> dict:
     client = LLMClient()
     start = time.monotonic()
-    out = run_text_patient(pid, protocol_id, plan, NOTES_DIR, client,
+    out = run_text_patient(pid, protocol_id, plan, notes_dir, client,
                            as_of=as_of, arm=arm, terminology=terminology)
     out["trace"]["model_calls"] = client.calls
     out["trace"]["seconds"] = round(time.monotonic() - start, 2)
@@ -111,7 +110,14 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0, help="只跑前 N 位患者（调试用）")
     ap.add_argument("--protocols", nargs="*", default=PROTOCOLS)
     ap.add_argument("--refresh-plans", action="store_true", help="忽略已保存计划重新构建")
+    ap.add_argument("--notes-dir", type=Path, default=DEFAULT_NOTES_DIR)
+    ap.add_argument("--text-truth", type=Path, default=None,
+                    help="文本可见 dev 真值（默认 <notes-dir>/text_truth_dev.json）")
+    ap.add_argument("--tag", default="", help="输出文件名后缀（如 _complete）")
     args = ap.parse_args()
+    notes_dir = args.notes_dir
+    text_truth = args.text_truth or (notes_dir / "text_truth_dev.json")
+    tag = args.tag
     if not 1 <= args.workers <= 8:
         ap.error("workers must be 1..8")
 
@@ -157,7 +163,7 @@ def main() -> int:
             print(f"[sql] {pid[:8]} {protocol_id.replace('PROTO-', '')} -> {out['decision']}",
                   flush=True)
     sql_rows.sort(key=lambda r: (r["protocol_id"], r["patient_id"]))
-    sql_out = results_dir / "text_only_dev_sql.jsonl"
+    sql_out = results_dir / f"text_only_dev{tag}_sql.jsonl"
     sql_out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in sql_rows),
                        encoding="utf-8")
 
@@ -179,7 +185,7 @@ def main() -> int:
             plan = notes_plans[proto["protocol_id"]]
             for pid in dev:
                 futures[pool.submit(_run_notes_case, pid, proto["protocol_id"], plan, aso,
-                                    terminology, "T-NOTES")] = (pid, proto["protocol_id"])
+                                    terminology, "T-NOTES", str(notes_dir))] = (pid, proto["protocol_id"])
         for fut in as_completed(futures):
             pid, protocol_id = futures[fut]
             try:
@@ -192,7 +198,7 @@ def main() -> int:
             print(f"[notes] {pid[:8]} {protocol_id.replace('PROTO-', '')} -> {out['decision']}",
                   flush=True)
     notes_rows.sort(key=lambda r: (r["protocol_id"], r["patient_id"]))
-    notes_out = results_dir / "text_only_dev_notes.jsonl"
+    notes_out = results_dir / f"text_only_dev{tag}_notes.jsonl"
     notes_out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in notes_rows),
                          encoding="utf-8")
 
@@ -211,14 +217,14 @@ def main() -> int:
                      "patients": len(dev), "protocols": len(protocols)}
     if args.limit == 0:
         summary["T-SQL"] = evaluate(dev_truth_path, sql_out,
-                                    results_dir / "results_text_only_dev_sql.csv")["T-SQL"]
-        summary["T-NOTES"] = evaluate(TEXT_TRUTH, notes_out,
-                                      results_dir / "results_text_only_dev_notes.csv")["T-NOTES"]
+                                    results_dir / f"results_text_only_dev{tag}_sql.csv")["T-SQL"]
+        summary["T-NOTES"] = evaluate(text_truth, notes_out,
+                                      results_dir / f"results_text_only_dev{tag}_notes.csv")["T-NOTES"]
 
     # 逐条款状态对比
     for arm, truth_path, rows in (
         ("T-SQL", dev_truth_path, sql_rows),
-        ("T-NOTES", TEXT_TRUTH, notes_rows),
+        ("T-NOTES", text_truth, notes_rows),
     ):
         truth = {(r["patient_id"], r["protocol_id"]): r
                  for r in json.loads(truth_path.read_text(encoding="utf-8"))["records"]}
@@ -248,7 +254,7 @@ def main() -> int:
             "decision_mismatches": mismatches,
         })
 
-    out_summary = results_dir / "summary_text_only_dev.json"
+    out_summary = results_dir / f"summary_text_only_dev{tag}.json"
     out_summary.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2))

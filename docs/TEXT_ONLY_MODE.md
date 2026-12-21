@@ -130,3 +130,60 @@ python -m src.agent.run --protocol protocols_text/PROTO-TRIAL-OBESITY-001.json \
   「先抽事实表 → 确定性裁决 → 再 LLM 复核」两段式或加入自检规则。
 - 文书里 `Conditions ... include ...` 的列表是否穷尽存在语义模糊（数据侧只列了至多 3 条诊断）；
   本模式按「病历中未记录 = not_met」处理，正式实验前需与数据侧确认该约定。
+
+---
+
+# v2 完整文本基线 `data/p1_text_dev_complete`（2026-12-22）
+
+队友新增的完整转写语料：20 dev 患者、**1,027 份就诊文书 + 269 份挂号文书**（逐条写出可见库里
+939 诊断 / 795 药物 / 3,687 操作 / 18,369 观察 / 260 免疫接种），并写入 DOB 与就诊年龄；
+最大一例 `998b314f` 有 **272 份文书、约 1.65 MB 纯文本**（原先 notes 模式整份拼入一次
+prompt 的做法不可行，且 README 也提示需检查请求长度与覆盖口径）。
+
+## 针对该数据形式的改动（`src/agent/notes.py`）
+
+1. **确定性逐行检索候选，不再整份病历进 prompt**：`retrieve_candidates()`
+   - 扫描患者**全部文书/全部行**，按概念编码（如 `8480-6`）或收紧后的概念关键词
+     （去掉 blood/body/pressure/primary 等通用词；不再从术语描述取词，避免复方药名污染）
+     匹配；按类别优先保留对应记录类型前缀（`Diagnosis entry` / `Medication order` /
+     `Observation entry` / `Procedure entry`），排除药物行 `reason ...` 对诊断的误命中；
+   - 丢弃行日期 > as_of 的行；「最新」类条款只保留时间窗内、按日期从新到旧最多 **8** 条；
+     诊断/操作存在性最多 15 条、其他最多 30 条；
+   - 覆盖账本 `exhaustive=true` 现在有真实依据：全文逐行扫描（trace 记
+     `documents_count` / `retrieval.lines_scanned` / `candidate_lines`）。
+2. **结构化转写行的确定性解析快路径**：`parse_structured_candidates()`
+   - 识别 `Observation entry ... = 140.0 mm[Hg]; type numeric; parsed numeric 140.0`
+     与 `... = Medicare; type text`、`Diagnosis entry ... onset DATE`、
+     `Medication order ... started DATE` 等行，直接生成 Evidence（无需 LLM）；
+   - 不可识别的候选行（如旧版摘要式文书）才交 LLM 抽取；LLM 漏抽时对剩余条款再聚焦重试一次，
+     仍由逐字 quote/日期/数值校验兜底。
+3. **年龄用 DOB 精确计算**：优先解析文书中 `Date of birth: YYYY-MM-DD`（精确到日），
+   无 DOB 时回退旧的 `NN y/o` 可行区间逻辑。
+4. 旧摘要式语料 `data/p1_clinical_text_dev` 保持兼容（旧格式无结构化前缀 → LLM 路径）。
+
+## 结果（`data/p1_text_dev_complete`，20 人 × 4 text-only 协议 = 80 例）
+
+产物带 `_complete` 后缀：`results/text_only_dev_complete_notes.jsonl`、
+`results/results_text_only_dev_complete_notes.csv`、`results/summary_text_only_dev_complete.json`；
+`results/text_only_dev_complete_sql.jsonl` 为同协议 SQL 模式。
+
+| 模式 | 对照真值 | 决策一致 | 条款一致 | unsupported | false exclusion | review |
+|---|---|---:|---:|---:|---:|---:|
+| `T-NOTES`（完整文本） | 完整文本 dev 真值 | **80/80** | **380/380** | 0/12 | 0/21 | 12/80 (15%) |
+| `T-SQL`（同协议 + SQLite） | 结构化 dev 真值 | **80/80** | **380/380** | 0/12 | 0/21 | 12/80 (15%) |
+
+- 完整文本可见真值（provenance 重算）与结构化 dev 真值 **0 差异**（80/80 记录），
+  因为每条可见记录都写进了文书；
+- `T-NOTES` 逐患者 **0 次 LLM 调用**（全部由确定性候选检索 + 结构化行解析 + 确定性裁决完成）；
+  最大患者 272 份文书 / 21,646 行被逐行扫描，候选中最多 33 行、单次 prompt 约 1–5k tokens；
+- 759 条证据 `quote` 逐字回查全部一致；review 12/80 恰为 4 位被删 SBP 的 dev 患者 × 5 个 SBP 条款；
+- 旧语料 `data/p1_clinical_text_dev` 复测仍 80/80（76 例需 LLM 抽证据，145.5k prompt / 65.7k completion tokens）；
+- 全量测试 127 个通过（新增 3 个 complete 语料用例：记录类型过滤/时间窗/上限、DOB 精确年龄、大语料候选择优）。
+
+## 仍待确认 / 局限
+
+- 完整文本是「合成 EHR 的完整转写」，不是自然医生文风；但在这个形式下 notes 模式已经
+  不再依赖 LLM 抽证据，等价于对文本做一次确定性 ETL + 同一套确定性裁决器。
+- 文本测试集与独立标注仍未提供；上述仅为 dev 20 人 × 4 协议的验证（模型 qwen 重跑仍需实验侧）。
+- 「最新」类候选只保留窗内最新 8 条：对 P1 四协议（最新值/存在性）充分；若未来有
+  「最近两次均值」「任意阈值」类条款需扩展候选窗口（`MAX_LATEST_CANDIDATES` / `MAX_OTHER_CANDIDATES`）。
