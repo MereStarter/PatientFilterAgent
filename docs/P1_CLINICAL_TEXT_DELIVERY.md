@@ -4,6 +4,8 @@
 
 [原始文本开发集](P1_TEXT_DEV_DELIVERY.md) 逐行把 Synthea 数据改写成句子；[风格增强版](P1_TEXT_STYLE_DELIVERY.md) 改了标题和段落，但仍像字段清单。本版进一步按临床记录常见的就诊背景、病史、客观数据和订单组织内容，保留有日期的既往测量摘录；保险答复放到独立的登记记录里，不冒充医生写在临床评估中。参考 [SOAP 文书格式说明](https://health.maryland.gov/bacc/Documents/SOAP%20Note%20Template.pdf) 和 [MIMIC-IV-Note 的文书类型说明](https://mimic.mit.edu/docs/iv/modules/note/)，**只借鉴组织形式，没有复制受限病历或公开病例的文字**。
 
+**这里的“参考 SOAP”仅指借鉴部分栏目组织方式，不表示五种写法都是 SOAP，也不表示任何一份构成完整 SOAP 医生文书。**
+
 这一版仍是源于 **Synthea 的合成资料**，不是医生实际撰写或真实患者去标识化病历。可见库沿用 Synthea 源码提交 `0857400eacbbecc5a67c7d05740efa227d22db39`、seed `20261220`、筛查基准日 `2026-12-15`。只使用 P1 已公开的 20 位 `development` 患者；测试患者未进入本包。
 
 ## 文件
@@ -12,6 +14,20 @@
 - `data/p1_clinical_text_dev/registration/<patient_id>/*.txt`：**51 条登记记录**，承载原文书中的主要保险答复。这是病历可见的答复，**不代表保险权益已核验或报销获批**。
 - `manifest.json`：评估侧文件清单、来源哈希、样式和文件哈希；`provenance.json`：评估侧字符位置与可见库行主键。Agent 的文本输入只包括上述 `.txt`，不能读取索引、SQLite 或真值。
 - `scripts/build_p1_clinical_text.py`、`scripts/validate_p1_clinical_text.py`：确定性构建和事实核验脚本。
+
+## 五种写法与 SOAP 的关系
+
+SOAP 指 **S**ubjective（患者报告的症状与病史）、**O**bjective（可核验的体征和检查）、**A**ssessment（临床判断）、**P**lan（后续处理计划）。本数据中的病史主要是病历里已有的诊断，测量可放在 O 类栏目；药物订单和操作记录不等于完整的 P。源库缺少真实的主诉、查体、临床判断和后续计划，因此不能据此填出 S、A、P。
+
+| `style_id` | 数量 | 实际写法 | 与 SOAP 的关系 |
+| --- | ---: | --- | --- |
+| `progress` | 36 | 按就诊背景、已记录诊断、客观数据和订单分节的门诊记录 | 仅部分栏目近似 O / 问题列表，非完整 SOAP |
+| `narrative` | 25 | 将同类事实连成短段落的门诊记录 | 叙述体，不按 S/O/A/P 分节 |
+| `brief` | 19 | 使用 `Hx`、`SBP`、`HbA1c` 等常见缩写的简短门诊摘录 | 简短记录，不按 S/O/A/P 分节 |
+| `discharge` | 5 | 分节的住院与出院记录摘录 | 出院文书类型，不是 SOAP |
+| `discharge_narrative` | 1 | 连贯段落式住院与出院记录摘录 | 出院文书类型，不是 SOAP |
+
+另有 **51 条 `registration` 登记记录**，是行政记录，不属于上述五种临床写法，也不是 SOAP。
 
 例如 [一份带历史测量的简短就诊记录](../data/p1_clinical_text_dev/notes/0547b8b3-8fc9-b430-366e-81e1817dc14b/03_2025-12-30_visit_note.txt) 对照该患者 2023 年的 HbA1c；[一份有就诊原因的记录](../data/p1_clinical_text_dev/notes/ff4e0397-7911-6919-5932-4075a1e87759/04_2026-12-10_visit_note.txt) 只呈现源库明确记载的原因；[一份出院摘录](../data/p1_clinical_text_dev/notes/20919ab9-abba-d859-1152-e01116610d4e/03_2025-02-07_discharge_summary.txt) 把住院原因、记录的诊断、处方订单与操作分开；[对应登记记录](../data/p1_clinical_text_dev/registration/0547b8b3-8fc9-b430-366e-81e1817dc14b/03_2025-12-30_registration.txt) 单列主要保险答复。
 
