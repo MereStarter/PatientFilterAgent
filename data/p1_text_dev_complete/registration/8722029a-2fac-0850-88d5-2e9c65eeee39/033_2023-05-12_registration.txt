@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Age at encounter: 78 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 8722029a-2fac-0850-f044-d2a6fd12059f began 2023-05-12T13:18:42Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
 

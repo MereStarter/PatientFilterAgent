@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Age at encounter: 26 y/o. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 8c075d48-1c25-c094-b7ee-dd596d3ccb14 began 2016-03-12T08:38:34Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
 

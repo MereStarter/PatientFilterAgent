@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Age at encounter: 61 y/o. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter 20919ab9-abba-d859-feb7-af4001334b98 began 2019-11-30T23:04:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

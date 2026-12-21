@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Age at encounter: 22 y/o. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter d4191980-538c-82bd-6adf-2a6e8bea7adc began 2019-01-26T10:50:05Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

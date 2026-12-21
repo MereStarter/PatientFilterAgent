@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Age at encounter: 28 y/o. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
 
 Encounter ff4e0397-7911-6919-845f-b742741b0f07 began 2023-10-05T22:11:55Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

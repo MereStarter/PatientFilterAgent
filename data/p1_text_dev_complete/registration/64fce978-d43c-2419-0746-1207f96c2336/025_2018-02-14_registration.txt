@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Age at encounter: 68 y/o. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 64fce978-d43c-2419-217d-0adaf187b12b began 2018-02-14T09:49:34Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
 

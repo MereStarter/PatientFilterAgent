@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Age at encounter: 40 y/o. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
 
 Encounter da39f7fb-e1f9-52b4-fe96-5ba86c3887d6 began 2019-03-13T21:46:53Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

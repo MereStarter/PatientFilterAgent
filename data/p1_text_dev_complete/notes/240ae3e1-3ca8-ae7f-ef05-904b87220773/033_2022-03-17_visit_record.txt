@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Age at encounter: 24 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter 240ae3e1-3ca8-ae7f-73b0-83a28178f84e began 2022-03-17T08:08:43Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
 

@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Age at encounter: 15 y/o. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
 
 Encounter 64248d58-4549-917d-accb-132aa5dad8a7 began 2020-08-01T18:51:33Z; class: ambulatory; recorded as Outpatient procedure (procedure) (SNOMED code 371883000).
 

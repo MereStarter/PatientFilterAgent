@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Age at encounter: 13 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter a186a737-4128-0da0-32f2-c1cc541ab897 began 2008-05-11T13:51:07Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
 

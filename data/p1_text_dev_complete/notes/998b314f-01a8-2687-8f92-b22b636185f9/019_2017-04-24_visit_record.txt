@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Age at encounter: 64 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter 998b314f-01a8-2687-74db-c5f8aaa5ec4a began 2017-04-24T02:41:55Z; class: inpatient; recorded as Admission to ward (procedure) (SNOMED code 305342007).
 

@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Age at encounter: 15 y/o. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
 
 Encounter af35a5f8-5eb0-a0d3-8af4-7ae9ec51b5e8 began 2021-05-22T12:27:48Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
 

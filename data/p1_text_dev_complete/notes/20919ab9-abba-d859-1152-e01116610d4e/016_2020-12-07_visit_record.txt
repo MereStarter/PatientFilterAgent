@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Age at encounter: 62 y/o. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter 20919ab9-abba-d859-ce7b-d89e9d08f860 began 2020-12-07T23:04:34Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
 

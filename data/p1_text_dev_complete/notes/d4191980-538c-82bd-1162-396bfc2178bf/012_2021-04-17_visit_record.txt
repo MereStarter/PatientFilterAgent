@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Age at encounter: 24 y/o. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter d4191980-538c-82bd-10ce-4447118eab40 began 2021-04-17T10:50:05Z; class: outpatient; recorded as Administration of vaccine to produce active immunity (procedure) (SNOMED code 33879002).
 

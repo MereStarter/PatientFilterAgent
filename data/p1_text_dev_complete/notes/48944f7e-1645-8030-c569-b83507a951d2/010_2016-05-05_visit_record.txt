@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Age at encounter: 54 y/o. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
 
 Encounter 48944f7e-1645-8030-bbdc-0a4a08329af1 began 2016-05-05T16:50:24Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
 

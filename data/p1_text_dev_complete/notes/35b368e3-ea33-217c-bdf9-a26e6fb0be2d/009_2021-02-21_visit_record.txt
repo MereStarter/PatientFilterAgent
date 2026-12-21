@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Age at encounter: 40 y/o. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
 
 Encounter 35b368e3-ea33-217c-db10-6f8792034298 began 2021-02-21T14:12:35Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
 

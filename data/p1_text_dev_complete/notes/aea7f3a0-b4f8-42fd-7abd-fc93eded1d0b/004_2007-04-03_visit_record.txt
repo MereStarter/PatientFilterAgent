@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Age at encounter: 53 y/o. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
 
 Encounter aea7f3a0-b4f8-42fd-3e28-e17072bbcb6f began 2007-04-03T03:06:21Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
 

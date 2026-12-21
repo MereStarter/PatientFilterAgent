@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Age at encounter: 26 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter a186a737-4128-0da0-45cf-58d59e85c795 began 2022-02-11T06:51:07Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
 

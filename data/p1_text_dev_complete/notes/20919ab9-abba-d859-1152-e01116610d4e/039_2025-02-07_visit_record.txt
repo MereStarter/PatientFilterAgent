@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Age at encounter: 66 y/o. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter 20919ab9-abba-d859-a3b1-8c38f6cf9d6d began 2025-02-07T01:26:32Z; class: inpatient; recorded as Admission to surgical transplant department (procedure) (SNOMED code 305432006).
 

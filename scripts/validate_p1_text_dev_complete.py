@@ -5,6 +5,7 @@ import argparse
 import json
 import sqlite3
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 from build_p1_text_dev_complete import AS_OF, CUTOFF, SPECS, sha, value
@@ -16,7 +17,7 @@ def check(db_path: Path, cohort_path: Path, removed_path: Path, outdir: Path) ->
     provenance = json.loads((outdir / "provenance.json").read_text(encoding="utf-8"))
     ids = set(cohort["development"])
     assert len(ids) == manifest["patient_count"] == 20
-    assert manifest["version"] == "p1-text-dev-complete-v1"
+    assert manifest["version"] == "p1-text-dev-complete-v2"
     assert manifest["split"] == "development" and manifest["as_of"] == AS_OF
     assert manifest["source_db_sha256"] == sha(db_path)
     assert manifest["cohort_sha256"] == sha(cohort_path)
@@ -53,6 +54,10 @@ def check(db_path: Path, cohort_path: Path, removed_path: Path, outdir: Path) ->
             text = path.read_text(encoding="utf-8")
             person = db.execute("SELECT birthdate FROM patients WHERE patient_id=?", (patient,)).fetchone()
             assert person and f"Date of birth: {person['birthdate']}" in text
+            born = date.fromisoformat(person["birthdate"])
+            visited = date.fromisoformat(item["date"])
+            age = visited.year - born.year - ((visited.month, visited.day) < (born.month, born.day))
+            assert f"Age at encounter: {age} y/o" in text
             assert patient in text and item["encounter_id"] in text
             span_info = provenance[item["note_id"]]
             assert span_info["path"] == item["path"]

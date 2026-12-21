@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Age at encounter: 18 y/o. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
 
 Encounter af35a5f8-5eb0-a0d3-4173-189be039118d began 2024-12-03T23:27:48Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
 

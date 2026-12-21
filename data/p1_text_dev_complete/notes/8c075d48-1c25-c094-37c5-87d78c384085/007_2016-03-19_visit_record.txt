@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Age at encounter: 26 y/o. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 8c075d48-1c25-c094-0c09-df935d3fc8c2 began 2016-03-19T08:38:34Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
 

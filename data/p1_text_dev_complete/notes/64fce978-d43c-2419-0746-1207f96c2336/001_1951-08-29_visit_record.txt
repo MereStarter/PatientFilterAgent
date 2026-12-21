@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Age at encounter: 1 y/o. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 64fce978-d43c-2419-cf07-784e371db85b began 1951-08-29T09:49:34Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
 

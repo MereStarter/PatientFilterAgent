@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Age at encounter: 30 y/o. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
 
 Encounter ff4e0397-7911-6919-3792-d13da4f95dca began 2025-10-03T23:11:55Z; class: emergency; recorded as Emergency hospital admission for asthma (procedure) (SNOMED code 183478001).
 

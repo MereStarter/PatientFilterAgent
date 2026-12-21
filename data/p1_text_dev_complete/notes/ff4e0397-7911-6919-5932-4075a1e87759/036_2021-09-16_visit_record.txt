@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Age at encounter: 26 y/o. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
 
 Encounter ff4e0397-7911-6919-95f4-5e8566c08f99 began 2021-09-16T22:11:55Z; class: outpatient; recorded as Administration of vaccine to produce active immunity (procedure) (SNOMED code 33879002).
 

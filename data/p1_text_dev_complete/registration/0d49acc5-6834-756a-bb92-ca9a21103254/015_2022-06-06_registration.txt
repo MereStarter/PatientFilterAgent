@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Age at encounter: 44 y/o. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
 
 Encounter 0d49acc5-6834-756a-2130-12c207e6beb0 began 2022-06-06T19:54:26Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

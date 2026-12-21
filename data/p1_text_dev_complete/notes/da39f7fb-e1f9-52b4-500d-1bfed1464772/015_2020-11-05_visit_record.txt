@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Age at encounter: 42 y/o. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
 
 Encounter da39f7fb-e1f9-52b4-943b-94077e09c346 began 2020-11-05T22:28:32Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
 

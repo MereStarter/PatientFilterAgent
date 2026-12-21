@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Age at encounter: 31 y/o. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
 
 Encounter ff4e0397-7911-6919-3aa3-55f1a173bd52 began 2026-02-02T05:51:27Z; class: inpatient; recorded as Drug rehabilitation and detoxification (regime/therapy) (SNOMED code 56876005).
 

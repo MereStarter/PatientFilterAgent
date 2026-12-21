@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Age at encounter: 18 y/o. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
 
 Encounter af35a5f8-5eb0-a0d3-c3b9-214ac2a5198e began 2024-06-08T12:27:48Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

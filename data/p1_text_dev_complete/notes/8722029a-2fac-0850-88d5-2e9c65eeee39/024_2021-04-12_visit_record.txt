@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Age at encounter: 76 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 8722029a-2fac-0850-7aa7-65ef837f78e6 began 2021-04-12T13:18:42Z; class: ambulatory; recorded as Follow-up encounter (procedure) (SNOMED code 390906007).
 

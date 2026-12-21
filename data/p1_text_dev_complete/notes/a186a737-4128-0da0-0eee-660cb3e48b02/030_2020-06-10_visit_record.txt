@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Age at encounter: 25 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter a186a737-4128-0da0-b7b4-0dcde4416d19 began 2020-06-10T14:37:49Z; class: inpatient; recorded as Admission to surgical department (procedure) (SNOMED code 305408004).
 

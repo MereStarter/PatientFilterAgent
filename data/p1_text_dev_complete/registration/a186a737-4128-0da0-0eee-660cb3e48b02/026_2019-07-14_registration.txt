@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Age at encounter: 24 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
 
 Encounter a186a737-4128-0da0-2b93-13d293414c99 began 2019-07-14T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

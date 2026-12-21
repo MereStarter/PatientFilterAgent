@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Age at encounter: 42 y/o. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
 
 Encounter 0d49acc5-6834-756a-0a0f-3062ac4acb5f began 2020-07-23T21:54:26Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
 

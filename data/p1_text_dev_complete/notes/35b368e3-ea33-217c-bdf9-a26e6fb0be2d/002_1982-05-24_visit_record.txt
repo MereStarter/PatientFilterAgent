@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Age at encounter: 1 y/o. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
 
 Encounter 35b368e3-ea33-217c-7479-f87b075d8f4f began 1982-05-24T11:12:35Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
 

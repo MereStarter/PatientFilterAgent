@@ -1,6 +1,6 @@
 ENCOUNTER RECORD
 
-Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Age at encounter: 46 y/o. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 281509f7-d367-59e6-2c95-fc13a37752cd began 2018-01-18T05:22:25Z; class: outpatient; recorded as Patient encounter procedure (procedure) (SNOMED code 308335008).
 

@@ -1,6 +1,6 @@
 REGISTRATION RECORD
 
-Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Age at encounter: 81 y/o. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
 
 Encounter 8722029a-2fac-0850-3e48-993673ce5c75 began 2026-05-08T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
 

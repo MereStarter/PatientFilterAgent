@@ -6,6 +6,7 @@ import hashlib
 import json
 import sqlite3
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 AS_OF = "2026-12-15"
@@ -47,10 +48,14 @@ class Document:
 
 
 def patient_header(doc: Document, person: sqlite3.Row, encounter: sqlite3.Row) -> None:
+    born = date.fromisoformat(person["birthdate"])
+    visited = date.fromisoformat(encounter["start"][:10])
+    age = visited.year - born.year - ((visited.month, visited.day) < (born.month, born.day))
     doc.add(f"Patient {person['patient_id']}. Date of birth: {person['birthdate']}. "
+            f"Age at encounter: {age} y/o. "
             f"Sex: {value(person['gender'])}. Race: {value(person['race'])}. "
             f"Ethnicity: {value(person['ethnicity'])}. Marital status: {value(person['marital_status'])}.",
-            [ref("patients", "patient_id", person)])
+            [ref("patients", "patient_id", person), ref("encounters", "encounter_id", encounter)])
     event = (f"Encounter {encounter['encounter_id']} began {encounter['start']}; "
              f"class: {value(encounter['encounter_class'])}; "
              f"recorded as {value(encounter['description'])} "
@@ -179,7 +184,7 @@ def build(db_path: Path, cohort_path: Path, outdir: Path) -> dict:
     finally:
         db.close()
     metadata = {
-        "version": "p1-text-dev-complete-v1", "source": "P1 visible Synthea EHR only",
+        "version": "p1-text-dev-complete-v2", "source": "P1 visible Synthea EHR only",
         "source_db_sha256": sha(db_path), "cohort_sha256": sha(cohort_path),
         "as_of": AS_OF, "split": "development", "patient_count": len(patients),
         "document_count": len(manifest), "documents_by_kind": dict(document_counts),
