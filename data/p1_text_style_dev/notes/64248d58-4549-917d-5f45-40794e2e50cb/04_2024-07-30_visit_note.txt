@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb, age 19, sex M; seen 2024-07-30. The ambulatory encounter was recorded as Encounter for check up. The chart records these conditions: Adolescent idiopathic scoliosis.
+
+Medication orders entered at this encounter: sodium fluoride 0.0272 MG/MG Oral Gel. Procedures listed for this encounter: Dental consultation and report, Dental care, and Removal of supragingival plaque and calculus from all teeth using dental instrument.

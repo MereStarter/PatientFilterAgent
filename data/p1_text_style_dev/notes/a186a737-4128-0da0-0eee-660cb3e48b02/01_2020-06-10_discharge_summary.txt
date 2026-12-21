@@ -1,0 +1,9 @@
+DISCHARGE SUMMARY
+
+Patient ID: a186a737-4128-0da0-0eee-660cb3e48b02 | Age: 25 | Sex: F | Admission date: 2020-06-10
+
+Hospital stay
+Admitted 2020-06-10; discharged 2020-06-11. Admission record: Admission to surgical department.
+
+Recorded procedures
+Ligation of bilateral fallopian tubes; Postoperative care.

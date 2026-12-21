@@ -1,0 +1,13 @@
+OUTPATIENT NOTE
+
+2024-11-03  |  ID 35b368e3-ea33-217c-bdf9-a26e6fb0be2d  |  44 years  |  M
+
+Encounter: General examination of patient (wellness).
+
+Observed: BMI 27.8 kg/m2; Hemoglobin A1c 6.1 %.
+
+Chart problems: Body mass index 30+ - obesity; Anemia; Prediabetes.
+
+Procedure entries: Medication reconciliation; Assessment of health and social care needs; Assessment of substance use.
+
+Registration field, primary insurance: Medicare.

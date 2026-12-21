@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb, age 19, sex M; seen 2024-07-08. The ambulatory encounter was recorded as Encounter for symptom. The chart records these conditions: Streptococcal sore throat and Adolescent idiopathic scoliosis.
+
+Medication orders entered at this encounter: Penicillin V Potassium 500 MG Oral Tablet. Procedures listed for this encounter: Throat culture.

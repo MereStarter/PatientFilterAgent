@@ -1,0 +1,13 @@
+OUTPATIENT NOTE
+
+2025-07-02  |  ID aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b  |  71 years  |  M
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 94.0 mmHg; BMI 27.5 kg/m2.
+
+Chart problems: Hyperlipidemia; Ischemic heart disease; Body mass index 30+ - obesity.
+
+Procedure entries: Assessment of health and social care needs; Assessment of anxiety; Assessment using Morse Fall Scale.
+
+Registration field, primary insurance: I choose not to answer this question.

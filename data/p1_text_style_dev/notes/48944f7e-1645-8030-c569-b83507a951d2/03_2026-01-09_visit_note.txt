@@ -1,0 +1,21 @@
+ENCOUNTER NOTE
+
+Service date: 2026-01-09 | Patient ID: 48944f7e-1645-8030-c569-b83507a951d2 | Age: 64 | Sex: F
+
+Encounter
+Class: wellness. Recorded description: General examination of patient.
+
+Recorded conditions
+Osteoarthritis of knee; Hyperlipidemia; Ischemic heart disease.
+
+Objective measurements
+Systolic blood pressure 117.0 mmHg; BMI 25.4 kg/m2; Hemoglobin A1c 6.3 %.
+
+Medication orders
+Hydrochlorothiazide 25 MG Oral Tablet.
+
+Procedure record
+Assessment of health and social care needs; Screening for domestic abuse; Depression screening.
+
+Registration
+Primary insurance response: Private insurance.

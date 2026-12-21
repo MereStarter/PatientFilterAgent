@@ -1,0 +1,15 @@
+OUTPATIENT NOTE
+
+2024-04-13  |  ID 8c075d48-1c25-c094-37c5-87d78c384085  |  34 years  |  M
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 112.0 mmHg; BMI 28.8 kg/m2.
+
+Chart problems: Body mass index 30+ - obesity.
+
+Procedure entries: Medication reconciliation; Assessment of health and social care needs; Depression screening.
+
+Orders, medication: Ibuprofen 400 MG Oral Tablet [Ibu].
+
+Registration field, primary insurance: Private insurance.

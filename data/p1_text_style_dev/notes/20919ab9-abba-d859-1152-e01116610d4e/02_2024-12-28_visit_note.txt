@@ -1,0 +1,21 @@
+ENCOUNTER NOTE
+
+Service date: 2024-12-28 | Patient ID: 20919ab9-abba-d859-1152-e01116610d4e | Age: 66 | Sex: M
+
+Encounter
+Class: wellness. Recorded description: General examination of patient.
+
+Recorded conditions
+Leukemia  disease; Ischemic heart disease; Acute non-ST segment elevation myocardial infarction.
+
+Objective measurements
+Systolic blood pressure 110.0 mmHg; BMI 27.2 kg/m2.
+
+Medication orders
+Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+Procedure record
+Medication reconciliation; Digital examination of rectum; Assessment of health and social care needs.
+
+Registration
+Primary insurance response: Medicare.

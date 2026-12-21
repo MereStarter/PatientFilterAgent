@@ -1,0 +1,15 @@
+OUTPATIENT NOTE
+
+2025-01-03  |  ID 48944f7e-1645-8030-c569-b83507a951d2  |  63 years  |  F
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 114.0 mmHg; BMI 25.4 kg/m2; Hemoglobin A1c 6.0 %.
+
+Chart problems: Osteoarthritis of knee; Hyperlipidemia; Ischemic heart disease.
+
+Procedure entries: Assessment of health and social care needs; Assessment of anxiety; Depression screening.
+
+Orders, medication: Hydrochlorothiazide 25 MG Oral Tablet.
+
+Registration field, primary insurance: Private insurance.

@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b, age 72, sex M; seen 2026-07-29. The ambulatory encounter was recorded as Follow-up encounter. The chart records these conditions: Hyperlipidemia, Ischemic heart disease, and Body mass index 30+ - obesity.
+
+Medication orders entered at this encounter: Simvastatin 10 MG Oral Tablet.

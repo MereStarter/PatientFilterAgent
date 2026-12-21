@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085, age 35, sex M; seen 2025-04-19. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Body mass index 30+ - obesity.
+
+The recorded primary insurance response was Private insurance. Measurements from this encounter: Systolic blood pressure 115.0 mmHg and BMI 29.3 kg/m2. Medication orders entered at this encounter: Ibuprofen 400 MG Oral Tablet [Ibu]. Procedures listed for this encounter: Medication reconciliation, Assessment of health and social care needs, and Assessment of anxiety.

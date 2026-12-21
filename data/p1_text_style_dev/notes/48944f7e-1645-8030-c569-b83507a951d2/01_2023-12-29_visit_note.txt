@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2, age 62, sex F; seen 2023-12-29. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Osteoarthritis of knee, Hyperlipidemia, and Ischemic heart disease.
+
+The recorded primary insurance response was Private insurance. Measurements from this encounter: Systolic blood pressure 115.0 mmHg, BMI 25.4 kg/m2, and Hemoglobin A1c 6.0 %. Medication orders entered at this encounter: Hydrochlorothiazide 25 MG Oral Tablet. Procedures listed for this encounter: Assessment of health and social care needs, Depression screening, and Assessment of substance use.

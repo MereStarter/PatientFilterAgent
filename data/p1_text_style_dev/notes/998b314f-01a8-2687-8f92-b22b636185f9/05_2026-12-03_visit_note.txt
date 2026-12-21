@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9, age 73, sex F; seen 2026-12-03. The urgentcare encounter was recorded as Urgent care clinic (environment). The chart records these conditions: Nonproliferative diabetic retinopathy due to type II diabetes mellitus, Proteinuria due to type 2 diabetes mellitus, and Chronic kidney disease stage 3.
+
+The recorded primary insurance response was Medicare. Measurements from this encounter: Systolic blood pressure 110.0 mmHg, BMI 33.9 kg/m2, and Hemoglobin A1c 4.0 %. Medication orders entered at this encounter: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet and insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]. Procedures listed for this encounter: Assessment of health and social care needs, Assessment using Morse Fall Scale, and Depression screening.

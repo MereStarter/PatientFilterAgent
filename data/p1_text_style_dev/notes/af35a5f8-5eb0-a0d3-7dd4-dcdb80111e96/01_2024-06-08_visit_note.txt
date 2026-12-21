@@ -1,0 +1,15 @@
+OUTPATIENT NOTE
+
+2024-06-08  |  ID af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96  |  18 years  |  F
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 103.0 mmHg; BMI 24.1 kg/m2.
+
+Chart problems: Aortic valve regurgitation; Loss of teeth.
+
+Procedure entries: Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.
+
+Orders, medication: tramadol hydrochloride 50 MG Oral Tablet.
+
+Registration field, primary insurance: Private insurance.

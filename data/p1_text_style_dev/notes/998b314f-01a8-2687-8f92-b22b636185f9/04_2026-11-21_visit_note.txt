@@ -1,0 +1,15 @@
+ENCOUNTER NOTE
+
+Service date: 2026-11-21 | Patient ID: 998b314f-01a8-2687-8f92-b22b636185f9 | Age: 73 | Sex: F
+
+Encounter
+Class: ambulatory. Recorded description: Ophthalmic examination and evaluation.
+
+Recorded conditions
+Nonproliferative diabetic retinopathy due to type II diabetes mellitus; Proteinuria due to type 2 diabetes mellitus; Chronic kidney disease stage 3.
+
+Medication orders
+tropicamide 5 MG/ML Ophthalmic Solution.
+
+Procedure record
+Visual acuity testing; Intraocular pressure test; Ocular slit lamp examination.

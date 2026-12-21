@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39, age 81, sex F; seen 2026-07-31. The ambulatory encounter was recorded as Encounter for check up. The chart records these conditions: Gingivitis, Ischemic heart disease, and Hyperlipidemia.
+
+Medication orders entered at this encounter: sodium fluoride 0.0272 MG/MG Oral Gel. Procedures listed for this encounter: Dental consultation and report, Dental care, and Removal of supragingival plaque and calculus from all teeth using dental instrument.

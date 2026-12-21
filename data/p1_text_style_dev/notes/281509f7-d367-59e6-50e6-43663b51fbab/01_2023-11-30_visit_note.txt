@@ -1,0 +1,11 @@
+OUTPATIENT NOTE
+
+2023-11-30  |  ID 281509f7-d367-59e6-50e6-43663b51fbab  |  52 years  |  F
+
+Encounter: Encounter for check up (ambulatory).
+
+Chart problems: Gingivitis; Osteoarthritis of hip; Body mass index 30+ - obesity.
+
+Procedure entries: Dental consultation and report; Dental care; Removal of supragingival plaque and calculus from all teeth using dental instrument.
+
+Orders, medication: sodium fluoride 0.0272 MG/MG Oral Gel.

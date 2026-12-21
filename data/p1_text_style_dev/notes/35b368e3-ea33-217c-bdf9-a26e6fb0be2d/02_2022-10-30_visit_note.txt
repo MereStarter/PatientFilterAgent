@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d, age 42, sex M; seen 2022-10-30. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Body mass index 30+ - obesity, Anemia, and Prediabetes.
+
+The recorded primary insurance response was Medicare. Measurements from this encounter: Systolic blood pressure 149.0 mmHg, BMI 27.8 kg/m2, and Hemoglobin A1c 6.1 %. Procedures listed for this encounter: Assessment of health and social care needs and Assessment of anxiety.

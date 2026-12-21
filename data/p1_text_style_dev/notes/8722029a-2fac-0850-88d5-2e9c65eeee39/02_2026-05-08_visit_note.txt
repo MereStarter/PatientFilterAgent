@@ -1,0 +1,13 @@
+OUTPATIENT NOTE
+
+2026-05-08  |  ID 8722029a-2fac-0850-88d5-2e9c65eeee39  |  81 years  |  F
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 77.0 mmHg; BMI 28.7 kg/m2.
+
+Chart problems: Gingivitis; Ischemic heart disease; Hyperlipidemia.
+
+Procedure entries: Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.
+
+Registration field, primary insurance: Medicare.

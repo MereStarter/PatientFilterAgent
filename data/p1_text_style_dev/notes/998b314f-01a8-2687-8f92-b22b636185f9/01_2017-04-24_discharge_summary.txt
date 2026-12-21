@@ -1,0 +1,3 @@
+HOSPITAL DISCHARGE NOTE
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9, age 64, sex F; admitted 2017-04-24. The hospital record lists an admission on 2017-04-24 and discharge on 2017-04-25; the encounter was described as Admission to ward. The procedure record lists Postoperative procedure education, Walking exercise test, and Stair-climbing test.

@@ -1,0 +1,21 @@
+ENCOUNTER NOTE
+
+Service date: 2025-06-14 | Patient ID: af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96 | Age: 19 | Sex: F
+
+Encounter
+Class: wellness. Recorded description: General examination of patient.
+
+Recorded conditions
+Aortic valve regurgitation; Loss of teeth.
+
+Objective measurements
+Systolic blood pressure 110.0 mmHg; BMI 24.8 kg/m2.
+
+Medication orders
+tramadol hydrochloride 50 MG Oral Tablet.
+
+Procedure record
+Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.
+
+Registration
+Primary insurance response: Private insurance.

@@ -1,0 +1,15 @@
+OUTPATIENT NOTE
+
+2025-10-16  |  ID ff4e0397-7911-6919-5932-4075a1e87759  |  30 years  |  M
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 119.0 mmHg; BMI 26.3 kg/m2; Hemoglobin A1c 6.2 %.
+
+Chart problems: Gingivitis; Asthma; Anemia.
+
+Procedure entries: Assessment of health and social care needs; Depression screening; Patient referral for dental care.
+
+Orders, medication: albuterol 0.83 MG/ML Inhalation Solution; budesonide 0.25 MG/ML Inhalation Suspension.
+
+Registration field, primary insurance: None/uninsured.

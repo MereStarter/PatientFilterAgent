@@ -1,0 +1,9 @@
+ENCOUNTER NOTE
+
+Service date: 2021-04-04 | Patient ID: 35b368e3-ea33-217c-bdf9-a26e6fb0be2d | Age: 40 | Sex: M
+
+Encounter
+Class: outpatient. Recorded description: Administration of vaccine to produce active immunity.
+
+Recorded conditions
+Body mass index 30+ - obesity; Anemia; Prediabetes.

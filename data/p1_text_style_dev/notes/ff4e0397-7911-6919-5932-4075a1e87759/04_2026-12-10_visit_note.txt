@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759, age 31, sex M; seen 2026-12-10. The ambulatory encounter was recorded as Encounter for problem. The chart records these conditions: Asthma, Anemia, and Prediabetes.
+
+Procedures listed for this encounter: Rehabilitation therapy.

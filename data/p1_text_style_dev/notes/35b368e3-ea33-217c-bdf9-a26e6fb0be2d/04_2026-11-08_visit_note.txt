@@ -1,0 +1,18 @@
+ENCOUNTER NOTE
+
+Service date: 2026-11-08 | Patient ID: 35b368e3-ea33-217c-bdf9-a26e6fb0be2d | Age: 46 | Sex: M
+
+Encounter
+Class: wellness. Recorded description: General examination of patient.
+
+Recorded conditions
+Body mass index 30+ - obesity; Anemia; Prediabetes.
+
+Objective measurements
+BMI 27.8 kg/m2; Hemoglobin A1c 6.1 %.
+
+Procedure record
+Medication reconciliation; Assessment of health and social care needs.
+
+Registration
+Primary insurance response: Medicare.

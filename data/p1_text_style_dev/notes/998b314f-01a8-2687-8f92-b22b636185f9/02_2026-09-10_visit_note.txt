@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9, age 73, sex F; seen 2026-09-10. The outpatient encounter was recorded as Encounter for check up. The chart records these conditions: Nonproliferative diabetic retinopathy due to type II diabetes mellitus, Proteinuria due to type 2 diabetes mellitus, and Chronic kidney disease stage 3.
+
+Measurements from this encounter: Hemoglobin A1c 4.0 %. Medication orders entered at this encounter: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet and insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]. Procedures listed for this encounter: Medication reconciliation.

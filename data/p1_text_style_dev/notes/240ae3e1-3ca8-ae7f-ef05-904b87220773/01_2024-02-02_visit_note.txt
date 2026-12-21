@@ -1,0 +1,5 @@
+CLINICAL VISIT RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773, age 26, sex F; seen 2024-02-02. The outpatient encounter was recorded as Encounter for check up. The chart records these conditions: Streptococcal sore throat, Dependent drug abuse, and Impacted molars.
+
+The recorded primary insurance response was Private insurance. Measurements from this encounter: Systolic blood pressure 134.0 mmHg and BMI 24.5 kg/m2. Procedures listed for this encounter: Assessment of health and social care needs.

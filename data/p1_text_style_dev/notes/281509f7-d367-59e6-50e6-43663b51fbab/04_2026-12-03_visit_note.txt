@@ -1,0 +1,15 @@
+OUTPATIENT NOTE
+
+2026-12-03  |  ID 281509f7-d367-59e6-50e6-43663b51fbab  |  55 years  |  F
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 114.0 mmHg; BMI 28.2 kg/m2; Hemoglobin A1c 5.9 %.
+
+Chart problems: Gingivitis; Osteoarthritis of hip; Body mass index 30+ - obesity.
+
+Procedure entries: Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.
+
+Orders, medication: Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+Registration field, primary insurance: None/uninsured.

@@ -1,0 +1,11 @@
+OUTPATIENT NOTE
+
+2025-02-01  |  ID d4191980-538c-82bd-1162-396bfc2178bf  |  28 years  |  M
+
+Encounter: General examination of patient (wellness).
+
+Observed: BMI 29.9 kg/m2.
+
+Procedure entries: Assessment of health and social care needs; Assessment of anxiety; Screening for domestic abuse.
+
+Registration field, primary insurance: Private insurance.

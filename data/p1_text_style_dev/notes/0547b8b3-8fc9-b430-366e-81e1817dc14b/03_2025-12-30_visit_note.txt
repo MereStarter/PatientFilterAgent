@@ -1,0 +1,15 @@
+OUTPATIENT NOTE
+
+2025-12-30  |  ID 0547b8b3-8fc9-b430-366e-81e1817dc14b  |  44 years  |  M
+
+Encounter: General examination of patient (wellness).
+
+Observed: Systolic blood pressure 140.0 mmHg; BMI 29.5 kg/m2; Hemoglobin A1c 6.3 %.
+
+Chart problems: Anemia; Prediabetes.
+
+Procedure entries: Assessment of health and social care needs; Assessment of anxiety; Screening for domestic abuse.
+
+Orders, medication: 24 HR nicotine 0.292 MG/HR Transdermal System.
+
+Registration field, primary insurance: Private insurance.
