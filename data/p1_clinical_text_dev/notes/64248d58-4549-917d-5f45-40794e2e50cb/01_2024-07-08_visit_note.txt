@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2024-07-08 | Patient ID 64248d58-4549-917d-5f45-40794e2e50cb | 19 y/o M
+
+Visit context
+Ambulatory visit entered as Encounter for symptom. Recorded reason: Streptococcal sore throat.
+
+Charted conditions
+Streptococcal sore throat; Adolescent idiopathic scoliosis.
+
+Medication orders
+Penicillin V Potassium 500 MG Oral Tablet.
+
+Recorded procedures
+Throat culture.

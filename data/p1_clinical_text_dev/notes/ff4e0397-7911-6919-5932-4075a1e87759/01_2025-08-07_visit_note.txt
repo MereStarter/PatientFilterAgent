@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2025-08-07 | Patient ID ff4e0397-7911-6919-5932-4075a1e87759 | 30 y/o M
+
+Visit context
+Outpatient visit entered as Encounter for check up.
+
+Charted conditions
+Gingivitis; Asthma; Anemia.
+
+Objective data
+HbA1c 5.9%.
+
+Medication orders
+albuterol 0.83 MG/ML Inhalation Solution; budesonide 0.25 MG/ML Inhalation Suspension.

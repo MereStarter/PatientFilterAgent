@@ -1,0 +1,21 @@
+PROGRESS NOTE
+
+2026-12-03 | Patient ID 281509f7-d367-59e6-50e6-43663b51fbab | 55 y/o F
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Gingivitis; Osteoarthritis of hip; Body mass index 30+ - obesity.
+
+Objective data
+SBP 114.0 mmHg; BMI 28.2 kg/m2; HbA1c 5.9%.
+
+Prior recorded data
+Earlier chart excerpt (2025-11-27): SBP 116.0 mmHg; BMI 28.2 kg/m2; HbA1c 6.0%.
+
+Medication orders
+Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

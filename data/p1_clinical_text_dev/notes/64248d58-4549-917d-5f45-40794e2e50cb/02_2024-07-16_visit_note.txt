@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb: 19-year-old M, encounter dated 2024-07-16. Outpatient visit entered as Encounter for check up. Conditions appearing in the chart include Streptococcal sore throat and Adolescent idiopathic scoliosis.
+
+Documented measurements: SBP 126.0 mmHg; BMI 21.0 kg/m2. The procedure log includes Medication reconciliation, Assessment of health and social care needs, and Depression screening.

@@ -1,0 +1,18 @@
+PROGRESS NOTE
+
+2023-12-23 | Patient ID 20919ab9-abba-d859-1152-e01116610d4e | 65 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Ischemic heart disease; Acute non-ST segment elevation myocardial infarction.
+
+Objective data
+SBP 107.0 mmHg; BMI 27.2 kg/m2.
+
+Medication orders
+Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+Recorded procedures
+Assessment of health and social care needs; Assessment of anxiety; Assessment using Morse Fall Scale.

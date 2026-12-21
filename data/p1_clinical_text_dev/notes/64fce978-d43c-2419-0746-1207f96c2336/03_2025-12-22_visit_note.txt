@@ -1,0 +1,9 @@
+VISIT NOTE
+
+2025-12-22 | Patient ID 64fce978-d43c-2419-0746-1207f96c2336 | 76 y/o F
+
+Visit: Emergency visit entered as Emergency room admission. Recorded reason: Sprain (morphologic abnormality).
+
+Hx on chart: Sprain of ankle; Microalbuminuria due to type 2 diabetes mellitus; Chronic kidney disease stage 2.
+
+Medication order(s): Ibuprofen 200 MG Oral Tablet.

@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID 48944f7e-1645-8030-c569-b83507a951d2 | Encounter date 2025-01-03
+
+Primary insurance response recorded at registration: Private insurance.

@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID 35b368e3-ea33-217c-bdf9-a26e6fb0be2d | Encounter date 2022-10-30
+
+Primary insurance response recorded at registration: Medicare.

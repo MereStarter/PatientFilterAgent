@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2024-07-30 | Patient ID 64248d58-4549-917d-5f45-40794e2e50cb | 19 y/o M
+
+Visit context
+Ambulatory visit entered as Encounter for check up. Recorded reason: Patient referral for dental care.
+
+Charted conditions
+Adolescent idiopathic scoliosis.
+
+Medication orders
+sodium fluoride 0.0272 MG/MG Oral Gel.
+
+Recorded procedures
+Dental consultation and report; Dental care; Removal of supragingival plaque and calculus from all teeth using dental instrument.

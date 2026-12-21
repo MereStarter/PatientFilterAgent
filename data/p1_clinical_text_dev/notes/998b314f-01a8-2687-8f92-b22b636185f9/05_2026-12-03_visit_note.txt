@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9: 73-year-old F, encounter dated 2026-12-03. Urgentcare visit entered as Urgent care clinic (environment). Conditions appearing in the chart include Nonproliferative diabetic retinopathy due to type II diabetes mellitus, Proteinuria due to type 2 diabetes mellitus, and Chronic kidney disease stage 3.
+
+Documented measurements: SBP 110.0 mmHg; BMI 33.9 kg/m2; HbA1c 4.0%. Earlier chart excerpt (2026-10-01): SBP 103.0 mmHg; BMI 33.9 kg/m2; HbA1c 4.0%. A medication order was recorded for 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet and insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]. The procedure log includes Assessment of health and social care needs, Assessment using Morse Fall Scale, and Depression screening.

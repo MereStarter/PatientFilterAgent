@@ -1,0 +1,7 @@
+VISIT NOTE
+
+2024-07-23 | Patient ID 64248d58-4549-917d-5f45-40794e2e50cb | 19 y/o M
+
+Visit: Wellness visit entered as General examination of patient.
+
+Hx on chart: Adolescent idiopathic scoliosis.

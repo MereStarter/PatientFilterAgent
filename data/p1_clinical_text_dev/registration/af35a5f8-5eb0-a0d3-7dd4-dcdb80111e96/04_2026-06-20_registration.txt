@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96 | Encounter date 2026-06-20
+
+Primary insurance response recorded at registration: Private insurance.

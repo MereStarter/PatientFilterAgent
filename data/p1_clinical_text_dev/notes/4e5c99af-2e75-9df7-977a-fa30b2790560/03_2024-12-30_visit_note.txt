@@ -1,0 +1,13 @@
+VISIT NOTE
+
+2024-12-30 | Patient ID 4e5c99af-2e75-9df7-977a-fa30b2790560 | 42 y/o F
+
+Visit: Wellness visit entered as General examination of patient.
+
+Hx on chart: Essential hypertension.
+
+Vitals/labs: SBP 109.0 mmHg; BMI 27.3 kg/m2.
+
+Medication order(s): amLODIPine 2.5 MG Oral Tablet; Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet.
+
+Procedure log: Assessment of health and social care needs; Depression screening.

@@ -1,0 +1,21 @@
+PROGRESS NOTE
+
+2026-01-05 | Patient ID 4e5c99af-2e75-9df7-977a-fa30b2790560 | 43 y/o F
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Gingivitis; Essential hypertension.
+
+Objective data
+SBP 107.0 mmHg; BMI 27.3 kg/m2.
+
+Prior recorded data
+Earlier chart excerpt (2024-12-30): SBP 109.0 mmHg; BMI 27.3 kg/m2.
+
+Medication orders
+amLODIPine 2.5 MG Oral Tablet; Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet; Hydrochlorothiazide 25 MG Oral Tablet.
+
+Recorded procedures
+Assessment of health and social care needs; Assessment of anxiety; Screening for domestic abuse.

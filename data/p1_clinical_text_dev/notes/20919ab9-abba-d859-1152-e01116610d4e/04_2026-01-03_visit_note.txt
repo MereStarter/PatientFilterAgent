@@ -1,0 +1,21 @@
+PROGRESS NOTE
+
+2026-01-03 | Patient ID 20919ab9-abba-d859-1152-e01116610d4e | 67 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+History of autologous bone marrow transplant; Leukemia  disease; Ischemic heart disease.
+
+Objective data
+SBP 111.0 mmHg; BMI 27.2 kg/m2.
+
+Prior recorded data
+Earlier chart excerpt (2024-12-28): SBP 110.0 mmHg; BMI 27.2 kg/m2.
+
+Medication orders
+Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

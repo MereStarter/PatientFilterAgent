@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772: 46-year-old M, encounter dated 2025-04-16. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Anemia and Prediabetes.
+
+Documented measurements: SBP 109.0 mmHg; BMI 28.0 kg/m2; HbA1c 6.1%. Earlier chart excerpt (2024-04-10): SBP 111.0 mmHg; BMI 28.0 kg/m2; HbA1c 6.4%. A medication order was recorded for Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet, 72 HR Fentanyl 0.025 MG/HR Transdermal System, and Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]. The procedure log includes Medication reconciliation, Assessment of health and social care needs, and Assessment of substance use.

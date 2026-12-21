@@ -1,0 +1,9 @@
+PROGRESS NOTE
+
+2021-04-04 | Patient ID 35b368e3-ea33-217c-bdf9-a26e6fb0be2d | 40 y/o M
+
+Visit context
+Outpatient visit entered as Administration of vaccine to produce active immunity.
+
+Charted conditions
+Body mass index 30+ - obesity; Anemia; Prediabetes.

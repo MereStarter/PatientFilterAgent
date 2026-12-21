@@ -1,0 +1,18 @@
+PROGRESS NOTE
+
+2023-12-29 | Patient ID 48944f7e-1645-8030-c569-b83507a951d2 | 62 y/o F
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Osteoarthritis of knee; Hyperlipidemia; Ischemic heart disease.
+
+Objective data
+SBP 115.0 mmHg; BMI 25.4 kg/m2; HbA1c 6.0%.
+
+Medication orders
+Hydrochlorothiazide 25 MG Oral Tablet.
+
+Recorded procedures
+Assessment of health and social care needs; Depression screening; Assessment of substance use.

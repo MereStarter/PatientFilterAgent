@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2: 63-year-old F, encounter dated 2025-01-03. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Osteoarthritis of knee, Hyperlipidemia, and Ischemic heart disease.
+
+Documented measurements: SBP 114.0 mmHg; BMI 25.4 kg/m2; HbA1c 6.0%. Earlier chart excerpt (2023-12-29): SBP 115.0 mmHg; BMI 25.4 kg/m2; HbA1c 6.0%. A medication order was recorded for Hydrochlorothiazide 25 MG Oral Tablet. The procedure log includes Assessment of health and social care needs, Assessment of anxiety, and Depression screening.

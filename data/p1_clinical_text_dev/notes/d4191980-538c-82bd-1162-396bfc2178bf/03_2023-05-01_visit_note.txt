@@ -1,0 +1,7 @@
+VISIT NOTE
+
+2023-05-01 | Patient ID d4191980-538c-82bd-1162-396bfc2178bf | 26 y/o M
+
+Visit: Ambulatory visit entered as Encounter for symptom. Recorded reason: Viral sinusitis.
+
+Hx on chart: Viral sinusitis.

@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2025-05-02 | Patient ID 8722029a-2fac-0850-88d5-2e9c65eeee39 | 80 y/o F
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Ischemic heart disease; Hyperlipidemia; Body mass index 30+ - obesity.
+
+Objective data
+SBP 84.0 mmHg; BMI 28.0 kg/m2.
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Screening for domestic abuse.

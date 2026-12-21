@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085: 34-year-old M, encounter dated 2024-04-27. Ambulatory visit entered as Encounter for check up. Recorded reason: Patient referral for dental care. Conditions appearing in the chart include Body mass index 30+ - obesity.
+
+The procedure log includes Dental consultation and report, Dental care, and Removal of supragingival plaque and calculus from all teeth using dental instrument.

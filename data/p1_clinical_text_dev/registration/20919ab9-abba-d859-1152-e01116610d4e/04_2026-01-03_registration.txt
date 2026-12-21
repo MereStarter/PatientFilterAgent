@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID 20919ab9-abba-d859-1152-e01116610d4e | Encounter date 2026-01-03
+
+Primary insurance response recorded at registration: Medicare.

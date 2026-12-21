@@ -1,0 +1,21 @@
+PROGRESS NOTE
+
+2026-04-22 | Patient ID da39f7fb-e1f9-52b4-500d-1bfed1464772 | 47 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Mitral valve regurgitation; Anemia; Prediabetes.
+
+Objective data
+SBP 108.0 mmHg; BMI 28.0 kg/m2; HbA1c 6.1%.
+
+Prior recorded data
+Earlier chart excerpt (2025-04-16): SBP 109.0 mmHg; BMI 28.0 kg/m2; HbA1c 6.1%.
+
+Medication orders
+Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet; 72 HR Fentanyl 0.025 MG/HR Transdermal System; Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin].
+
+Recorded procedures
+Assessment of health and social care needs; Depression screening; Assessment of substance use.

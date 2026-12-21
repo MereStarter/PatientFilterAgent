@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e: 66-year-old M, encounter dated 2024-12-28. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Leukemia  disease, Ischemic heart disease, and Acute non-ST segment elevation myocardial infarction.
+
+Documented measurements: SBP 110.0 mmHg; BMI 27.2 kg/m2. Earlier chart excerpt (2023-12-23): SBP 107.0 mmHg; BMI 27.2 kg/m2. A medication order was recorded for Acetaminophen 325 MG Oral Tablet [Tylenol]. The procedure log includes Medication reconciliation, Digital examination of rectum, and Assessment of health and social care needs.

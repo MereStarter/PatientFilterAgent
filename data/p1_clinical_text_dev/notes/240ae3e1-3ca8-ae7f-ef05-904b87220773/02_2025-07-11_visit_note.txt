@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773: 28-year-old F, encounter dated 2025-07-11. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Gingivitis, Dependent drug abuse, and Impacted molars.
+
+Documented measurements: SBP 135.0 mmHg; BMI 25.6 kg/m2. Earlier chart excerpt (2024-02-02): SBP 134.0 mmHg; BMI 24.5 kg/m2. The procedure log includes Assessment of health and social care needs, Screening for domestic abuse, and Depression screening.

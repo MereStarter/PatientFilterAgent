@@ -1,0 +1,5 @@
+HOSPITAL DISCHARGE EXCERPT
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93: 61-year-old M, encounter dated 2024-02-09. Admitted 2024-02-09; discharged 2024-02-10. Admission entry: Admission to ward. Recorded reason: History of coronary artery bypass grafting.
+
+The procedure log includes Postoperative procedure education, Walking exercise test, and Stair-climbing test.

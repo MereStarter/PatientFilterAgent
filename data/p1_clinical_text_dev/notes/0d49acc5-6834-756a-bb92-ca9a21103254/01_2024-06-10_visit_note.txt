@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2024-06-10 | Patient ID 0d49acc5-6834-756a-bb92-ca9a21103254 | 46 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Osteoarthritis of knee; Body mass index 30+ - obesity; Seizure disorder.
+
+Objective data
+BMI 30.3 kg/m2.
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Depression screening.

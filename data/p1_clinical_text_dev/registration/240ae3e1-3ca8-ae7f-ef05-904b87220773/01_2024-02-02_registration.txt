@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID 240ae3e1-3ca8-ae7f-ef05-904b87220773 | Encounter date 2024-02-02
+
+Primary insurance response recorded at registration: Private insurance.

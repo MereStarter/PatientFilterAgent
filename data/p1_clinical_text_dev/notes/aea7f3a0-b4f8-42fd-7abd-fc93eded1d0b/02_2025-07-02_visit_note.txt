@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b: 71-year-old M, encounter dated 2025-07-02. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Hyperlipidemia, Ischemic heart disease, and Body mass index 30+ - obesity.
+
+Documented measurements: SBP 94.0 mmHg; BMI 27.5 kg/m2. Earlier chart excerpt (2024-06-26): SBP 99.0 mmHg; BMI 29.9 kg/m2. The procedure log includes Assessment of health and social care needs, Assessment of anxiety, and Assessment using Morse Fall Scale.

@@ -1,0 +1,7 @@
+VISIT NOTE
+
+2026-01-07 | Patient ID da39f7fb-e1f9-52b4-500d-1bfed1464772 | 47 y/o M
+
+Visit: Ambulatory visit entered as Encounter for symptom. Recorded reason: Viral sinusitis.
+
+Hx on chart: Viral sinusitis; Mitral valve regurgitation; Anemia.

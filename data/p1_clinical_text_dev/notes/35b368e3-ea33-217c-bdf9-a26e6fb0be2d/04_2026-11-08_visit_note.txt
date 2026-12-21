@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2026-11-08 | Patient ID 35b368e3-ea33-217c-bdf9-a26e6fb0be2d | 46 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Body mass index 30+ - obesity; Anemia; Prediabetes.
+
+Objective data
+BMI 27.8 kg/m2; HbA1c 6.1%.
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs.

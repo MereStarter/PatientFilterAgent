@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID 281509f7-d367-59e6-50e6-43663b51fbab | Encounter date 2024-11-21
+
+Primary insurance response recorded at registration: None/uninsured.

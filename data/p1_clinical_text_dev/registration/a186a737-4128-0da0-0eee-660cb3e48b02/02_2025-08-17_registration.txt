@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID a186a737-4128-0da0-0eee-660cb3e48b02 | Encounter date 2025-08-17
+
+Primary insurance response recorded at registration: Medicare.

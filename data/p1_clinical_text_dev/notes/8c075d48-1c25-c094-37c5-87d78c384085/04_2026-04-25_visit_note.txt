@@ -1,0 +1,21 @@
+PROGRESS NOTE
+
+2026-04-25 | Patient ID 8c075d48-1c25-c094-37c5-87d78c384085 | 36 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Body mass index 30+ - obesity.
+
+Objective data
+SBP 117.0 mmHg; BMI 29.9 kg/m2.
+
+Prior recorded data
+Earlier chart excerpt (2025-04-19): SBP 115.0 mmHg; BMI 29.3 kg/m2.
+
+Medication orders
+Ibuprofen 400 MG Oral Tablet [Ibu].
+
+Recorded procedures
+Assessment of health and social care needs; Assessment of anxiety.

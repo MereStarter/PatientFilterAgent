@@ -1,0 +1,13 @@
+VISIT NOTE
+
+2024-11-03 | Patient ID 35b368e3-ea33-217c-bdf9-a26e6fb0be2d | 44 y/o M
+
+Visit: Wellness visit entered as General examination of patient.
+
+Hx on chart: Body mass index 30+ - obesity; Anemia; Prediabetes.
+
+Vitals/labs: BMI 27.8 kg/m2; HbA1c 6.1%.
+
+Earlier chart excerpt (2022-10-30): SBP 149.0 mmHg; BMI 27.8 kg/m2; HbA1c 6.1%.
+
+Procedure log: Medication reconciliation; Assessment of health and social care needs; Assessment of substance use.

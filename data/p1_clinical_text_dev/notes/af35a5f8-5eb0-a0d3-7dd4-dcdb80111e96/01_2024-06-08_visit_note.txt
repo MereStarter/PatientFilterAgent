@@ -1,0 +1,18 @@
+PROGRESS NOTE
+
+2024-06-08 | Patient ID af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96 | 18 y/o F
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Aortic valve regurgitation; Loss of teeth.
+
+Objective data
+SBP 103.0 mmHg; BMI 24.1 kg/m2.
+
+Medication orders
+tramadol hydrochloride 50 MG Oral Tablet.
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

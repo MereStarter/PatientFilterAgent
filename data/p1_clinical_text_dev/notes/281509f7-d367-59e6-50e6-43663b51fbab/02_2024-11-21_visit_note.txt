@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab: 53-year-old F, encounter dated 2024-11-21. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Osteoarthritis of hip, Body mass index 30+ - obesity, and Anemia.
+
+Documented measurements: SBP 123.0 mmHg; BMI 28.2 kg/m2; HbA1c 5.9%. A medication order was recorded for Acetaminophen 325 MG Oral Tablet [Tylenol]. The procedure log includes Medication reconciliation, Assessment of health and social care needs, and Assessment of anxiety.

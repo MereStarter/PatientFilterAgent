@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254: 46-year-old M, encounter dated 2024-06-24. Ambulatory visit entered as Encounter for check up. Recorded reason: Patient referral for dental care. Conditions appearing in the chart include Osteoarthritis of knee, Body mass index 30+ - obesity, and Seizure disorder.
+
+A medication order was recorded for sodium fluoride 0.0272 MG/MG Oral Gel. The procedure log includes Dental consultation and report, Dental care, and Removal of supragingival plaque and calculus from all teeth using dental instrument.

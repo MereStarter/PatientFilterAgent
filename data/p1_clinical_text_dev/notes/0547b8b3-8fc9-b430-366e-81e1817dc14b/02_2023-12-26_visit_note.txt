@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 0547b8b3-8fc9-b430-366e-81e1817dc14b: 42-year-old M, encounter dated 2023-12-26. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Anemia and Prediabetes.
+
+Documented measurements: SBP 140.0 mmHg; BMI 29.5 kg/m2; HbA1c 5.9%. The procedure log includes Assessment of health and social care needs, Screening for domestic abuse, and Depression screening.

@@ -1,0 +1,12 @@
+PROGRESS NOTE
+
+2026-01-16 | Patient ID 48944f7e-1645-8030-c569-b83507a951d2 | 64 y/o F
+
+Visit context
+Ambulatory visit entered as Follow-up encounter. Recorded reason: Hyperlipidemia.
+
+Charted conditions
+Osteoarthritis of knee; Hyperlipidemia; Ischemic heart disease.
+
+Medication orders
+Simvastatin 10 MG Oral Tablet.

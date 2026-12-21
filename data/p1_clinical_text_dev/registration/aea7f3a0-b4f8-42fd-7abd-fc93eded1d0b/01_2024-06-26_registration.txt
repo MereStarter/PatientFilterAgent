@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b | Encounter date 2024-06-26
+
+Primary insurance response recorded at registration: Medicaid.

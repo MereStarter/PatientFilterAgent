@@ -1,0 +1,9 @@
+DISCHARGE RECORD EXCERPT
+
+2018-04-01 | Patient ID 4e5c99af-2e75-9df7-977a-fa30b2790560 | 35 y/o F
+
+Admission / discharge
+Admitted 2018-04-01; discharged 2018-04-02. Admission entry: Admission to surgical department. Recorded reason: Sterilization requested.
+
+Recorded procedures
+Ligation of bilateral fallopian tubes; Postoperative care.

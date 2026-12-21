@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d: 42-year-old M, encounter dated 2022-10-30. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Body mass index 30+ - obesity, Anemia, and Prediabetes.
+
+Documented measurements: SBP 149.0 mmHg; BMI 27.8 kg/m2; HbA1c 6.1%. The procedure log includes Assessment of health and social care needs and Assessment of anxiety.

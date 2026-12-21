@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2024-06-26 | Patient ID aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b | 70 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Hyperlipidemia; Polyp of colon; Ischemic heart disease.
+
+Objective data
+SBP 99.0 mmHg; BMI 29.9 kg/m2.
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Screening for domestic abuse.

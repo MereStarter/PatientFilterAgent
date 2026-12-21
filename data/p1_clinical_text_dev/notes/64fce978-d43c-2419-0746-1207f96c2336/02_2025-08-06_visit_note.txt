@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336: 75-year-old F, encounter dated 2025-08-06. Outpatient visit entered as Encounter for check up. Conditions appearing in the chart include Microalbuminuria due to type 2 diabetes mellitus, Chronic kidney disease stage 2, and Ischemic heart disease.
+
+Documented measurements: SBP 116.0 mmHg; BMI 27.5 kg/m2; HbA1c 3.1%. A medication order was recorded for Alendronic acid 10 MG Oral Tablet, Hydrochlorothiazide 25 MG Oral Tablet, and insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]. The procedure log includes Medication reconciliation, Assessment of health and social care needs, and Assessment of anxiety.

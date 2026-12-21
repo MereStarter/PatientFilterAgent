@@ -1,0 +1,18 @@
+PROGRESS NOTE
+
+2026-01-12 | Patient ID ba8e3b55-5fb0-41b3-0894-2c1b2298dd93 | 63 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Gingivitis; Ischemic heart disease; Anemia.
+
+Objective data
+SBP 124.0 mmHg; BMI 27.3 kg/m2; HbA1c 5.9%.
+
+Prior recorded data
+Earlier chart excerpt (2025-01-06): SBP 127.0 mmHg; BMI 27.3 kg/m2; HbA1c 6.3%.
+
+Recorded procedures
+Assessment of health and social care needs; Assessment of anxiety; Depression screening.

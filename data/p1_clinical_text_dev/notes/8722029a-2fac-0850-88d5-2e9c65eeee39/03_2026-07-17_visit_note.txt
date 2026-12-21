@@ -1,0 +1,13 @@
+VISIT NOTE
+
+2026-07-17 | Patient ID 8722029a-2fac-0850-88d5-2e9c65eeee39 | 81 y/o F
+
+Visit: Outpatient visit entered as Encounter for check up.
+
+Hx on chart: Gingivitis; Acute bronchitis; Ischemic heart disease.
+
+Vitals/labs: SBP 86.0 mmHg; BMI 28.9 kg/m2.
+
+Earlier chart excerpt (2026-05-08): SBP 77.0 mmHg; BMI 28.7 kg/m2.
+
+Procedure log: Medication reconciliation; Assessment of health and social care needs; Patient referral for dental care.

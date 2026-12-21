@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2024-02-02 | Patient ID 240ae3e1-3ca8-ae7f-ef05-904b87220773 | 26 y/o F
+
+Visit context
+Outpatient visit entered as Encounter for check up.
+
+Charted conditions
+Streptococcal sore throat; Dependent drug abuse; Impacted molars.
+
+Objective data
+SBP 134.0 mmHg; BMI 24.5 kg/m2.
+
+Recorded procedures
+Assessment of health and social care needs.

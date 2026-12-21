@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2026-11-21 | Patient ID 998b314f-01a8-2687-8f92-b22b636185f9 | 73 y/o F
+
+Visit context
+Ambulatory visit entered as Ophthalmic examination and evaluation.
+
+Charted conditions
+Nonproliferative diabetic retinopathy due to type II diabetes mellitus; Proteinuria due to type 2 diabetes mellitus; Chronic kidney disease stage 3.
+
+Medication orders
+tropicamide 5 MG/ML Ophthalmic Solution.
+
+Recorded procedures
+Visual acuity testing; Intraocular pressure test; Ocular slit lamp examination.

@@ -1,0 +1,15 @@
+VISIT NOTE
+
+2025-04-19 | Patient ID 8c075d48-1c25-c094-37c5-87d78c384085 | 35 y/o M
+
+Visit: Wellness visit entered as General examination of patient.
+
+Hx on chart: Body mass index 30+ - obesity.
+
+Vitals/labs: SBP 115.0 mmHg; BMI 29.3 kg/m2.
+
+Earlier chart excerpt (2024-04-13): SBP 112.0 mmHg; BMI 28.8 kg/m2.
+
+Medication order(s): Ibuprofen 400 MG Oral Tablet [Ibu].
+
+Procedure log: Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

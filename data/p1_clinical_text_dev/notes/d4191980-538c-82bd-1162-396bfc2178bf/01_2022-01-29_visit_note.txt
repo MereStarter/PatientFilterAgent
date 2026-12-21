@@ -1,0 +1,12 @@
+PROGRESS NOTE
+
+2022-01-29 | Patient ID d4191980-538c-82bd-1162-396bfc2178bf | 25 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Objective data
+SBP 130.0 mmHg; BMI 28.8 kg/m2.
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Assessment of anxiety.

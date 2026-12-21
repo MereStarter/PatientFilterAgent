@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759: 30-year-old M, encounter dated 2025-10-16. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Gingivitis, Asthma, and Anemia.
+
+Documented measurements: SBP 119.0 mmHg; BMI 26.3 kg/m2; HbA1c 6.2%. Earlier chart excerpt (2025-08-07): HbA1c 5.9%. A medication order was recorded for albuterol 0.83 MG/ML Inhalation Solution and budesonide 0.25 MG/ML Inhalation Suspension. The procedure log includes Assessment of health and social care needs, Depression screening, and Patient referral for dental care.

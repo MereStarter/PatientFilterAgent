@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf: 26-year-old M, encounter dated 2023-01-16. Ambulatory visit entered as Domiciliary or rest home patient evaluation and management. Recorded reason: Homeless.
+
+The procedure log includes Information gathering.

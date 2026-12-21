@@ -1,0 +1,18 @@
+PROGRESS NOTE
+
+2024-04-10 | Patient ID da39f7fb-e1f9-52b4-500d-1bfed1464772 | 45 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Charted conditions
+Anemia; Prediabetes.
+
+Objective data
+SBP 111.0 mmHg; BMI 28.0 kg/m2; HbA1c 6.4%.
+
+Medication orders
+Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet; 72 HR Fentanyl 0.025 MG/HR Transdermal System; Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin].
+
+Recorded procedures
+Medication reconciliation; Assessment of health and social care needs; Depression screening.

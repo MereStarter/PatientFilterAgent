@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2024-01-15 | Patient ID ba8e3b55-5fb0-41b3-0894-2c1b2298dd93 | 61 y/o M
+
+Visit context
+Ambulatory visit entered as Follow-up encounter. Recorded reason: Abnormal findings diagnostic imaging heart+coronary circulat.
+
+Charted conditions
+Gingivitis; Ischemic heart disease; Anemia.
+
+Objective data
+HbA1c 6.2%.
+
+Recorded procedures
+Pre-surgery testing; Blood group typing; Electrocardiographic procedure.

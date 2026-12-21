@@ -1,0 +1,15 @@
+DISCHARGE RECORD EXCERPT
+
+2025-02-07 | Patient ID 20919ab9-abba-d859-1152-e01116610d4e | 66 y/o M
+
+Admission / discharge
+Admitted 2025-02-07; discharged 2025-02-21. Admission entry: Admission to surgical transplant department. Recorded reason: Awaiting transplantation of bone marrow.
+
+Charted conditions
+History of autologous bone marrow transplant.
+
+Medication orders
+Acetaminophen 325 MG Oral Tablet [Tylenol].
+
+Recorded procedures
+Autologous bone marrow transplant; Postoperative care; Hematologic disorder medication review.

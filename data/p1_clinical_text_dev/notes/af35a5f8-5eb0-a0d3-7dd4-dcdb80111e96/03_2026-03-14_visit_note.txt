@@ -1,0 +1,9 @@
+VISIT NOTE
+
+2026-03-14 | Patient ID af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96 | 19 y/o F
+
+Visit: Outpatient visit entered as Consultation for treatment. Recorded reason: Contraception care.
+
+Hx on chart: Aortic valve regurgitation; Loss of teeth.
+
+Medication order(s): {7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique].

@@ -1,0 +1,15 @@
+VISIT NOTE
+
+2026-08-23 | Patient ID a186a737-4128-0da0-0eee-660cb3e48b02 | 31 y/o F
+
+Visit: Wellness visit entered as General examination of patient.
+
+Hx on chart: Pulmonary emphysema; Body mass index 30+ - obesity; Recurrent urinary tract infection.
+
+Vitals/labs: BMI 39.7 kg/m2.
+
+Earlier chart excerpt (2025-08-17): BMI 39.0 kg/m2.
+
+Medication order(s): 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler; Acetaminophen 325 MG Oral Tablet [Tylenol]; albuterol 5 MG/ML Inhalation Solution.
+
+Procedure log: Spirometry; Assessment of health and social care needs; Depression screening.

@@ -1,0 +1,5 @@
+REGISTRATION ENTRY
+
+Patient ID 64fce978-d43c-2419-0746-1207f96c2336 | Encounter date 2025-08-06
+
+Primary insurance response recorded at registration: I choose not to answer this question.

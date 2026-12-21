@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e: 67-year-old M, encounter dated 2026-01-17. Ambulatory visit entered as Encounter for check up. Recorded reason: Patient referral for dental care. Conditions appearing in the chart include History of autologous bone marrow transplant, Leukemia  disease, and Ischemic heart disease.
+
+The procedure log includes Dental consultation and report, Dental care, and Removal of supragingival plaque and calculus from all teeth using dental instrument.

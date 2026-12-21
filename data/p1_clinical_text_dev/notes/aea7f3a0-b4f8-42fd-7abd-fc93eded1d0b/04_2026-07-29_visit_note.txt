@@ -1,0 +1,12 @@
+PROGRESS NOTE
+
+2026-07-29 | Patient ID aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b | 72 y/o M
+
+Visit context
+Ambulatory visit entered as Follow-up encounter. Recorded reason: Hyperlipidemia.
+
+Charted conditions
+Hyperlipidemia; Ischemic heart disease; Body mass index 30+ - obesity.
+
+Medication orders
+Simvastatin 10 MG Oral Tablet.

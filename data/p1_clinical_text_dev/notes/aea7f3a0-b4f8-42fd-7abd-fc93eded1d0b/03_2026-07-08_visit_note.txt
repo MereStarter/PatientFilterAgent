@@ -1,0 +1,13 @@
+VISIT NOTE
+
+2026-07-08 | Patient ID aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b | 72 y/o M
+
+Visit: Wellness visit entered as General examination of patient.
+
+Hx on chart: Hyperlipidemia; Ischemic heart disease; Body mass index 30+ - obesity.
+
+Vitals/labs: SBP 101.0 mmHg; BMI 28.2 kg/m2.
+
+Earlier chart excerpt (2025-07-02): SBP 94.0 mmHg; BMI 27.5 kg/m2.
+
+Procedure log: Assessment of health and social care needs; Assessment of anxiety; Depression screening.

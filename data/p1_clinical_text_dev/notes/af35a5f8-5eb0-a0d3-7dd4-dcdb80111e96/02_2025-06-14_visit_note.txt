@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96: 19-year-old F, encounter dated 2025-06-14. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Aortic valve regurgitation and Loss of teeth.
+
+Documented measurements: SBP 110.0 mmHg; BMI 24.8 kg/m2. Earlier chart excerpt (2024-06-08): SBP 103.0 mmHg; BMI 24.1 kg/m2. A medication order was recorded for tramadol hydrochloride 50 MG Oral Tablet. The procedure log includes Medication reconciliation, Assessment of health and social care needs, and Assessment of anxiety.

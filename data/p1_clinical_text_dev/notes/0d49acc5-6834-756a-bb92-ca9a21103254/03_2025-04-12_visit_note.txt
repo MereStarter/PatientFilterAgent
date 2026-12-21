@@ -1,0 +1,7 @@
+VISIT NOTE
+
+2025-04-12 | Patient ID 0d49acc5-6834-756a-bb92-ca9a21103254 | 47 y/o M
+
+Visit: Ambulatory visit entered as Encounter for symptom. Recorded reason: Viral sinusitis.
+
+Hx on chart: Viral sinusitis; Osteoarthritis of knee; Body mass index 30+ - obesity.

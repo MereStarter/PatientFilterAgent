@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02: 31-year-old F, encounter dated 2026-09-27. Ambulatory visit entered as Encounter for check up. Recorded reason: Patient referral for dental care. Conditions appearing in the chart include Viral sinusitis, Pulmonary emphysema, and Body mass index 30+ - obesity.
+
+The procedure log includes Dental consultation and report, Dental care, and Removal of supragingival plaque and calculus from all teeth using dental instrument.

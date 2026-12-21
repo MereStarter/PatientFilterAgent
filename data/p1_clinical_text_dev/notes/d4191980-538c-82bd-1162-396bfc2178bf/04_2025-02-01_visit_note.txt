@@ -1,0 +1,15 @@
+PROGRESS NOTE
+
+2025-02-01 | Patient ID d4191980-538c-82bd-1162-396bfc2178bf | 28 y/o M
+
+Visit context
+Wellness visit entered as General examination of patient.
+
+Objective data
+BMI 29.9 kg/m2.
+
+Prior recorded data
+Earlier chart excerpt (2022-01-29): SBP 130.0 mmHg; BMI 28.8 kg/m2.
+
+Recorded procedures
+Assessment of health and social care needs; Assessment of anxiety; Screening for domestic abuse.

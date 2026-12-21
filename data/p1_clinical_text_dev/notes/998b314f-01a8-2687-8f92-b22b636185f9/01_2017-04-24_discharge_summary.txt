@@ -1,0 +1,9 @@
+DISCHARGE RECORD EXCERPT
+
+2017-04-24 | Patient ID 998b314f-01a8-2687-8f92-b22b636185f9 | 64 y/o F
+
+Admission / discharge
+Admitted 2017-04-24; discharged 2017-04-25. Admission entry: Admission to ward. Recorded reason: History of coronary artery bypass grafting.
+
+Recorded procedures
+Postoperative procedure education; Walking exercise test; Stair-climbing test.

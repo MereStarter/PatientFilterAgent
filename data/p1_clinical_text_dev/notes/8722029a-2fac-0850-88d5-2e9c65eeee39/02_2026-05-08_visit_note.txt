@@ -1,0 +1,5 @@
+CLINICAL NOTE
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39: 81-year-old F, encounter dated 2026-05-08. Wellness visit entered as General examination of patient. Conditions appearing in the chart include Gingivitis, Ischemic heart disease, and Hyperlipidemia.
+
+Documented measurements: SBP 77.0 mmHg; BMI 28.7 kg/m2. Earlier chart excerpt (2025-05-02): SBP 84.0 mmHg; BMI 28.0 kg/m2. The procedure log includes Medication reconciliation, Assessment of health and social care needs, and Assessment of anxiety.
