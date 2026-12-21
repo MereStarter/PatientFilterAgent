@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient 281509f7-d367-59e6-50e6-43663b51fbab, age 54, sex F; seen 2025-11-27. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Osteoarthritis of hip, Body mass index 30+ - obesity, and Anemia.
-
-The recorded primary insurance response was None/uninsured. Measurements from this encounter: Systolic blood pressure 116.0 mmHg, BMI 28.2 kg/m2, and Hemoglobin A1c 6.0 %. Medication orders entered at this encounter: Acetaminophen 325 MG Oral Tablet [Tylenol]. Procedures listed for this encounter: Medication reconciliation, Assessment of health and social care needs, and Assessment of substance use.

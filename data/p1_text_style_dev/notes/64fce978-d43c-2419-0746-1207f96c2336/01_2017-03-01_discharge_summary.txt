@@ -1,9 +1,0 @@
-DISCHARGE SUMMARY
-
-Patient ID: 64fce978-d43c-2419-0746-1207f96c2336 | Age: 67 | Sex: F | Admission date: 2017-03-01
-
-Hospital stay
-Admitted 2017-03-01; discharged 2017-03-02. Admission record: Admission to ward.
-
-Recorded procedures
-Postoperative procedure education; Walking exercise test; Stair-climbing test.

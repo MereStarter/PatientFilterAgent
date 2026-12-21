@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient 0547b8b3-8fc9-b430-366e-81e1817dc14b, age 42, sex M; seen 2023-12-26. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Anemia and Prediabetes.
-
-The recorded primary insurance response was Private insurance. Measurements from this encounter: Systolic blood pressure 140.0 mmHg, BMI 29.5 kg/m2, and Hemoglobin A1c 5.9 %. Procedures listed for this encounter: Assessment of health and social care needs, Screening for domestic abuse, and Depression screening.

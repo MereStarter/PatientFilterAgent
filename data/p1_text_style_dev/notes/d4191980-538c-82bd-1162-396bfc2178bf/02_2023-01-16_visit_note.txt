@@ -1,9 +1,0 @@
-ENCOUNTER NOTE
-
-Service date: 2023-01-16 | Patient ID: d4191980-538c-82bd-1162-396bfc2178bf | Age: 26 | Sex: M
-
-Encounter
-Class: ambulatory. Recorded description: Domiciliary or rest home patient evaluation and management.
-
-Procedure record
-Information gathering.

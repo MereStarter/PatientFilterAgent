@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient 0d49acc5-6834-756a-bb92-ca9a21103254, age 48, sex M; seen 2026-06-15. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Osteoarthritis of knee, Body mass index 30+ - obesity, and Seizure disorder.
-
-The recorded primary insurance response was Medicare. Measurements from this encounter: BMI 30.3 kg/m2. Procedures listed for this encounter: Assessment of health and social care needs, Assessment of anxiety, and Assessment of substance use.

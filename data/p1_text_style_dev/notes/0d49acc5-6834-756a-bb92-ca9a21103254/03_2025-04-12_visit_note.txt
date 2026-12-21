@@ -1,9 +1,0 @@
-ENCOUNTER NOTE
-
-Service date: 2025-04-12 | Patient ID: 0d49acc5-6834-756a-bb92-ca9a21103254 | Age: 47 | Sex: M
-
-Encounter
-Class: ambulatory. Recorded description: Encounter for symptom.
-
-Recorded conditions
-Viral sinusitis; Osteoarthritis of knee; Body mass index 30+ - obesity.

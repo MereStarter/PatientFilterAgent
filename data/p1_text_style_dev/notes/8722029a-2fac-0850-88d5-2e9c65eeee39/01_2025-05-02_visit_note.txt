@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient 8722029a-2fac-0850-88d5-2e9c65eeee39, age 80, sex F; seen 2025-05-02. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Ischemic heart disease, Hyperlipidemia, and Body mass index 30+ - obesity.
-
-The recorded primary insurance response was Medicare. Measurements from this encounter: Systolic blood pressure 84.0 mmHg and BMI 28.0 kg/m2. Procedures listed for this encounter: Medication reconciliation, Assessment of health and social care needs, and Screening for domestic abuse.

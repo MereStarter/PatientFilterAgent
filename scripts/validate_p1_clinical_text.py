@@ -8,7 +8,7 @@ import sqlite3
 from collections import Counter
 from pathlib import Path
 
-from build_p1_text_style import parse, sha
+from p1_text_common import parse, sha
 from build_p1_clinical_text import cleaned, measurements
 
 

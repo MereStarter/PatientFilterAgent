@@ -2,7 +2,7 @@
 
 ## 为什么另建这一版
 
-[原始文本开发集](P1_TEXT_DEV_DELIVERY.md) 逐行把 Synthea 数据改写成句子；[风格增强版](P1_TEXT_STYLE_DELIVERY.md) 改了标题和段落，但仍像字段清单。本版进一步按临床记录常见的就诊背景、病史、客观数据和订单组织内容，保留有日期的既往测量摘录；保险答复放到独立的登记记录里，不冒充医生写在临床评估中。参考 [SOAP 文书格式说明](https://health.maryland.gov/bacc/Documents/SOAP%20Note%20Template.pdf) 和 [MIMIC-IV-Note 的文书类型说明](https://mimic.mit.edu/docs/iv/modules/note/)，**只借鉴组织形式，没有复制受限病历或公开病例的文字**。
+[原始文本开发集](P1_TEXT_DEV_DELIVERY.md) 逐行把 Synthea 数据改写成句子，正文仍像字段清单。本版进一步按临床记录常见的就诊背景、病史、客观数据和订单组织内容，保留有日期的既往测量摘录；保险答复放到独立的登记记录里，不冒充医生写在临床评估中。参考 [SOAP 文书格式说明](https://health.maryland.gov/bacc/Documents/SOAP%20Note%20Template.pdf) 和 [MIMIC-IV-Note 的文书类型说明](https://mimic.mit.edu/docs/iv/modules/note/)，**只借鉴组织形式，没有复制受限病历或公开病例的文字**。
 
 **这里的“参考 SOAP”仅指借鉴部分栏目组织方式，不表示五种写法都是 SOAP，也不表示任何一份构成完整 SOAP 医生文书。**
 
@@ -13,7 +13,7 @@
 - `data/p1_clinical_text_dev/notes/<patient_id>/*.txt`：**86 份临床记录**，对应原版 80 份就诊记录、6 份有真实住院记录支持的出院摘录。三类门诊写法为 `progress`、`narrative`、`brief`；出院摘录有分节和叙述写法。
 - `data/p1_clinical_text_dev/registration/<patient_id>/*.txt`：**51 条登记记录**，承载原文书中的主要保险答复。这是病历可见的答复，**不代表保险权益已核验或报销获批**。
 - `manifest.json`：评估侧文件清单、来源哈希、样式和文件哈希；`provenance.json`：评估侧字符位置与可见库行主键。Agent 的文本输入只包括上述 `.txt`，不能读取索引、SQLite 或真值。
-- `scripts/build_p1_clinical_text.py`、`scripts/validate_p1_clinical_text.py`：确定性构建和事实核验脚本。
+- `scripts/build_p1_clinical_text.py`、`scripts/validate_p1_clinical_text.py`：确定性构建和事实核验脚本；共用解析函数位于 `scripts/p1_text_common.py`。
 
 ## 五种写法与 SOAP 的关系
 

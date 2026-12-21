@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient 64fce978-d43c-2419-0746-1207f96c2336, age 76, sex F; seen 2025-12-22. The emergency encounter was recorded as Emergency room admission. The chart records these conditions: Sprain of ankle, Microalbuminuria due to type 2 diabetes mellitus, and Chronic kidney disease stage 2.
-
-Medication orders entered at this encounter: Ibuprofen 200 MG Oral Tablet.

@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96, age 19, sex F; seen 2026-03-14. The outpatient encounter was recorded as Consultation for treatment. The chart records these conditions: Aortic valve regurgitation and Loss of teeth.
-
-Medication orders entered at this encounter: {7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique].

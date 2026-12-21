@@ -13,7 +13,7 @@ import sqlite3
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from build_p1_text_style import Note, natural_list, parse, sha
+from p1_text_common import Note, natural_list, parse, sha
 
 
 def cleaned(value: str) -> str:

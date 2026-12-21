@@ -1,7 +1,0 @@
-OUTPATIENT NOTE
-
-2026-01-07  |  ID da39f7fb-e1f9-52b4-500d-1bfed1464772  |  47 years  |  M
-
-Encounter: Encounter for symptom (ambulatory).
-
-Chart problems: Viral sinusitis; Mitral valve regurgitation; Anemia.

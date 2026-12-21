@@ -1,3 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient d4191980-538c-82bd-1162-396bfc2178bf, age 26, sex M; seen 2023-05-01. The ambulatory encounter was recorded as Encounter for symptom. The chart records these conditions: Viral sinusitis.

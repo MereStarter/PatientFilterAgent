@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient ff4e0397-7911-6919-5932-4075a1e87759, age 30, sex M; seen 2025-08-07. The outpatient encounter was recorded as Encounter for check up. The chart records these conditions: Gingivitis, Asthma, and Anemia.
-
-Measurements from this encounter: Hemoglobin A1c 5.9 %. Medication orders entered at this encounter: albuterol 0.83 MG/ML Inhalation Solution and budesonide 0.25 MG/ML Inhalation Suspension.

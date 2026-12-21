@@ -1,5 +1,0 @@
-CLINICAL VISIT RECORD
-
-Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b, age 70, sex M; seen 2024-06-26. The wellness encounter was recorded as General examination of patient. The chart records these conditions: Hyperlipidemia, Polyp of colon, and Ischemic heart disease.
-
-The recorded primary insurance response was Medicaid. Measurements from this encounter: Systolic blood pressure 99.0 mmHg and BMI 29.9 kg/m2. Procedures listed for this encounter: Medication reconciliation, Assessment of health and social care needs, and Screening for domestic abuse.
