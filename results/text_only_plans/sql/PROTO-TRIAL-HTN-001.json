@@ -1,0 +1,260 @@
+{
+  "protocol_id": "PROTO-TRIAL-HTN-001",
+  "model": "deepseek-flash",
+  "mode": "sql",
+  "build_seconds": 10.97,
+  "build_calls": 10,
+  "build_usage": {
+    "prompt": 12295,
+    "completion": 1549
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 18 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age, CASE WHEN deathdate IS NULL OR deathdate > '2026-12-15' THEN 1 ELSE 0 END AS alive FROM patients WHERE patient_id = :patient_id"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "condition",
+        "text": "截至 2026-12-15，病历中曾记录过原发性高血压的诊断",
+        "time_window": null,
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "conditions",
+        "search_terms": [
+          "essential hypertension",
+          "primary hypertension",
+          "hypertension"
+        ],
+        "code_system": "SNOMED-CT",
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "essential hypertension; primary hypertension; hypertension",
+        "codes": [
+          [
+            "59621000",
+            "SNOMED-CT"
+          ]
+        ]
+      },
+      "sql": "SELECT condition_id, patient_id, start, stop, code, description FROM conditions WHERE patient_id = :patient_id AND code IN ('59621000') AND start <= '2026-12-15' ORDER BY start DESC, condition_id DESC"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "medication",
+        "text": "2024-01-01 至 2026-12-15 期间有 lisinopril 的处方记录",
+        "time_window": {
+          "start": "2024-01-01",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril",
+          "ACE inhibitor"
+        ],
+        "code_system": "RxNorm",
+        "time_window": {
+          "start": "2024-01-01",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "lisinopril; ACE inhibitor",
+        "codes": [
+          [
+            "197884",
+            "RxNorm"
+          ],
+          [
+            "197886",
+            "RxNorm"
+          ],
+          [
+            "311354",
+            "RxNorm"
+          ],
+          [
+            "314076",
+            "RxNorm"
+          ],
+          [
+            "314077",
+            "RxNorm"
+          ]
+        ]
+      },
+      "sql": "SELECT medication_id, patient_id, encounter_id, start, stop, code, description, reason_code, reason_description FROM medications WHERE patient_id = :patient_id AND code IN ('197884','197886','311354','314076','314077') AND start BETWEEN '2024-01-01' AND '2026-12-15' ORDER BY start DESC, medication_id DESC"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-04",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次收缩压不低于 130 mmHg",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-04",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-04",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, patient_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次收缩压不低于 180 mmHg",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, patient_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    }
+  ]
+}

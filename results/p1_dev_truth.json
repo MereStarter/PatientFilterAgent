@@ -1,0 +1,1105 @@
+{
+  "version": "p1-dev-truth-v1",
+  "records": [
+    {
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "insufficient",
+        "INC-03": "insufficient",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 INC-02,INC-03 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "EXC-01": "insufficient",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "insufficient",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "删减了条款 INC-04,EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "expired",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "insufficient",
+        "INC-03": "insufficient",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 INC-02,INC-03 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "insufficient",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "insufficient",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "删减了条款 INC-04,EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "met",
+        "EXC-02": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "insufficient",
+        "INC-03": "insufficient",
+        "INC-04": "met",
+        "INC-05": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 INC-02,INC-03 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "EXC-01": "insufficient",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "insufficient",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "删减了条款 INC-04,EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "insufficient",
+        "INC-03": "insufficient",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 INC-02,INC-03 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "insufficient",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": "删减了条款 EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": false,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "insufficient",
+        "EXC-01": "insufficient"
+      },
+      "missing_reason": "删减了条款 INC-04,EXC-01 的记录；见 removed.json"
+    },
+    {
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+      "true_decision": "eligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "met",
+        "INC-03": "met",
+        "INC-04": "met",
+        "INC-05": "met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "protocol_id": "PROTO-TRIAL-OBESITY-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "EXC-01": "not_met",
+        "EXC-02": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "protocol_id": "PROTO-TRIAL-HTN-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met",
+        "INC-04": "not_met",
+        "EXC-01": "not_met"
+      },
+      "missing_reason": ""
+    },
+    {
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "protocol_id": "PROTO-MEDICARE-IBT-001",
+      "true_decision": "ineligible",
+      "evidence_sufficient": true,
+      "criteria": {
+        "INC-01": "met",
+        "INC-02": "not_met",
+        "INC-03": "not_met"
+      },
+      "missing_reason": ""
+    }
+  ]
+}

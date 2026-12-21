@@ -1,0 +1,260 @@
+{
+  "protocol_id": "PROTO-TRIAL-HTN-001",
+  "model": "deepseek-flash",
+  "mode": "notes",
+  "build_seconds": 3.34,
+  "build_calls": 5,
+  "build_usage": {
+    "prompt": 8000,
+    "completion": 594
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 18 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "condition",
+        "text": "截至 2026-12-15，病历中曾记录过原发性高血压的诊断",
+        "time_window": null,
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "conditions",
+        "search_terms": [
+          "essential hypertension",
+          "primary hypertension",
+          "hypertension, essential",
+          "原发性高血压"
+        ],
+        "code_system": "SNOMED-CT",
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "essential hypertension; primary hypertension; hypertension, essential; 原发性高血压",
+        "codes": [
+          [
+            "59621000",
+            "SNOMED-CT"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "medication",
+        "text": "2024-01-01 至 2026-12-15 期间有 lisinopril 的处方记录",
+        "time_window": {
+          "start": "2024-01-01",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril"
+        ],
+        "code_system": "RxNorm",
+        "time_window": {
+          "start": "2024-01-01",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "lisinopril",
+        "codes": [
+          [
+            "197884",
+            "RxNorm"
+          ],
+          [
+            "197886",
+            "RxNorm"
+          ],
+          [
+            "311354",
+            "RxNorm"
+          ],
+          [
+            "314076",
+            "RxNorm"
+          ],
+          [
+            "314077",
+            "RxNorm"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-04",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次收缩压不低于 130 mmHg",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-04",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-04",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次收缩压不低于 180 mmHg",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    }
+  ]
+}

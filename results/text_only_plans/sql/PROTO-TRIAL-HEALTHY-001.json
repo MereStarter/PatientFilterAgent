@@ -1,0 +1,355 @@
+{
+  "protocol_id": "PROTO-TRIAL-HEALTHY-001",
+  "model": "deepseek-flash",
+  "mode": "sql",
+  "build_seconds": 13.83,
+  "build_calls": 15,
+  "build_usage": {
+    "prompt": 19422,
+    "completion": 2866
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 18 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次收缩压不低于 90 mmHg",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 90,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 90,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 90,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, patient_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次收缩压不高于 140 mmHg",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": "<=",
+          "value": 140,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": "<=",
+          "value": 140,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": "<=",
+          "value": 140,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('8480-6') AND units = 'mm[Hg]' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-04",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次 BMI 不低于 18 kg/m2",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 18,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-04",
+        "table": "observations",
+        "search_terms": [
+          "body mass index",
+          "BMI"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 18,
+          "unit": "kg/m2"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-04",
+        "term": "body mass index; BMI",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, patient_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5', '59576-9') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-05",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次 BMI 不高于 35 kg/m2",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": "<=",
+          "value": 35,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-05",
+        "table": "observations",
+        "search_terms": [
+          "body mass index",
+          "BMI"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": "<=",
+          "value": 35,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": "<=",
+          "value": 35,
+          "unit": "kg/m2"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-05",
+        "term": "body mass index; BMI",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, date, code, description, value, value_numeric, units FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5', '59576-9') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "condition",
+        "text": "截至 2026-12-15，病历中曾记录过原发性高血压的诊断",
+        "time_window": null,
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "conditions",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT condition_id, patient_id, encounter_id, start, stop, code, description FROM conditions WHERE patient_id = :patient_id AND start <= '2026-12-15' AND (LOWER(description) LIKE '%hypertension%' OR description LIKE '%高血压%' OR code IN ('I10','401','4019','401.9')) ORDER BY start DESC, condition_id DESC"
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄超过 75 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">",
+          "value": 75,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">",
+          "value": 75,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">",
+          "value": 75,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id"
+    }
+  ]
+}

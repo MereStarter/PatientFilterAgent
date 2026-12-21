@@ -1,0 +1,213 @@
+{
+  "protocol_id": "PROTO-TRIAL-OBESITY-001",
+  "model": "deepseek-flash",
+  "mode": "notes",
+  "build_seconds": 3.53,
+  "build_calls": 4,
+  "build_usage": {
+    "prompt": 6252,
+    "completion": 505
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 18 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次 BMI 不低于 30 kg/m2",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "body mass index",
+          "BMI"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "body mass index; BMI",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次收缩压不低于 160 mmHg",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 160,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure",
+          "systolic BP"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 160,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 160,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "systolic blood pressure; systolic BP",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄超过 70 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">",
+          "value": 70,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">",
+          "value": 70,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">",
+          "value": 70,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    }
+  ]
+}

@@ -42,7 +42,7 @@ _TEMPLATE = """{mark}
 - 判断需要的列必须全部出现在 SELECT 中（如 birthdate/deathdate、date、value_numeric、units、code、description、observation_id 等）
 - 目标编码用 code IN ('...')；条款写明单位时加 units = '...'；要求数值型时加 value_numeric IS NOT NULL
 - 条款写明时间窗时用 date BETWEEN 'start' AND 'end'（conditions 用 start 列）
-- aggregate=latest 时：WHERE 中【不要】加入 value_filter 的阈值比较（如 value_numeric >= 140）；只按 code/units/时间窗过滤，然后 ORDER BY date DESC, observation_id DESC LIMIT 1；阈值比较留给裁决步骤。否则会取到「更早的合格记录」误当最新
+- aggregate=latest 时：WHERE 中【不要】加入 value_filter 的阈值/取值比较（如 value_numeric >= 140 或 value = 'Medicare'）；只按 code/units/时间窗过滤，然后 ORDER BY date DESC, observation_id DESC LIMIT 1；比较留给裁决步骤。否则会取到「更早的合格记录」误当最新
 - aggregate=any 时：可以把 value_filter 的阈值写进 WHERE（也允许不加，交给裁决）
 - 条款要求“最近两次”的均值或变化时：不在 WHERE 中套数值阈值；按 date DESC, observation_id DESC 排序并 LIMIT 2，返回两条原始测量供裁决
 - 示例里的日期/编码/数值只是示意，必须换成本条款的实际值
@@ -144,6 +144,12 @@ def validate_generated_sql(sql: str, intent: Intent, criterion: Criterion | None
                 "aggregate=latest 的 SQL 不应在 WHERE 里包含 value_numeric 阈值比较"
                 "（阈值由裁决步骤判断，否则会取到更早的合格记录误当最新）"
             )
+        if (intent.value_filter or {}).get("op") == "=" and isinstance((intent.value_filter or {}).get("value"), str):
+            if re.search(r"\bvalue\s*(?:=|LIKE)\s*['\"]", sql, re.IGNORECASE):
+                return (
+                    "aggregate=latest 的 SQL 不应在 WHERE 里把文本取值写死过滤"
+                    "（比较由裁决步骤判断，否则会取到更早的合格记录误当最新）"
+                )
         if not re.search(r"\bLIMIT\s+1\b", sql, re.IGNORECASE) or not re.search(
             r"\border\s+by\b", sql, re.IGNORECASE
         ):

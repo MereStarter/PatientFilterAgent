@@ -50,11 +50,8 @@ class PlanResult:
     plans: list[CriterionPlan] = field(default_factory=list)
 
 
-def build_plan(protocol: dict, db: Database, terminology: Terminology,
-               llm: LLMClient) -> PlanResult:
-    """步骤 ① 拆条 + ② 概念落地 + ③ SQL 生成（每协议一次）。"""
-    schema = db.schema()
-    criteria = [
+def _criteria_from_protocol(protocol: dict) -> list[Criterion]:
+    return [
         Criterion(
             criterion_id=c["criterion_id"], kind=c["kind"],
             category=c["category"], text=c["text"],
@@ -62,6 +59,20 @@ def build_plan(protocol: dict, db: Database, terminology: Terminology,
         )
         for c in protocol["criteria"]
     ]
+
+
+def _apply_intent_to_criterion(crit: Criterion, intent: Intent) -> None:
+    """text-only 协议没有结构化字段：用拆条得到的 time_window / predicate 补齐。"""
+    if crit.time_window is None and intent.time_window:
+        crit.time_window = intent.time_window
+    if (crit.predicate is None and intent.predicate
+            and crit.category in ("demographic", "observation", "temporal")):
+        crit.predicate = intent.predicate
+
+
+def _decompose_and_ground(protocol: dict, terminology: Terminology, llm: LLMClient):
+    """步骤 ① 拆条 + ② 概念落地（协议内全部条款，与患者无关）。"""
+    criteria = _criteria_from_protocol(protocol)
     intents = decompose_protocol(protocol, llm)
     concepts = ground_protocol(intents, terminology)
     intent_by_id = {i.criterion_id: i for i in intents}
@@ -82,6 +93,29 @@ def build_plan(protocol: dict, db: Database, terminology: Terminology,
                     raise ValueError(f"协议明示编码不在术语表中: {crit.criterion_id} {canonical} {code}")
                 codes.append((code, canonical))
             concept_by_id[crit.criterion_id].codes = list(dict.fromkeys(codes))
+        _apply_intent_to_criterion(crit, intent_by_id[crit.criterion_id])
+    return criteria, intents, concepts, intent_by_id, concept_by_id
+
+
+def build_semantic_plan(protocol: dict, terminology: Terminology,
+                        llm: LLMClient) -> PlanResult:
+    """text-only 协议 / 文本病历模式：只做 ① 拆条 + ② 概念落地（不生成 SQL）。"""
+    criteria, intents, concepts, intent_by_id, concept_by_id = _decompose_and_ground(
+        protocol, terminology, llm)
+    plans = [
+        CriterionPlan(criterion=crit, intent=intent_by_id[crit.criterion_id],
+                      concept=concept_by_id[crit.criterion_id], sql="")
+        for crit in criteria
+    ]
+    return PlanResult(plans=plans)
+
+
+def build_plan(protocol: dict, db: Database, terminology: Terminology,
+               llm: LLMClient) -> PlanResult:
+    """步骤 ① 拆条 + ② 概念落地 + ③ SQL 生成（每协议一次）。"""
+    schema = db.schema()
+    criteria, intents, concepts, intent_by_id, concept_by_id = _decompose_and_ground(
+        protocol, terminology, llm)
 
     plans: list[CriterionPlan] = []
     for crit in criteria:

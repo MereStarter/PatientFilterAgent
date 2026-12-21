@@ -21,6 +21,7 @@ from datetime import date
 from typing import Optional
 
 from .state import Adjudication, Concept, Coverage, Criterion, Evidence, Intent
+from .units import normalize_unit
 
 _OPS = {
     ">=": lambda a, b: a >= b,
@@ -92,7 +93,7 @@ def _valid_numeric_rows(criterion: Criterion, intent: Intent, concept: Concept,
     返回 (rows, invalid_count)；rows 按 (date, observation_id) 倒序。
     """
     pred = criterion.predicate or {}
-    unit = pred.get("unit") or intent.units
+    unit = normalize_unit(pred.get("unit") or intent.units)
     allowed = {c for c, _ in (concept.codes or [])}
     tw = criterion.time_window or intent.time_window
     rows = []
@@ -104,7 +105,7 @@ def _valid_numeric_rows(criterion: Criterion, intent: Intent, concept: Concept,
         if v is None:
             invalid += 1
             continue
-        if unit and (e.units or "") != unit:
+        if unit and normalize_unit(e.units) != unit:
             invalid += 1
             continue
         if allowed and e.code and e.code not in allowed:
@@ -154,7 +155,7 @@ def _latest_numeric(criterion: Criterion, intent: Intent, concept: Concept,
     if op not in _OPS or not isinstance(thr, (int, float)):
         return None
     rows, invalid = _valid_numeric_rows(criterion, intent, concept, evidence)
-    unit = pred.get("unit") or intent.units or ""
+    unit = normalize_unit(pred.get("unit") or intent.units) or ""
     if not rows:
         if invalid:
             return Adjudication(criterion.criterion_id, "insufficient",

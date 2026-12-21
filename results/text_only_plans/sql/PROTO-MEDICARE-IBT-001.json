@@ -1,0 +1,166 @@
+{
+  "protocol_id": "PROTO-MEDICARE-IBT-001",
+  "model": "deepseek-flash",
+  "mode": "sql",
+  "build_seconds": 5.61,
+  "build_calls": 6,
+  "build_usage": {
+    "prompt": 7190,
+    "completion": 607
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "截至 2026-12-15 年龄至少 18 岁",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "SELECT patient_id, birthdate, deathdate, CAST((julianday('2026-12-15') - julianday(birthdate))/365.25 AS INTEGER) AS age FROM patients WHERE patient_id = :patient_id"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间最近一次主要保险调查的回答为 Medicare（患者自报）",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "primary insurance",
+          "health insurance survey",
+          "insurance coverage"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "primary insurance; health insurance survey; insurance coverage",
+        "codes": [
+          [
+            "76437-3",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, patient_id, date, code, description, value, value_numeric, units, value_type FROM observations WHERE patient_id = :patient_id AND code IN ('76437-3') AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次 BMI 不低于 30 kg/m2",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "BMI",
+          "body mass index"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2023-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "BMI; body mass index",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "SELECT observation_id, patient_id, date, code, description, value, value_numeric, units, value_type FROM observations WHERE patient_id = :patient_id AND code IN ('39156-5','59576-9') AND units = 'kg/m2' AND value_numeric IS NOT NULL AND date BETWEEN '2023-12-15' AND '2026-12-15' ORDER BY date DESC, observation_id DESC LIMIT 1"
+    }
+  ]
+}

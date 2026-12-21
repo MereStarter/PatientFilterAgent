@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import os
 import time
+import http.client
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -143,7 +144,8 @@ class LLMClient:
                         raise RateLimitError(last)
                     raise LLMError(last)
                 raise LLMError(last)
-            except (urllib.error.URLError, TimeoutError, OSError) as e:
+            except (urllib.error.URLError, TimeoutError, OSError,
+                    http.client.HTTPException, json.JSONDecodeError) as e:
                 last = f"network error: {e}"
                 if attempt < self.max_retries:
                     time.sleep(self.backoff * (2 ** attempt))

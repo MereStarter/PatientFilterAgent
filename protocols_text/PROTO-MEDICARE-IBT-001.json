@@ -1,0 +1,29 @@
+{
+  "protocol_id": "PROTO-MEDICARE-IBT-001",
+  "title": "Medicare 肥胖行为干预患者条件预筛（非理赔决定）（text-only 变体）",
+  "version": "1.0-P1-text",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=353&ver=1",
+  "scope_note": "text-only 变体：条款只有自然语言 text，无 predicate/time_window 结构化字段、无显式编码；其余与同 protocol_id 的结构化协议一致。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 18 岁"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间最近一次主要保险调查的回答为 Medicare（患者自报）"
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间有记录的最新一次 BMI 不低于 30 kg/m2"
+    }
+  ]
+}

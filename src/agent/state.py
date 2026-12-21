@@ -33,6 +33,7 @@ class Intent:          # 拆条产物：一条条款的检索意图（decompose 
     units: Optional[str] = None
     numeric_only: bool = False
     aggregate: Optional[str] = None   # any | latest | all | null
+    predicate: Optional[dict] = None  # 拆条得到的结构化判定谓词（仅当条款未提供时使用）
 
 
 @dataclass
