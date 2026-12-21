@@ -16,6 +16,7 @@ from typing import Any, Optional
 from .adjudicate import adjudicate_criterion
 from .coverage import build_coverage, compute_decision, gate_ok, missing_docs
 from .decompose import decompose_protocol
+from .deterministic import deterministic_adjudicate
 from .ground import ground_protocol
 from .llm import LLMClient
 from .retrieve import (
@@ -145,31 +146,25 @@ def _coverage_summary(plans, coverage_map) -> str:
 def _adjudicate_one(plan: CriterionPlan, evidence: list[Evidence],
                     coverage: Coverage, db: Database, patient_id: str,
                     llm: LLMClient) -> Adjudication:
-    """Resolve documented-record absence after the complete coded search.
-
-    These P1 clauses ask whether a coded record exists in the visible EHR.
-    Observation absence remains insufficient because measurements can be missing.
-    """
+    """先走确定性裁决器（数值/年龄/单位）；不能判定时再做记录缺席规则；最后交 LLM。"""
     criterion = plan.criterion
-    if len(evidence) == 1 and coverage.exhaustive and \
-            (criterion.predicate or {}).get("field") in ("last_two_mean", "latest_vs_previous"):
-        return Adjudication(criterion.criterion_id, "not_met",
-                            "已查完整时间窗，只有一次有效测量，不满足至少两次要求")
-    if not evidence and coverage.exhaustive and criterion.category == "temporal" \
-            and plan.intent.table == "encounters" \
-            and (criterion.predicate or {}).get("field") == "encounter_class":
-        return Adjudication(criterion.criterion_id, "not_met",
-                            "已检索完整时间窗，病历中未记录该就诊类别")
-    if not evidence and coverage.exhaustive and plan.concept.codes:
-        if criterion.category in ("condition", "procedure"):
-            return Adjudication(criterion.criterion_id, "not_met",
-                                "已检索完整编码集合，病历中未记录该诊断或操作")
-        if criterion.category == "medication":
+    det = deterministic_adjudicate(criterion, plan.intent, plan.concept,
+                                   evidence, coverage)
+    if det is not None:
+        return det
+
+    # 用药：无 evidence 时看窗口前是否有旧处方（expired）；有窗口内 evidence → met
+    if criterion.predicate is None and criterion.category == "medication" and plan.concept.codes:
+        if evidence:
+            return Adjudication(criterion.criterion_id, "met",
+                                f"时间窗内检索到 {len(evidence)} 条相关处方记录")
+        if coverage.exhaustive:
             window = plan.intent.time_window or criterion.time_window or {}
             start = window.get("start")
             if start:
                 start = date.fromisoformat(start).isoformat()
-                codes = ",".join("'" + code.replace("'", "''") + "'" for code, _ in plan.concept.codes)
+                codes = ",".join("'" + code.replace("'", "''") + "'"
+                                 for code, _ in plan.concept.codes)
                 sql = ("SELECT medication_id, patient_id, encounter_id, start, stop, code, "
                        "description FROM medications WHERE patient_id = :patient_id "
                        f"AND code IN ({codes}) AND start < '{start}' "
