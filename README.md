@@ -13,6 +13,7 @@ BME1322 人工智能（2026 秋）期末项目。计划书见 [`proposal.md`](pr
 | [`docs/DATA_REQUIREMENTS.md`](docs/DATA_REQUIREMENTS.md) | 数据方 | 按 P0→P1→P2 交付什么、验收标准 |
 | [`docs/AGENT_PLAN.md`](docs/AGENT_PLAN.md) | Agent 方（我） | 模块、七步算法、工具实现、消融开关、里程碑 |
 | [`docs/JEV_INTEGRATION.md`](docs/JEV_INTEGRATION.md) | Agent 方（我） | Jev（TypeSafe System One 决策模型）接入评估与结论 |
+| [`docs/AGENT_OPTIMIZATION_UPDATE.md`](docs/AGENT_OPTIMIZATION_UPDATE.md) | 全员 | 回应优化 brief：确定性数值裁决器、查询校验、回归结果 |
 | [`data.md`](data.md) | 数据方 | 数据来源/版本/split/seed（课程要求） |
 | [`docs/P2_CAB_DELIVERY.md`](docs/P2_CAB_DELIVERY.md) | 数据/评估方 | CAB 工具级 60 题的来源、评分、结果与复现 |
 | [`docs/P1_HARD_EXPERIMENT.md`](docs/P1_HARD_EXPERIMENT.md) | 数据/评估方 | 独立 P1 困难集、S/C/D 复测与误差分析 |

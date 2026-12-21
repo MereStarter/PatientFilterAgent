@@ -98,12 +98,38 @@ def build_sql_prompt(criterion: Criterion, intent: Intent, concept: Concept, sch
 
 
 def validate_generated_sql(sql: str, intent: Intent, criterion: Criterion | None = None) -> str:
-    """业务层校验：返回错误描述（空串=通过）。
+    """结构化查询规格的业务层校验：返回错误描述（空串=通过）。
 
-    - aggregate=latest 时，SQL 不得把 value_filter 阈值写进 WHERE（否则会取到更早的合格记录）；
-      并且必须带 LIMIT 1（只取最新一条）。
-    - aggregate=any 无额外限制。
+    校验项：患者过滤、JOIN 连接键（跨患者连接）、时间窗、单位、聚合方式。
+    - 必须包含 `patient_id = :patient_id`；
+    - 若有多表 JOIN，每个 JOIN 的 ON 必须包含 patient_id 等值（防跨患者连接）；
+    - 条款有时间窗且 intent 已解析出起止日 → SQL 必须含这两个日期；
+    - 条款/意图要求单位 → SQL 必须有 units 过滤；
+    - aggregate=latest：不得把 value_filter 阈值写进 WHERE；必须 ORDER BY ... LIMIT 1；
+    - last_two_mean / latest_vs_previous：不得在 WHERE 按 value_numeric 阈值过滤；必须 ORDER BY date DESC, observation_id DESC LIMIT 2。
     """
+    if not re.search(r"\bpatient_id\s*=\s*:patient_id\b", sql, re.IGNORECASE):
+        return "SQL 必须包含患者过滤 patient_id = :patient_id"
+
+    # 跨患者连接：每个 JOIN 的 ON 条件必须把两边 patient_id 关联起来（或限制到 :patient_id）
+    for m in _JOIN_RE.finditer(sql):
+        on = m.group(1).lower()
+        linked = (re.search(r"patient_id\s*=\s*(?:\w+\.)?patient_id\b", on)
+                  or re.search(r"patient_id\s*=\s*:patient_id\b", on))
+        if not linked:
+            return "JOIN 的 ON 条件缺少 patient_id 等值关联，可能跨患者连接"
+
+    tw = (criterion.time_window if criterion else None) or intent.time_window
+    if isinstance(tw, dict) and tw.get("start") and tw.get("end") and intent.table != "patients":
+        if str(tw["start"]) not in sql or str(tw["end"]) not in sql:
+            return f"SQL 缺少条款时间窗过滤（应包含 {tw['start']} 与 {tw['end']}）"
+
+    unit = (intent.units or
+            ((criterion.predicate or {}).get("unit") if criterion else None))
+    if unit and intent.table == "observations":
+        if "units" not in sql.lower() or str(unit) not in sql:
+            return f"SQL 缺少单位过滤 units = '{unit}'"
+
     if criterion and (criterion.predicate or {}).get("field") in ("last_two_mean", "latest_vs_previous"):
         if re.search(r"value_numeric\s*(>=|<=|>|<|=)\s*[0-9.]+", sql, re.IGNORECASE):
             return "最近两次聚合不能先在 WHERE 中按数值阈值过滤"
@@ -185,10 +211,31 @@ def tables_in_sql(sql: str) -> set[str]:
     return found
 
 
+_CODE_IN_RE = re.compile(r"\bcode\s+IN\s*\(([^)]*)\)", re.IGNORECASE)
+_CODE_EQ_RE = re.compile(r"\bcode\s*=\s*'([^']*)'", re.IGNORECASE)
+_JOIN_RE = re.compile(
+    r"\bJOIN\s+\w+(?:\s+(?:AS\s+)?\w+)?\s+ON\s+(.*?)"
+    r"(?=\b(?:JOIN|WHERE|GROUP|ORDER|LIMIT|LEFT|INNER|RIGHT|OUTER|UNION)\b|$)",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def _active_code_filters(sql: str) -> set[str]:
+    """仅提取真正用于过滤的编码（code IN (...) / code = '...'）；SELECT 列表里的字符串不算。"""
+    active: set[str] = set()
+    for m in _CODE_IN_RE.finditer(sql):
+        active.update(re.findall(r"'([^']*)'", m.group(1)))
+    for m in _CODE_EQ_RE.finditer(sql):
+        active.add(m.group(1))
+    return active
+
+
 def codes_in_sql(sql: str, concept: Concept) -> set[tuple[str, str]]:
+    """覆盖账本的 codes_searched：只统计在过滤条件（IN / =）中出现的编码。"""
+    active = _active_code_filters(sql)
     out: set[tuple[str, str]] = set()
     for code, cs in concept.codes:
-        if code in sql:
+        if code in active:
             out.add((code, cs))
     return out
 
@@ -216,7 +263,7 @@ def rows_to_evidence(
             value_numeric=(float(m["value_numeric"]) if isinstance(m.get("value_numeric"), (int, float)) else None),
             units=(str(m.get("units")) if m.get("units") is not None else None),
             date=(m.get("date") or m.get("start") or None),
-            extra={k: v for k, v in m.items() if v is not None},
+            extra=dict(m),
         ))
     return out
 

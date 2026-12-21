@@ -1,0 +1,31 @@
+{
+  "note": "离线回归：使用已保存计划 + 新版确定性裁决器；未改写历史结果",
+  "p1_hard": {
+    "n": 318,
+    "fallback_llm_calls": 0,
+    "metrics": {
+      "n": 318,
+      "n_missing": 60,
+      "n_eligible": 82,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.18867924528301888
+    },
+    "criterion_mismatch_cases": 0,
+    "nonzero_backtrack_cases": 0
+  },
+  "p1": {
+    "n": 424,
+    "fallback_llm_calls": 106,
+    "metrics": {
+      "n": 424,
+      "n_missing": 84,
+      "n_eligible": 109,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.19811320754716982
+    },
+    "criterion_mismatch_cases": 0,
+    "nonzero_backtrack_cases": 0
+  }
+}

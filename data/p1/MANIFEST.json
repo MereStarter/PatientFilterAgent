@@ -1,0 +1,58 @@
+{
+  "synthea_commit": "0857400eacbbecc5a67c7d05740efa227d22db39",
+  "seed": 20261220,
+  "reference_date": "2026-12-15",
+  "cohort_patients": 126,
+  "test_patients": 106,
+  "protocol_count": 4,
+  "files": {
+    "data/p1/ehr_full.sqlite": {
+      "size_bytes": 54005760,
+      "sha256": "5e4e2f8bcc6b9e42239bbddb70774746f6be9ad5dbb92e21d9909537ad3ad12d"
+    },
+    "data/p1/ehr.sqlite": {
+      "size_bytes": 54005760,
+      "sha256": "ddd460c41d7cc379ef2d496326287ebf6bc4f8c79dd590702aac1cddc292e81e"
+    },
+    "data/p1/ground_truth.json": {
+      "size_bytes": 201790,
+      "sha256": "7d47e1a50d84533b67b8ddf229f5cd054d89fc5c9872823c08f73c1056c276a2"
+    },
+    "data/p1/cohort.json": {
+      "size_bytes": 5866,
+      "sha256": "bd50f47c479ea5b84b772353470cf2c7ab0046aa24cee82102ae55b879dc089e"
+    },
+    "data/p1/removed.json": {
+      "size_bytes": 31053,
+      "sha256": "14bb52f09140b7cba4291129c1625ae497b9e5f8cd95415ca3c41bf2c4cac050"
+    },
+    "data/p1/summary.json": {
+      "size_bytes": 639,
+      "sha256": "47a5043dcdf11ffd8bee6a5fb43e884535e80f369ee17a506471a8deed6bbd7f"
+    },
+    "data/p1/import_report.json": {
+      "size_bytes": 796,
+      "sha256": "da1ca5f35e87d11b115c8df0e0960d348cf07813e670f51b138376b06d791b85"
+    },
+    "scripts/p1.properties": {
+      "size_bytes": 161,
+      "sha256": "8ef2034336149183d2a9336b653a1b7bb7634f4216a30e643484e6176f59604c"
+    },
+    "protocols/PROTO-MEDICARE-IBT-001.json": {
+      "size_bytes": 1747,
+      "sha256": "7824d4c450e58a7faacc60770868968adc567012f62a982cf5a634c74cdf934c"
+    },
+    "protocols/PROTO-TRIAL-HEALTHY-001.json": {
+      "size_bytes": 3193,
+      "sha256": "617a85db2314e485cef60f0fb9c692e6dfc2e238dab114c08d435f63828a6ba6"
+    },
+    "protocols/PROTO-TRIAL-HTN-001.json": {
+      "size_bytes": 2296,
+      "sha256": "e3669af9c866648fc4878129d1cdc482aa2bf9c59200312ae76f72ed972cc0a7"
+    },
+    "protocols/PROTO-TRIAL-OBESITY-001.json": {
+      "size_bytes": 1963,
+      "sha256": "75e187d86cc5c21b1f71d919050e30fb0d2400de3b72c4ac4c24db592d9eecf4"
+    }
+  }
+}
