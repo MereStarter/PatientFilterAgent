@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-a4e1-e542c545de01 began 2000-12-15T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2000-12-15T14:09:33Z.
+
+Recorded diagnoses
+
+Diagnosis entry 885: Social isolation (finding) (SNOMED 422650009); onset 2000-12-15; no end recorded by assessment date.

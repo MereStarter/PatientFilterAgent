@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 4e5c99af-2e75-9df7-977a-fa30b2790560. Date of birth: 1982-08-17. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 4e5c99af-2e75-9df7-41d6-6b24fdfd2f79 began 2017-03-20T20:35:25Z; class: ambulatory; recorded as Postnatal visit (regime/therapy) (SNOMED code 169762003).
+
+Encounter ended 2017-03-20T20:50:25Z.
+
+Procedures
+
+Procedure entry 10559: Physical examination procedure (procedure) (SNOMED 5880005); began 2017-03-20T20:35:25Z; ended 2017-03-20T20:50:25Z.
+
+Procedure entry 10560: Depression screening (procedure) (SNOMED 171207006); began 2017-03-20T20:35:25Z; ended 2017-03-20T20:50:25Z.

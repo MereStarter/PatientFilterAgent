@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-87ae-d2edfcfc62a4 began 2017-02-22T09:49:34Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2017-02-22T10:34:38Z.
+
+Recorded reason: Ischemic heart disease (disorder) (code 414545008).
+
+Procedures
+
+Procedure entry 12861: Referral to cardiology service (procedure) (SNOMED 183519002); began 2017-02-22T09:49:34Z; ended 2017-02-22T10:34:38Z.

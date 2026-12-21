@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-f68b-87baa62a63de began 2020-02-11T02:51:07Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2020-02-11T03:06:07Z.
+
+Recorded reason: Viral sinusitis (disorder) (code 444814009).
+
+Recorded diagnoses
+
+Diagnosis entry 3409: Viral sinusitis (disorder) (SNOMED 444814009); onset 2020-02-11; 2020-03-07.
+
+Medication orders
+
+Medication order 2927: Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet (RxNorm 562251); started 2020-02-11T02:51:07Z; 2020-03-07T02:51:07Z; reason Viral sinusitis (disorder) (code 444814009).

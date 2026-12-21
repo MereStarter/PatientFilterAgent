@@ -1,0 +1,103 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-feb7-af4001334b98 began 2019-11-30T23:04:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2019-11-30T23:48:38Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3808: Part-time employment (finding) (SNOMED 160904001); onset 2019-12-01; 2020-12-06.
+
+Medication orders
+
+Medication order 3371: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2019-11-30T23:04:34Z; 2019-11-24T23:06:44Z.
+
+Procedures
+
+Procedure entry 15017: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2019-11-30T23:04:34Z; ended 2019-11-30T23:48:38Z.
+
+Procedure entry 15018: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2019-11-30T23:48:38Z; ended 2019-12-01T00:28:18Z.
+
+Procedure entry 15019: Depression screening (procedure) (SNOMED 171207006); began 2019-12-01T00:28:18Z; ended 2019-12-01T00:43:02Z.
+
+Procedure entry 15020: Depression screening (procedure) (SNOMED 171207006); began 2019-12-01T00:43:02Z; ended 2019-12-01T01:05:25Z.
+
+Procedure entry 15021: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2019-12-01T01:05:25Z; ended 2019-12-01T01:17:28Z.
+
+Procedure entry 15022: Screening for drug abuse (procedure) (SNOMED 713106006); began 2019-12-01T01:17:28Z; ended 2019-12-01T01:39:21Z.
+
+Procedure entry 15023: Patient referral for dental care (procedure) (SNOMED 103697008); began 2019-12-01T01:39:21Z; ended 2019-12-01T01:53:54Z.
+
+Observations and measurements
+
+Observation entry 62159 on 2019-11-30: Body Height (LOINC 8302-2) = 174.5 cm; type numeric; parsed numeric 174.5; category vital-signs.
+
+Observation entry 62160 on 2019-11-30: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 62161 on 2019-11-30: Body Weight (LOINC 29463-7) = 82.8 kg; type numeric; parsed numeric 82.8; category vital-signs.
+
+Observation entry 62162 on 2019-11-30: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.2 kg/m2; type numeric; parsed numeric 27.2; category vital-signs.
+
+Observation entry 62163 on 2019-11-30: Diastolic Blood Pressure (LOINC 8462-4) = 73.0 mm[Hg]; type numeric; parsed numeric 73.0; category vital-signs.
+
+Observation entry 62164 on 2019-11-30: Systolic Blood Pressure (LOINC 8480-6) = 121.0 mm[Hg]; type numeric; parsed numeric 121.0; category vital-signs.
+
+Observation entry 62165 on 2019-11-30: Heart rate (LOINC 8867-4) = 70.0 /min; type numeric; parsed numeric 70.0; category vital-signs.
+
+Observation entry 62166 on 2019-11-30: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 62167 on 2019-11-30: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 62168 on 2019-11-30: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 62169 on 2019-11-30: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 62170 on 2019-11-30: Are you a refugee (LOINC 93027-1) = Yes; type text; category survey.
+
+Observation entry 62171 on 2019-11-30: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 62172 on 2019-11-30: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 62173 on 2019-11-30: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 62174 on 2019-11-30: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 62175 on 2019-11-30: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 62176 on 2019-11-30: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 147144 /a; type text; category survey.
+
+Observation entry 62178 on 2019-11-30: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 62179 on 2019-11-30: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 62180 on 2019-11-30: Address (LOINC 56799-0) = 998 Reichert Heights Unit 74; type text; category survey.
+
+Observation entry 62181 on 2019-11-30: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = Yes; type text; category survey.
+
+Observation entry 62182 on 2019-11-30: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 62183 on 2019-11-30: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 62184 on 2019-11-30: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 62185 on 2019-11-30: Discharged from the U.S. Armed Forces (LOINC 93034-7) = Yes; type text; category survey.
+
+Observation entry 62186 on 2019-11-30: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 62187 on 2019-11-30: Race (LOINC 32624-9) = Asian; type text; category survey.
+
+Observation entry 62188 on 2019-11-30: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 62189 on 2019-12-01: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 62190 on 2019-12-01: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 62191 on 2019-12-01: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1895 on 2019-11-30: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 1896 on 2019-11-30: Td (adult) 5 Lf tetanus toxoid preservative free adsorbed (CVX 113).

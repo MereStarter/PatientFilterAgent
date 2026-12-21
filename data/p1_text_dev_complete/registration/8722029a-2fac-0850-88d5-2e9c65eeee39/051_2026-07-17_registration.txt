@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-3f47-1d7136178179 began 2026-07-17T13:18:42Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2026-07-17T13:50:25Z.
+
+Observations and measurements
+
+Observation entry 14299 on 2026-07-17: Primary insurance (LOINC 76437-3) = Medicare; type text; category survey.

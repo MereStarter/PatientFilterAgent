@@ -1,0 +1,53 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-8af4-7ae9ec51b5e8 began 2021-05-22T12:27:48Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
+
+Encounter ended 2021-05-22T12:56:58Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3193: Medication review due (situation) (SNOMED 314529007); onset 2021-05-22; 2021-05-22.
+
+Procedures
+
+Procedure entry 12371: Medication reconciliation (procedure) (SNOMED 430193006); began 2021-05-22T12:27:48Z; ended 2021-05-22T12:42:48Z.
+
+Procedure entry 12372: Assessment of anxiety (procedure) (SNOMED 710841007); began 2021-05-22T12:27:48Z; ended 2021-05-22T12:56:58Z.
+
+Procedure entry 12373: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2021-05-22T12:56:58Z; ended 2021-05-22T13:07:40Z.
+
+Procedure entry 12374: Assessment using Car Relax Alone Forget Friends Trouble Screening Test (procedure) (SNOMED 868187001); began 2021-05-22T13:07:40Z; ended 2021-05-22T13:30:33Z.
+
+Procedure entry 12375: Anticipatory guidance (procedure) (SNOMED 386516004); began 2021-05-22T13:30:33Z; ended 2021-05-22T13:41:29Z.
+
+Procedure entry 12376: Patient referral for dental care (procedure) (SNOMED 103697008); began 2021-05-22T13:41:29Z; ended 2021-05-22T13:48:07Z.
+
+Observations and measurements
+
+Observation entry 50811 on 2021-05-22: Body Height (LOINC 8302-2) = 155.5 cm; type numeric; parsed numeric 155.5; category vital-signs.
+
+Observation entry 50813 on 2021-05-22: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 4.0 {score}; type numeric; parsed numeric 4.0; category vital-signs.
+
+Observation entry 50814 on 2021-05-22: Body Weight (LOINC 29463-7) = 56.2 kg; type numeric; parsed numeric 56.2; category vital-signs.
+
+Observation entry 50837 on 2021-05-22: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 23.3 kg/m2; type numeric; parsed numeric 23.3; category vital-signs.
+
+Observation entry 50852 on 2021-05-22: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 80.7 %; type numeric; parsed numeric 80.7; category vital-signs.
+
+Observation entry 50855 on 2021-05-22: Diastolic Blood Pressure (LOINC 8462-4) = 81.0 mm[Hg]; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 50966 on 2021-05-22: Systolic Blood Pressure (LOINC 8480-6) = 118.0 mm[Hg]; type numeric; parsed numeric 118.0; category vital-signs.
+
+Observation entry 50967 on 2021-05-22: Heart rate (LOINC 8867-4) = 76.0 /min; type numeric; parsed numeric 76.0; category vital-signs.
+
+Observation entry 50968 on 2021-05-22: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 50969 on 2021-05-22: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 50970 on 2021-05-22: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 13.0 {score}; type numeric; parsed numeric 13.0; category survey.
+
+Immunizations
+
+Immunization entry 1651 on 2021-05-22: Influenza split virus trivalent PF (CVX 140).

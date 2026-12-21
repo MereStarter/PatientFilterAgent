@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-c829-ca39b6fe84e9 began 2020-03-07T20:40:33Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2020-03-07T21:40:33Z.
+
+Recorded reason: Injury of neck (disorder) (code 90460009).
+
+Recorded diagnoses
+
+Diagnosis entry 1533: Injury of neck (disorder) (SNOMED 90460009); onset 2020-03-08; 2020-04-10.
+
+Diagnosis entry 1534: Whiplash injury to neck (disorder) (SNOMED 39848009); onset 2020-03-08; 2020-04-10.
+
+Medication orders
+
+Medication order 884: Naproxen sodium 220 MG Oral Tablet (RxNorm 849574); started 2020-03-07T20:40:33Z; 2020-04-09T20:40:33Z.

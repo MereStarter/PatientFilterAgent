@@ -1,0 +1,31 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-ecd6-3c68d87796dd began 2022-08-11T08:18:04Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2022-08-11T09:59:04Z.
+
+Recorded reason: Fracture of bone (disorder) (code 125605004).
+
+Recorded diagnoses
+
+Diagnosis entry 5535: Fracture of bone (disorder) (SNOMED 125605004); onset 2022-08-11; 2022-11-22.
+
+Diagnosis entry 5536: Fracture of clavicle (disorder) (SNOMED 58150001); onset 2022-08-11; 2022-11-22.
+
+Medication orders
+
+Medication order 5173: Acetaminophen 325 MG Oral Tablet (RxNorm 313782); started 2022-08-11T09:44:04Z; 2022-11-22T09:44:04Z.
+
+Procedures
+
+Procedure entry 22428: Plain X-ray of clavicle (procedure) (SNOMED 168594001); began 2022-08-11T08:18:04Z; ended 2022-08-11T08:48:04Z.
+
+Procedure entry 22429: Admission to orthopedic department (procedure) (SNOMED 305428000); began 2022-08-11T08:18:04Z; ended 2022-08-11T09:44:04Z.
+
+Procedure entry 22430: Bone density scan (procedure) (SNOMED 312681000); began 2022-08-11T09:44:04Z; ended 2022-08-11T09:59:04Z.
+
+Observations and measurements
+
+Observation entry 89432 on 2022-08-11: DXA Radius and Ulna [T-score] Bone density (LOINC 38265-5) = -0.0 {T-score}; type numeric; parsed numeric 0.0; category procedure.

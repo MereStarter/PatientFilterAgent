@@ -1,0 +1,35 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-94f1-217d455b861a began 2024-06-27T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-06-28T05:43:14Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3867: Gingival disease (disorder) (SNOMED 18718003); onset 2024-06-28; 2024-06-28.
+
+Procedures
+
+Procedure entry 15178: Dental consultation and report (procedure) (SNOMED 34043003); began 2024-06-27T23:46:26Z; ended 2024-06-28T00:18:48Z.
+
+Procedure entry 15179: Dental care (regime/therapy) (SNOMED 225362009); began 2024-06-28T00:18:48Z; ended 2024-06-28T00:54:49Z.
+
+Procedure entry 15180: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2024-06-28T00:54:49Z; ended 2024-06-28T01:15:01Z.
+
+Procedure entry 15181: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2024-06-28T01:15:01Z; ended 2024-06-28T01:41:12Z.
+
+Procedure entry 15182: Examination of gingivae (procedure) (SNOMED 274788003); began 2024-06-28T01:41:12Z; ended 2024-06-28T02:16:34Z.
+
+Procedure entry 15183: Dental surgical procedure (procedure) (SNOMED 81733005); began 2024-06-28T02:16:34Z; ended 2024-06-28T02:25:52Z.
+
+Procedure entry 15184: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2024-06-28T02:25:52Z; ended 2024-06-28T03:34:13Z.
+
+Procedure entry 15185: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2024-06-28T03:34:13Z; ended 2024-06-28T04:13:54Z.
+
+Procedure entry 15186: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2024-06-28T04:13:54Z; ended 2024-06-28T05:25:12Z.
+
+Procedure entry 15187: Oral health education (procedure) (SNOMED 243085009); began 2024-06-28T05:25:12Z; ended 2024-06-28T05:43:14Z.

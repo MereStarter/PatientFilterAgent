@@ -1,0 +1,29 @@
+ENCOUNTER RECORD
+
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter da39f7fb-e1f9-52b4-accd-2034cdab35db began 2021-04-07T21:46:53Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2021-04-08T01:08:12Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 1252: Dental consultation and report (procedure) (SNOMED 34043003); began 2021-04-07T21:46:53Z; ended 2021-04-07T22:25:41Z.
+
+Procedure entry 1253: Dental care (regime/therapy) (SNOMED 225362009); began 2021-04-07T22:25:41Z; ended 2021-04-07T23:03:23Z.
+
+Procedure entry 1254: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2021-04-07T23:03:23Z; ended 2021-04-07T23:20:19Z.
+
+Procedure entry 1255: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2021-04-07T23:20:19Z; ended 2021-04-07T23:56:13Z.
+
+Procedure entry 1256: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2021-04-07T23:56:13Z; ended 2021-04-08T00:26:13Z.
+
+Procedure entry 1257: Examination of gingivae (procedure) (SNOMED 274788003); began 2021-04-07T23:56:13Z; ended 2021-04-08T00:42:56Z.
+
+Procedure entry 1258: Oral health education (procedure) (SNOMED 243085009); began 2021-04-08T00:42:56Z; ended 2021-04-08T01:08:12Z.
+
+Immunizations
+
+Immunization entry 301 on 2021-04-14: COVID-19 mRNA LNP-S PF 30 mcg/0.3 mL dose (CVX 208).

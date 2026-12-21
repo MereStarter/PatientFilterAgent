@@ -1,0 +1,103 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-36d8-390a23c33903 began 2026-09-13T13:51:07Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2026-09-13T14:23:51Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3483: Full-time employment (finding) (SNOMED 160903007); onset 2026-09-13; no end recorded by assessment date.
+
+Diagnosis entry 3484: Stress (finding) (SNOMED 73595000); onset 2026-09-13; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 3016: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm 1049625); started 2026-09-13T13:51:07Z; no end recorded by assessment date.
+
+Medication order 3017: albuterol 5 MG/ML Inhalation Solution (RxNorm 245314); started 2026-09-13T13:51:07Z; no end recorded by assessment date; reason Pulmonary emphysema (disorder) (code 87433001).
+
+Medication order 3019: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2026-09-13T13:51:07Z; no end recorded by assessment date.
+
+Medication order 3020: 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler (RxNorm 896209); started 2026-09-13T13:51:07Z; no end recorded by assessment date; reason Pulmonary emphysema (disorder) (code 87433001).
+
+Procedures
+
+Procedure entry 13391: Spirometry (procedure) (SNOMED 127783003); began 2026-09-13T13:51:07Z; ended 2026-09-13T14:06:07Z.
+
+Procedure entry 13392: Medication reconciliation (procedure) (SNOMED 430193006); began 2026-09-13T13:51:07Z; ended 2026-09-13T14:06:07Z.
+
+Procedure entry 13393: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2026-09-13T13:51:07Z; ended 2026-09-13T14:23:51Z.
+
+Procedure entry 13394: Assessment of anxiety (procedure) (SNOMED 710841007); began 2026-09-13T14:23:51Z; ended 2026-09-13T14:52:25Z.
+
+Procedure entry 13395: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2026-09-13T14:52:25Z; ended 2026-09-13T15:04:13Z.
+
+Procedure entry 13396: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2026-09-13T15:04:13Z; ended 2026-09-13T15:30:50Z.
+
+Procedure entry 13397: Patient referral for dental care (procedure) (SNOMED 103697008); began 2026-09-13T15:30:50Z; ended 2026-09-13T15:35:50Z.
+
+Observations and measurements
+
+Observation entry 55311 on 2026-09-13: FEV1/FVC (LOINC 19926-5) = 76.5 %; type numeric; parsed numeric 76.5; category procedure.
+
+Observation entry 55312 on 2026-09-13: Body Height (LOINC 8302-2) = 165.5 cm; type numeric; parsed numeric 165.5; category vital-signs.
+
+Observation entry 55313 on 2026-09-13: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 55314 on 2026-09-13: Body Weight (LOINC 29463-7) = 108.8 kg; type numeric; parsed numeric 108.8; category vital-signs.
+
+Observation entry 55315 on 2026-09-13: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 39.7 kg/m2; type numeric; parsed numeric 39.7; category vital-signs.
+
+Observation entry 55316 on 2026-09-13: Diastolic Blood Pressure (LOINC 8462-4) = 83.0 mm[Hg]; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 55318 on 2026-09-13: Heart rate (LOINC 8867-4) = 80.0 /min; type numeric; parsed numeric 80.0; category vital-signs.
+
+Observation entry 55319 on 2026-09-13: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 55320 on 2026-09-13: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 55321 on 2026-09-13: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 55322 on 2026-09-13: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 55323 on 2026-09-13: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 55324 on 2026-09-13: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 55325 on 2026-09-13: Stress level (LOINC 93038-8) = Quite a bit; type text; category survey.
+
+Observation entry 55326 on 2026-09-13: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 55327 on 2026-09-13: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 55328 on 2026-09-13: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Utilities; type text; category survey.
+
+Observation entry 55329 on 2026-09-13: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 126958 /a; type text; category survey.
+
+Observation entry 55331 on 2026-09-13: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 55332 on 2026-09-13: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 55333 on 2026-09-13: Address (LOINC 56799-0) = 761 Yost Gardens; type text; category survey.
+
+Observation entry 55334 on 2026-09-13: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 55335 on 2026-09-13: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 55336 on 2026-09-13: How many people are living or staying at this address [#] (LOINC 63512-8) = 3.0 {#}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 55337 on 2026-09-13: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 55338 on 2026-09-13: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 55339 on 2026-09-13: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 55340 on 2026-09-13: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 55341 on 2026-09-13: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 55342 on 2026-09-13: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 55343 on 2026-09-13: Total score [AUDIT-C] (LOINC 75626-2) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.

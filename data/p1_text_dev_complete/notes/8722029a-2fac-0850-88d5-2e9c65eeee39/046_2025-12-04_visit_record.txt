@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-e3f8-ad414dd173d1 began 2025-12-04T03:18:42Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2025-12-04T03:33:42Z.
+
+Recorded reason: Acute bronchitis (disorder) (code 10509002).
+
+Recorded diagnoses
+
+Diagnosis entry 1178: Acute bronchitis (disorder) (SNOMED 10509002); onset 2025-12-04; 2025-12-19.
+
+Medication orders
+
+Medication order 621: Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution (RxNorm 1043400); started 2025-12-04T03:18:42Z; 2025-12-19T03:18:42Z; reason Acute bronchitis (disorder) (code 10509002).

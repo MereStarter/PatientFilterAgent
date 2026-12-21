@@ -1,0 +1,55 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-1e3a-968b7abc9661 began 2019-04-13T13:18:42Z; class: ambulatory; recorded as Follow-up encounter (procedure) (SNOMED code 390906007).
+
+Encounter ended 2019-04-13T13:33:42Z.
+
+Recorded reason: Hyperlipidemia (disorder) (code 55822004).
+
+Medication orders
+
+Medication order 464: Simvastatin 10 MG Oral Tablet (RxNorm 314231); started 2019-04-13T13:18:42Z; 2020-04-12T13:18:42Z; reason Hyperlipidemia (disorder) (code 55822004).
+
+Observations and measurements
+
+Observation entry 10871 on 2019-04-13: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 76.3 mg/dL; type numeric; parsed numeric 76.3; category laboratory.
+
+Observation entry 10872 on 2019-04-13: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 10873 on 2019-04-13: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 3.0 mg/dL; type numeric; parsed numeric 3.0; category laboratory.
+
+Observation entry 10874 on 2019-04-13: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.4 mg/dL; type numeric; parsed numeric 9.4; category laboratory.
+
+Observation entry 10875 on 2019-04-13: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 136.2 mmol/L; type numeric; parsed numeric 136.2; category laboratory.
+
+Observation entry 10876 on 2019-04-13: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.9 mmol/L; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 10877 on 2019-04-13: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 102.6 mmol/L; type numeric; parsed numeric 102.6; category laboratory.
+
+Observation entry 10878 on 2019-04-13: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 24.0 mmol/L; type numeric; parsed numeric 24.0; category laboratory.
+
+Observation entry 10879 on 2019-04-13: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 70.4 mL/min; type numeric; parsed numeric 70.4; category laboratory.
+
+Observation entry 10880 on 2019-04-13: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.3 g/dL; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 10881 on 2019-04-13: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.7 g/dL; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 10882 on 2019-04-13: Globulin [Mass/volume] in Serum by calculation (LOINC 10834-0) = 2.4 g/dL; type numeric; parsed numeric 2.4; category laboratory.
+
+Observation entry 10883 on 2019-04-13: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 0.6 mg/dL; type numeric; parsed numeric 0.6; category laboratory.
+
+Observation entry 10884 on 2019-04-13: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 137.7 U/L; type numeric; parsed numeric 137.7; category laboratory.
+
+Observation entry 10885 on 2019-04-13: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 37.7 U/L; type numeric; parsed numeric 37.7; category laboratory.
+
+Observation entry 10886 on 2019-04-13: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 31.5 U/L; type numeric; parsed numeric 31.5; category laboratory.
+
+Observation entry 10887 on 2019-04-13: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 168.8 mg/dL; type numeric; parsed numeric 168.8; category laboratory.
+
+Observation entry 10888 on 2019-04-13: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 177.7 mg/dL; type numeric; parsed numeric 177.7; category laboratory.
+
+Observation entry 10889 on 2019-04-13: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 107.7 mg/dL; type numeric; parsed numeric 107.7; category laboratory.
+
+Observation entry 10890 on 2019-04-13: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 35.6 mg/dL; type numeric; parsed numeric 35.6; category laboratory.

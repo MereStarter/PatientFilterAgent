@@ -1,0 +1,29 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-fc56-acd656216c6a began 2024-02-21T09:49:34Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2024-02-21T11:13:34Z.
+
+Recorded reason: Fracture of bone (disorder) (code 125605004).
+
+Recorded diagnoses
+
+Diagnosis entry 3801: Fracture of bone (disorder) (SNOMED 125605004); onset 2024-02-21; 2024-04-26.
+
+Diagnosis entry 3802: Closed fracture of hip (disorder) (SNOMED 359817006); onset 2024-02-21; 2024-04-26.
+
+Diagnosis entry 3803: Osteoporotic fracture of bone (disorder) (SNOMED 443165006); onset 2024-02-21; 2024-04-26.
+
+Medication orders
+
+Medication order 3366: Acetaminophen 325 MG / oxyCODONE Hydrochloride 5 MG Oral Tablet (RxNorm 1049221); started 2024-02-21T11:13:34Z; 2024-03-17T09:49:34Z.
+
+Medication order 3367: Ibuprofen 200 MG Oral Tablet (RxNorm 310965); started 2024-02-21T11:13:34Z; 2024-04-26T11:13:34Z.
+
+Procedures
+
+Procedure entry 14963: Plain X-ray of pelvis (procedure) (SNOMED 713021002); began 2024-02-21T09:49:34Z; ended 2024-02-21T10:19:34Z.
+
+Procedure entry 14964: Admission to orthopedic department (procedure) (SNOMED 305428000); began 2024-02-21T09:49:34Z; ended 2024-02-21T11:13:34Z.

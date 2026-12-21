@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-7d90-ff7343140888 began 2025-01-16T21:04:34Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2025-01-16T21:19:34Z.
+
+Recorded reason: Viral sinusitis (disorder) (code 444814009).
+
+Recorded diagnoses
+
+Diagnosis entry 4030: Viral sinusitis (disorder) (SNOMED 444814009); onset 2025-01-17; 2025-02-07.

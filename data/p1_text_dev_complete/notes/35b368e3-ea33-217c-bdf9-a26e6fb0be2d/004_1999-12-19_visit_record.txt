@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter 35b368e3-ea33-217c-c66e-5ca5cc4eac17 began 1999-12-19T11:12:35Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 1999-12-19T12:10:29Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3247: Prediabetes (finding) (SNOMED 714628002); onset 1999-12-19; no end recorded by assessment date.
+
+Diagnosis entry 3248: Lack of access to transportation (finding) (SNOMED 713458007); onset 1999-12-19; no end recorded by assessment date.

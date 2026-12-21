@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-4720-81b5b59e1a6f began 2011-06-05T08:08:43Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2011-06-05T09:08:43Z.
+
+Recorded reason: Chronic intractable migraine without aura (disorder) (code 124171000119105).
+
+Recorded diagnoses
+
+Diagnosis entry 140: Chronic intractable migraine without aura (disorder) (SNOMED 124171000119105); onset 2011-06-05; no end recorded by assessment date.

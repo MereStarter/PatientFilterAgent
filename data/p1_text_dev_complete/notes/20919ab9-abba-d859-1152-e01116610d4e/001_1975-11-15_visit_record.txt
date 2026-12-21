@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-937c-0c107a156b89 began 1975-11-15T23:04:34Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
+
+Encounter ended 1975-11-15T23:34:02Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3728: Risk activity involvement (finding) (SNOMED 160968000); onset 1975-11-16; no end recorded by assessment date.

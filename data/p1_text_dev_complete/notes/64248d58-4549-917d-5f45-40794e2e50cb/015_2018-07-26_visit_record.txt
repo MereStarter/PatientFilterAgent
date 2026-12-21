@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-1605-8f5c3270de68 began 2018-07-26T17:52:18Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2018-07-26T18:07:18Z.
+
+Recorded reason: Child attention deficit disorder (disorder) (code 192127007).
+
+Recorded diagnoses
+
+Diagnosis entry 1021: Child attention deficit disorder (disorder) (SNOMED 192127007); onset 2018-07-27; 2023-02-08.

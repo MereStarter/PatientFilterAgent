@@ -1,0 +1,111 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-8eb9-c0c3c6050e54 began 2022-09-29T22:11:55Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2022-09-29T22:55:55Z.
+
+Medication orders
+
+Medication order 4019: budesonide 0.25 MG/ML Inhalation Suspension (RxNorm 351109); started 2022-09-29T22:11:55Z; 2023-10-05T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Medication order 4021: albuterol 0.83 MG/ML Inhalation Solution (RxNorm 630208); started 2022-09-29T22:11:55Z; 2023-10-05T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Procedures
+
+Procedure entry 17669: Medication reconciliation (procedure) (SNOMED 430193006); began 2022-09-29T22:11:55Z; ended 2022-09-29T22:26:55Z.
+
+Procedure entry 17670: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2022-09-29T22:11:55Z; ended 2022-09-29T22:55:55Z.
+
+Procedure entry 17671: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2022-09-29T22:55:55Z; ended 2022-09-29T23:37:19Z.
+
+Procedure entry 17672: Depression screening (procedure) (SNOMED 171207006); began 2022-09-29T23:37:19Z; ended 2022-09-29T23:50:43Z.
+
+Procedure entry 17673: Depression screening (procedure) (SNOMED 171207006); began 2022-09-29T23:50:43Z; ended 2022-09-30T00:19:06Z.
+
+Observations and measurements
+
+Observation entry 71795 on 2022-09-29: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.0 %; type numeric; parsed numeric 6.0; category laboratory.
+
+Observation entry 71797 on 2022-09-29: Body Height (LOINC 8302-2) = 184.9 cm; type numeric; parsed numeric 184.9; category vital-signs.
+
+Observation entry 71798 on 2022-09-29: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 71800 on 2022-09-29: Body Weight (LOINC 29463-7) = 85.0 kg; type numeric; parsed numeric 85.0; category vital-signs.
+
+Observation entry 71865 on 2022-09-29: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 24.9 kg/m2; type numeric; parsed numeric 24.9; category vital-signs.
+
+Observation entry 71866 on 2022-09-29: Diastolic Blood Pressure (LOINC 8462-4) = 70.0 mm[Hg]; type numeric; parsed numeric 70.0; category vital-signs.
+
+Observation entry 71867 on 2022-09-29: Systolic Blood Pressure (LOINC 8480-6) = 127.0 mm[Hg]; type numeric; parsed numeric 127.0; category vital-signs.
+
+Observation entry 71868 on 2022-09-29: Heart rate (LOINC 8867-4) = 87.0 /min; type numeric; parsed numeric 87.0; category vital-signs.
+
+Observation entry 71869 on 2022-09-29: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 71870 on 2022-09-29: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 95.8 mg/dL; type numeric; parsed numeric 95.8; category laboratory.
+
+Observation entry 71871 on 2022-09-29: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 14.9 mg/dL; type numeric; parsed numeric 14.9; category laboratory.
+
+Observation entry 71872 on 2022-09-29: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.4 mg/dL; type numeric; parsed numeric 1.4; category laboratory.
+
+Observation entry 71873 on 2022-09-29: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.7 mg/dL; type numeric; parsed numeric 9.7; category laboratory.
+
+Observation entry 71874 on 2022-09-29: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 141.4 mmol/L; type numeric; parsed numeric 141.4; category laboratory.
+
+Observation entry 71875 on 2022-09-29: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 5.2 mmol/L; type numeric; parsed numeric 5.2; category laboratory.
+
+Observation entry 71876 on 2022-09-29: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 109.3 mmol/L; type numeric; parsed numeric 109.3; category laboratory.
+
+Observation entry 71877 on 2022-09-29: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 20.2 mmol/L; type numeric; parsed numeric 20.2; category laboratory.
+
+Observation entry 71878 on 2022-09-29: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 71879 on 2022-09-29: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 71880 on 2022-09-29: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 71881 on 2022-09-29: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 71882 on 2022-09-29: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 71883 on 2022-09-29: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 71884 on 2022-09-29: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 1 or 2 times a week; type text; category survey.
+
+Observation entry 71885 on 2022-09-29: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 71886 on 2022-09-29: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 71887 on 2022-09-29: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 56741 /a; type text; category survey.
+
+Observation entry 71889 on 2022-09-29: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 71890 on 2022-09-29: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 71891 on 2022-09-29: Address (LOINC 56799-0) = 1061 Klein Loaf; type text; category survey.
+
+Observation entry 71892 on 2022-09-29: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 71893 on 2022-09-29: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 71894 on 2022-09-29: How many people are living or staying at this address [#] (LOINC 63512-8) = 7.0 {#}; type numeric; parsed numeric 7.0; category survey.
+
+Observation entry 71895 on 2022-09-29: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 71896 on 2022-09-29: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 71897 on 2022-09-29: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 71898 on 2022-09-29: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 71899 on 2022-09-29: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 71900 on 2022-09-29: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 71901 on 2022-09-30: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 2148 on 2022-09-29: Influenza split virus trivalent PF (CVX 140).

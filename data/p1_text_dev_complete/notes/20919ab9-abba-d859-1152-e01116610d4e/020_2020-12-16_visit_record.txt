@@ -1,0 +1,331 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-da88-6791b930f9e9 began 2020-12-16T12:10:08Z; class: inpatient; recorded as Patient transfer to intensive care unit (procedure) (SNOMED code 397821002).
+
+Encounter ended 2020-12-18T14:17:33Z.
+
+Recorded reason: History of coronary artery bypass grafting (situation) (code 399261000).
+
+Procedures
+
+Procedure entry 15431: Removal of endotracheal tube (procedure) (SNOMED 271280005); began 2020-12-16T12:10:08Z; ended 2020-12-16T12:33:28Z.
+
+Procedure entry 15432: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2020-12-16T12:33:28Z; ended 2020-12-16T13:22:30Z.
+
+Procedure entry 15433: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2020-12-16T13:22:30Z; ended 2020-12-16T13:52:30Z.
+
+Procedure entry 15434: Platelet transfusion (procedure) (SNOMED 12719002); began 2020-12-16T13:22:30Z; ended 2020-12-16T13:37:30Z.
+
+Procedure entry 15435: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2020-12-17T13:22:30Z; ended 2020-12-17T14:02:33Z.
+
+Procedure entry 15436: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2020-12-17T14:02:33Z; ended 2020-12-17T14:32:33Z.
+
+Procedure entry 15437: Discharge to ward (procedure) (SNOMED 306706006); began 2020-12-18T14:02:33Z; ended 2020-12-18T14:17:33Z.
+
+Observations and measurements
+
+Observation entry 63667 on 2020-12-16: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 9.2 10*3/uL; type numeric; parsed numeric 9.2; category laboratory.
+
+Observation entry 63668 on 2020-12-16: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.0 10*6/uL; type numeric; parsed numeric 5.0; category laboratory.
+
+Observation entry 63669 on 2020-12-16: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 17.3 g/dL; type numeric; parsed numeric 17.3; category laboratory.
+
+Observation entry 63670 on 2020-12-16: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 34.3 %; type numeric; parsed numeric 34.3; category laboratory.
+
+Observation entry 63671 on 2020-12-16: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 92.9 fL; type numeric; parsed numeric 92.9; category laboratory.
+
+Observation entry 63672 on 2020-12-16: MCH [Entitic mass] by Automated count (LOINC 785-6) = 32.3 pg; type numeric; parsed numeric 32.3; category laboratory.
+
+Observation entry 63673 on 2020-12-16: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.3 g/dL; type numeric; parsed numeric 35.3; category laboratory.
+
+Observation entry 63674 on 2020-12-16: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 14.9 %; type numeric; parsed numeric 14.9; category laboratory.
+
+Observation entry 63675 on 2020-12-16: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 399.2 10*3/uL; type numeric; parsed numeric 399.2; category laboratory.
+
+Observation entry 63676 on 2020-12-16: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 73.4 mg/dL; type numeric; parsed numeric 73.4; category laboratory.
+
+Observation entry 63677 on 2020-12-16: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 7.1 mg/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 63678 on 2020-12-16: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.7 mg/dL; type numeric; parsed numeric 2.7; category laboratory.
+
+Observation entry 63679 on 2020-12-16: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.5 mg/dL; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 63680 on 2020-12-16: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 137.1 mmol/L; type numeric; parsed numeric 137.1; category laboratory.
+
+Observation entry 63681 on 2020-12-16: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.9 mmol/L; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 63682 on 2020-12-16: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 101.6 mmol/L; type numeric; parsed numeric 101.6; category laboratory.
+
+Observation entry 63683 on 2020-12-16: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 25.4 mmol/L; type numeric; parsed numeric 25.4; category laboratory.
+
+Observation entry 63684 on 2020-12-16: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 8.6 mL/min; type numeric; parsed numeric 8.6; category laboratory.
+
+Observation entry 63685 on 2020-12-16: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.1 g/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 63686 on 2020-12-16: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.3 g/dL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 63687 on 2020-12-16: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 11.7 mg/dL; type numeric; parsed numeric 11.7; category laboratory.
+
+Observation entry 63688 on 2020-12-16: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 45.1 U/L; type numeric; parsed numeric 45.1; category laboratory.
+
+Observation entry 63689 on 2020-12-16: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 8.5 U/L; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 63690 on 2020-12-16: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 17.8 U/L; type numeric; parsed numeric 17.8; category laboratory.
+
+Observation entry 63691 on 2020-12-16: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.2 mg/dL; type numeric; parsed numeric 2.2; category laboratory.
+
+Observation entry 63692 on 2020-12-16: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 3.9 mg/dL; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 63693 on 2020-12-16: Prothrombin time (PT) (LOINC 5902-2) = 11.8 s; type numeric; parsed numeric 11.8; category laboratory.
+
+Observation entry 63694 on 2020-12-16: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.0 {INR}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 63695 on 2020-12-16: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 38.3 s; type numeric; parsed numeric 38.3; category laboratory.
+
+Observation entry 63696 on 2020-12-16: pH of Arterial blood (LOINC 2744-1) = 6.8 [pH]; type numeric; parsed numeric 6.8; category laboratory.
+
+Observation entry 63697 on 2020-12-16: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 44.9 mm[Hg]; type numeric; parsed numeric 44.9; category laboratory.
+
+Observation entry 63698 on 2020-12-16: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 94.2 mm[Hg]; type numeric; parsed numeric 94.2; category laboratory.
+
+Observation entry 63699 on 2020-12-16: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 22.1 mmol/L; type numeric; parsed numeric 22.1; category laboratory.
+
+Observation entry 63700 on 2020-12-16: Oxygen saturation in Arterial blood (LOINC 2708-6) = 97.0 %; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 63701 on 2020-12-16: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 131.8 mg/dL; type numeric; parsed numeric 131.8; category laboratory.
+
+Observation entry 63702 on 2020-12-16: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 110.7 mg/dL; type numeric; parsed numeric 110.7; category laboratory.
+
+Observation entry 63703 on 2020-12-16: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 52.1 mg/dL; type numeric; parsed numeric 52.1; category laboratory.
+
+Observation entry 63704 on 2020-12-16: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 57.6 mg/dL; type numeric; parsed numeric 57.6; category laboratory.
+
+Observation entry 63705 on 2020-12-17: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 7.2 10*3/uL; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 63706 on 2020-12-17: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.3 10*6/uL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 63707 on 2020-12-17: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 12.0 g/dL; type numeric; parsed numeric 12.0; category laboratory.
+
+Observation entry 63708 on 2020-12-17: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 39.4 %; type numeric; parsed numeric 39.4; category laboratory.
+
+Observation entry 63709 on 2020-12-17: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 95.0 fL; type numeric; parsed numeric 95.0; category laboratory.
+
+Observation entry 63710 on 2020-12-17: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.3 pg; type numeric; parsed numeric 27.3; category laboratory.
+
+Observation entry 63711 on 2020-12-17: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.9 g/dL; type numeric; parsed numeric 33.9; category laboratory.
+
+Observation entry 63712 on 2020-12-17: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 14.7 %; type numeric; parsed numeric 14.7; category laboratory.
+
+Observation entry 63713 on 2020-12-17: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 405.6 10*3/uL; type numeric; parsed numeric 405.6; category laboratory.
+
+Observation entry 63714 on 2020-12-17: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 73.4 mg/dL; type numeric; parsed numeric 73.4; category laboratory.
+
+Observation entry 63715 on 2020-12-17: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 7.1 mg/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 63716 on 2020-12-17: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.5 mg/dL; type numeric; parsed numeric 2.5; category laboratory.
+
+Observation entry 63717 on 2020-12-17: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.5 mg/dL; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 63718 on 2020-12-17: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 137.1 mmol/L; type numeric; parsed numeric 137.1; category laboratory.
+
+Observation entry 63719 on 2020-12-17: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.9 mmol/L; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 63720 on 2020-12-17: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 101.6 mmol/L; type numeric; parsed numeric 101.6; category laboratory.
+
+Observation entry 63721 on 2020-12-17: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 25.4 mmol/L; type numeric; parsed numeric 25.4; category laboratory.
+
+Observation entry 63722 on 2020-12-17: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 11.2 mL/min; type numeric; parsed numeric 11.2; category laboratory.
+
+Observation entry 63723 on 2020-12-17: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.3 g/dL; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 63724 on 2020-12-17: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.3 g/dL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 63725 on 2020-12-17: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 13.2 mg/dL; type numeric; parsed numeric 13.2; category laboratory.
+
+Observation entry 63726 on 2020-12-17: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 82.7 U/L; type numeric; parsed numeric 82.7; category laboratory.
+
+Observation entry 63727 on 2020-12-17: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 8.3 U/L; type numeric; parsed numeric 8.3; category laboratory.
+
+Observation entry 63728 on 2020-12-17: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 38.3 U/L; type numeric; parsed numeric 38.3; category laboratory.
+
+Observation entry 63729 on 2020-12-17: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.8 mg/dL; type numeric; parsed numeric 1.8; category laboratory.
+
+Observation entry 63730 on 2020-12-17: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.5 mg/dL; type numeric; parsed numeric 2.5; category laboratory.
+
+Observation entry 63731 on 2020-12-17: Prothrombin time (PT) (LOINC 5902-2) = 10.7 s; type numeric; parsed numeric 10.7; category laboratory.
+
+Observation entry 63732 on 2020-12-17: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 0.9 {INR}; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 63733 on 2020-12-17: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 38.2 s; type numeric; parsed numeric 38.2; category laboratory.
+
+Observation entry 63734 on 2020-12-17: pH of Arterial blood (LOINC 2744-1) = 7.0 [pH]; type numeric; parsed numeric 7.0; category laboratory.
+
+Observation entry 63735 on 2020-12-17: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 42.9 mm[Hg]; type numeric; parsed numeric 42.9; category laboratory.
+
+Observation entry 63736 on 2020-12-17: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 88.7 mm[Hg]; type numeric; parsed numeric 88.7; category laboratory.
+
+Observation entry 63737 on 2020-12-17: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 22.0 mmol/L; type numeric; parsed numeric 22.0; category laboratory.
+
+Observation entry 63738 on 2020-12-17: Oxygen saturation in Arterial blood (LOINC 2708-6) = 97.0 %; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 63739 on 2020-12-17: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 131.8 mg/dL; type numeric; parsed numeric 131.8; category laboratory.
+
+Observation entry 63741 on 2020-12-17: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 110.7 mg/dL; type numeric; parsed numeric 110.7; category laboratory.
+
+Observation entry 63742 on 2020-12-17: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 52.1 mg/dL; type numeric; parsed numeric 52.1; category laboratory.
+
+Observation entry 63743 on 2020-12-17: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 57.6 mg/dL; type numeric; parsed numeric 57.6; category laboratory.
+
+Observation entry 63744 on 2020-12-17: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 9.6 10*3/uL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 63745 on 2020-12-17: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.4 10*6/uL; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 63746 on 2020-12-17: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 15.6 g/dL; type numeric; parsed numeric 15.6; category laboratory.
+
+Observation entry 63747 on 2020-12-17: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 47.3 %; type numeric; parsed numeric 47.3; category laboratory.
+
+Observation entry 63748 on 2020-12-17: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 91.2 fL; type numeric; parsed numeric 91.2; category laboratory.
+
+Observation entry 63749 on 2020-12-17: MCH [Entitic mass] by Automated count (LOINC 785-6) = 32.3 pg; type numeric; parsed numeric 32.3; category laboratory.
+
+Observation entry 63751 on 2020-12-17: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.0 g/dL; type numeric; parsed numeric 33.0; category laboratory.
+
+Observation entry 63752 on 2020-12-17: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 13.6 %; type numeric; parsed numeric 13.6; category laboratory.
+
+Observation entry 63753 on 2020-12-17: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 349.7 10*3/uL; type numeric; parsed numeric 349.7; category laboratory.
+
+Observation entry 63754 on 2020-12-17: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 73.4 mg/dL; type numeric; parsed numeric 73.4; category laboratory.
+
+Observation entry 63755 on 2020-12-17: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 7.1 mg/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 63756 on 2020-12-17: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.7 mg/dL; type numeric; parsed numeric 2.7; category laboratory.
+
+Observation entry 63757 on 2020-12-17: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.5 mg/dL; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 63849 on 2020-12-17: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 137.1 mmol/L; type numeric; parsed numeric 137.1; category laboratory.
+
+Observation entry 63850 on 2020-12-17: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.9 mmol/L; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 63851 on 2020-12-17: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 101.6 mmol/L; type numeric; parsed numeric 101.6; category laboratory.
+
+Observation entry 63853 on 2020-12-17: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 25.4 mmol/L; type numeric; parsed numeric 25.4; category laboratory.
+
+Observation entry 63854 on 2020-12-17: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 6.9 mL/min; type numeric; parsed numeric 6.9; category laboratory.
+
+Observation entry 63856 on 2020-12-17: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.4 g/dL; type numeric; parsed numeric 7.4; category laboratory.
+
+Observation entry 63858 on 2020-12-17: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.9 g/dL; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 63860 on 2020-12-17: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 10.7 mg/dL; type numeric; parsed numeric 10.7; category laboratory.
+
+Observation entry 63862 on 2020-12-17: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 72.0 U/L; type numeric; parsed numeric 72.0; category laboratory.
+
+Observation entry 63863 on 2020-12-17: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 6.5 U/L; type numeric; parsed numeric 6.5; category laboratory.
+
+Observation entry 63864 on 2020-12-17: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 25.1 U/L; type numeric; parsed numeric 25.1; category laboratory.
+
+Observation entry 63865 on 2020-12-17: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 63866 on 2020-12-17: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.6 mg/dL; type numeric; parsed numeric 2.6; category laboratory.
+
+Observation entry 63867 on 2020-12-17: Prothrombin time (PT) (LOINC 5902-2) = 11.0 s; type numeric; parsed numeric 11.0; category laboratory.
+
+Observation entry 63868 on 2020-12-17: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 0.9 {INR}; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 63869 on 2020-12-17: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 36.6 s; type numeric; parsed numeric 36.6; category laboratory.
+
+Observation entry 63870 on 2020-12-17: pH of Arterial blood (LOINC 2744-1) = 7.0 [pH]; type numeric; parsed numeric 7.0; category laboratory.
+
+Observation entry 63871 on 2020-12-17: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 38.0 mm[Hg]; type numeric; parsed numeric 38.0; category laboratory.
+
+Observation entry 63872 on 2020-12-17: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 91.6 mm[Hg]; type numeric; parsed numeric 91.6; category laboratory.
+
+Observation entry 63873 on 2020-12-17: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 24.9 mmol/L; type numeric; parsed numeric 24.9; category laboratory.
+
+Observation entry 63874 on 2020-12-17: Oxygen saturation in Arterial blood (LOINC 2708-6) = 97.0 %; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 63875 on 2020-12-17: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 131.8 mg/dL; type numeric; parsed numeric 131.8; category laboratory.
+
+Observation entry 63876 on 2020-12-17: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 110.7 mg/dL; type numeric; parsed numeric 110.7; category laboratory.
+
+Observation entry 63877 on 2020-12-17: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 52.1 mg/dL; type numeric; parsed numeric 52.1; category laboratory.
+
+Observation entry 63878 on 2020-12-17: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 57.6 mg/dL; type numeric; parsed numeric 57.6; category laboratory.
+
+Observation entry 63879 on 2020-12-18: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 5.5 10*3/uL; type numeric; parsed numeric 5.5; category laboratory.
+
+Observation entry 63880 on 2020-12-18: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.0 10*6/uL; type numeric; parsed numeric 5.0; category laboratory.
+
+Observation entry 63881 on 2020-12-18: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 12.0 g/dL; type numeric; parsed numeric 12.0; category laboratory.
+
+Observation entry 63882 on 2020-12-18: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 45.8 %; type numeric; parsed numeric 45.8; category laboratory.
+
+Observation entry 63883 on 2020-12-18: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 96.3 fL; type numeric; parsed numeric 96.3; category laboratory.
+
+Observation entry 63884 on 2020-12-18: MCH [Entitic mass] by Automated count (LOINC 785-6) = 26.9 pg; type numeric; parsed numeric 26.9; category laboratory.
+
+Observation entry 63885 on 2020-12-18: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 32.4 g/dL; type numeric; parsed numeric 32.4; category laboratory.
+
+Observation entry 63886 on 2020-12-18: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 12.4 %; type numeric; parsed numeric 12.4; category laboratory.
+
+Observation entry 63887 on 2020-12-18: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 297.4 10*3/uL; type numeric; parsed numeric 297.4; category laboratory.
+
+Observation entry 63888 on 2020-12-18: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 73.4 mg/dL; type numeric; parsed numeric 73.4; category laboratory.
+
+Observation entry 63889 on 2020-12-18: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 7.1 mg/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 63890 on 2020-12-18: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 3.0 mg/dL; type numeric; parsed numeric 3.0; category laboratory.
+
+Observation entry 63891 on 2020-12-18: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.5 mg/dL; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 63892 on 2020-12-18: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 137.1 mmol/L; type numeric; parsed numeric 137.1; category laboratory.
+
+Observation entry 63893 on 2020-12-18: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.9 mmol/L; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 63894 on 2020-12-18: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 101.6 mmol/L; type numeric; parsed numeric 101.6; category laboratory.
+
+Observation entry 63895 on 2020-12-18: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 25.4 mmol/L; type numeric; parsed numeric 25.4; category laboratory.
+
+Observation entry 63896 on 2020-12-18: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 10.1 mL/min; type numeric; parsed numeric 10.1; category laboratory.
+
+Observation entry 63897 on 2020-12-18: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.8 g/dL; type numeric; parsed numeric 7.8; category laboratory.
+
+Observation entry 63898 on 2020-12-18: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.2 g/dL; type numeric; parsed numeric 4.2; category laboratory.
+
+Observation entry 63899 on 2020-12-18: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 15.0 mg/dL; type numeric; parsed numeric 15.0; category laboratory.
+
+Observation entry 63900 on 2020-12-18: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 110.0 U/L; type numeric; parsed numeric 110.0; category laboratory.
+
+Observation entry 63901 on 2020-12-18: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 43.7 U/L; type numeric; parsed numeric 43.7; category laboratory.
+
+Observation entry 63902 on 2020-12-18: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 14.3 U/L; type numeric; parsed numeric 14.3; category laboratory.
+
+Observation entry 63903 on 2020-12-18: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.0 mg/dL; type numeric; parsed numeric 2.0; category laboratory.
+
+Observation entry 63904 on 2020-12-18: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.6 mg/dL; type numeric; parsed numeric 2.6; category laboratory.
+
+Observation entry 63905 on 2020-12-18: Prothrombin time (PT) (LOINC 5902-2) = 9.8 s; type numeric; parsed numeric 9.8; category laboratory.
+
+Observation entry 63906 on 2020-12-18: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.2 {INR}; type numeric; parsed numeric 1.2; category laboratory.
+
+Observation entry 63907 on 2020-12-18: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 33.2 s; type numeric; parsed numeric 33.2; category laboratory.
+
+Observation entry 63908 on 2020-12-18: pH of Arterial blood (LOINC 2744-1) = 6.9 [pH]; type numeric; parsed numeric 6.9; category laboratory.
+
+Observation entry 63909 on 2020-12-18: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 42.7 mm[Hg]; type numeric; parsed numeric 42.7; category laboratory.
+
+Observation entry 63910 on 2020-12-18: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 83.5 mm[Hg]; type numeric; parsed numeric 83.5; category laboratory.
+
+Observation entry 63911 on 2020-12-18: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 22.9 mmol/L; type numeric; parsed numeric 22.9; category laboratory.
+
+Observation entry 63912 on 2020-12-18: Oxygen saturation in Arterial blood (LOINC 2708-6) = 97.0 %; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 63913 on 2020-12-18: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 131.8 mg/dL; type numeric; parsed numeric 131.8; category laboratory.
+
+Observation entry 63914 on 2020-12-18: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 110.7 mg/dL; type numeric; parsed numeric 110.7; category laboratory.
+
+Observation entry 63915 on 2020-12-18: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 52.1 mg/dL; type numeric; parsed numeric 52.1; category laboratory.
+
+Observation entry 63916 on 2020-12-18: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 57.6 mg/dL; type numeric; parsed numeric 57.6; category laboratory.

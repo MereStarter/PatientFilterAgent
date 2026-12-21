@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-0611-b1d647d17685 began 2024-02-09T06:58:36Z; class: inpatient; recorded as Admission to ward (procedure) (SNOMED code 305342007).
+
+Encounter ended 2024-02-10T06:58:36Z.
+
+Recorded reason: History of coronary artery bypass grafting (situation) (code 399261000).
+
+Procedures
+
+Procedure entry 21926: Postoperative procedure education (procedure) (SNOMED 243063003); began 2024-02-09T06:58:36Z; ended 2024-02-09T07:32:55Z.
+
+Procedure entry 21927: Walking exercise test (procedure) (SNOMED 302761001); began 2024-02-09T07:32:55Z; ended 2024-02-09T07:41:51Z.
+
+Procedure entry 21928: Stair-climbing test (procedure) (SNOMED 252482003); began 2024-02-09T07:41:51Z; ended 2024-02-09T07:53:28Z.
+
+Procedure entry 21929: Discharge from hospital (procedure) (SNOMED 308283009); began 2024-02-09T07:53:28Z; ended 2024-02-09T08:19:40Z.

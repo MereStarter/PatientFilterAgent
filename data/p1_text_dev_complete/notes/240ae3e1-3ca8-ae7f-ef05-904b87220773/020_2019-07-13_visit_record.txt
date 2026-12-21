@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-b441-7b93a87f8b12 began 2019-07-13T08:08:43Z; class: ambulatory; recorded as Patient-initiated encounter (procedure) (SNOMED code 270427003).
+
+Encounter ended 2019-07-13T08:23:43Z.
+
+Recorded reason: Normal pregnancy (finding) (code 72892002).
+
+Procedures
+
+Procedure entry 565: Counseling for termination of pregnancy (procedure) (SNOMED 10383002); began 2019-07-13T08:08:43Z; ended 2019-07-13T08:23:43Z.
+
+Procedure entry 566: Induced termination of pregnancy (procedure) (SNOMED 714812005); began 2019-07-13T08:08:43Z; ended 2019-07-13T08:23:43Z.

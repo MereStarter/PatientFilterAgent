@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-b7b4-0dcde4416d19 began 2020-06-10T14:37:49Z; class: inpatient; recorded as Admission to surgical department (procedure) (SNOMED code 305408004).
+
+Encounter ended 2020-06-11T14:37:49Z.
+
+Recorded reason: Sterilization requested (situation) (code 183996000).
+
+Recorded diagnoses
+
+Diagnosis entry 3415: History of tubal ligation (situation) (SNOMED 267020005); onset 2020-06-11; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 13134: Ligation of bilateral fallopian tubes (procedure) (SNOMED 287664005); began 2020-06-10T14:37:49Z; ended 2020-06-10T17:10:49Z.
+
+Procedure entry 13135: Postoperative care (regime/therapy) (SNOMED 133899007); began 2020-06-10T17:10:49Z; ended 2020-06-10T19:00:49Z.

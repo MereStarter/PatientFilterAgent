@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-59c5-dac7738216e7 began 2024-09-02T08:25:42Z; class: outpatient; recorded as Consultation for treatment (procedure) (SNOMED code 698314001).
+
+Encounter ended 2024-09-02T08:40:42Z.
+
+Recorded reason: Contraception care (regime/therapy) (code 389095005).
+
+Medication orders
+
+Medication order 60: {24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day] (RxNorm 748856); started 2024-09-02T08:25:42Z; 2025-08-28T08:25:42Z.

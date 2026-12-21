@@ -1,0 +1,73 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-f606-353d1e340630 began 2024-05-23T23:46:26Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
+
+Encounter ended 2024-05-24T00:01:26Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3794: Medication review due (situation) (SNOMED 314529007); onset 2024-05-24; 2024-07-19.
+
+Medication orders
+
+Medication order 3360: insulin isophane human 70 UNT/ML / insulin regular human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm 106892); started 2024-05-23T23:46:26Z; 2024-06-13T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Medication order 3361: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet (RxNorm 860975); started 2024-05-23T23:46:26Z; 2024-06-13T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Observations and measurements
+
+Observation entry 61882 on 2024-05-23: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 113.5 mg/dL; type numeric; parsed numeric 113.5; category laboratory.
+
+Observation entry 61883 on 2024-05-23: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 9.2 mg/dL; type numeric; parsed numeric 9.2; category laboratory.
+
+Observation entry 61884 on 2024-05-23: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 61885 on 2024-05-23: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.9 mg/dL; type numeric; parsed numeric 8.9; category laboratory.
+
+Observation entry 61886 on 2024-05-23: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 142.1 mmol/L; type numeric; parsed numeric 142.1; category laboratory.
+
+Observation entry 61887 on 2024-05-23: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.7 mmol/L; type numeric; parsed numeric 3.7; category laboratory.
+
+Observation entry 61888 on 2024-05-23: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 107.3 mmol/L; type numeric; parsed numeric 107.3; category laboratory.
+
+Observation entry 61889 on 2024-05-23: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 20.2 mmol/L; type numeric; parsed numeric 20.2; category laboratory.
+
+Observation entry 61890 on 2024-05-23: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 48.3 mL/min/{1.73_m2}; type numeric; parsed numeric 48.3; category laboratory.
+
+Observation entry 61891 on 2024-05-23: Appearance of Urine (LOINC 5767-9) = Cloudy urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61892 on 2024-05-23: Odor of Urine (LOINC 34533-0) = Urine smell ammoniacal (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61893 on 2024-05-23: Clarity of Urine (LOINC 32167-9) = Translucent (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 61894 on 2024-05-23: Color of Urine (LOINC 5778-6) = Brown color (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 61895 on 2024-05-23: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 1.4 mg/dL; type numeric; parsed numeric 1.4; category laboratory.
+
+Observation entry 61896 on 2024-05-23: Glucose [Presence] in Urine by Test strip (LOINC 25428-4) = Urine glucose test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61897 on 2024-05-23: Bilirubin.total [Mass/volume] in Urine by Test strip (LOINC 20505-4) = 0.6 mg/dL; type numeric; parsed numeric 0.6; category laboratory.
+
+Observation entry 61898 on 2024-05-23: Bilirubin.total [Presence] in Urine by Test strip (LOINC 5770-3) = Finding of bilirubin in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61899 on 2024-05-23: Ketones [Mass/volume] in Urine by Test strip (LOINC 5797-6) = 12.5 mg/dL; type numeric; parsed numeric 12.5; category laboratory.
+
+Observation entry 61900 on 2024-05-23: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketone test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61901 on 2024-05-23: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 61902 on 2024-05-23: pH of Urine by Test strip (LOINC 5803-2) = 6.2 pH; type numeric; parsed numeric 6.2; category laboratory.
+
+Observation entry 61903 on 2024-05-23: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 277.5 mg/dL; type numeric; parsed numeric 277.5; category laboratory.
+
+Observation entry 61904 on 2024-05-23: Protein [Presence] in Urine by Test strip (LOINC 20454-5) = Urine protein test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61905 on 2024-05-23: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61906 on 2024-05-23: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Blood not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61907 on 2024-05-23: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocytes not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61908 on 2024-05-23: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 4.0 %; type numeric; parsed numeric 4.0; category laboratory.

@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter da39f7fb-e1f9-52b4-943b-94077e09c346 began 2020-11-05T22:28:32Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2020-11-05T23:28:32Z.
+
+Recorded reason: Injury of neck (disorder) (code 90460009).
+
+Recorded diagnoses
+
+Diagnosis entry 305: Injury of neck (disorder) (SNOMED 90460009); onset 2020-11-06; 2021-01-11.
+
+Diagnosis entry 306: Whiplash injury to neck (disorder) (SNOMED 39848009); onset 2020-11-06; 2021-01-11.
+
+Medication orders
+
+Medication order 111: Ibuprofen 200 MG Oral Tablet (RxNorm 310965); started 2020-11-05T22:28:32Z; 2021-01-10T22:28:32Z.

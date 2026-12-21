@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-3f36-3a496a1d3b2c began 2018-01-18T14:45:07Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2018-01-18T15:47:37Z.
+
+Recorded reason: Dependent drug abuse (disorder) (code 6525002).
+
+Procedures
+
+Procedure entry 492: Rehabilitation therapy (regime/therapy) (SNOMED 52052004); began 2018-01-18T14:45:07Z; ended 2018-01-18T15:47:37Z.

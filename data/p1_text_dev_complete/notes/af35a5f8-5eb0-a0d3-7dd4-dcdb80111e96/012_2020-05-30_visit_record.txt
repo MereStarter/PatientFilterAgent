@@ -1,0 +1,31 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-cce6-49ffdc4568b5 began 2020-05-30T12:27:48Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2020-05-30T16:11:14Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3192: Primary dental caries (disorder) (SNOMED 109570002); onset 2020-05-30; 2020-05-30.
+
+Procedures
+
+Procedure entry 12269: Dental consultation and report (procedure) (SNOMED 34043003); began 2020-05-30T12:27:48Z; ended 2020-05-30T12:51:17Z.
+
+Procedure entry 12270: Dental care (regime/therapy) (SNOMED 225362009); began 2020-05-30T12:51:17Z; ended 2020-05-30T13:21:49Z.
+
+Procedure entry 12271: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2020-05-30T13:21:49Z; ended 2020-05-30T14:04:53Z.
+
+Procedure entry 12272: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2020-05-30T14:04:53Z; ended 2020-05-30T14:38:21Z.
+
+Procedure entry 12273: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2020-05-30T14:38:21Z; ended 2020-05-30T15:08:21Z.
+
+Procedure entry 12274: Examination of gingivae (procedure) (SNOMED 274788003); began 2020-05-30T14:38:21Z; ended 2020-05-30T15:17:15Z.
+
+Procedure entry 12275: Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) (SNOMED 1259293006); began 2020-05-30T15:17:15Z; ended 2020-05-30T15:55:57Z.
+
+Procedure entry 12276: Oral health education (procedure) (SNOMED 243085009); began 2020-05-30T15:55:57Z; ended 2020-05-30T16:11:14Z.

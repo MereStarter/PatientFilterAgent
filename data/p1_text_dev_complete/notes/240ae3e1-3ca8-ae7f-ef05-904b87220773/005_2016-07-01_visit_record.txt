@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-5148-35f974fbd325 began 2016-07-01T08:08:43Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2016-07-01T09:04:05Z.
+
+Recorded diagnoses
+
+Diagnosis entry 151: Not in labor force (finding) (SNOMED 741062008); onset 2016-07-01; 2020-04-10.
+
+Diagnosis entry 152: Limited social contact (finding) (SNOMED 423315002); onset 2016-07-01; 2019-07-05.

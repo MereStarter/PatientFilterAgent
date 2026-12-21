@@ -1,0 +1,45 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-bc45-72700a56f3a6 began 2025-04-09T16:05:40Z; class: snf; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2025-04-17T16:20:40Z.
+
+Recorded reason: Patient transfer to skilled nursing facility (procedure) (code 25675004).
+
+Procedures
+
+Procedure entry 21941: History AND physical examination (procedure) (SNOMED 63332003); began 2025-04-09T16:05:40Z; ended 2025-04-09T16:20:40Z.
+
+Procedure entry 21942: Initial patient assessment (procedure) (SNOMED 315639002); began 2025-04-09T16:05:40Z; ended 2025-04-09T16:20:40Z.
+
+Procedure entry 21943: Development of individualized plan of care (procedure) (SNOMED 370789001); began 2025-04-09T16:05:40Z; ended 2025-04-09T16:20:40Z.
+
+Procedure entry 21944: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-09T16:05:40Z; ended 2025-04-09T16:20:40Z.
+
+Procedure entry 21945: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-10T16:05:40Z; ended 2025-04-10T16:20:40Z.
+
+Procedure entry 21946: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2025-04-10T16:05:40Z; ended 2025-04-10T16:20:40Z.
+
+Procedure entry 21947: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2025-04-10T16:05:40Z; ended 2025-04-10T16:20:40Z.
+
+Procedure entry 21948: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-11T16:05:40Z; ended 2025-04-11T16:20:40Z.
+
+Procedure entry 21949: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2025-04-11T16:05:40Z; ended 2025-04-11T16:20:40Z.
+
+Procedure entry 21950: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-12T16:05:40Z; ended 2025-04-12T16:20:40Z.
+
+Procedure entry 21951: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2025-04-12T16:05:40Z; ended 2025-04-12T16:20:40Z.
+
+Procedure entry 21952: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-13T16:05:40Z; ended 2025-04-13T16:20:40Z.
+
+Procedure entry 21953: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-14T16:05:40Z; ended 2025-04-14T16:20:40Z.
+
+Procedure entry 21954: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-15T16:05:40Z; ended 2025-04-15T16:20:40Z.
+
+Procedure entry 21955: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2025-04-16T16:05:40Z; ended 2025-04-16T16:20:40Z.
+
+Procedure entry 21956: Pre-discharge assessment (procedure) (SNOMED 225386006); began 2025-04-17T16:05:40Z; ended 2025-04-17T16:20:40Z.
+
+Procedure entry 21957: Discharge from hospital (procedure) (SNOMED 308283009); began 2025-04-17T16:05:40Z; ended 2025-04-17T16:20:40Z.

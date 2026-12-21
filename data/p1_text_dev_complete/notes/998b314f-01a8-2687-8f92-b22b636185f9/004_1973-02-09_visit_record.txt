@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-af2d-156735415415 began 1973-02-09T21:46:26Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 1973-02-09T22:01:26Z.
+
+Recorded reason: Contact dermatitis (disorder) (code 40275004).
+
+Medication orders
+
+Medication order 2176: Hydrocortisone 10 MG/ML Topical Cream (RxNorm 106258); started 1973-02-09T21:46:26Z; no end recorded by assessment date; reason Contact dermatitis (disorder) (code 40275004).

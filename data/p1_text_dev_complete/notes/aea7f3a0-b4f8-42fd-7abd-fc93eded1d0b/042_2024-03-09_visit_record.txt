@@ -1,0 +1,27 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-32c7-3ff102984531 began 2024-03-09T10:00:47Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-03-09T10:59:45Z.
+
+Recorded reason: Screening for malignant neoplasm of colon (procedure) (code 275978004).
+
+Recorded diagnoses
+
+Diagnosis entry 5555: Polyp of colon (disorder) (SNOMED 68496003); onset 2024-03-09; 2025-03-10.
+
+Procedures
+
+Procedure entry 22492: Colonoscopy (procedure) (SNOMED 73761001); began 2024-03-09T10:00:47Z; ended 2024-03-09T10:44:45Z.
+
+Procedure entry 22493: Screening for occult blood in feces (procedure) (SNOMED 104435004); began 2024-03-09T10:44:45Z; ended 2024-03-09T10:59:45Z.
+
+Procedure entry 22494: Rectal polypectomy (procedure) (SNOMED 274031008); began 2024-03-09T10:44:45Z; ended 2024-03-09T10:59:45Z.
+
+Observations and measurements
+
+Observation entry 89654 on 2024-03-09: Polyp size greatest dimension (LOINC 33756-8) = 3.1 mm; type numeric; parsed numeric 3.1; category procedure.
+
+Observation entry 89655 on 2024-03-09: Hemoglobin.gastrointestinal.lower [Presence] in Stool by Immunoassay --1st specimen (LOINC 57905-2) = 20.0 ng/mL; type numeric; parsed numeric 20.0; category laboratory.

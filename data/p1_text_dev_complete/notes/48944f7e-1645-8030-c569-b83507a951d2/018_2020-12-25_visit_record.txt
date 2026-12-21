@@ -1,0 +1,41 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-d106-459359490a9b began 2020-12-25T16:24:03Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2020-12-25T22:46:07Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 2601: Gingival disease (disorder) (SNOMED 18718003); onset 2020-12-26; 2020-12-26.
+
+Medication orders
+
+Medication order 2165: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2020-12-25T22:02:02Z; 2020-12-25T22:02:02Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 9777: Dental consultation and report (procedure) (SNOMED 34043003); began 2020-12-25T16:24:03Z; ended 2020-12-25T16:54:29Z.
+
+Procedure entry 9780: Dental care (regime/therapy) (SNOMED 225362009); began 2020-12-25T16:54:29Z; ended 2020-12-25T17:29:03Z.
+
+Procedure entry 9781: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2020-12-25T17:29:03Z; ended 2020-12-25T18:16:41Z.
+
+Procedure entry 9782: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2020-12-25T18:16:41Z; ended 2020-12-25T18:58:00Z.
+
+Procedure entry 9783: Examination of gingivae (procedure) (SNOMED 274788003); began 2020-12-25T18:58:00Z; ended 2020-12-25T19:38:33Z.
+
+Procedure entry 9784: Dental surgical procedure (procedure) (SNOMED 81733005); began 2020-12-25T19:38:33Z; ended 2020-12-25T19:46:17Z.
+
+Procedure entry 9785: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2020-12-25T19:46:17Z; ended 2020-12-25T20:31:00Z.
+
+Procedure entry 9786: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2020-12-25T20:31:00Z; ended 2020-12-25T21:23:20Z.
+
+Procedure entry 9787: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2020-12-25T21:23:20Z; ended 2020-12-25T22:02:02Z.
+
+Procedure entry 9788: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2020-12-25T22:02:02Z; ended 2020-12-25T22:32:34Z.
+
+Procedure entry 9789: Oral health education (procedure) (SNOMED 243085009); began 2020-12-25T22:32:34Z; ended 2020-12-25T22:46:07Z.

@@ -1,0 +1,59 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-00c1-8cfe0b78dc62 began 2018-05-05T12:27:48Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
+
+Encounter ended 2018-05-05T12:42:48Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3162: Medication review due (situation) (SNOMED 314529007); onset 2018-05-05; 2018-05-05.
+
+Diagnosis entry 3163: Gingivitis (disorder) (SNOMED 66383009); onset 2018-05-05; 2018-05-20.
+
+Procedures
+
+Procedure entry 12155: Medication reconciliation (procedure) (SNOMED 430193006); began 2018-05-05T12:27:48Z; ended 2018-05-05T12:42:48Z.
+
+Procedure entry 12156: Depression screening (procedure) (SNOMED 171207006); began 2018-05-05T12:27:48Z; ended 2018-05-05T12:41:20Z.
+
+Procedure entry 12157: Depression screening using Patient Health Questionnaire Nine Item score (procedure) (SNOMED 715252007); began 2018-05-05T12:41:20Z; ended 2018-05-05T13:11:06Z.
+
+Procedure entry 12158: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2018-05-05T13:11:06Z; ended 2018-05-05T13:26:01Z.
+
+Procedure entry 12159: Assessment using Car Relax Alone Forget Friends Trouble Screening Test (procedure) (SNOMED 868187001); began 2018-05-05T13:26:01Z; ended 2018-05-05T13:53:19Z.
+
+Procedure entry 12160: Anticipatory guidance (procedure) (SNOMED 386516004); began 2018-05-05T13:53:19Z; ended 2018-05-05T13:58:45Z.
+
+Procedure entry 12161: Patient referral for dental care (procedure) (SNOMED 103697008); began 2018-05-05T13:58:45Z; ended 2018-05-05T14:14:18Z.
+
+Observations and measurements
+
+Observation entry 49656 on 2018-05-05: Body Height (LOINC 8302-2) = 144.1 cm; type numeric; parsed numeric 144.1; category vital-signs.
+
+Observation entry 49657 on 2018-05-05: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 49658 on 2018-05-05: Body Weight (LOINC 29463-7) = 40.3 kg; type numeric; parsed numeric 40.3; category vital-signs.
+
+Observation entry 49659 on 2018-05-05: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 19.4 kg/m2; type numeric; parsed numeric 19.4; category vital-signs.
+
+Observation entry 49660 on 2018-05-05: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 67.1 %; type numeric; parsed numeric 67.1; category vital-signs.
+
+Observation entry 49661 on 2018-05-05: Diastolic Blood Pressure (LOINC 8462-4) = 83.0 mm[Hg]; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 49662 on 2018-05-05: Systolic Blood Pressure (LOINC 8480-6) = 107.0 mm[Hg]; type numeric; parsed numeric 107.0; category vital-signs.
+
+Observation entry 49663 on 2018-05-05: Heart rate (LOINC 8867-4) = 88.0 /min; type numeric; parsed numeric 88.0; category vital-signs.
+
+Observation entry 49664 on 2018-05-05: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 49665 on 2018-05-05: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 49666 on 2018-05-05: Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] (LOINC 89204-2) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1630 on 2018-05-05: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 1631 on 2018-05-05: HPV quadrivalent (CVX 62).

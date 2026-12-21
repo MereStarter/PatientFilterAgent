@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-c84c-6bcdd1346856 began 1979-02-08T00:54:26Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 1979-02-08T01:25:27Z.
+
+Recorded reason: Allergic disposition (finding) (code 609328004).
+
+Medication orders
+
+Medication order 860: Astemizole 10 MG Oral Tablet (RxNorm 197378); started 1979-02-08T01:25:27Z; no end recorded by assessment date.

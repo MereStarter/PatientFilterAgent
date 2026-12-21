@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-7d8c-2d5efe591d51 began 2023-06-23T08:08:43Z; class: outpatient; recorded as Patient encounter procedure (procedure) (SNOMED code 308335008).
+
+Encounter ended 2023-06-23T08:26:26Z.
+
+Recorded reason: Contraception care (regime/therapy) (code 389095005).
+
+Procedures
+
+Procedure entry 678: Intramuscular injection (procedure) (SNOMED 76601001); began 2023-06-23T08:08:43Z; ended 2023-06-23T08:26:26Z.

@@ -1,0 +1,35 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-4791-8726c459fbf5 began 2022-06-02T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2022-06-03T03:44:17Z.
+
+Recorded reason: Patient referral for dental care (procedure) (code 103697008).
+
+Recorded diagnoses
+
+Diagnosis entry 3346: Primary dental caries (disorder) (SNOMED 109570002); onset 2022-06-03; 2022-06-03.
+
+Medication orders
+
+Medication order 2871: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2022-06-03T03:02:09Z; 2022-06-03T03:02:09Z; reason Patient referral for dental care (procedure) (code 103697008).
+
+Procedures
+
+Procedure entry 12869: Dental consultation and report (procedure) (SNOMED 34043003); began 2022-06-02T23:46:26Z; ended 2022-06-03T00:22:15Z.
+
+Procedure entry 12870: Dental care (regime/therapy) (SNOMED 225362009); began 2022-06-03T00:22:15Z; ended 2022-06-03T00:46:17Z.
+
+Procedure entry 12871: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2022-06-03T00:46:17Z; ended 2022-06-03T01:26:27Z.
+
+Procedure entry 12872: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2022-06-03T01:26:27Z; ended 2022-06-03T02:02:29Z.
+
+Procedure entry 12873: Examination of gingivae (procedure) (SNOMED 274788003); began 2022-06-03T02:02:29Z; ended 2022-06-03T02:33:23Z.
+
+Procedure entry 12874: Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) (SNOMED 1259293006); began 2022-06-03T02:33:23Z; ended 2022-06-03T03:02:09Z.
+
+Procedure entry 12875: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2022-06-03T03:02:09Z; ended 2022-06-03T03:31:17Z.
+
+Procedure entry 12876: Oral health education (procedure) (SNOMED 243085009); began 2022-06-03T03:31:17Z; ended 2022-06-03T03:44:17Z.

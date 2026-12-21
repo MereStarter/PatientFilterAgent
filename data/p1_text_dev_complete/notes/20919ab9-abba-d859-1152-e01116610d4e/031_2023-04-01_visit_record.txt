@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-1169-a61e511b1657 began 2023-04-01T23:05:30Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2023-04-01T23:20:30Z.
+
+Recorded reason: Cholecystectomy (procedure) (code 38102005).
+
+Medication orders
+
+Medication order 3534: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2023-12-17T23:07:33Z; 2024-12-28T23:04:34Z.
+
+Procedures
+
+Procedure entry 15791: Digital examination of rectum (procedure) (SNOMED 410006001); began 2023-12-17T23:07:33Z; ended 2023-12-17T23:09:57Z.
+
+Observations and measurements
+
+Observation entry 65130 on 2023-12-17: Physical findings of Prostate (LOINC 32465-7) = Prostate enlarged on PR (finding) {nominal}; type text; category exam.
+
+Observation entry 65131 on 2023-12-17: Prostate specific Ag [Mass/volume] in Serum or Plasma (LOINC 2857-1) = 3.3 ng/mL; type numeric; parsed numeric 3.3; category laboratory.

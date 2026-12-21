@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-e054-4934ef65d368 began 2018-03-10T13:51:07Z; class: inpatient; recorded as Admission to surgical department (procedure) (SNOMED code 305408004).
+
+Encounter ended 2018-03-13T13:51:07Z.
+
+Recorded reason: Tubal pregnancy (disorder) (code 79586000).
+
+Procedures
+
+Procedure entry 12640: Excision of fallopian tube and surgical removal of ectopic pregnancy (procedure) (SNOMED 445912000); began 2018-03-10T13:51:07Z; ended 2018-03-10T14:06:07Z.
+
+Procedure entry 12641: Postoperative care (regime/therapy) (SNOMED 133899007); began 2018-03-10T13:51:07Z; ended 2018-03-13T13:51:07Z.

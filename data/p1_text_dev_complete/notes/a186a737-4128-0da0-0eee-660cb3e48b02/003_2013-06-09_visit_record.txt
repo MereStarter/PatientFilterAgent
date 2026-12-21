@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-3319-fb5a351906a5 began 2013-06-09T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2013-06-09T14:25:08Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3239: Received higher education (finding) (SNOMED 224299000); onset 2013-06-09; no end recorded by assessment date.
+
+Diagnosis entry 3240: Unemployed (finding) (SNOMED 73438004); onset 2013-06-09; 2022-07-31.

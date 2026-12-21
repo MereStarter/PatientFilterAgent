@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-9f06-3b028f078e62 began 2020-06-03T13:51:07Z; class: outpatient; recorded as Consultation for treatment (procedure) (SNOMED code 698314001).
+
+Encounter ended 2020-06-03T14:37:49Z.
+
+Recorded reason: Sterilization requested (situation) (code 183996000).
+
+Recorded diagnoses
+
+Diagnosis entry 3414: Sterilization requested (situation) (SNOMED 183996000); onset 2020-06-03; 2020-06-11.
+
+Procedures
+
+Procedure entry 13133: Sterilization education (procedure) (SNOMED 268533009); began 2020-06-03T13:51:07Z; ended 2020-06-03T14:37:49Z.

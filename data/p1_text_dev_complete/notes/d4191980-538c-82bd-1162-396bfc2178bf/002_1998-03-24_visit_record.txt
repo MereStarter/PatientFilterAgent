@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter d4191980-538c-82bd-5373-6fa3ce68a03c began 1998-03-24T04:50:05Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 1998-03-24T05:20:27Z.
+
+Recorded reason: Allergic disposition (finding) (code 609328004).
+
+Medication orders
+
+Medication order 1053: Fexofenadine hydrochloride 30 MG Oral Tablet (RxNorm 997488); started 1998-03-24T05:20:27Z; no end recorded by assessment date.
+
+Medication order 1056: NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector (RxNorm 1870230); started 1998-03-24T05:20:27Z; no end recorded by assessment date.

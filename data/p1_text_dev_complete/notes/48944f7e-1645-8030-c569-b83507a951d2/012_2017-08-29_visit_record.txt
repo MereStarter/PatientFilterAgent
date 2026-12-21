@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-775b-0d0284903376 began 2017-08-29T17:30:28Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2017-08-29T18:15:03Z.
+
+Recorded reason: Polyp of colon (disorder) (code 68496003).
+
+Procedures
+
+Procedure entry 9690: Colonoscopy (procedure) (SNOMED 73761001); began 2017-08-29T17:30:28Z; ended 2017-08-29T18:15:03Z.

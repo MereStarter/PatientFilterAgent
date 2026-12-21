@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-6f6b-267135acd4d8 began 2021-09-18T08:08:43Z; class: outpatient; recorded as Consultation for treatment (procedure) (SNOMED code 698314001).
+
+Encounter ended 2021-09-18T08:23:43Z.
+
+Recorded reason: Contraception care (regime/therapy) (code 389095005).
+
+Medication orders
+
+Medication order 52: {21 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Levora 0.15/30 28 Day] (RxNorm 748879); started 2021-09-18T08:08:43Z; 2022-09-13T08:08:43Z.

@@ -1,0 +1,21 @@
+ENCOUNTER RECORD
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter d4191980-538c-82bd-89d2-75a86417339c began 2019-05-11T10:50:05Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2019-05-11T11:10:35Z.
+
+Recorded reason: Acute bronchitis (disorder) (code 10509002).
+
+Recorded diagnoses
+
+Diagnosis entry 1817: Acute bronchitis (disorder) (SNOMED 10509002); onset 2019-05-11; 2019-05-20.
+
+Medication orders
+
+Medication order 1133: Acetaminophen 325 MG Oral Tablet (RxNorm 313782); started 2019-05-11T11:10:35Z; 2019-05-20T11:10:35Z; reason Acute bronchitis (disorder) (code 10509002).
+
+Procedures
+
+Procedure entry 6741: Measurement of respiratory function (procedure) (SNOMED 23426006); began 2019-05-11T10:50:05Z; ended 2019-05-11T11:10:35Z.

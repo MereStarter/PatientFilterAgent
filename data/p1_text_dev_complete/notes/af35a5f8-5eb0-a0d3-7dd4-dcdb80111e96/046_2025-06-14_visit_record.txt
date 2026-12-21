@@ -1,0 +1,101 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-fb5e-2a89cebd4fbe began 2025-06-14T12:27:48Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2025-06-14T13:18:01Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3317: Medication review due (situation) (SNOMED 314529007); onset 2025-06-14; 2025-06-14.
+
+Diagnosis entry 3318: Stress (finding) (SNOMED 73595000); onset 2025-06-14; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 2841: tramadol hydrochloride 50 MG Oral Tablet (RxNorm 835603); started 2025-06-14T12:27:48Z; 2026-06-20T12:27:48Z.
+
+Procedures
+
+Procedure entry 12754: Medication reconciliation (procedure) (SNOMED 430193006); began 2025-06-14T12:27:48Z; ended 2025-06-14T12:42:48Z.
+
+Procedure entry 12755: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2025-06-14T12:27:48Z; ended 2025-06-14T13:18:01Z.
+
+Procedure entry 12756: Assessment of anxiety (procedure) (SNOMED 710841007); began 2025-06-14T13:18:01Z; ended 2025-06-14T13:38:57Z.
+
+Procedure entry 12757: Depression screening (procedure) (SNOMED 171207006); began 2025-06-14T13:38:57Z; ended 2025-06-14T13:49:33Z.
+
+Procedure entry 12758: Depression screening (procedure) (SNOMED 171207006); began 2025-06-14T13:49:33Z; ended 2025-06-14T14:15:48Z.
+
+Procedure entry 12759: Patient referral for dental care (procedure) (SNOMED 103697008); began 2025-06-14T14:15:48Z; ended 2025-06-14T14:33:09Z.
+
+Observations and measurements
+
+Observation entry 52310 on 2025-06-14: Body Height (LOINC 8302-2) = 156.8 cm; type numeric; parsed numeric 156.8; category vital-signs.
+
+Observation entry 52311 on 2025-06-14: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 52312 on 2025-06-14: Body Weight (LOINC 29463-7) = 61.0 kg; type numeric; parsed numeric 61.0; category vital-signs.
+
+Observation entry 52313 on 2025-06-14: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 24.8 kg/m2; type numeric; parsed numeric 24.8; category vital-signs.
+
+Observation entry 52314 on 2025-06-14: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 78.8 %; type numeric; parsed numeric 78.8; category vital-signs.
+
+Observation entry 52315 on 2025-06-14: Diastolic Blood Pressure (LOINC 8462-4) = 82.0 mm[Hg]; type numeric; parsed numeric 82.0; category vital-signs.
+
+Observation entry 52316 on 2025-06-14: Systolic Blood Pressure (LOINC 8480-6) = 110.0 mm[Hg]; type numeric; parsed numeric 110.0; category vital-signs.
+
+Observation entry 52317 on 2025-06-14: Heart rate (LOINC 8867-4) = 72.0 /min; type numeric; parsed numeric 72.0; category vital-signs.
+
+Observation entry 52318 on 2025-06-14: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 52319 on 2025-06-14: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 52320 on 2025-06-14: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 52321 on 2025-06-14: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 52322 on 2025-06-14: Are you a refugee (LOINC 93027-1) = Yes; type text; category survey.
+
+Observation entry 52323 on 2025-06-14: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 52324 on 2025-06-14: Stress level (LOINC 93038-8) = A little bit; type text; category survey.
+
+Observation entry 52325 on 2025-06-14: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 52326 on 2025-06-14: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 52327 on 2025-06-14: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 52328 on 2025-06-14: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 40643 /a; type text; category survey.
+
+Observation entry 52330 on 2025-06-14: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 52331 on 2025-06-14: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 52332 on 2025-06-14: Address (LOINC 56799-0) = 190 Steuber Grove Suite 97; type text; category survey.
+
+Observation entry 52333 on 2025-06-14: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 52334 on 2025-06-14: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 52335 on 2025-06-14: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 52336 on 2025-06-14: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 52337 on 2025-06-14: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 52338 on 2025-06-14: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 52339 on 2025-06-14: Race (LOINC 32624-9) = Asian; type text; category survey.
+
+Observation entry 52340 on 2025-06-14: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 52341 on 2025-06-14: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 4.0 {score}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 52342 on 2025-06-14: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1692 on 2025-06-14: Influenza split virus trivalent PF (CVX 140).

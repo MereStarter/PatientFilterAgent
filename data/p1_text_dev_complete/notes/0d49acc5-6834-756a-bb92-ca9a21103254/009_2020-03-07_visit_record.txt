@@ -1,0 +1,27 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-2063-80e973a4b9eb began 2020-03-07T20:40:33Z; class: snf; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2020-03-10T20:55:33Z.
+
+Recorded reason: Patient transfer to skilled nursing facility (procedure) (code 25675004).
+
+Procedures
+
+Procedure entry 5704: History AND physical examination (procedure) (SNOMED 63332003); began 2020-03-07T20:40:33Z; ended 2020-03-07T20:55:33Z.
+
+Procedure entry 5705: Initial patient assessment (procedure) (SNOMED 315639002); began 2020-03-07T20:40:33Z; ended 2020-03-07T20:55:33Z.
+
+Procedure entry 5706: Development of individualized plan of care (procedure) (SNOMED 370789001); began 2020-03-07T20:40:33Z; ended 2020-03-07T20:55:33Z.
+
+Procedure entry 5707: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2020-03-07T20:40:33Z; ended 2020-03-07T20:55:33Z.
+
+Procedure entry 5708: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2020-03-08T20:40:33Z; ended 2020-03-08T20:55:33Z.
+
+Procedure entry 5709: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2020-03-09T20:40:33Z; ended 2020-03-09T20:55:33Z.
+
+Procedure entry 5710: Pre-discharge assessment (procedure) (SNOMED 225386006); began 2020-03-10T20:40:33Z; ended 2020-03-10T20:55:33Z.
+
+Procedure entry 5711: Discharge from hospital (procedure) (SNOMED 308283009); began 2020-03-10T20:40:33Z; ended 2020-03-10T20:55:33Z.

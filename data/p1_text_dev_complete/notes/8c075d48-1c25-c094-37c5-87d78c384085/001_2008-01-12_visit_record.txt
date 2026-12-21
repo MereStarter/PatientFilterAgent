@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8c075d48-1c25-c094-c797-a02844540993 began 2008-01-12T08:38:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2008-01-12T09:23:38Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2272: Educated to high school level (finding) (SNOMED 473461003); onset 2008-01-12; no end recorded by assessment date.
+
+Diagnosis entry 2273: Transport problem (finding) (SNOMED 266934004); onset 2008-01-12; no end recorded by assessment date.
+
+Diagnosis entry 2274: Misuses drugs (finding) (SNOMED 361055000); onset 2008-01-12; 2022-04-02.

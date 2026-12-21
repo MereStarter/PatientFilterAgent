@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-cfa0-c66e7a46490f began 2018-11-28T17:49:26Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2018-11-29T04:49:26Z.
+
+Recorded reason: Overdose (disorder) (code 1149222004).
+
+Recorded diagnoses
+
+Diagnosis entry 164: Overdose (disorder) (SNOMED 1149222004); onset 2018-11-29; 2018-11-29.

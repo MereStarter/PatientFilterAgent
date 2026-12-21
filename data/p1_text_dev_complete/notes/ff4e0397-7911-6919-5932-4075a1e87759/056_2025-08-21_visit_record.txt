@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-be85-06a07922c6a9 began 2025-08-21T22:11:55Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2025-08-21T22:26:55Z.
+
+Recorded reason: Acute bacterial sinusitis (disorder) (code 75498004).
+
+Recorded diagnoses
+
+Diagnosis entry 4492: Acute bacterial sinusitis (disorder) (SNOMED 75498004); onset 2025-08-22; 2025-09-02.
+
+Medication orders
+
+Medication order 4078: Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet (RxNorm 562251); started 2025-08-21T22:11:55Z; 2025-09-01T22:11:55Z; reason Acute bacterial sinusitis (disorder) (code 75498004).

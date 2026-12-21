@@ -1,0 +1,101 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-3e48-993673ce5c75 began 2026-05-08T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2026-05-08T13:54:59Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1186: Medication review due (situation) (SNOMED 314529007); onset 2026-05-08; 2026-05-08.
+
+Diagnosis entry 1187: Part-time employment (finding) (SNOMED 160904001); onset 2026-05-08; 2026-07-17.
+
+Diagnosis entry 1188: Stress (finding) (SNOMED 73595000); onset 2026-05-08; no end recorded by assessment date.
+
+Diagnosis entry 1189: Gingivitis (disorder) (SNOMED 66383009); onset 2026-05-08; 2026-05-23.
+
+Procedures
+
+Procedure entry 4425: Medication reconciliation (procedure) (SNOMED 430193006); began 2026-05-08T13:18:42Z; ended 2026-05-08T13:33:42Z.
+
+Procedure entry 4426: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2026-05-08T13:18:42Z; ended 2026-05-08T13:54:59Z.
+
+Procedure entry 4427: Assessment of anxiety (procedure) (SNOMED 710841007); began 2026-05-08T13:54:59Z; ended 2026-05-08T14:10:52Z.
+
+Procedure entry 4428: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2026-05-08T14:10:52Z; ended 2026-05-08T14:33:55Z.
+
+Procedure entry 4429: Patient referral for dental care (procedure) (SNOMED 103697008); began 2026-05-08T14:33:55Z; ended 2026-05-08T14:45:18Z.
+
+Observations and measurements
+
+Observation entry 14032 on 2026-05-08: Body Height (LOINC 8302-2) = 161.0 cm; type numeric; parsed numeric 161.0; category vital-signs.
+
+Observation entry 14033 on 2026-05-08: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 14034 on 2026-05-08: Body Weight (LOINC 29463-7) = 74.4 kg; type numeric; parsed numeric 74.4; category vital-signs.
+
+Observation entry 14035 on 2026-05-08: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.7 kg/m2; type numeric; parsed numeric 28.7; category vital-signs.
+
+Observation entry 14036 on 2026-05-08: Diastolic Blood Pressure (LOINC 8462-4) = 60.0 mm[Hg]; type numeric; parsed numeric 60.0; category vital-signs.
+
+Observation entry 14037 on 2026-05-08: Systolic Blood Pressure (LOINC 8480-6) = 77.0 mm[Hg]; type numeric; parsed numeric 77.0; category vital-signs.
+
+Observation entry 14038 on 2026-05-08: Heart rate (LOINC 8867-4) = 83.0 /min; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 14039 on 2026-05-08: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 14040 on 2026-05-08: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 14041 on 2026-05-08: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 14042 on 2026-05-08: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 14043 on 2026-05-08: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 14044 on 2026-05-08: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 14045 on 2026-05-08: Stress level (LOINC 93038-8) = A little bit; type text; category survey.
+
+Observation entry 14046 on 2026-05-08: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 1 or 2 times a week; type text; category survey.
+
+Observation entry 14047 on 2026-05-08: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 14048 on 2026-05-08: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 14049 on 2026-05-08: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 98408 /a; type text; category survey.
+
+Observation entry 14051 on 2026-05-08: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 14052 on 2026-05-08: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 14053 on 2026-05-08: Address (LOINC 56799-0) = 952 Swift Overpass; type text; category survey.
+
+Observation entry 14054 on 2026-05-08: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 14055 on 2026-05-08: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 14056 on 2026-05-08: How many people are living or staying at this address [#] (LOINC 63512-8) = 2.0 {#}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 14057 on 2026-05-08: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 14058 on 2026-05-08: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 14059 on 2026-05-08: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 14060 on 2026-05-08: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 14061 on 2026-05-08: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 14062 on 2026-05-08: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 14063 on 2026-05-08: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 16.0 {#}; type numeric; parsed numeric 16.0; category survey.
+
+Observation entry 14064 on 2026-05-08: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = Low Risk (MFS Score 0 - 24); type text; category survey.
+
+Immunizations
+
+Immunization entry 756 on 2026-05-08: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 757 on 2026-05-08: Td (adult) 5 Lf tetanus toxoid preservative free adsorbed (CVX 113).

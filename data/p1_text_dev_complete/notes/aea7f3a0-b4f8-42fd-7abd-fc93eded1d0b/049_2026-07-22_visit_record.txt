@@ -1,0 +1,45 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-10fc-a4cb483d4d54 began 2026-07-22T07:17:17Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2026-07-22T14:57:52Z.
+
+Recorded reason: Patient referral for dental care (procedure) (code 103697008).
+
+Recorded diagnoses
+
+Diagnosis entry 5563: Gingival disease (disorder) (SNOMED 18718003); onset 2026-07-22; 2026-07-22.
+
+Diagnosis entry 5564: Primary dental caries (disorder) (SNOMED 109570002); onset 2026-07-22; 2026-07-22.
+
+Medication orders
+
+Medication order 5188: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2026-07-22T14:07:29Z; 2026-07-22T14:07:29Z; reason Patient referral for dental care (procedure) (code 103697008).
+
+Procedures
+
+Procedure entry 22544: Dental consultation and report (procedure) (SNOMED 34043003); began 2026-07-22T07:17:17Z; ended 2026-07-22T07:41:58Z.
+
+Procedure entry 22545: Dental care (regime/therapy) (SNOMED 225362009); began 2026-07-22T07:41:58Z; ended 2026-07-22T08:13:22Z.
+
+Procedure entry 22546: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2026-07-22T08:13:22Z; ended 2026-07-22T08:50:32Z.
+
+Procedure entry 22547: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2026-07-22T08:50:32Z; ended 2026-07-22T09:22:28Z.
+
+Procedure entry 22548: Examination of gingivae (procedure) (SNOMED 274788003); began 2026-07-22T09:22:28Z; ended 2026-07-22T10:13:11Z.
+
+Procedure entry 22549: Dental surgical procedure (procedure) (SNOMED 81733005); began 2026-07-22T10:13:11Z; ended 2026-07-22T10:26:20Z.
+
+Procedure entry 22550: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2026-07-22T10:26:20Z; ended 2026-07-22T11:35:01Z.
+
+Procedure entry 22551: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2026-07-22T11:35:01Z; ended 2026-07-22T12:19:29Z.
+
+Procedure entry 22552: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2026-07-22T12:19:29Z; ended 2026-07-22T13:31:33Z.
+
+Procedure entry 22553: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2026-07-22T13:31:33Z; ended 2026-07-22T14:07:29Z.
+
+Procedure entry 22554: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2026-07-22T14:07:29Z; ended 2026-07-22T14:39:46Z.
+
+Procedure entry 22555: Oral health education (procedure) (SNOMED 243085009); began 2026-07-22T14:39:46Z; ended 2026-07-22T14:57:52Z.

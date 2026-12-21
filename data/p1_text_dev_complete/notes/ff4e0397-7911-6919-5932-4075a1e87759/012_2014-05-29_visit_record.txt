@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-d151-f63a6e3b1f6e began 2014-05-29T22:11:55Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2014-05-29T23:04:43Z.
+
+Recorded diagnoses
+
+Diagnosis entry 4371: Asthma (disorder) (SNOMED 195967001); onset 2014-05-30; no end recorded by assessment date.

@@ -1,0 +1,9 @@
+ENCOUNTER RECORD
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter d4191980-538c-82bd-1a51-0d93b7fc6eb5 began 2016-07-14T09:50:05Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2016-07-14T10:05:05Z.
+
+Recorded reason: Acute bronchitis (disorder) (code 10509002).

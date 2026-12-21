@@ -1,0 +1,109 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-5c39-61f5d3efe7bf began 2025-08-17T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2025-08-17T14:33:36Z.
+
+Medication orders
+
+Medication order 2992: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm 1049625); started 2025-08-17T13:51:07Z; 2026-08-23T13:51:07Z.
+
+Medication order 2993: albuterol 5 MG/ML Inhalation Solution (RxNorm 245314); started 2025-08-17T13:51:07Z; 2026-08-23T13:51:07Z; reason Pulmonary emphysema (disorder) (code 87433001).
+
+Medication order 2994: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2025-08-17T13:51:07Z; 2026-08-23T13:51:07Z.
+
+Medication order 2995: 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler (RxNorm 896209); started 2025-08-17T13:51:07Z; 2026-08-23T13:51:07Z; reason Pulmonary emphysema (disorder) (code 87433001).
+
+Procedures
+
+Procedure entry 13336: Spirometry (procedure) (SNOMED 127783003); began 2025-08-17T13:51:07Z; ended 2025-08-17T14:06:07Z.
+
+Procedure entry 13337: Medication reconciliation (procedure) (SNOMED 430193006); began 2025-08-17T13:51:07Z; ended 2025-08-17T14:06:07Z.
+
+Procedure entry 13338: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2025-08-17T13:51:07Z; ended 2025-08-17T14:33:36Z.
+
+Procedure entry 13339: Depression screening (procedure) (SNOMED 171207006); began 2025-08-17T14:33:36Z; ended 2025-08-17T14:47:52Z.
+
+Procedure entry 13340: Depression screening (procedure) (SNOMED 171207006); began 2025-08-17T14:47:52Z; ended 2025-08-17T15:15:13Z.
+
+Procedure entry 13341: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2025-08-17T15:15:13Z; ended 2025-08-17T15:28:34Z.
+
+Procedure entry 13342: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2025-08-17T15:28:34Z; ended 2025-08-17T15:49:49Z.
+
+Observations and measurements
+
+Observation entry 54982 on 2025-08-17: FEV1/FVC (LOINC 19926-5) = 63.5 %; type numeric; parsed numeric 63.5; category procedure.
+
+Observation entry 54983 on 2025-08-17: Body Height (LOINC 8302-2) = 165.5 cm; type numeric; parsed numeric 165.5; category vital-signs.
+
+Observation entry 54984 on 2025-08-17: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 54985 on 2025-08-17: Body Weight (LOINC 29463-7) = 106.9 kg; type numeric; parsed numeric 106.9; category vital-signs.
+
+Observation entry 54986 on 2025-08-17: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 39.0 kg/m2; type numeric; parsed numeric 39.0; category vital-signs.
+
+Observation entry 54987 on 2025-08-17: Diastolic Blood Pressure (LOINC 8462-4) = 81.0 mm[Hg]; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 54989 on 2025-08-17: Heart rate (LOINC 8867-4) = 94.0 /min; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 54990 on 2025-08-17: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 54991 on 2025-08-17: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 145.9 mg/dL; type numeric; parsed numeric 145.9; category laboratory.
+
+Observation entry 54992 on 2025-08-17: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 149.1 mg/dL; type numeric; parsed numeric 149.1; category laboratory.
+
+Observation entry 54993 on 2025-08-17: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 58.8 mg/dL; type numeric; parsed numeric 58.8; category laboratory.
+
+Observation entry 54994 on 2025-08-17: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 57.3 mg/dL; type numeric; parsed numeric 57.3; category laboratory.
+
+Observation entry 54995 on 2025-08-17: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 54996 on 2025-08-17: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 54997 on 2025-08-17: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 54998 on 2025-08-17: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 54999 on 2025-08-17: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 55000 on 2025-08-17: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 55001 on 2025-08-17: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 55002 on 2025-08-17: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 55003 on 2025-08-17: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 55004 on 2025-08-17: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 126958 /a; type text; category survey.
+
+Observation entry 55006 on 2025-08-17: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 55007 on 2025-08-17: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 55008 on 2025-08-17: Address (LOINC 56799-0) = 761 Yost Gardens; type text; category survey.
+
+Observation entry 55009 on 2025-08-17: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 55010 on 2025-08-17: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 55011 on 2025-08-17: How many people are living or staying at this address [#] (LOINC 63512-8) = 3.0 {#}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 55012 on 2025-08-17: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 55013 on 2025-08-17: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 55014 on 2025-08-17: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 55015 on 2025-08-17: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 55016 on 2025-08-17: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 55017 on 2025-08-17: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 55018 on 2025-08-17: Total score [AUDIT-C] (LOINC 75626-2) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Immunizations
+
+Immunization entry 1793 on 2025-08-17: Influenza split virus trivalent PF (CVX 140).

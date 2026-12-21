@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-dfe0-a2c609098f11 began 2022-03-20T20:08:43Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2022-03-20T20:23:43Z.
+
+Recorded reason: Contact dermatitis (disorder) (code 40275004).
+
+Medication orders
+
+Medication order 53: Hydrocortisone 10 MG/ML Topical Cream (RxNorm 106258); started 2022-03-20T20:08:43Z; no end recorded by assessment date; reason Contact dermatitis (disorder) (code 40275004).
+
+Observations and measurements
+
+Observation entry 1829 on 2022-03-20: Percentage area affected by eczema Head and Neck [PhenX] (LOINC 66519-0) = 0.0 %; type numeric; parsed numeric 0.0; category exam.
+
+Observation entry 1830 on 2022-03-20: Percentage area affected by eczema Trunk [PhenX] (LOINC 66529-9) = 0.0 %; type numeric; parsed numeric 0.0; category exam.
+
+Observation entry 1831 on 2022-03-20: Percentage area affected by eczema Upper extremity - bilateral [PhenX] (LOINC 66524-0) = 37.8 %; type numeric; parsed numeric 37.8; category exam.
+
+Observation entry 1832 on 2022-03-20: Percentage area affected by eczema Lower extremity - bilateral [PhenX] (LOINC 66534-9) = 14.4 %; type numeric; parsed numeric 14.4; category exam.

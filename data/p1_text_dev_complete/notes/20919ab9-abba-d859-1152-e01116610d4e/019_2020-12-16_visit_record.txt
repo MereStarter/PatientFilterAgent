@@ -1,0 +1,81 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-0d12-d481416e727a began 2020-12-16T06:19:12Z; class: ambulatory; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2020-12-16T12:10:08Z.
+
+Recorded reason: Abnormal findings diagnostic imaging heart+coronary circulat (finding) (code 274531002).
+
+Recorded diagnoses
+
+Diagnosis entry 3915: History of coronary artery bypass grafting (situation) (SNOMED 399261000); onset 2020-12-16; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 3434: cefazolin 2000 MG Injection (RxNorm 1665060); started 2020-12-16T06:19:12Z; 2020-12-16T06:19:12Z.
+
+Medication order 3435: 1 ML heparin sodium porcine 5000 UNT/ML Injection (RxNorm 1659263); started 2020-12-16T06:19:12Z; 2020-12-16T06:19:12Z.
+
+Medication order 3436: 25 ML protamine sulfate (USP) 10 MG/ML Injection (RxNorm 1796676); started 2020-12-16T06:19:12Z; 2020-12-16T06:19:12Z.
+
+Medication order 3443: 2 ML Ondansetron 2 MG/ML Injection (RxNorm 1740467); started 2020-12-16T07:39:34Z; 2020-12-16T07:39:34Z.
+
+Medication order 3444: Midazolam 1 MG/ML Injectable Solution (RxNorm 311700); started 2020-12-16T07:39:34Z; 2020-12-16T07:39:34Z.
+
+Medication order 3445: 100 ML Propofol 10 MG/ML Injection (RxNorm 1808217); started 2020-12-16T07:39:34Z; 2020-12-16T07:39:34Z.
+
+Medication order 3446: Rocuronium bromide 10 MG/ML Injectable Solution (RxNorm 1234995); started 2020-12-16T07:39:34Z; 2020-12-16T07:39:34Z.
+
+Medication order 3448: isoflurane 999 MG/ML Inhalation Solution (RxNorm 542347); started 2020-12-16T07:39:34Z; 2020-12-16T07:39:34Z.
+
+Medication order 3449: 10 ML Fentanyl 0.05 MG/ML Injection (RxNorm 1735006); started 2020-12-16T07:39:34Z; 2020-12-16T07:39:34Z.
+
+Procedures
+
+Procedure entry 15364: Insertion of catheter into artery (procedure) (SNOMED 392247006); began 2020-12-16T06:19:12Z; ended 2020-12-16T06:27:42Z.
+
+Procedure entry 15365: Administration of anesthesia for procedure (procedure) (SNOMED 410770002); began 2020-12-16T06:27:42Z; ended 2020-12-16T07:39:34Z.
+
+Procedure entry 15366: Intubation (procedure) (SNOMED 52765003); began 2020-12-16T07:39:34Z; ended 2020-12-16T07:54:34Z.
+
+Procedure entry 15367: Pulmonary catheterization with Swan-Ganz catheter (procedure) (SNOMED 65677008); began 2020-12-16T07:39:34Z; ended 2020-12-16T07:48:36Z.
+
+Procedure entry 15368: Preparation of patient for procedure (regime/therapy) (SNOMED 223495004); began 2020-12-16T07:48:36Z; ended 2020-12-16T07:55:00Z.
+
+Procedure entry 15369: Median sternotomy (procedure) (SNOMED 359672006); began 2020-12-16T07:55:00Z; ended 2020-12-16T08:01:00Z.
+
+Procedure entry 15370: Off-pump coronary artery bypass (procedure) (SNOMED 418824004); began 2020-12-16T08:01:00Z; ended 2020-12-16T11:57:57Z.
+
+Procedure entry 15371: Documentation procedure (procedure) (SNOMED 23745001); began 2020-12-16T11:57:57Z; ended 2020-12-16T12:10:08Z.
+
+Observations and measurements
+
+Observation entry 63597 on 2020-12-16: Activated clotting time (ACT) of Blood by Coagulation assay (LOINC 3184-9) = 116.6 s; type numeric; parsed numeric 116.6; category laboratory.
+
+Observation entry 63598 on 2020-12-16: pH of Arterial blood (LOINC 2744-1) = 7.2 [pH]; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 63599 on 2020-12-16: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 35.8 mm[Hg]; type numeric; parsed numeric 35.8; category laboratory.
+
+Observation entry 63600 on 2020-12-16: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 87.7 mm[Hg]; type numeric; parsed numeric 87.7; category laboratory.
+
+Observation entry 63601 on 2020-12-16: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 24.9 mmol/L; type numeric; parsed numeric 24.9; category laboratory.
+
+Observation entry 63602 on 2020-12-16: Oxygen saturation in Arterial blood (LOINC 2708-6) = 97.0 %; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 63603 on 2020-12-16: pH of Venous blood (LOINC 2746-6) = 7.4 [pH]; type numeric; parsed numeric 7.4; category laboratory.
+
+Observation entry 63604 on 2020-12-16: Carbon dioxide [Partial pressure] in Venous blood (LOINC 2021-4) = 47.3 mm[Hg]; type numeric; parsed numeric 47.3; category laboratory.
+
+Observation entry 63605 on 2020-12-16: Oxygen [Partial pressure] in Venous blood (LOINC 2705-2) = 44.6 mm[Hg]; type numeric; parsed numeric 44.6; category laboratory.
+
+Observation entry 63606 on 2020-12-16: Bicarbonate [Moles/volume] in Venous blood (LOINC 14627-4) = 25.6 mmol/L; type numeric; parsed numeric 25.6; category laboratory.
+
+Observation entry 63607 on 2020-12-16: Carbon dioxide total [Moles/volume] in Venous blood (LOINC 2027-1) = 1.7 mmol/L; type numeric; parsed numeric 1.7; category laboratory.
+
+Observation entry 63608 on 2020-12-16: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 63609 on 2020-12-16: Procedure Narrative (LOINC 29554-3) = CABG Grafts: 3 {#}; type text; category procedure.
+
+Observation entry 63610 on 2020-12-16: Procedure Narrative (LOINC 29554-3) = CABG Arterial Conduits: 2 {#}; type text; category procedure.

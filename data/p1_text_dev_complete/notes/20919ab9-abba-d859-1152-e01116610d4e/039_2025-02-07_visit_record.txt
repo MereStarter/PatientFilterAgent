@@ -1,0 +1,393 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-a3b1-8c38f6cf9d6d began 2025-02-07T01:26:32Z; class: inpatient; recorded as Admission to surgical transplant department (procedure) (SNOMED code 305432006).
+
+Encounter ended 2025-02-21T17:19:23Z.
+
+Recorded reason: Awaiting transplantation of bone marrow (situation) (code 698303004).
+
+Recorded diagnoses
+
+Diagnosis entry 4049: History of autologous bone marrow transplant (situation) (SNOMED 108631000119101); onset 2025-02-07; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 3595: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2025-12-28T23:08:30Z; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 16120: Autologous bone marrow transplant (procedure) (SNOMED 58776007); began 2025-02-07T01:26:32Z; ended 2025-02-07T03:14:07Z.
+
+Procedure entry 16121: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-07T03:14:07Z; ended 2025-02-07T03:59:45Z.
+
+Procedure entry 16122: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-07T03:59:45Z; ended 2025-02-07T04:14:40Z.
+
+Procedure entry 16123: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-08T04:14:40Z; ended 2025-02-08T05:13:09Z.
+
+Procedure entry 16124: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-08T05:13:09Z; ended 2025-02-08T05:25:38Z.
+
+Procedure entry 16125: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-09T05:25:38Z; ended 2025-02-09T06:23:29Z.
+
+Procedure entry 16126: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-09T06:23:29Z; ended 2025-02-09T06:34:33Z.
+
+Procedure entry 16127: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-10T06:34:33Z; ended 2025-02-10T07:17:08Z.
+
+Procedure entry 16128: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-10T07:17:08Z; ended 2025-02-10T07:30:13Z.
+
+Procedure entry 16129: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-11T07:30:13Z; ended 2025-02-11T08:29:14Z.
+
+Procedure entry 16130: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-11T08:29:14Z; ended 2025-02-11T08:41:33Z.
+
+Procedure entry 16131: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-12T08:41:33Z; ended 2025-02-12T09:26:42Z.
+
+Procedure entry 16132: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-12T09:26:42Z; ended 2025-02-12T09:38:00Z.
+
+Procedure entry 16133: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-13T09:38:00Z; ended 2025-02-13T10:18:38Z.
+
+Procedure entry 16134: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-13T10:18:38Z; ended 2025-02-13T10:32:29Z.
+
+Procedure entry 16135: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-14T10:32:29Z; ended 2025-02-14T11:26:32Z.
+
+Procedure entry 16136: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-14T11:26:32Z; ended 2025-02-14T11:37:26Z.
+
+Procedure entry 16137: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-15T11:37:26Z; ended 2025-02-15T12:25:36Z.
+
+Procedure entry 16138: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-15T12:25:36Z; ended 2025-02-15T12:39:13Z.
+
+Procedure entry 16139: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-16T12:39:13Z; ended 2025-02-16T13:18:31Z.
+
+Procedure entry 16140: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-16T13:18:31Z; ended 2025-02-16T13:31:15Z.
+
+Procedure entry 16141: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-17T13:31:15Z; ended 2025-02-17T14:11:07Z.
+
+Procedure entry 16142: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-17T14:11:07Z; ended 2025-02-17T14:25:09Z.
+
+Procedure entry 16143: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-18T14:25:09Z; ended 2025-02-18T14:57:23Z.
+
+Procedure entry 16144: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-18T14:57:23Z; ended 2025-02-18T15:11:50Z.
+
+Procedure entry 16145: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-19T15:11:50Z; ended 2025-02-19T16:01:33Z.
+
+Procedure entry 16146: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-19T16:01:33Z; ended 2025-02-19T16:12:19Z.
+
+Procedure entry 16147: Postoperative care (regime/therapy) (SNOMED 133899007); began 2025-02-20T16:12:19Z; ended 2025-02-20T17:07:23Z.
+
+Procedure entry 16148: Hematologic disorder medication review (procedure) (SNOMED 473220001); began 2025-02-20T17:07:23Z; ended 2025-02-20T17:19:23Z.
+
+Procedure entry 16149: Digital examination of rectum (procedure) (SNOMED 410006001); began 2025-12-28T23:08:30Z; ended 2025-12-28T23:11:41Z.
+
+Observations and measurements
+
+Observation entry 65703 on 2025-02-07: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 4.9 10*3/uL; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 65704 on 2025-02-07: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.6 10*6/uL; type numeric; parsed numeric 4.6; category laboratory.
+
+Observation entry 65705 on 2025-02-07: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.1 g/dL; type numeric; parsed numeric 14.1; category laboratory.
+
+Observation entry 65706 on 2025-02-07: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 41.0 %; type numeric; parsed numeric 41.0; category laboratory.
+
+Observation entry 65707 on 2025-02-07: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 91.4 fL; type numeric; parsed numeric 91.4; category laboratory.
+
+Observation entry 65708 on 2025-02-07: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.4 pg; type numeric; parsed numeric 29.4; category laboratory.
+
+Observation entry 65709 on 2025-02-07: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.4 g/dL; type numeric; parsed numeric 33.4; category laboratory.
+
+Observation entry 65710 on 2025-02-07: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 42.5 fL; type numeric; parsed numeric 42.5; category laboratory.
+
+Observation entry 65711 on 2025-02-07: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 215.8 10*3/uL; type numeric; parsed numeric 215.8; category laboratory.
+
+Observation entry 65712 on 2025-02-07: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 10.1 fL; type numeric; parsed numeric 10.1; category laboratory.
+
+Observation entry 65713 on 2025-02-07: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 10.2 fL; type numeric; parsed numeric 10.2; category laboratory.
+
+Observation entry 65714 on 2025-02-08: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 7.5 10*3/uL; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 65715 on 2025-02-08: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.9 10*6/uL; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 65716 on 2025-02-08: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 15.1 g/dL; type numeric; parsed numeric 15.1; category laboratory.
+
+Observation entry 65717 on 2025-02-08: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 43.3 %; type numeric; parsed numeric 43.3; category laboratory.
+
+Observation entry 65718 on 2025-02-08: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 81.3 fL; type numeric; parsed numeric 81.3; category laboratory.
+
+Observation entry 65719 on 2025-02-08: MCH [Entitic mass] by Automated count (LOINC 785-6) = 31.9 pg; type numeric; parsed numeric 31.9; category laboratory.
+
+Observation entry 65720 on 2025-02-08: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.0 g/dL; type numeric; parsed numeric 35.0; category laboratory.
+
+Observation entry 65721 on 2025-02-08: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 44.9 fL; type numeric; parsed numeric 44.9; category laboratory.
+
+Observation entry 65722 on 2025-02-08: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 321.3 10*3/uL; type numeric; parsed numeric 321.3; category laboratory.
+
+Observation entry 65723 on 2025-02-08: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 16.0 fL; type numeric; parsed numeric 16.0; category laboratory.
+
+Observation entry 65724 on 2025-02-08: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 10.4 fL; type numeric; parsed numeric 10.4; category laboratory.
+
+Observation entry 65725 on 2025-02-09: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 7.1 10*3/uL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 65726 on 2025-02-09: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.5 10*6/uL; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 65727 on 2025-02-09: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 16.0 g/dL; type numeric; parsed numeric 16.0; category laboratory.
+
+Observation entry 65728 on 2025-02-09: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 48.5 %; type numeric; parsed numeric 48.5; category laboratory.
+
+Observation entry 65729 on 2025-02-09: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 90.3 fL; type numeric; parsed numeric 90.3; category laboratory.
+
+Observation entry 65730 on 2025-02-09: MCH [Entitic mass] by Automated count (LOINC 785-6) = 30.0 pg; type numeric; parsed numeric 30.0; category laboratory.
+
+Observation entry 65731 on 2025-02-09: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.7 g/dL; type numeric; parsed numeric 34.7; category laboratory.
+
+Observation entry 65732 on 2025-02-09: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 41.0 fL; type numeric; parsed numeric 41.0; category laboratory.
+
+Observation entry 65733 on 2025-02-09: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 412.4 10*3/uL; type numeric; parsed numeric 412.4; category laboratory.
+
+Observation entry 65734 on 2025-02-09: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 11.5 fL; type numeric; parsed numeric 11.5; category laboratory.
+
+Observation entry 65735 on 2025-02-09: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 12.3 fL; type numeric; parsed numeric 12.3; category laboratory.
+
+Observation entry 65736 on 2025-02-10: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.1 10*3/uL; type numeric; parsed numeric 6.1; category laboratory.
+
+Observation entry 65737 on 2025-02-10: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.3 10*6/uL; type numeric; parsed numeric 5.3; category laboratory.
+
+Observation entry 65738 on 2025-02-10: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 12.9 g/dL; type numeric; parsed numeric 12.9; category laboratory.
+
+Observation entry 65739 on 2025-02-10: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 38.9 %; type numeric; parsed numeric 38.9; category laboratory.
+
+Observation entry 65740 on 2025-02-10: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 80.3 fL; type numeric; parsed numeric 80.3; category laboratory.
+
+Observation entry 65741 on 2025-02-10: MCH [Entitic mass] by Automated count (LOINC 785-6) = 28.9 pg; type numeric; parsed numeric 28.9; category laboratory.
+
+Observation entry 65742 on 2025-02-10: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.8 g/dL; type numeric; parsed numeric 34.8; category laboratory.
+
+Observation entry 65743 on 2025-02-10: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 42.4 fL; type numeric; parsed numeric 42.4; category laboratory.
+
+Observation entry 65744 on 2025-02-10: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 237.3 10*3/uL; type numeric; parsed numeric 237.3; category laboratory.
+
+Observation entry 65745 on 2025-02-10: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 16.3 fL; type numeric; parsed numeric 16.3; category laboratory.
+
+Observation entry 65746 on 2025-02-10: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 11.0 fL; type numeric; parsed numeric 11.0; category laboratory.
+
+Observation entry 65747 on 2025-02-11: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 10.3 10*3/uL; type numeric; parsed numeric 10.3; category laboratory.
+
+Observation entry 65748 on 2025-02-11: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.5 10*6/uL; type numeric; parsed numeric 5.5; category laboratory.
+
+Observation entry 65749 on 2025-02-11: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.2 g/dL; type numeric; parsed numeric 13.2; category laboratory.
+
+Observation entry 65750 on 2025-02-11: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 49.6 %; type numeric; parsed numeric 49.6; category laboratory.
+
+Observation entry 65751 on 2025-02-11: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 85.2 fL; type numeric; parsed numeric 85.2; category laboratory.
+
+Observation entry 65752 on 2025-02-11: MCH [Entitic mass] by Automated count (LOINC 785-6) = 31.4 pg; type numeric; parsed numeric 31.4; category laboratory.
+
+Observation entry 65753 on 2025-02-11: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.5 g/dL; type numeric; parsed numeric 35.5; category laboratory.
+
+Observation entry 65754 on 2025-02-11: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 45.3 fL; type numeric; parsed numeric 45.3; category laboratory.
+
+Observation entry 65755 on 2025-02-11: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 168.9 10*3/uL; type numeric; parsed numeric 168.9; category laboratory.
+
+Observation entry 65756 on 2025-02-11: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 11.8 fL; type numeric; parsed numeric 11.8; category laboratory.
+
+Observation entry 65757 on 2025-02-11: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 10.4 fL; type numeric; parsed numeric 10.4; category laboratory.
+
+Observation entry 65758 on 2025-02-12: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 4.5 10*3/uL; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 65759 on 2025-02-12: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.7 10*6/uL; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 65760 on 2025-02-12: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 17.2 g/dL; type numeric; parsed numeric 17.2; category laboratory.
+
+Observation entry 65761 on 2025-02-12: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 48.8 %; type numeric; parsed numeric 48.8; category laboratory.
+
+Observation entry 65762 on 2025-02-12: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 91.4 fL; type numeric; parsed numeric 91.4; category laboratory.
+
+Observation entry 65763 on 2025-02-12: MCH [Entitic mass] by Automated count (LOINC 785-6) = 32.4 pg; type numeric; parsed numeric 32.4; category laboratory.
+
+Observation entry 65764 on 2025-02-12: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.9 g/dL; type numeric; parsed numeric 34.9; category laboratory.
+
+Observation entry 65765 on 2025-02-12: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 45.8 fL; type numeric; parsed numeric 45.8; category laboratory.
+
+Observation entry 65766 on 2025-02-12: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 205.6 10*3/uL; type numeric; parsed numeric 205.6; category laboratory.
+
+Observation entry 65767 on 2025-02-12: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 16.7 fL; type numeric; parsed numeric 16.7; category laboratory.
+
+Observation entry 65768 on 2025-02-12: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 10.1 fL; type numeric; parsed numeric 10.1; category laboratory.
+
+Observation entry 65769 on 2025-02-13: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 8.9 10*3/uL; type numeric; parsed numeric 8.9; category laboratory.
+
+Observation entry 65770 on 2025-02-13: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.9 10*6/uL; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 65771 on 2025-02-13: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.7 g/dL; type numeric; parsed numeric 13.7; category laboratory.
+
+Observation entry 65772 on 2025-02-13: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 39.9 %; type numeric; parsed numeric 39.9; category laboratory.
+
+Observation entry 65773 on 2025-02-13: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 85.9 fL; type numeric; parsed numeric 85.9; category laboratory.
+
+Observation entry 65774 on 2025-02-13: MCH [Entitic mass] by Automated count (LOINC 785-6) = 30.2 pg; type numeric; parsed numeric 30.2; category laboratory.
+
+Observation entry 65775 on 2025-02-13: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.7 g/dL; type numeric; parsed numeric 34.7; category laboratory.
+
+Observation entry 65776 on 2025-02-13: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 42.0 fL; type numeric; parsed numeric 42.0; category laboratory.
+
+Observation entry 65777 on 2025-02-13: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 324.2 10*3/uL; type numeric; parsed numeric 324.2; category laboratory.
+
+Observation entry 65778 on 2025-02-13: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 9.8 fL; type numeric; parsed numeric 9.8; category laboratory.
+
+Observation entry 65779 on 2025-02-13: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 11.7 fL; type numeric; parsed numeric 11.7; category laboratory.
+
+Observation entry 65780 on 2025-02-14: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.3 10*3/uL; type numeric; parsed numeric 6.3; category laboratory.
+
+Observation entry 65781 on 2025-02-14: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.1 10*6/uL; type numeric; parsed numeric 4.1; category laboratory.
+
+Observation entry 65782 on 2025-02-14: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 12.2 g/dL; type numeric; parsed numeric 12.2; category laboratory.
+
+Observation entry 65783 on 2025-02-14: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 41.5 %; type numeric; parsed numeric 41.5; category laboratory.
+
+Observation entry 65784 on 2025-02-14: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 83.1 fL; type numeric; parsed numeric 83.1; category laboratory.
+
+Observation entry 65785 on 2025-02-14: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.4 pg; type numeric; parsed numeric 27.4; category laboratory.
+
+Observation entry 65983 on 2025-02-14: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.5 g/dL; type numeric; parsed numeric 34.5; category laboratory.
+
+Observation entry 65984 on 2025-02-14: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 41.7 fL; type numeric; parsed numeric 41.7; category laboratory.
+
+Observation entry 65985 on 2025-02-14: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 408.5 10*3/uL; type numeric; parsed numeric 408.5; category laboratory.
+
+Observation entry 65986 on 2025-02-14: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 10.6 fL; type numeric; parsed numeric 10.6; category laboratory.
+
+Observation entry 65987 on 2025-02-14: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 11.5 fL; type numeric; parsed numeric 11.5; category laboratory.
+
+Observation entry 65988 on 2025-02-15: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 8.1 10*3/uL; type numeric; parsed numeric 8.1; category laboratory.
+
+Observation entry 65989 on 2025-02-15: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.0 10*6/uL; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 65990 on 2025-02-15: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 17.2 g/dL; type numeric; parsed numeric 17.2; category laboratory.
+
+Observation entry 65991 on 2025-02-15: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 48.7 %; type numeric; parsed numeric 48.7; category laboratory.
+
+Observation entry 65992 on 2025-02-15: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 89.4 fL; type numeric; parsed numeric 89.4; category laboratory.
+
+Observation entry 65993 on 2025-02-15: MCH [Entitic mass] by Automated count (LOINC 785-6) = 28.0 pg; type numeric; parsed numeric 28.0; category laboratory.
+
+Observation entry 65994 on 2025-02-15: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.1 g/dL; type numeric; parsed numeric 35.1; category laboratory.
+
+Observation entry 65995 on 2025-02-15: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 45.3 fL; type numeric; parsed numeric 45.3; category laboratory.
+
+Observation entry 65996 on 2025-02-15: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 304.3 10*3/uL; type numeric; parsed numeric 304.3; category laboratory.
+
+Observation entry 65997 on 2025-02-15: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 10.6 fL; type numeric; parsed numeric 10.6; category laboratory.
+
+Observation entry 65998 on 2025-02-15: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 11.1 fL; type numeric; parsed numeric 11.1; category laboratory.
+
+Observation entry 65999 on 2025-02-16: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.0 10*3/uL; type numeric; parsed numeric 6.0; category laboratory.
+
+Observation entry 66000 on 2025-02-16: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.3 10*6/uL; type numeric; parsed numeric 5.3; category laboratory.
+
+Observation entry 66001 on 2025-02-16: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.4 g/dL; type numeric; parsed numeric 13.4; category laboratory.
+
+Observation entry 66002 on 2025-02-16: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 44.1 %; type numeric; parsed numeric 44.1; category laboratory.
+
+Observation entry 66003 on 2025-02-16: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 92.0 fL; type numeric; parsed numeric 92.0; category laboratory.
+
+Observation entry 66004 on 2025-02-16: MCH [Entitic mass] by Automated count (LOINC 785-6) = 31.5 pg; type numeric; parsed numeric 31.5; category laboratory.
+
+Observation entry 66005 on 2025-02-16: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.3 g/dL; type numeric; parsed numeric 35.3; category laboratory.
+
+Observation entry 66006 on 2025-02-16: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 45.0 fL; type numeric; parsed numeric 45.0; category laboratory.
+
+Observation entry 66007 on 2025-02-16: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 438.5 10*3/uL; type numeric; parsed numeric 438.5; category laboratory.
+
+Observation entry 66008 on 2025-02-16: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 10.6 fL; type numeric; parsed numeric 10.6; category laboratory.
+
+Observation entry 66009 on 2025-02-16: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 11.9 fL; type numeric; parsed numeric 11.9; category laboratory.
+
+Observation entry 66010 on 2025-02-17: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 4.2 10*3/uL; type numeric; parsed numeric 4.2; category laboratory.
+
+Observation entry 66011 on 2025-02-17: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.3 10*6/uL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 66012 on 2025-02-17: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.3 g/dL; type numeric; parsed numeric 14.3; category laboratory.
+
+Observation entry 66013 on 2025-02-17: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 38.3 %; type numeric; parsed numeric 38.3; category laboratory.
+
+Observation entry 66014 on 2025-02-17: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 88.4 fL; type numeric; parsed numeric 88.4; category laboratory.
+
+Observation entry 66015 on 2025-02-17: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.3 pg; type numeric; parsed numeric 29.3; category laboratory.
+
+Observation entry 66016 on 2025-02-17: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.2 g/dL; type numeric; parsed numeric 34.2; category laboratory.
+
+Observation entry 66017 on 2025-02-17: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 39.6 fL; type numeric; parsed numeric 39.6; category laboratory.
+
+Observation entry 66018 on 2025-02-17: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 244.7 10*3/uL; type numeric; parsed numeric 244.7; category laboratory.
+
+Observation entry 66019 on 2025-02-17: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 16.0 fL; type numeric; parsed numeric 16.0; category laboratory.
+
+Observation entry 66020 on 2025-02-17: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 9.9 fL; type numeric; parsed numeric 9.9; category laboratory.
+
+Observation entry 66021 on 2025-02-18: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 4.3 10*3/uL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 66022 on 2025-02-18: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.4 10*6/uL; type numeric; parsed numeric 5.4; category laboratory.
+
+Observation entry 66023 on 2025-02-18: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 15.0 g/dL; type numeric; parsed numeric 15.0; category laboratory.
+
+Observation entry 66024 on 2025-02-18: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 49.9 %; type numeric; parsed numeric 49.9; category laboratory.
+
+Observation entry 66025 on 2025-02-18: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 88.8 fL; type numeric; parsed numeric 88.8; category laboratory.
+
+Observation entry 66026 on 2025-02-18: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.5 pg; type numeric; parsed numeric 27.5; category laboratory.
+
+Observation entry 66027 on 2025-02-18: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.7 g/dL; type numeric; parsed numeric 34.7; category laboratory.
+
+Observation entry 66028 on 2025-02-18: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 45.6 fL; type numeric; parsed numeric 45.6; category laboratory.
+
+Observation entry 66029 on 2025-02-18: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 254.2 10*3/uL; type numeric; parsed numeric 254.2; category laboratory.
+
+Observation entry 66030 on 2025-02-18: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 12.6 fL; type numeric; parsed numeric 12.6; category laboratory.
+
+Observation entry 66031 on 2025-02-18: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 10.4 fL; type numeric; parsed numeric 10.4; category laboratory.
+
+Observation entry 66032 on 2025-02-19: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 9.3 10*3/uL; type numeric; parsed numeric 9.3; category laboratory.
+
+Observation entry 66033 on 2025-02-19: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.7 10*6/uL; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 66034 on 2025-02-19: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 16.2 g/dL; type numeric; parsed numeric 16.2; category laboratory.
+
+Observation entry 66035 on 2025-02-19: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 37.9 %; type numeric; parsed numeric 37.9; category laboratory.
+
+Observation entry 66036 on 2025-02-19: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 80.7 fL; type numeric; parsed numeric 80.7; category laboratory.
+
+Observation entry 66037 on 2025-02-19: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.8 pg; type numeric; parsed numeric 29.8; category laboratory.
+
+Observation entry 66038 on 2025-02-19: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.4 g/dL; type numeric; parsed numeric 33.4; category laboratory.
+
+Observation entry 66039 on 2025-02-19: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 44.4 fL; type numeric; parsed numeric 44.4; category laboratory.
+
+Observation entry 66040 on 2025-02-19: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 441.9 10*3/uL; type numeric; parsed numeric 441.9; category laboratory.
+
+Observation entry 66041 on 2025-02-19: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 10.0 fL; type numeric; parsed numeric 10.0; category laboratory.
+
+Observation entry 66042 on 2025-02-19: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 12.1 fL; type numeric; parsed numeric 12.1; category laboratory.
+
+Observation entry 66043 on 2025-02-20: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 9.0 10*3/uL; type numeric; parsed numeric 9.0; category laboratory.
+
+Observation entry 66044 on 2025-02-20: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.1 10*6/uL; type numeric; parsed numeric 4.1; category laboratory.
+
+Observation entry 66045 on 2025-02-20: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.1 g/dL; type numeric; parsed numeric 14.1; category laboratory.
+
+Observation entry 66046 on 2025-02-20: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 40.1 %; type numeric; parsed numeric 40.1; category laboratory.
+
+Observation entry 66047 on 2025-02-20: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 83.3 fL; type numeric; parsed numeric 83.3; category laboratory.
+
+Observation entry 66048 on 2025-02-20: MCH [Entitic mass] by Automated count (LOINC 785-6) = 28.1 pg; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 66049 on 2025-02-20: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.8 g/dL; type numeric; parsed numeric 33.8; category laboratory.
+
+Observation entry 66050 on 2025-02-20: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 42.7 fL; type numeric; parsed numeric 42.7; category laboratory.
+
+Observation entry 66051 on 2025-02-20: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 404.4 10*3/uL; type numeric; parsed numeric 404.4; category laboratory.
+
+Observation entry 66052 on 2025-02-20: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 14.9 fL; type numeric; parsed numeric 14.9; category laboratory.
+
+Observation entry 66053 on 2025-02-20: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 10.2 fL; type numeric; parsed numeric 10.2; category laboratory.
+
+Observation entry 66054 on 2025-12-28: Physical findings of Prostate (LOINC 32465-7) = Normal sized prostate (finding) {nominal}; type text; category exam.
+
+Observation entry 66055 on 2025-12-28: Prostate specific Ag [Mass/volume] in Serum or Plasma (LOINC 2857-1) = 3.1 ng/mL; type numeric; parsed numeric 3.1; category laboratory.

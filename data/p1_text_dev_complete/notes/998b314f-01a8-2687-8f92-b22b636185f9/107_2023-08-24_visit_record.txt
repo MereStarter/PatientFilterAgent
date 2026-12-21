@@ -1,0 +1,45 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-9ae5-293ccbe248a5 began 2023-08-24T23:46:26Z; class: ambulatory; recorded as Ophthalmic examination and evaluation (procedure) (SNOMED code 36228007).
+
+Encounter ended 2023-08-25T00:46:41Z.
+
+Medication orders
+
+Medication order 3193: tropicamide 5 MG/ML Ophthalmic Solution (RxNorm 313521); started 2023-08-24T23:50:26Z; 2023-08-24T23:50:26Z.
+
+Medication order 3194: proparacaine hydrochloride 5 MG/ML Ophthalmic Solution (RxNorm 1191013); started 2023-08-25T00:03:57Z; 2023-08-25T00:03:57Z.
+
+Procedures
+
+Procedure entry 14222: Visual acuity testing (procedure) (SNOMED 16830007); began 2023-08-24T23:46:26Z; ended 2023-08-24T23:47:26Z.
+
+Procedure entry 14223: Intraocular pressure test (procedure) (SNOMED 252832004); began 2023-08-24T23:47:26Z; ended 2023-08-24T23:48:26Z.
+
+Procedure entry 14224: Ocular slit lamp examination (procedure) (SNOMED 55468007); began 2023-08-24T23:48:26Z; ended 2023-08-24T23:50:26Z.
+
+Procedure entry 14225: Indirect gonioscopy (procedure) (SNOMED 389153003); began 2023-08-24T23:50:26Z; ended 2023-08-25T00:00:26Z.
+
+Procedure entry 14226: Camera fundoscopy (procedure) (SNOMED 314971001); began 2023-08-25T00:00:26Z; ended 2023-08-25T00:30:26Z.
+
+Procedure entry 14227: Diabetic retinal eye exam (procedure) (SNOMED 722161008); began 2023-08-25T00:00:26Z; ended 2023-08-25T00:03:57Z.
+
+Procedure entry 14228: Optical coherence tomography of retina (procedure) (SNOMED 700070005); began 2023-08-25T00:03:57Z; ended 2023-08-25T00:33:57Z.
+
+Procedure entry 14229: Pan retinal photocoagulation for diabetes (procedure) (SNOMED 413180006); began 2023-08-25T00:03:57Z; ended 2023-08-25T00:46:41Z.
+
+Observations and measurements
+
+Observation entry 58490 on 2023-08-24: Left eye Intraocular pressure (LOINC 79893-4) = 15.0 mm[Hg]; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 58491 on 2023-08-24: Right eye Intraocular pressure (LOINC 79892-6) = 15.0 mm[Hg]; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 58492 on 2023-08-25: Study observation Left retina by OCT (LOINC 79819-9) = No abnormal findings {nominal}; type text; category imaging.
+
+Observation entry 58493 on 2023-08-25: Study observation Right retina by OCT (LOINC 79818-1) = No abnormal findings {nominal}; type text; category imaging.
+
+Observation entry 58494 on 2023-08-25: Left eye Diabetic retinopathy severity level by Ophthalmoscopy (LOINC 71490-7) = Severe non-proliferative retinopathy; type text; category exam.
+
+Observation entry 58495 on 2023-08-25: Right eye Diabetic retinopathy severity level by Ophthalmoscopy (LOINC 71491-5) = Severe non-proliferative retinopathy; type text; category exam.

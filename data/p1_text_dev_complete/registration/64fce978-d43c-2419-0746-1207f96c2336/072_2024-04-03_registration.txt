@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-53d5-5a72fe4c97f8 began 2024-04-03T09:49:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2024-04-03T10:27:07Z.
+
+Observations and measurements
+
+Observation entry 62701 on 2024-04-03: Primary insurance (LOINC 76437-3) = Medicaid; type text; category survey.

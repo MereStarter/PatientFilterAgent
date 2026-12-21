@@ -1,0 +1,29 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-90b3-946168de34ed began 2024-10-03T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-10-04T02:35:07Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Medication orders
+
+Medication order 3577: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2024-10-04T01:57:05Z; 2024-10-04T01:57:05Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 16060: Dental consultation and report (procedure) (SNOMED 34043003); began 2024-10-03T23:46:26Z; ended 2024-10-04T00:05:35Z.
+
+Procedure entry 16061: Dental care (regime/therapy) (SNOMED 225362009); began 2024-10-04T00:05:35Z; ended 2024-10-04T00:22:31Z.
+
+Procedure entry 16062: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2024-10-04T00:22:31Z; ended 2024-10-04T00:48:45Z.
+
+Procedure entry 16063: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2024-10-04T00:48:45Z; ended 2024-10-04T01:12:41Z.
+
+Procedure entry 16064: Examination of gingivae (procedure) (SNOMED 274788003); began 2024-10-04T01:12:41Z; ended 2024-10-04T01:57:05Z.
+
+Procedure entry 16065: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2024-10-04T01:57:05Z; ended 2024-10-04T02:25:48Z.
+
+Procedure entry 16066: Oral health education (procedure) (SNOMED 243085009); began 2024-10-04T02:25:48Z; ended 2024-10-04T02:35:07Z.

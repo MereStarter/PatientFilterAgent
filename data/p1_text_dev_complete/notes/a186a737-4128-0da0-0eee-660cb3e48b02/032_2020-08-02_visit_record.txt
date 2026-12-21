@@ -1,0 +1,33 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-31c9-8eedd278870d began 2020-08-02T13:51:07Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2020-08-02T17:29:43Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3426: Suspected disease caused by Severe acute respiratory coronavirus 2 (situation) (SNOMED 840544004); onset 2020-11-30; 2020-11-30.
+
+Medication orders
+
+Medication order 2951: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2020-08-02T16:49:57Z; 2020-08-02T16:49:57Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 13194: Dental consultation and report (procedure) (SNOMED 34043003); began 2020-08-02T13:51:07Z; ended 2020-08-02T14:19:55Z.
+
+Procedure entry 13195: Dental care (regime/therapy) (SNOMED 225362009); began 2020-08-02T14:19:55Z; ended 2020-08-02T14:57:24Z.
+
+Procedure entry 13196: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2020-08-02T14:57:24Z; ended 2020-08-02T15:14:55Z.
+
+Procedure entry 13197: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2020-08-02T15:14:55Z; ended 2020-08-02T15:52:31Z.
+
+Procedure entry 13198: Examination of gingivae (procedure) (SNOMED 274788003); began 2020-08-02T15:52:31Z; ended 2020-08-02T16:49:57Z.
+
+Procedure entry 13199: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2020-08-02T16:49:57Z; ended 2020-08-02T17:13:32Z.
+
+Procedure entry 13200: Oral health education (procedure) (SNOMED 243085009); began 2020-08-02T17:13:32Z; ended 2020-08-02T17:29:43Z.

@@ -1,0 +1,175 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-3de7-cc022d056133 began 2026-10-01T23:46:26Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
+
+Encounter ended 2026-10-02T00:45:42Z.
+
+Recorded diagnoses
+
+Diagnosis entry 4784: Medication review due (situation) (SNOMED 314529007); onset 2026-10-02; 2026-10-02.
+
+Diagnosis entry 4785: Not in labor force (finding) (SNOMED 741062008); onset 2026-10-02; no end recorded by assessment date.
+
+Diagnosis entry 4786: Stress (finding) (SNOMED 73595000); onset 2026-10-02; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 4289: insulin isophane human 70 UNT/ML / insulin regular human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm 106892); started 2026-10-01T23:46:26Z; 2026-12-03T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Medication order 4290: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet (RxNorm 860975); started 2026-10-01T23:46:26Z; 2026-12-03T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Procedures
+
+Procedure entry 19023: Medication reconciliation (procedure) (SNOMED 430193006); began 2026-10-01T23:46:26Z; ended 2026-10-02T00:01:26Z.
+
+Procedure entry 19024: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2026-10-01T23:46:26Z; ended 2026-10-02T00:45:42Z.
+
+Procedure entry 19025: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2026-10-02T00:45:42Z; ended 2026-10-02T01:04:29Z.
+
+Observations and measurements
+
+Observation entry 76512 on 2026-10-01: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 112.5 mg/dL; type numeric; parsed numeric 112.5; category laboratory.
+
+Observation entry 76513 on 2026-10-01: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 14.0 mg/dL; type numeric; parsed numeric 14.0; category laboratory.
+
+Observation entry 76514 on 2026-10-01: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.1 mg/dL; type numeric; parsed numeric 2.1; category laboratory.
+
+Observation entry 76515 on 2026-10-01: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.0 mg/dL; type numeric; parsed numeric 9.0; category laboratory.
+
+Observation entry 76516 on 2026-10-01: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 138.1 mmol/L; type numeric; parsed numeric 138.1; category laboratory.
+
+Observation entry 76517 on 2026-10-01: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.9 mmol/L; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 76518 on 2026-10-01: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 102.0 mmol/L; type numeric; parsed numeric 102.0; category laboratory.
+
+Observation entry 76519 on 2026-10-01: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 24.6 mmol/L; type numeric; parsed numeric 24.6; category laboratory.
+
+Observation entry 76520 on 2026-10-01: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 51.5 mL/min/{1.73_m2}; type numeric; parsed numeric 51.5; category laboratory.
+
+Observation entry 76521 on 2026-10-01: Appearance of Urine (LOINC 5767-9) = Cloudy urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76522 on 2026-10-01: Odor of Urine (LOINC 34533-0) = Urine smell ammoniacal (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76523 on 2026-10-01: Clarity of Urine (LOINC 32167-9) = Translucent (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 76524 on 2026-10-01: Color of Urine (LOINC 5778-6) = Brown color (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 76525 on 2026-10-01: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 1.0 mg/dL; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 76526 on 2026-10-01: Glucose [Presence] in Urine by Test strip (LOINC 25428-4) = Urine glucose test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76527 on 2026-10-01: Bilirubin.total [Mass/volume] in Urine by Test strip (LOINC 20505-4) = 0.2 mg/dL; type numeric; parsed numeric 0.2; category laboratory.
+
+Observation entry 76528 on 2026-10-01: Bilirubin.total [Presence] in Urine by Test strip (LOINC 5770-3) = Finding of bilirubin in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76529 on 2026-10-01: Ketones [Mass/volume] in Urine by Test strip (LOINC 5797-6) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 76530 on 2026-10-01: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketone test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76531 on 2026-10-01: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 76532 on 2026-10-01: pH of Urine by Test strip (LOINC 5803-2) = 5.9 pH; type numeric; parsed numeric 5.9; category laboratory.
+
+Observation entry 76533 on 2026-10-01: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 378.1 mg/dL; type numeric; parsed numeric 378.1; category laboratory.
+
+Observation entry 76534 on 2026-10-01: Protein [Presence] in Urine by Test strip (LOINC 20454-5) = Urine protein test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76535 on 2026-10-01: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76536 on 2026-10-01: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Blood not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76537 on 2026-10-01: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocytes not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 76538 on 2026-10-01: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 4.0 %; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 76539 on 2026-10-01: Body Height (LOINC 8302-2) = 173.9 cm; type numeric; parsed numeric 173.9; category vital-signs.
+
+Observation entry 76540 on 2026-10-01: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 76541 on 2026-10-01: Body Weight (LOINC 29463-7) = 102.5 kg; type numeric; parsed numeric 102.5; category vital-signs.
+
+Observation entry 76542 on 2026-10-01: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 33.9 kg/m2; type numeric; parsed numeric 33.9; category vital-signs.
+
+Observation entry 76543 on 2026-10-01: Diastolic Blood Pressure (LOINC 8462-4) = 56.0 mm[Hg]; type numeric; parsed numeric 56.0; category vital-signs.
+
+Observation entry 76544 on 2026-10-01: Systolic Blood Pressure (LOINC 8480-6) = 103.0 mm[Hg]; type numeric; parsed numeric 103.0; category vital-signs.
+
+Observation entry 76545 on 2026-10-01: Heart rate (LOINC 8867-4) = 65.0 /min; type numeric; parsed numeric 65.0; category vital-signs.
+
+Observation entry 76546 on 2026-10-01: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 76547 on 2026-10-01: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 112.5 mg/dL; type numeric; parsed numeric 112.5; category laboratory.
+
+Observation entry 76548 on 2026-10-01: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 14.0 mg/dL; type numeric; parsed numeric 14.0; category laboratory.
+
+Observation entry 76549 on 2026-10-01: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 3.8 mg/dL; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 76550 on 2026-10-01: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.0 mg/dL; type numeric; parsed numeric 9.0; category laboratory.
+
+Observation entry 76551 on 2026-10-01: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 138.1 mmol/L; type numeric; parsed numeric 138.1; category laboratory.
+
+Observation entry 76552 on 2026-10-01: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.9 mmol/L; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 76553 on 2026-10-01: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 102.0 mmol/L; type numeric; parsed numeric 102.0; category laboratory.
+
+Observation entry 76554 on 2026-10-01: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 24.6 mmol/L; type numeric; parsed numeric 24.6; category laboratory.
+
+Observation entry 76555 on 2026-10-01: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 202.0 mg/dL; type numeric; parsed numeric 202.0; category laboratory.
+
+Observation entry 76556 on 2026-10-01: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 182.1 mg/dL; type numeric; parsed numeric 182.1; category laboratory.
+
+Observation entry 76557 on 2026-10-01: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 113.9 mg/dL; type numeric; parsed numeric 113.9; category laboratory.
+
+Observation entry 76558 on 2026-10-01: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 51.7 mg/dL; type numeric; parsed numeric 51.7; category laboratory.
+
+Observation entry 76559 on 2026-10-01: Microalbumin/Creatinine [Mass Ratio] in Urine (LOINC 14959-1) = 276.9 mg/g; type numeric; parsed numeric 276.9; category laboratory.
+
+Observation entry 76560 on 2026-10-01: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 21.6 mL/min/{1.73_m2}; type numeric; parsed numeric 21.6; category laboratory.
+
+Observation entry 76561 on 2026-10-01: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 76562 on 2026-10-02: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 76563 on 2026-10-02: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 76564 on 2026-10-02: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 76565 on 2026-10-02: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = Yes; type text; category survey.
+
+Observation entry 76566 on 2026-10-02: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 76567 on 2026-10-02: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 76568 on 2026-10-02: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = Yes it has kept me from non-medical meetings appointments work or from getting things that I need; type text; category survey.
+
+Observation entry 76569 on 2026-10-02: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 76570 on 2026-10-02: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 695158 /a; type text; category survey.
+
+Observation entry 76572 on 2026-10-02: Employment status - current (LOINC 67875-5) = Otherwise unemployed but not seeking work (ex: student retired disabled unpaid primary care giver); type text; category survey.
+
+Observation entry 76573 on 2026-10-02: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 76574 on 2026-10-02: Address (LOINC 56799-0) = 392 Rowe Alley; type text; category survey.
+
+Observation entry 76575 on 2026-10-02: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 76576 on 2026-10-02: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 76577 on 2026-10-02: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 76578 on 2026-10-02: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 76579 on 2026-10-02: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 76580 on 2026-10-02: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 76581 on 2026-10-02: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 76582 on 2026-10-02: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 76583 on 2026-10-02: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 33.0 {#}; type numeric; parsed numeric 33.0; category survey.
+
+Observation entry 76584 on 2026-10-02: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = Moderate Risk (MFS Score 25 - 45); type text; category survey.

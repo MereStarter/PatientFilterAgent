@@ -1,0 +1,73 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-5027-e68454f7f826 began 2023-08-10T23:46:26Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
+
+Encounter ended 2023-08-11T00:01:26Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3615: Medication review due (situation) (SNOMED 314529007); onset 2023-08-11; 2023-09-08.
+
+Medication orders
+
+Medication order 3186: insulin isophane human 70 UNT/ML / insulin regular human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm 106892); started 2023-08-10T23:46:26Z; 2023-09-07T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Medication order 3187: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet (RxNorm 860975); started 2023-08-10T23:46:26Z; 2023-09-07T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Observations and measurements
+
+Observation entry 58447 on 2023-08-10: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 108.4 mg/dL; type numeric; parsed numeric 108.4; category laboratory.
+
+Observation entry 58448 on 2023-08-10: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 14.8 mg/dL; type numeric; parsed numeric 14.8; category laboratory.
+
+Observation entry 58449 on 2023-08-10: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.1 mg/dL; type numeric; parsed numeric 2.1; category laboratory.
+
+Observation entry 58450 on 2023-08-10: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.6 mg/dL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 58451 on 2023-08-10: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 141.7 mmol/L; type numeric; parsed numeric 141.7; category laboratory.
+
+Observation entry 58452 on 2023-08-10: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.7 mmol/L; type numeric; parsed numeric 3.7; category laboratory.
+
+Observation entry 58453 on 2023-08-10: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 105.5 mmol/L; type numeric; parsed numeric 105.5; category laboratory.
+
+Observation entry 58454 on 2023-08-10: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 27.1 mmol/L; type numeric; parsed numeric 27.1; category laboratory.
+
+Observation entry 58455 on 2023-08-10: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 51.7 mL/min/{1.73_m2}; type numeric; parsed numeric 51.7; category laboratory.
+
+Observation entry 58456 on 2023-08-10: Appearance of Urine (LOINC 5767-9) = Cloudy urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58457 on 2023-08-10: Odor of Urine (LOINC 34533-0) = Urine smell ammoniacal (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58458 on 2023-08-10: Clarity of Urine (LOINC 32167-9) = Translucent (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 58459 on 2023-08-10: Color of Urine (LOINC 5778-6) = Brown color (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 58460 on 2023-08-10: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 2.4 mg/dL; type numeric; parsed numeric 2.4; category laboratory.
+
+Observation entry 58461 on 2023-08-10: Glucose [Presence] in Urine by Test strip (LOINC 25428-4) = Urine glucose test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58462 on 2023-08-10: Bilirubin.total [Mass/volume] in Urine by Test strip (LOINC 20505-4) = 0.8 mg/dL; type numeric; parsed numeric 0.8; category laboratory.
+
+Observation entry 58463 on 2023-08-10: Bilirubin.total [Presence] in Urine by Test strip (LOINC 5770-3) = Finding of bilirubin in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58464 on 2023-08-10: Ketones [Mass/volume] in Urine by Test strip (LOINC 5797-6) = 5.3 mg/dL; type numeric; parsed numeric 5.3; category laboratory.
+
+Observation entry 58465 on 2023-08-10: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketone test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58466 on 2023-08-10: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 58467 on 2023-08-10: pH of Urine by Test strip (LOINC 5803-2) = 6.7 pH; type numeric; parsed numeric 6.7; category laboratory.
+
+Observation entry 58468 on 2023-08-10: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 314.9 mg/dL; type numeric; parsed numeric 314.9; category laboratory.
+
+Observation entry 58469 on 2023-08-10: Protein [Presence] in Urine by Test strip (LOINC 20454-5) = Urine protein test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58470 on 2023-08-10: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58471 on 2023-08-10: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Blood not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58472 on 2023-08-10: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocytes not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 58473 on 2023-08-10: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 4.0 %; type numeric; parsed numeric 4.0; category laboratory.

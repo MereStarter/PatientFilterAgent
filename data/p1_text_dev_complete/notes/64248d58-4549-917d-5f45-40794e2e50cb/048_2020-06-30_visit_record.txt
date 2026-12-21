@@ -1,0 +1,47 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-41e3-c31a76616384 began 2020-06-30T17:52:18Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
+
+Encounter ended 2020-06-30T18:09:45Z.
+
+Procedures
+
+Procedure entry 3931: Medication reconciliation (procedure) (SNOMED 430193006); began 2020-06-30T17:52:18Z; ended 2020-06-30T18:07:18Z.
+
+Procedure entry 3932: Assessment of anxiety (procedure) (SNOMED 710841007); began 2020-06-30T17:52:18Z; ended 2020-06-30T18:09:45Z.
+
+Procedure entry 3933: Depression screening (procedure) (SNOMED 171207006); began 2020-06-30T18:09:45Z; ended 2020-06-30T18:19:55Z.
+
+Procedure entry 3934: Depression screening using Patient Health Questionnaire Nine Item score (procedure) (SNOMED 715252007); began 2020-06-30T18:19:55Z; ended 2020-06-30T18:49:26Z.
+
+Observations and measurements
+
+Observation entry 12595 on 2020-06-30: Body Height (LOINC 8302-2) = 176.0 cm; type numeric; parsed numeric 176.0; category vital-signs.
+
+Observation entry 12598 on 2020-06-30: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 12600 on 2020-06-30: Body Weight (LOINC 29463-7) = 65.7 kg; type numeric; parsed numeric 65.7; category vital-signs.
+
+Observation entry 12601 on 2020-06-30: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 21.2 kg/m2; type numeric; parsed numeric 21.2; category vital-signs.
+
+Observation entry 12602 on 2020-06-30: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 65.1 %; type numeric; parsed numeric 65.1; category vital-signs.
+
+Observation entry 12603 on 2020-06-30: Diastolic Blood Pressure (LOINC 8462-4) = 81.0 mm[Hg]; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 12604 on 2020-06-30: Systolic Blood Pressure (LOINC 8480-6) = 109.0 mm[Hg]; type numeric; parsed numeric 109.0; category vital-signs.
+
+Observation entry 12605 on 2020-06-30: Heart rate (LOINC 8867-4) = 76.0 /min; type numeric; parsed numeric 76.0; category vital-signs.
+
+Observation entry 12606 on 2020-06-30: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 12607 on 2020-06-30: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 12608 on 2020-06-30: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 12609 on 2020-06-30: Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] (LOINC 89204-2) = 14.0 {score}; type numeric; parsed numeric 14.0; category survey.
+
+Immunizations
+
+Immunization entry 708 on 2020-06-30: Influenza split virus trivalent PF (CVX 140).

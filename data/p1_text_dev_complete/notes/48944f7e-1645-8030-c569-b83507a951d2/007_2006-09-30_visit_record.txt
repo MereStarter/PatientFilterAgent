@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-1bfa-b12ed98e460a began 2006-09-30T20:06:37Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2006-10-01T01:14:27Z.
+
+Recorded reason: Ischemic heart disease (disorder) (code 414545008).
+
+Recorded diagnoses
+
+Diagnosis entry 2574: Abnormal findings diagnostic imaging heart+coronary circulat (finding) (SNOMED 274531002); onset 2006-10-01; no end recorded by assessment date.

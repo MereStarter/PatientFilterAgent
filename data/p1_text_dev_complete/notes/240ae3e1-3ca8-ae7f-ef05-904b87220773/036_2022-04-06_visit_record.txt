@@ -1,0 +1,9 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-6591-750c9af6bb48 began 2022-04-06T12:47:18Z; class: ambulatory; recorded as Allergic disorder initial assessment (regime/therapy) (SNOMED code 170837001).
+
+Encounter ended 2022-04-06T13:02:18Z.
+
+Recorded reason: Allergic disposition (finding) (code 609328004).

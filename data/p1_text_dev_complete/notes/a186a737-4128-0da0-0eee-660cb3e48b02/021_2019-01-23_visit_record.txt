@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-a7f9-f74e52ab97f8 began 2019-01-23T22:51:07Z; class: ambulatory; recorded as Prenatal visit (regime/therapy) (SNOMED code 424619006).
+
+Encounter ended 2019-01-23T23:06:07Z.
+
+Recorded reason: Tubal pregnancy (disorder) (code 79586000).
+
+Procedures
+
+Procedure entry 12936: Physical examination procedure (procedure) (SNOMED 5880005); began 2019-01-23T22:51:07Z; ended 2019-01-23T23:06:07Z.
+
+Procedure entry 12937: Depression screening (procedure) (SNOMED 171207006); began 2019-01-23T22:51:07Z; ended 2019-01-23T23:06:07Z.
+
+Observations and measurements
+
+Observation entry 52932 on 2019-03-03: Pregnancy status (LOINC 82810-3) = Pregnant; type text; category social-history.

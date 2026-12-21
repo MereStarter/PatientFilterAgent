@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-da45-678792e61e84 began 2016-02-10T09:49:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2016-02-10T10:45:59Z.
+
+Medication orders
+
+Medication order 2843: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2016-02-10T09:49:34Z; 2017-02-15T09:49:34Z; reason Essential hypertension (disorder) (code 59621000).
+
+Medication order 2844: Alendronic acid 10 MG Oral Tablet (RxNorm 904419); started 2016-02-10T09:49:34Z; 2017-02-15T09:49:34Z; reason Osteoporosis (disorder) (code 64859006).

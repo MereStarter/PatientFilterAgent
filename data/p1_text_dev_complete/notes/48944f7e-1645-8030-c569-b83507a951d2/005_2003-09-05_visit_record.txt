@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-9a62-da18d17c274a began 2003-09-05T16:24:03Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2003-09-05T17:05:31Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2572: Prediabetes (finding) (SNOMED 714628002); onset 2003-09-06; no end recorded by assessment date.

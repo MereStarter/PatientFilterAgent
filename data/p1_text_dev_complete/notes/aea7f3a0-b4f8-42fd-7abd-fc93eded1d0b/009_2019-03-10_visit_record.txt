@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-1e11-448dc9e6f939 began 2019-03-10T09:21:09Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2019-03-10T10:00:47Z.
+
+Recorded reason: Screening for malignant neoplasm of colon (procedure) (code 275978004).
+
+Procedures
+
+Procedure entry 22351: Colonoscopy (procedure) (SNOMED 73761001); began 2019-03-10T09:21:09Z; ended 2019-03-10T10:00:47Z.

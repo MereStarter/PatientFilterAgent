@@ -1,0 +1,43 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-c934-d199019796a6 began 2022-10-13T23:46:26Z; class: ambulatory; recorded as Ophthalmic examination and evaluation (procedure) (SNOMED code 36228007).
+
+Encounter ended 2022-10-14T00:35:26Z.
+
+Recorded reason: Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Recorded diagnoses
+
+Diagnosis entry 3485: Nonproliferative diabetic retinopathy due to type II diabetes mellitus (SNOMED 1551000119108); onset 2022-10-14; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 3018: tropicamide 5 MG/ML Ophthalmic Solution (RxNorm 313521); started 2022-10-13T23:55:26Z; 2022-10-13T23:55:26Z.
+
+Procedures
+
+Procedure entry 13398: History taking (procedure) (SNOMED 84100007); began 2022-10-13T23:46:26Z; ended 2022-10-13T23:51:26Z.
+
+Procedure entry 13399: Visual acuity testing (procedure) (SNOMED 16830007); began 2022-10-13T23:51:26Z; ended 2022-10-13T23:52:26Z.
+
+Procedure entry 13400: Intraocular pressure test (procedure) (SNOMED 252832004); began 2022-10-13T23:52:26Z; ended 2022-10-13T23:53:26Z.
+
+Procedure entry 13401: Ocular slit lamp examination (procedure) (SNOMED 55468007); began 2022-10-13T23:53:26Z; ended 2022-10-13T23:55:26Z.
+
+Procedure entry 13402: Indirect gonioscopy (procedure) (SNOMED 389153003); began 2022-10-13T23:55:26Z; ended 2022-10-14T00:05:26Z.
+
+Procedure entry 13403: Camera fundoscopy (procedure) (SNOMED 314971001); began 2022-10-14T00:05:26Z; ended 2022-10-14T00:35:26Z.
+
+Procedure entry 13404: Diabetic retinal eye exam (procedure) (SNOMED 722161008); began 2022-10-14T00:05:26Z; ended 2022-10-14T00:10:09Z.
+
+Observations and measurements
+
+Observation entry 55346 on 2022-10-13: Left eye Intraocular pressure (LOINC 79893-4) = 17.0 mm[Hg]; type numeric; parsed numeric 17.0; category vital-signs.
+
+Observation entry 55347 on 2022-10-13: Right eye Intraocular pressure (LOINC 79892-6) = 17.0 mm[Hg]; type numeric; parsed numeric 17.0; category vital-signs.
+
+Observation entry 55348 on 2022-10-14: Left eye Diabetic retinopathy severity level by Ophthalmoscopy (LOINC 71490-7) = Severe non-proliferative retinopathy; type text; category exam.
+
+Observation entry 55349 on 2022-10-14: Right eye Diabetic retinopathy severity level by Ophthalmoscopy (LOINC 71491-5) = Severe non-proliferative retinopathy; type text; category exam.

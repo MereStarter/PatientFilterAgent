@@ -1,0 +1,117 @@
+ENCOUNTER RECORD
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 281509f7-d367-59e6-8cb1-573a31c8449a began 2025-11-27T05:22:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2025-11-27T06:19:10Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3893: Medication review due (situation) (SNOMED 314529007); onset 2025-11-27; 2025-11-27.
+
+Medication orders
+
+Medication order 3419: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2025-11-27T05:22:25Z; 2026-12-03T05:22:25Z.
+
+Procedures
+
+Procedure entry 15302: Medication reconciliation (procedure) (SNOMED 430193006); began 2025-11-27T05:22:25Z; ended 2025-11-27T05:37:25Z.
+
+Procedure entry 15303: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2025-11-27T05:22:25Z; ended 2025-11-27T06:19:10Z.
+
+Procedure entry 15304: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2025-11-27T06:19:10Z; ended 2025-11-27T06:33:59Z.
+
+Procedure entry 15305: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2025-11-27T06:33:59Z; ended 2025-11-27T07:03:03Z.
+
+Observations and measurements
+
+Observation entry 63167 on 2025-11-27: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.0 %; type numeric; parsed numeric 6.0; category laboratory.
+
+Observation entry 63190 on 2025-11-27: Body Height (LOINC 8302-2) = 150.0 cm; type numeric; parsed numeric 150.0; category vital-signs.
+
+Observation entry 63251 on 2025-11-27: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 63253 on 2025-11-27: Body Weight (LOINC 29463-7) = 63.4 kg; type numeric; parsed numeric 63.4; category vital-signs.
+
+Observation entry 63254 on 2025-11-27: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.2 kg/m2; type numeric; parsed numeric 28.2; category vital-signs.
+
+Observation entry 63256 on 2025-11-27: Diastolic Blood Pressure (LOINC 8462-4) = 84.0 mm[Hg]; type numeric; parsed numeric 84.0; category vital-signs.
+
+Observation entry 63257 on 2025-11-27: Systolic Blood Pressure (LOINC 8480-6) = 116.0 mm[Hg]; type numeric; parsed numeric 116.0; category vital-signs.
+
+Observation entry 63258 on 2025-11-27: Heart rate (LOINC 8867-4) = 97.0 /min; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 63259 on 2025-11-27: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 63260 on 2025-11-27: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 98.9 mg/dL; type numeric; parsed numeric 98.9; category laboratory.
+
+Observation entry 63261 on 2025-11-27: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 13.4 mg/dL; type numeric; parsed numeric 13.4; category laboratory.
+
+Observation entry 63262 on 2025-11-27: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 0.8 mg/dL; type numeric; parsed numeric 0.8; category laboratory.
+
+Observation entry 63263 on 2025-11-27: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 8.7 mg/dL; type numeric; parsed numeric 8.7; category laboratory.
+
+Observation entry 63264 on 2025-11-27: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 143.6 mmol/L; type numeric; parsed numeric 143.6; category laboratory.
+
+Observation entry 63265 on 2025-11-27: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.2 mmol/L; type numeric; parsed numeric 4.2; category laboratory.
+
+Observation entry 63266 on 2025-11-27: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 102.7 mmol/L; type numeric; parsed numeric 102.7; category laboratory.
+
+Observation entry 63267 on 2025-11-27: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 26.8 mmol/L; type numeric; parsed numeric 26.8; category laboratory.
+
+Observation entry 63268 on 2025-11-27: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 143.6 mg/dL; type numeric; parsed numeric 143.6; category laboratory.
+
+Observation entry 63269 on 2025-11-27: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 100.9 mg/dL; type numeric; parsed numeric 100.9; category laboratory.
+
+Observation entry 63270 on 2025-11-27: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 72.4 mg/dL; type numeric; parsed numeric 72.4; category laboratory.
+
+Observation entry 63271 on 2025-11-27: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 51.1 mg/dL; type numeric; parsed numeric 51.1; category laboratory.
+
+Observation entry 63272 on 2025-11-27: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 63273 on 2025-11-27: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 63274 on 2025-11-27: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 63275 on 2025-11-27: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 63276 on 2025-11-27: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 63277 on 2025-11-27: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 63278 on 2025-11-27: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 63279 on 2025-11-27: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 63280 on 2025-11-27: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Phone; type text; category survey.
+
+Observation entry 63281 on 2025-11-27: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 119356 /a; type text; category survey.
+
+Observation entry 63283 on 2025-11-27: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 63284 on 2025-11-27: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 63285 on 2025-11-27: Address (LOINC 56799-0) = 665 Nitzsche Gardens; type text; category survey.
+
+Observation entry 63286 on 2025-11-27: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 63287 on 2025-11-27: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 63288 on 2025-11-27: How many people are living or staying at this address [#] (LOINC 63512-8) = 8.0 {#}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 63289 on 2025-11-27: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 63290 on 2025-11-27: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 63291 on 2025-11-27: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 63292 on 2025-11-27: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 63293 on 2025-11-27: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 63294 on 2025-11-27: Total score [AUDIT-C] (LOINC 75626-2) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1922 on 2025-11-27: Influenza split virus trivalent PF (CVX 140).

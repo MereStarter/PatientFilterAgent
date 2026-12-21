@@ -1,0 +1,93 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-4b30-ce02bf43ba59 began 2024-01-29T16:05:40Z; class: ambulatory; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2024-01-29T23:01:14Z.
+
+Recorded reason: Abnormal findings diagnostic imaging heart+coronary circulat (finding) (code 274531002).
+
+Recorded diagnoses
+
+Diagnosis entry 5394: History of coronary artery bypass grafting (situation) (SNOMED 399261000); onset 2024-01-30; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 5055: cefazolin 2000 MG Injection (RxNorm 1665060); started 2024-01-29T16:05:40Z; 2024-01-29T16:05:40Z.
+
+Medication order 5056: 1 ML heparin sodium porcine 5000 UNT/ML Injection (RxNorm 1659263); started 2024-01-29T16:05:40Z; 2024-01-29T16:05:40Z.
+
+Medication order 5057: 25 ML protamine sulfate (USP) 10 MG/ML Injection (RxNorm 1796676); started 2024-01-29T16:05:40Z; 2024-01-29T16:05:40Z.
+
+Medication order 5058: 2 ML Ondansetron 2 MG/ML Injection (RxNorm 1740467); started 2024-01-29T17:28:35Z; 2024-01-29T17:28:35Z.
+
+Medication order 5059: Midazolam 1 MG/ML Injectable Solution (RxNorm 311700); started 2024-01-29T17:28:35Z; 2024-01-29T17:28:35Z.
+
+Medication order 5060: 100 ML Propofol 10 MG/ML Injection (RxNorm 1808217); started 2024-01-29T17:28:35Z; 2024-01-29T17:28:35Z.
+
+Medication order 5061: Rocuronium bromide 10 MG/ML Injectable Solution (RxNorm 1234995); started 2024-01-29T17:28:35Z; 2024-01-29T17:28:35Z.
+
+Medication order 5062: isoflurane 999 MG/ML Inhalation Solution (RxNorm 542347); started 2024-01-29T17:28:35Z; 2024-01-29T17:28:35Z.
+
+Medication order 5063: 10 ML Alfentanil 0.5 MG/ML Injection (RxNorm 1723208); started 2024-01-29T17:28:35Z; 2024-01-29T17:28:35Z.
+
+Procedures
+
+Procedure entry 21879: Insertion of catheter into artery (procedure) (SNOMED 392247006); began 2024-01-29T16:05:40Z; ended 2024-01-29T16:15:24Z.
+
+Procedure entry 21880: Administration of anesthesia for procedure (procedure) (SNOMED 410770002); began 2024-01-29T16:15:24Z; ended 2024-01-29T17:28:35Z.
+
+Procedure entry 21881: Intubation (procedure) (SNOMED 52765003); began 2024-01-29T17:28:35Z; ended 2024-01-29T17:43:35Z.
+
+Procedure entry 21882: Pulmonary catheterization with Swan-Ganz catheter (procedure) (SNOMED 65677008); began 2024-01-29T17:28:35Z; ended 2024-01-29T17:36:25Z.
+
+Procedure entry 21883: Preparation of patient for procedure (regime/therapy) (SNOMED 223495004); began 2024-01-29T17:36:25Z; ended 2024-01-29T17:46:18Z.
+
+Procedure entry 21884: Cannulation (procedure) (SNOMED 42825003); began 2024-01-29T17:46:18Z; ended 2024-01-29T17:50:17Z.
+
+Procedure entry 21885: Cardiopulmonary bypass operation (procedure) (SNOMED 63697000); began 2024-01-29T17:50:17Z; ended 2024-01-29T17:56:00Z.
+
+Procedure entry 21886: Placement of aortic cross clamp (procedure) (SNOMED 301882004); began 2024-01-29T17:56:00Z; ended 2024-01-29T17:59:58Z.
+
+Procedure entry 21887: Induced cardioplegia (procedure) (SNOMED 8290005); began 2024-01-29T17:59:58Z; ended 2024-01-29T18:03:39Z.
+
+Procedure entry 21888: Median sternotomy (procedure) (SNOMED 359672006); began 2024-01-29T18:03:39Z; ended 2024-01-29T18:09:39Z.
+
+Procedure entry 21889: Coronary artery bypass grafting (procedure) (SNOMED 232717009); began 2024-01-29T18:09:39Z; ended 2024-01-29T22:32:31Z.
+
+Procedure entry 21890: Removal of aortic cross clamp (procedure) (SNOMED 301884003); began 2024-01-29T22:32:31Z; ended 2024-01-29T22:36:09Z.
+
+Procedure entry 21891: Vascular cannula removal (procedure) (SNOMED 233553003); began 2024-01-29T22:36:09Z; ended 2024-01-29T22:42:00Z.
+
+Procedure entry 21892: Documentation procedure (procedure) (SNOMED 23745001); began 2024-01-29T22:42:00Z; ended 2024-01-29T23:01:14Z.
+
+Observations and measurements
+
+Observation entry 86832 on 2024-01-29: Activated clotting time (ACT) of Blood by Coagulation assay (LOINC 3184-9) = 120.8 s; type numeric; parsed numeric 120.8; category laboratory.
+
+Observation entry 86833 on 2024-01-29: pH of Arterial blood (LOINC 2744-1) = 7.0 [pH]; type numeric; parsed numeric 7.0; category laboratory.
+
+Observation entry 86834 on 2024-01-29: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 37.1 mm[Hg]; type numeric; parsed numeric 37.1; category laboratory.
+
+Observation entry 86835 on 2024-01-29: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 87.0 mm[Hg]; type numeric; parsed numeric 87.0; category laboratory.
+
+Observation entry 86836 on 2024-01-29: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 24.6 mmol/L; type numeric; parsed numeric 24.6; category laboratory.
+
+Observation entry 86837 on 2024-01-29: Oxygen saturation in Arterial blood (LOINC 2708-6) = 91.0 %; type numeric; parsed numeric 91.0; category vital-signs.
+
+Observation entry 86838 on 2024-01-29: pH of Venous blood (LOINC 2746-6) = 7.3 [pH]; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 86839 on 2024-01-29: Carbon dioxide [Partial pressure] in Venous blood (LOINC 2021-4) = 47.4 mm[Hg]; type numeric; parsed numeric 47.4; category laboratory.
+
+Observation entry 86840 on 2024-01-29: Oxygen [Partial pressure] in Venous blood (LOINC 2705-2) = 37.2 mm[Hg]; type numeric; parsed numeric 37.2; category laboratory.
+
+Observation entry 86841 on 2024-01-29: Bicarbonate [Moles/volume] in Venous blood (LOINC 14627-4) = 25.3 mmol/L; type numeric; parsed numeric 25.3; category laboratory.
+
+Observation entry 86842 on 2024-01-29: Carbon dioxide total [Moles/volume] in Venous blood (LOINC 2027-1) = 1.5 mmol/L; type numeric; parsed numeric 1.5; category laboratory.
+
+Observation entry 86843 on 2024-01-29: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.2 mg/dL; type numeric; parsed numeric 2.2; category laboratory.
+
+Observation entry 86844 on 2024-01-29: Procedure Narrative (LOINC 29554-3) = CABG Grafts: 3 {#}; type text; category procedure.
+
+Observation entry 86845 on 2024-01-29: Procedure Narrative (LOINC 29554-3) = CABG Arterial Conduits: 1 {#}; type text; category procedure.

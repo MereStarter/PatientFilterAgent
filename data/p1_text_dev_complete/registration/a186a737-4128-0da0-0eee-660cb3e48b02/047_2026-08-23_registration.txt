@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-ef36-914feb5726d8 began 2026-08-23T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2026-08-23T14:29:12Z.
+
+Observations and measurements
+
+Observation entry 55049 on 2026-08-23: Primary insurance (LOINC 76437-3) = Medicare; type text; category survey.

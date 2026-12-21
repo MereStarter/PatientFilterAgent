@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-47b5-a3f235d2c077 began 2007-02-12T23:04:34Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2007-02-13T00:04:34Z.
+
+Recorded reason: Myocardial infarction (disorder) (code 22298006).
+
+Recorded diagnoses
+
+Diagnosis entry 3733: Acute non-ST segment elevation myocardial infarction (disorder) (SNOMED 401314000); onset 2007-02-13; no end recorded by assessment date.

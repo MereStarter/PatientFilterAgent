@@ -1,0 +1,99 @@
+ENCOUNTER RECORD
+
+Patient 4e5c99af-2e75-9df7-977a-fa30b2790560. Date of birth: 1982-08-17. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 4e5c99af-2e75-9df7-6044-734935e17017 began 2018-11-26T20:35:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2018-11-26T21:24:04Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2817: Gingivitis (disorder) (SNOMED 66383009); onset 2018-11-27; 2018-12-11.
+
+Medication orders
+
+Medication order 2407: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm 856987); started 2018-11-26T20:35:25Z; 2019-12-02T20:35:25Z.
+
+Procedures
+
+Procedure entry 10647: Medication reconciliation (procedure) (SNOMED 430193006); began 2018-11-26T20:35:25Z; ended 2018-11-26T20:50:25Z.
+
+Procedure entry 10648: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2018-11-26T20:35:25Z; ended 2018-11-26T21:24:04Z.
+
+Procedure entry 10649: Depression screening (procedure) (SNOMED 171207006); began 2018-11-26T21:24:04Z; ended 2018-11-26T21:35:08Z.
+
+Procedure entry 10650: Depression screening (procedure) (SNOMED 171207006); began 2018-11-26T21:35:08Z; ended 2018-11-26T22:02:40Z.
+
+Procedure entry 10651: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2018-11-26T22:02:40Z; ended 2018-11-26T22:17:12Z.
+
+Procedure entry 10652: Screening for drug abuse (procedure) (SNOMED 713106006); began 2018-11-26T22:17:12Z; ended 2018-11-26T22:39:25Z.
+
+Procedure entry 10653: Patient referral for dental care (procedure) (SNOMED 103697008); began 2018-11-26T22:39:25Z; ended 2018-11-26T22:45:57Z.
+
+Observations and measurements
+
+Observation entry 44119 on 2018-11-26: Body Height (LOINC 8302-2) = 162.2 cm; type numeric; parsed numeric 162.2; category vital-signs.
+
+Observation entry 44120 on 2018-11-26: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 0.0 {score}; type numeric; parsed numeric 0.0; category vital-signs.
+
+Observation entry 44121 on 2018-11-26: Body Weight (LOINC 29463-7) = 71.7 kg; type numeric; parsed numeric 71.7; category vital-signs.
+
+Observation entry 44122 on 2018-11-26: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.3 kg/m2; type numeric; parsed numeric 27.3; category vital-signs.
+
+Observation entry 44123 on 2018-11-26: Diastolic Blood Pressure (LOINC 8462-4) = 77.0 mm[Hg]; type numeric; parsed numeric 77.0; category vital-signs.
+
+Observation entry 44124 on 2018-11-26: Systolic Blood Pressure (LOINC 8480-6) = 128.0 mm[Hg]; type numeric; parsed numeric 128.0; category vital-signs.
+
+Observation entry 44125 on 2018-11-26: Heart rate (LOINC 8867-4) = 63.0 /min; type numeric; parsed numeric 63.0; category vital-signs.
+
+Observation entry 44126 on 2018-11-26: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 44127 on 2018-11-26: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 44128 on 2018-11-26: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 44129 on 2018-11-26: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 44130 on 2018-11-26: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 44131 on 2018-11-26: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 44132 on 2018-11-26: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 44133 on 2018-11-26: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 44134 on 2018-11-26: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 44135 on 2018-11-26: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 44136 on 2018-11-26: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 48721 /a; type text; category survey.
+
+Observation entry 44138 on 2018-11-26: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 44139 on 2018-11-26: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 44140 on 2018-11-26: Address (LOINC 56799-0) = 809 Cronin Fork Suite 38; type text; category survey.
+
+Observation entry 44141 on 2018-11-26: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 44142 on 2018-11-26: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 44143 on 2018-11-26: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 44144 on 2018-11-26: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 44145 on 2018-11-26: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 44146 on 2018-11-26: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 44147 on 2018-11-26: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 44148 on 2018-11-26: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 44149 on 2018-11-26: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 44150 on 2018-11-26: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1497 on 2018-11-26: Influenza split virus trivalent PF (CVX 140).

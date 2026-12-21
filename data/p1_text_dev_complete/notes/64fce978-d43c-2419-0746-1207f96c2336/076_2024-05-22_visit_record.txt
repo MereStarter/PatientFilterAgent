@@ -1,0 +1,41 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-04d0-e8d6490f39a6 began 2024-05-22T09:49:34Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-05-22T15:49:49Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3885: Infection of tooth (disorder) (SNOMED 427898007); onset 2024-05-22; 2024-05-22.
+
+Diagnosis entry 3886: Primary dental caries (disorder) (SNOMED 109570002); onset 2024-05-22; 2024-05-22.
+
+Procedures
+
+Procedure entry 15239: Dental consultation and report (procedure) (SNOMED 34043003); began 2024-05-22T09:49:34Z; ended 2024-05-22T10:25:15Z.
+
+Procedure entry 15240: Dental care (regime/therapy) (SNOMED 225362009); began 2024-05-22T10:25:15Z; ended 2024-05-22T10:41:57Z.
+
+Procedure entry 15241: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2024-05-22T10:41:57Z; ended 2024-05-22T11:06:33Z.
+
+Procedure entry 15242: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2024-05-22T11:06:33Z; ended 2024-05-22T11:26:01Z.
+
+Procedure entry 15243: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2024-05-22T11:26:01Z; ended 2024-05-22T11:56:01Z.
+
+Procedure entry 15244: Dental surgical procedure (procedure) (SNOMED 81733005); began 2024-05-22T11:26:01Z; ended 2024-05-22T11:31:01Z.
+
+Procedure entry 15245: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2024-05-22T11:31:01Z; ended 2024-05-22T12:22:08Z.
+
+Procedure entry 15246: Simple extraction of tooth (procedure) (SNOMED 173291009); began 2024-05-22T12:22:08Z; ended 2024-05-22T12:53:22Z.
+
+Procedure entry 15247: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2024-05-22T12:53:22Z; ended 2024-05-22T14:09:12Z.
+
+Procedure entry 15248: Examination of gingivae (procedure) (SNOMED 274788003); began 2024-05-22T14:09:12Z; ended 2024-05-22T14:53:01Z.
+
+Procedure entry 15249: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2024-05-22T14:53:01Z; ended 2024-05-22T15:34:45Z.
+
+Procedure entry 15250: Oral health education (procedure) (SNOMED 243085009); began 2024-05-22T15:34:45Z; ended 2024-05-22T15:49:49Z.

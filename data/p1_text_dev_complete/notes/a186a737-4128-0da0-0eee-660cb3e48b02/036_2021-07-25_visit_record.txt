@@ -1,0 +1,123 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-3e6d-2716f63dbf7f began 2021-07-25T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2021-07-25T14:30:30Z.
+
+Medication orders
+
+Medication order 2955: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm 1049625); started 2021-07-25T13:51:07Z; 2022-07-31T13:51:07Z.
+
+Medication order 2956: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2021-07-25T13:51:07Z; 2022-07-31T13:51:07Z.
+
+Procedures
+
+Procedure entry 13210: Medication reconciliation (procedure) (SNOMED 430193006); began 2021-07-25T13:51:07Z; ended 2021-07-25T14:06:07Z.
+
+Procedure entry 13211: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2021-07-25T13:51:07Z; ended 2021-07-25T14:30:30Z.
+
+Procedure entry 13212: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2021-07-25T14:30:30Z; ended 2021-07-25T15:11:07Z.
+
+Procedure entry 13213: Depression screening (procedure) (SNOMED 171207006); began 2021-07-25T15:11:07Z; ended 2021-07-25T15:22:35Z.
+
+Procedure entry 13214: Depression screening (procedure) (SNOMED 171207006); began 2021-07-25T15:22:35Z; ended 2021-07-25T15:46:10Z.
+
+Procedure entry 13215: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2021-07-25T15:46:10Z; ended 2021-07-25T16:00:45Z.
+
+Procedure entry 13216: Screening for drug abuse (procedure) (SNOMED 713106006); began 2021-07-25T16:00:45Z; ended 2021-07-25T16:25:47Z.
+
+Procedure entry 13217: Patient referral for dental care (procedure) (SNOMED 103697008); began 2021-07-25T16:25:47Z; ended 2021-07-25T16:42:48Z.
+
+Observations and measurements
+
+Observation entry 54238 on 2021-07-25: Body Height (LOINC 8302-2) = 165.5 cm; type numeric; parsed numeric 165.5; category vital-signs.
+
+Observation entry 54239 on 2021-07-25: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 54240 on 2021-07-25: Body Weight (LOINC 29463-7) = 107.5 kg; type numeric; parsed numeric 107.5; category vital-signs.
+
+Observation entry 54241 on 2021-07-25: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 39.3 kg/m2; type numeric; parsed numeric 39.3; category vital-signs.
+
+Observation entry 54242 on 2021-07-25: Diastolic Blood Pressure (LOINC 8462-4) = 75.0 mm[Hg]; type numeric; parsed numeric 75.0; category vital-signs.
+
+Observation entry 54243 on 2021-07-25: Systolic Blood Pressure (LOINC 8480-6) = 126.0 mm[Hg]; type numeric; parsed numeric 126.0; category vital-signs.
+
+Observation entry 54244 on 2021-07-25: Heart rate (LOINC 8867-4) = 83.0 /min; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 54245 on 2021-07-25: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 54246 on 2021-07-25: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 8.4 10*3/uL; type numeric; parsed numeric 8.4; category laboratory.
+
+Observation entry 54247 on 2021-07-25: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.4 10*6/uL; type numeric; parsed numeric 5.4; category laboratory.
+
+Observation entry 54248 on 2021-07-25: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 16.1 g/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 54249 on 2021-07-25: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 42.2 %; type numeric; parsed numeric 42.2; category laboratory.
+
+Observation entry 54250 on 2021-07-25: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 93.5 fL; type numeric; parsed numeric 93.5; category laboratory.
+
+Observation entry 54251 on 2021-07-25: MCH [Entitic mass] by Automated count (LOINC 785-6) = 32.9 pg; type numeric; parsed numeric 32.9; category laboratory.
+
+Observation entry 54252 on 2021-07-25: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.9 g/dL; type numeric; parsed numeric 34.9; category laboratory.
+
+Observation entry 54253 on 2021-07-25: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 44.4 fL; type numeric; parsed numeric 44.4; category laboratory.
+
+Observation entry 54254 on 2021-07-25: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 378.6 10*3/uL; type numeric; parsed numeric 378.6; category laboratory.
+
+Observation entry 54255 on 2021-07-25: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 13.9 fL; type numeric; parsed numeric 13.9; category laboratory.
+
+Observation entry 54256 on 2021-07-25: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 11.3 fL; type numeric; parsed numeric 11.3; category laboratory.
+
+Observation entry 54257 on 2021-07-25: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 54258 on 2021-07-25: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 54259 on 2021-07-25: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 54260 on 2021-07-25: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 54261 on 2021-07-25: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 54262 on 2021-07-25: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 54263 on 2021-07-25: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 54264 on 2021-07-25: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 54265 on 2021-07-25: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 54266 on 2021-07-25: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 126958 /a; type text; category survey.
+
+Observation entry 54268 on 2021-07-25: Employment status - current (LOINC 67875-5) = Unemployed; type text; category survey.
+
+Observation entry 54269 on 2021-07-25: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 54270 on 2021-07-25: Address (LOINC 56799-0) = 761 Yost Gardens; type text; category survey.
+
+Observation entry 54271 on 2021-07-25: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 54272 on 2021-07-25: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 54273 on 2021-07-25: How many people are living or staying at this address [#] (LOINC 63512-8) = 3.0 {#}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 54274 on 2021-07-25: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 54275 on 2021-07-25: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 54276 on 2021-07-25: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 54277 on 2021-07-25: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 54278 on 2021-07-25: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 54279 on 2021-07-25: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 54280 on 2021-07-25: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 54281 on 2021-07-25: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1763 on 2021-07-25: Influenza split virus trivalent PF (CVX 140).

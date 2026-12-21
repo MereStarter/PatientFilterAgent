@@ -1,0 +1,137 @@
+ENCOUNTER RECORD
+
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter 35b368e3-ea33-217c-8399-779d793629b0 began 2020-10-25T11:12:35Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2020-10-25T12:00:15Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3296: Social isolation (finding) (SNOMED 422650009); onset 2020-10-25; 2022-10-30.
+
+Diagnosis entry 3297: Victim of intimate partner abuse (finding) (SNOMED 706893006); onset 2020-10-25; 2024-11-03.
+
+Diagnosis entry 3298: Unhealthy alcohol drinking behavior (finding) (SNOMED 10939881000119105); onset 2020-10-25; 2024-11-03.
+
+Procedures
+
+Procedure entry 12680: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2020-10-25T11:12:35Z; ended 2020-10-25T12:00:15Z.
+
+Procedure entry 12681: Depression screening (procedure) (SNOMED 171207006); began 2020-10-25T12:00:15Z; ended 2020-10-25T12:12:42Z.
+
+Procedure entry 12682: Depression screening (procedure) (SNOMED 171207006); began 2020-10-25T12:12:42Z; ended 2020-10-25T12:40:15Z.
+
+Procedure entry 12683: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2020-10-25T12:40:15Z; ended 2020-10-25T12:55:06Z.
+
+Procedure entry 12684: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2020-10-25T12:55:06Z; ended 2020-10-25T13:20:04Z.
+
+Observations and measurements
+
+Observation entry 51932 on 2020-10-25: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 5.9 %; type numeric; parsed numeric 5.9; category laboratory.
+
+Observation entry 51933 on 2020-10-25: Body Height (LOINC 8302-2) = 176.0 cm; type numeric; parsed numeric 176.0; category vital-signs.
+
+Observation entry 51934 on 2020-10-25: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 51935 on 2020-10-25: Body Weight (LOINC 29463-7) = 86.0 kg; type numeric; parsed numeric 86.0; category vital-signs.
+
+Observation entry 51936 on 2020-10-25: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.8 kg/m2; type numeric; parsed numeric 27.8; category vital-signs.
+
+Observation entry 51937 on 2020-10-25: Diastolic Blood Pressure (LOINC 8462-4) = 80.0 mm[Hg]; type numeric; parsed numeric 80.0; category vital-signs.
+
+Observation entry 51938 on 2020-10-25: Systolic Blood Pressure (LOINC 8480-6) = 138.0 mm[Hg]; type numeric; parsed numeric 138.0; category vital-signs.
+
+Observation entry 51939 on 2020-10-25: Heart rate (LOINC 8867-4) = 80.0 /min; type numeric; parsed numeric 80.0; category vital-signs.
+
+Observation entry 51940 on 2020-10-25: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 51941 on 2020-10-25: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 86.3 mg/dL; type numeric; parsed numeric 86.3; category laboratory.
+
+Observation entry 51942 on 2020-10-25: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 15.4 mg/dL; type numeric; parsed numeric 15.4; category laboratory.
+
+Observation entry 51943 on 2020-10-25: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.2 mg/dL; type numeric; parsed numeric 1.2; category laboratory.
+
+Observation entry 51944 on 2020-10-25: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.8 mg/dL; type numeric; parsed numeric 9.8; category laboratory.
+
+Observation entry 51945 on 2020-10-25: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 136.1 mmol/L; type numeric; parsed numeric 136.1; category laboratory.
+
+Observation entry 51946 on 2020-10-25: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.5 mmol/L; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 51947 on 2020-10-25: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 108.0 mmol/L; type numeric; parsed numeric 108.0; category laboratory.
+
+Observation entry 51948 on 2020-10-25: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 20.1 mmol/L; type numeric; parsed numeric 20.1; category laboratory.
+
+Observation entry 51949 on 2020-10-25: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 7.3 10*3/uL; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 51950 on 2020-10-25: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.5 10*6/uL; type numeric; parsed numeric 5.5; category laboratory.
+
+Observation entry 51951 on 2020-10-25: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.2 g/dL; type numeric; parsed numeric 14.2; category laboratory.
+
+Observation entry 51952 on 2020-10-25: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 40.8 %; type numeric; parsed numeric 40.8; category laboratory.
+
+Observation entry 51953 on 2020-10-25: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 86.4 fL; type numeric; parsed numeric 86.4; category laboratory.
+
+Observation entry 51954 on 2020-10-25: MCH [Entitic mass] by Automated count (LOINC 785-6) = 31.0 pg; type numeric; parsed numeric 31.0; category laboratory.
+
+Observation entry 51955 on 2020-10-25: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.7 g/dL; type numeric; parsed numeric 33.7; category laboratory.
+
+Observation entry 51956 on 2020-10-25: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 39.6 fL; type numeric; parsed numeric 39.6; category laboratory.
+
+Observation entry 51957 on 2020-10-25: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 309.6 10*3/uL; type numeric; parsed numeric 309.6; category laboratory.
+
+Observation entry 51958 on 2020-10-25: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 11.4 fL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 51959 on 2020-10-25: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 9.7 fL; type numeric; parsed numeric 9.7; category laboratory.
+
+Observation entry 51960 on 2020-10-25: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 51961 on 2020-10-25: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = Yes; type text; category survey.
+
+Observation entry 51962 on 2020-10-25: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 51963 on 2020-10-25: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 51964 on 2020-10-25: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 51965 on 2020-10-25: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 51966 on 2020-10-25: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 51967 on 2020-10-25: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = Yes it has kept me from non-medical meetings appointments work or from getting things that I need; type text; category survey.
+
+Observation entry 51968 on 2020-10-25: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 51969 on 2020-10-25: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 510907 /a; type text; category survey.
+
+Observation entry 51971 on 2020-10-25: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 51972 on 2020-10-25: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 51973 on 2020-10-25: Address (LOINC 56799-0) = 796 Hayes Ville; type text; category survey.
+
+Observation entry 51974 on 2020-10-25: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 51975 on 2020-10-25: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 51976 on 2020-10-25: How many people are living or staying at this address [#] (LOINC 63512-8) = 1.0 {#}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 51977 on 2020-10-25: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 51978 on 2020-10-25: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 51979 on 2020-10-25: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 51980 on 2020-10-25: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 51981 on 2020-10-25: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 51982 on 2020-10-25: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 51983 on 2020-10-25: Total score [AUDIT-C] (LOINC 75626-2) = 12.0 {score}; type numeric; parsed numeric 12.0; category survey.
+
+Immunizations
+
+Immunization entry 1681 on 2020-10-25: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 1682 on 2020-10-25: Hep A adult (CVX 52).

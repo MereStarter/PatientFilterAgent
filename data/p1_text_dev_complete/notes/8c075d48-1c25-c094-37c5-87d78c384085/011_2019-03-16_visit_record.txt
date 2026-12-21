@@ -1,0 +1,107 @@
+ENCOUNTER RECORD
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8c075d48-1c25-c094-43d3-92d54911bd91 began 2019-03-16T08:38:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2019-03-16T09:15:30Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2347: Medication review due (situation) (SNOMED 314529007); onset 2019-03-16; 2019-03-16.
+
+Medication orders
+
+Medication order 1786: Ibuprofen 400 MG Oral Tablet [Ibu] (RxNorm 206905); started 2019-03-16T08:38:34Z; 2020-03-21T08:38:34Z.
+
+Procedures
+
+Procedure entry 8528: Medication reconciliation (procedure) (SNOMED 430193006); began 2019-03-16T08:38:34Z; ended 2019-03-16T08:53:34Z.
+
+Procedure entry 8529: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2019-03-16T08:38:34Z; ended 2019-03-16T09:15:30Z.
+
+Procedure entry 8530: Assessment of anxiety (procedure) (SNOMED 710841007); began 2019-03-16T09:15:30Z; ended 2019-03-16T09:43:48Z.
+
+Procedure entry 8531: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2019-03-16T09:43:48Z; ended 2019-03-16T10:24:38Z.
+
+Procedure entry 8532: Depression screening (procedure) (SNOMED 171207006); began 2019-03-16T10:24:38Z; ended 2019-03-16T10:38:22Z.
+
+Procedure entry 8533: Depression screening (procedure) (SNOMED 171207006); began 2019-03-16T10:38:22Z; ended 2019-03-16T11:00:09Z.
+
+Procedure entry 8534: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2019-03-16T11:00:09Z; ended 2019-03-16T11:10:22Z.
+
+Procedure entry 8535: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2019-03-16T11:10:22Z; ended 2019-03-16T11:30:27Z.
+
+Procedure entry 8536: Patient referral for dental care (procedure) (SNOMED 103697008); began 2019-03-16T11:30:27Z; ended 2019-03-16T11:46:33Z.
+
+Observations and measurements
+
+Observation entry 34070 on 2019-03-16: Body Height (LOINC 8302-2) = 176.1 cm; type numeric; parsed numeric 176.1; category vital-signs.
+
+Observation entry 34071 on 2019-03-16: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 0.0 {score}; type numeric; parsed numeric 0.0; category vital-signs.
+
+Observation entry 34072 on 2019-03-16: Body Weight (LOINC 29463-7) = 93.6 kg; type numeric; parsed numeric 93.6; category vital-signs.
+
+Observation entry 34073 on 2019-03-16: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 30.2 kg/m2; type numeric; parsed numeric 30.2; category vital-signs.
+
+Observation entry 34074 on 2019-03-16: Diastolic Blood Pressure (LOINC 8462-4) = 81.0 mm[Hg]; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 34075 on 2019-03-16: Systolic Blood Pressure (LOINC 8480-6) = 112.0 mm[Hg]; type numeric; parsed numeric 112.0; category vital-signs.
+
+Observation entry 34076 on 2019-03-16: Heart rate (LOINC 8867-4) = 70.0 /min; type numeric; parsed numeric 70.0; category vital-signs.
+
+Observation entry 34077 on 2019-03-16: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 34078 on 2019-03-16: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 34079 on 2019-03-16: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 34080 on 2019-03-16: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 34081 on 2019-03-16: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 34082 on 2019-03-16: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 34083 on 2019-03-16: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 34084 on 2019-03-16: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 34085 on 2019-03-16: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = Yes it has kept me from non-medical meetings appointments work or from getting things that I need; type text; category survey.
+
+Observation entry 34086 on 2019-03-16: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 34087 on 2019-03-16: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 105729 /a; type text; category survey.
+
+Observation entry 34089 on 2019-03-16: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 34090 on 2019-03-16: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 34091 on 2019-03-16: Address (LOINC 56799-0) = 757 McCullough Glen Unit 10; type text; category survey.
+
+Observation entry 34092 on 2019-03-16: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 34093 on 2019-03-16: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 34094 on 2019-03-16: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 34095 on 2019-03-16: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 34096 on 2019-03-16: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 34097 on 2019-03-16: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 34098 on 2019-03-16: Race (LOINC 32624-9) = Other; type text; category survey.
+
+Observation entry 34099 on 2019-03-16: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 34100 on 2019-03-16: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 34101 on 2019-03-16: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 34102 on 2019-03-16: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 34103 on 2019-03-16: Total score [AUDIT-C] (LOINC 75626-2) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1298 on 2019-03-16: Influenza split virus trivalent PF (CVX 140).

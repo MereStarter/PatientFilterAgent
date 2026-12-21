@@ -1,0 +1,131 @@
+ENCOUNTER RECORD
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 281509f7-d367-59e6-5fb5-af7a0e12fe78 began 2022-11-10T05:22:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2022-11-10T05:56:53Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3809: Not in labor force (finding) (SNOMED 741062008); onset 2022-11-10; 2023-11-16.
+
+Diagnosis entry 3810: Social isolation (finding) (SNOMED 422650009); onset 2022-11-10; 2023-11-16.
+
+Diagnosis entry 3811: Stress (finding) (SNOMED 73595000); onset 2022-11-10; 2025-11-27.
+
+Medication orders
+
+Medication order 3372: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2022-11-10T05:22:25Z; 2023-11-16T05:22:25Z.
+
+Procedures
+
+Procedure entry 15024: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2022-11-10T05:22:25Z; ended 2022-11-10T05:56:53Z.
+
+Procedure entry 15025: Assessment of anxiety (procedure) (SNOMED 710841007); began 2022-11-10T05:56:53Z; ended 2022-11-10T06:21:00Z.
+
+Procedure entry 15026: Depression screening (procedure) (SNOMED 171207006); began 2022-11-10T06:21:00Z; ended 2022-11-10T06:32:42Z.
+
+Procedure entry 15027: Depression screening (procedure) (SNOMED 171207006); began 2022-11-10T06:32:42Z; ended 2022-11-10T06:57:05Z.
+
+Procedure entry 15028: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2022-11-10T06:57:05Z; ended 2022-11-10T07:08:29Z.
+
+Procedure entry 15029: Screening for drug abuse (procedure) (SNOMED 713106006); began 2022-11-10T07:08:29Z; ended 2022-11-10T07:30:18Z.
+
+Procedure entry 15030: Patient referral for dental care (procedure) (SNOMED 103697008); began 2022-11-10T07:30:18Z; ended 2022-11-10T07:41:17Z.
+
+Observations and measurements
+
+Observation entry 62192 on 2022-11-10: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.3 %; type numeric; parsed numeric 6.3; category laboratory.
+
+Observation entry 62193 on 2022-11-10: Body Height (LOINC 8302-2) = 150.0 cm; type numeric; parsed numeric 150.0; category vital-signs.
+
+Observation entry 62194 on 2022-11-10: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 4.0 {score}; type numeric; parsed numeric 4.0; category vital-signs.
+
+Observation entry 62195 on 2022-11-10: Body Weight (LOINC 29463-7) = 63.4 kg; type numeric; parsed numeric 63.4; category vital-signs.
+
+Observation entry 62196 on 2022-11-10: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.2 kg/m2; type numeric; parsed numeric 28.2; category vital-signs.
+
+Observation entry 62197 on 2022-11-10: Diastolic Blood Pressure (LOINC 8462-4) = 86.0 mm[Hg]; type numeric; parsed numeric 86.0; category vital-signs.
+
+Observation entry 62198 on 2022-11-10: Systolic Blood Pressure (LOINC 8480-6) = 115.0 mm[Hg]; type numeric; parsed numeric 115.0; category vital-signs.
+
+Observation entry 62199 on 2022-11-10: Heart rate (LOINC 8867-4) = 85.0 /min; type numeric; parsed numeric 85.0; category vital-signs.
+
+Observation entry 62200 on 2022-11-10: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 62201 on 2022-11-10: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 83.1 mg/dL; type numeric; parsed numeric 83.1; category laboratory.
+
+Observation entry 62202 on 2022-11-10: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 7.1 mg/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 62203 on 2022-11-10: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 0.7 mg/dL; type numeric; parsed numeric 0.7; category laboratory.
+
+Observation entry 62204 on 2022-11-10: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.4 mg/dL; type numeric; parsed numeric 9.4; category laboratory.
+
+Observation entry 62205 on 2022-11-10: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 137.0 mmol/L; type numeric; parsed numeric 137.0; category laboratory.
+
+Observation entry 62206 on 2022-11-10: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.1 mmol/L; type numeric; parsed numeric 4.1; category laboratory.
+
+Observation entry 62207 on 2022-11-10: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 106.3 mmol/L; type numeric; parsed numeric 106.3; category laboratory.
+
+Observation entry 62208 on 2022-11-10: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 21.2 mmol/L; type numeric; parsed numeric 21.2; category laboratory.
+
+Observation entry 62209 on 2022-11-10: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 169.6 mg/dL; type numeric; parsed numeric 169.6; category laboratory.
+
+Observation entry 62210 on 2022-11-10: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 131.2 mg/dL; type numeric; parsed numeric 131.2; category laboratory.
+
+Observation entry 62211 on 2022-11-10: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 94.9 mg/dL; type numeric; parsed numeric 94.9; category laboratory.
+
+Observation entry 62212 on 2022-11-10: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 48.5 mg/dL; type numeric; parsed numeric 48.5; category laboratory.
+
+Observation entry 62213 on 2022-11-10: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 62214 on 2022-11-10: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 62215 on 2022-11-10: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 62216 on 2022-11-10: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 62217 on 2022-11-10: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 62218 on 2022-11-10: Stress level (LOINC 93038-8) = Quite a bit; type text; category survey.
+
+Observation entry 62219 on 2022-11-10: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 62220 on 2022-11-10: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 62221 on 2022-11-10: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 62222 on 2022-11-10: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 119356 /a; type text; category survey.
+
+Observation entry 62224 on 2022-11-10: Employment status - current (LOINC 67875-5) = Otherwise unemployed but not seeking work (ex: student retired disabled unpaid primary care giver); type text; category survey.
+
+Observation entry 62225 on 2022-11-10: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 62226 on 2022-11-10: Address (LOINC 56799-0) = 665 Nitzsche Gardens; type text; category survey.
+
+Observation entry 62227 on 2022-11-10: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 62228 on 2022-11-10: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 62229 on 2022-11-10: How many people are living or staying at this address [#] (LOINC 63512-8) = 8.0 {#}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 62230 on 2022-11-10: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 62231 on 2022-11-10: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 62232 on 2022-11-10: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 62233 on 2022-11-10: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 62234 on 2022-11-10: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 62235 on 2022-11-10: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 62236 on 2022-11-10: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 62237 on 2022-11-10: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1894 on 2022-11-10: Td (adult) 5 Lf tetanus toxoid preservative free adsorbed (CVX 113).

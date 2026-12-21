@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-4a67-5bcf543ac5c3 began 2026-11-20T08:08:43Z; class: ambulatory; recorded as Prenatal initial visit (regime/therapy) (SNOMED code 424441002).
+
+Encounter ended 2026-11-20T08:23:43Z.
+
+Recorded reason: Normal pregnancy (finding) (code 72892002).
+
+Recorded diagnoses
+
+Diagnosis entry 237: Normal pregnancy (finding) (SNOMED 72892002); onset 2026-11-20; 2026-12-09.
+
+Diagnosis entry 238: Miscarriage in first trimester (disorder) (SNOMED 19169002); onset 2026-11-20; 2026-12-09.
+
+Diagnosis entry 239: Complete miscarriage (disorder) (SNOMED 156073000); onset 2026-11-20; 2026-12-09.
+
+Procedures
+
+Procedure entry 829: Standard pregnancy test (procedure) (SNOMED 252160004); began 2026-11-20T08:08:43Z; ended 2026-11-20T08:23:43Z.
+
+Procedure entry 830: Ultrasound scan for fetal viability (procedure) (SNOMED 169230002); began 2026-11-20T08:08:43Z; ended 2026-11-20T08:23:43Z.

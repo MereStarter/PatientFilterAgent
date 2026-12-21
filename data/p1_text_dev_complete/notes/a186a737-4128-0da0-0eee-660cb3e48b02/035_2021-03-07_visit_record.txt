@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-2308-bafdd0df7113 began 2021-03-07T13:51:07Z; class: outpatient; recorded as Administration of vaccine to produce active immunity (procedure) (SNOMED code 33879002).
+
+Encounter ended 2021-03-07T14:06:07Z.
+
+Immunizations
+
+Immunization entry 1762 on 2021-03-07: COVID-19 mRNA LNP-S PF 30 mcg/0.3 mL dose (CVX 208).

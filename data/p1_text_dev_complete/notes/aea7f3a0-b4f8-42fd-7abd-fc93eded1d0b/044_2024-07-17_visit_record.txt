@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-f615-b6c5aa724191 began 2024-07-17T07:17:17Z; class: virtual; recorded as Follow-up encounter (procedure) (SNOMED code 390906007).
+
+Encounter ended 2024-07-17T07:32:17Z.
+
+Recorded reason: Hyperlipidemia (disorder) (code 55822004).
+
+Medication orders
+
+Medication order 5181: Simvastatin 10 MG Oral Tablet (RxNorm 314231); started 2024-07-17T07:17:17Z; 2026-07-29T07:17:17Z; reason Hyperlipidemia (disorder) (code 55822004).

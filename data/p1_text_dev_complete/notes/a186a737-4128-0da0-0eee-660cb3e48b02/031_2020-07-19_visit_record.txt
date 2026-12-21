@@ -1,0 +1,99 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-a929-a14292dbb3ec began 2020-07-19T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2020-07-19T14:28:53Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3423: Gingivitis (disorder) (SNOMED 66383009); onset 2020-07-19; 2020-08-03.
+
+Medication orders
+
+Medication order 2945: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm 1049625); started 2020-07-19T13:51:07Z; 2021-07-25T13:51:07Z.
+
+Medication order 2949: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2020-07-19T13:51:07Z; 2021-07-25T13:51:07Z.
+
+Procedures
+
+Procedure entry 13175: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2020-07-19T13:51:07Z; ended 2020-07-19T14:28:53Z.
+
+Procedure entry 13176: Depression screening (procedure) (SNOMED 171207006); began 2020-07-19T14:28:53Z; ended 2020-07-19T14:43:46Z.
+
+Procedure entry 13177: Depression screening (procedure) (SNOMED 171207006); began 2020-07-19T14:43:46Z; ended 2020-07-19T15:13:11Z.
+
+Procedure entry 13178: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2020-07-19T15:13:11Z; ended 2020-07-19T15:23:18Z.
+
+Procedure entry 13179: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2020-07-19T15:23:18Z; ended 2020-07-19T15:50:58Z.
+
+Procedure entry 13181: Patient referral for dental care (procedure) (SNOMED 103697008); began 2020-07-19T15:50:58Z; ended 2020-07-19T16:05:37Z.
+
+Observations and measurements
+
+Observation entry 54102 on 2020-07-19: Body Height (LOINC 8302-2) = 165.5 cm; type numeric; parsed numeric 165.5; category vital-signs.
+
+Observation entry 54110 on 2020-07-19: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 54115 on 2020-07-19: Body Weight (LOINC 29463-7) = 108.8 kg; type numeric; parsed numeric 108.8; category vital-signs.
+
+Observation entry 54116 on 2020-07-19: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 39.7 kg/m2; type numeric; parsed numeric 39.7; category vital-signs.
+
+Observation entry 54117 on 2020-07-19: Diastolic Blood Pressure (LOINC 8462-4) = 76.0 mm[Hg]; type numeric; parsed numeric 76.0; category vital-signs.
+
+Observation entry 54118 on 2020-07-19: Systolic Blood Pressure (LOINC 8480-6) = 122.0 mm[Hg]; type numeric; parsed numeric 122.0; category vital-signs.
+
+Observation entry 54119 on 2020-07-19: Heart rate (LOINC 8867-4) = 87.0 /min; type numeric; parsed numeric 87.0; category vital-signs.
+
+Observation entry 54120 on 2020-07-19: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 54121 on 2020-07-19: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 54123 on 2020-07-19: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 54124 on 2020-07-19: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 54126 on 2020-07-19: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 54130 on 2020-07-19: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 54133 on 2020-07-19: Stress level (LOINC 93038-8) = Quite a bit; type text; category survey.
+
+Observation entry 54134 on 2020-07-19: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 54136 on 2020-07-19: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 54138 on 2020-07-19: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 54139 on 2020-07-19: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 126958 /a; type text; category survey.
+
+Observation entry 54141 on 2020-07-19: Employment status - current (LOINC 67875-5) = Unemployed; type text; category survey.
+
+Observation entry 54142 on 2020-07-19: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 54143 on 2020-07-19: Address (LOINC 56799-0) = 761 Yost Gardens; type text; category survey.
+
+Observation entry 54144 on 2020-07-19: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 54145 on 2020-07-19: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 54146 on 2020-07-19: How many people are living or staying at this address [#] (LOINC 63512-8) = 3.0 {#}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 54147 on 2020-07-19: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 54148 on 2020-07-19: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 54149 on 2020-07-19: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 54150 on 2020-07-19: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 54151 on 2020-07-19: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 54152 on 2020-07-19: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 54153 on 2020-07-19: Total score [AUDIT-C] (LOINC 75626-2) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Immunizations
+
+Immunization entry 1755 on 2020-07-19: Influenza split virus trivalent PF (CVX 140).

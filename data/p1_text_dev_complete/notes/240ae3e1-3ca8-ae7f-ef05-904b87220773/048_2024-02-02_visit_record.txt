@@ -1,0 +1,83 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-67d1-b3f725b42cd7 began 2024-02-02T08:08:43Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-02-02T08:53:37Z.
+
+Recorded diagnoses
+
+Diagnosis entry 193: Medication review due (situation) (SNOMED 314529007); onset 2024-02-02; no end recorded by assessment date.
+
+Diagnosis entry 194: Social isolation (finding) (SNOMED 422650009); onset 2024-02-02; 2025-07-11.
+
+Diagnosis entry 195: Stress (finding) (SNOMED 73595000); onset 2024-02-02; 2025-07-11.
+
+Procedures
+
+Procedure entry 691: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2024-02-02T08:08:43Z; ended 2024-02-02T08:53:37Z.
+
+Observations and measurements
+
+Observation entry 1913 on 2024-02-02: Body Height (LOINC 8302-2) = 160.8 cm; type numeric; parsed numeric 160.8; category vital-signs.
+
+Observation entry 1914 on 2024-02-02: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 1915 on 2024-02-02: Body Weight (LOINC 29463-7) = 63.4 kg; type numeric; parsed numeric 63.4; category vital-signs.
+
+Observation entry 1916 on 2024-02-02: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 24.5 kg/m2; type numeric; parsed numeric 24.5; category vital-signs.
+
+Observation entry 1917 on 2024-02-02: Diastolic Blood Pressure (LOINC 8462-4) = 90.0 mm[Hg]; type numeric; parsed numeric 90.0; category vital-signs.
+
+Observation entry 1918 on 2024-02-02: Systolic Blood Pressure (LOINC 8480-6) = 134.0 mm[Hg]; type numeric; parsed numeric 134.0; category vital-signs.
+
+Observation entry 1919 on 2024-02-02: Heart rate (LOINC 8867-4) = 75.0 /min; type numeric; parsed numeric 75.0; category vital-signs.
+
+Observation entry 1920 on 2024-02-02: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 1921 on 2024-02-02: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 1922 on 2024-02-02: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 1923 on 2024-02-02: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 1924 on 2024-02-02: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 1925 on 2024-02-02: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = Yes; type text; category survey.
+
+Observation entry 1926 on 2024-02-02: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 1927 on 2024-02-02: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 1928 on 2024-02-02: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 1929 on 2024-02-02: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Food; type text; category survey.
+
+Observation entry 1930 on 2024-02-02: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 33284 /a; type text; category survey.
+
+Observation entry 1932 on 2024-02-02: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 1933 on 2024-02-02: Highest level of education (LOINC 82589-3) = Less than high school degree; type text; category survey.
+
+Observation entry 1934 on 2024-02-02: Address (LOINC 56799-0) = 1069 Flatley Fort; type text; category survey.
+
+Observation entry 1935 on 2024-02-02: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 1936 on 2024-02-02: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 1937 on 2024-02-02: How many people are living or staying at this address [#] (LOINC 63512-8) = 5.0 {#}; type numeric; parsed numeric 5.0; category survey.
+
+Observation entry 1938 on 2024-02-02: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 1939 on 2024-02-02: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 1940 on 2024-02-02: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 1941 on 2024-02-02: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 1942 on 2024-02-02: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Immunizations
+
+Immunization entry 241 on 2024-02-02: Influenza split virus trivalent PF (CVX 140).

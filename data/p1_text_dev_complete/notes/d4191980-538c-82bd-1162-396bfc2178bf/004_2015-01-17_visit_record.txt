@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter d4191980-538c-82bd-cd61-1782fed2c872 began 2015-01-17T10:50:05Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2015-01-17T11:41:40Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1749: Received higher education (finding) (SNOMED 224299000); onset 2015-01-17; no end recorded by assessment date.

@@ -1,0 +1,107 @@
+ENCOUNTER RECORD
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8c075d48-1c25-c094-4bfd-f09146ca6999 began 2023-04-08T08:38:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2023-04-08T09:19:25Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2475: Medication review due (situation) (SNOMED 314529007); onset 2023-04-08; 2023-04-08.
+
+Diagnosis entry 2476: Social isolation (finding) (SNOMED 422650009); onset 2023-04-08; 2024-04-13.
+
+Medication orders
+
+Medication order 2002: Ibuprofen 400 MG Oral Tablet [Ibu] (RxNorm 206905); started 2023-04-08T08:38:34Z; 2024-04-13T08:38:34Z.
+
+Procedures
+
+Procedure entry 9367: Medication reconciliation (procedure) (SNOMED 430193006); began 2023-04-08T08:38:34Z; ended 2023-04-08T08:53:34Z.
+
+Procedure entry 9368: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-04-08T08:38:34Z; ended 2023-04-08T09:19:25Z.
+
+Procedure entry 9369: Depression screening (procedure) (SNOMED 171207006); began 2023-04-08T09:19:25Z; ended 2023-04-08T09:30:04Z.
+
+Procedure entry 9370: Depression screening (procedure) (SNOMED 171207006); began 2023-04-08T09:30:04Z; ended 2023-04-08T09:52:20Z.
+
+Procedure entry 9371: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2023-04-08T09:52:20Z; ended 2023-04-08T10:03:40Z.
+
+Procedure entry 9373: Screening for drug abuse (procedure) (SNOMED 713106006); began 2023-04-08T10:03:40Z; ended 2023-04-08T10:33:23Z.
+
+Observations and measurements
+
+Observation entry 37259 on 2023-04-08: Body Height (LOINC 8302-2) = 176.1 cm; type numeric; parsed numeric 176.1; category vital-signs.
+
+Observation entry 37261 on 2023-04-08: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 37263 on 2023-04-08: Body Weight (LOINC 29463-7) = 87.5 kg; type numeric; parsed numeric 87.5; category vital-signs.
+
+Observation entry 37266 on 2023-04-08: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.2 kg/m2; type numeric; parsed numeric 28.2; category vital-signs.
+
+Observation entry 37268 on 2023-04-08: Diastolic Blood Pressure (LOINC 8462-4) = 74.0 mm[Hg]; type numeric; parsed numeric 74.0; category vital-signs.
+
+Observation entry 37269 on 2023-04-08: Systolic Blood Pressure (LOINC 8480-6) = 111.0 mm[Hg]; type numeric; parsed numeric 111.0; category vital-signs.
+
+Observation entry 37270 on 2023-04-08: Heart rate (LOINC 8867-4) = 87.0 /min; type numeric; parsed numeric 87.0; category vital-signs.
+
+Observation entry 37271 on 2023-04-08: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 37272 on 2023-04-08: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 255.0 mg/dL; type numeric; parsed numeric 255.0; category laboratory.
+
+Observation entry 37273 on 2023-04-08: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 124.2 mg/dL; type numeric; parsed numeric 124.2; category laboratory.
+
+Observation entry 37274 on 2023-04-08: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 205.2 mg/dL; type numeric; parsed numeric 205.2; category laboratory.
+
+Observation entry 37275 on 2023-04-08: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 24.9 mg/dL; type numeric; parsed numeric 24.9; category laboratory.
+
+Observation entry 37276 on 2023-04-08: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 37277 on 2023-04-08: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 37278 on 2023-04-08: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 37279 on 2023-04-08: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 37280 on 2023-04-08: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 37281 on 2023-04-08: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 37282 on 2023-04-08: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 37283 on 2023-04-08: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = Yes it has kept me from medical appointments or from getting my medications; type text; category survey.
+
+Observation entry 37284 on 2023-04-08: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 37285 on 2023-04-08: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 105729 /a; type text; category survey.
+
+Observation entry 37287 on 2023-04-08: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 37288 on 2023-04-08: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 37289 on 2023-04-08: Address (LOINC 56799-0) = 757 McCullough Glen Unit 10; type text; category survey.
+
+Observation entry 37290 on 2023-04-08: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 37292 on 2023-04-08: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 37294 on 2023-04-08: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 37296 on 2023-04-08: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 37404 on 2023-04-08: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 37406 on 2023-04-08: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 37408 on 2023-04-08: Race (LOINC 32624-9) = Other; type text; category survey.
+
+Observation entry 37409 on 2023-04-08: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 37411 on 2023-04-08: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 37412 on 2023-04-08: Total score [DAST-10] (LOINC 82667-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1357 on 2023-04-08: Influenza split virus trivalent PF (CVX 140).

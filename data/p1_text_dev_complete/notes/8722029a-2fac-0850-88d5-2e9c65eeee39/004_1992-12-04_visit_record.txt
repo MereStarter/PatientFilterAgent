@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-8fcf-e504c6d83f70 began 1992-12-04T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 1992-12-04T13:58:53Z.
+
+Recorded diagnoses
+
+Diagnosis entry 884: Body mass index 30+ - obesity (finding) (SNOMED 162864005); onset 1992-12-04; no end recorded by assessment date.

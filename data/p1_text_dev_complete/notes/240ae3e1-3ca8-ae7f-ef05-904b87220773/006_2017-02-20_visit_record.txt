@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-dd75-716cee90d7fc began 2017-02-20T08:08:43Z; class: emergency; recorded as Emergency hospital admission (procedure) (SNOMED code 183452005).
+
+Encounter ended 2017-02-20T09:08:43Z.
+
+Recorded reason: Chronic pain (finding) (code 82423001).
+
+Medication orders
+
+Medication order 43: Abuse-Deterrent 12 HR Oxycodone Hydrochloride 15 MG Extended Release Oral Tablet (RxNorm 1860154); started 2017-02-20T08:08:43Z; 2017-02-27T08:08:43Z.
+
+Observations and measurements
+
+Observation entry 1646 on 2017-02-20: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 5.0 {score}; type numeric; parsed numeric 5.0; category vital-signs.

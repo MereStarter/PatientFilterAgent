@@ -1,0 +1,25 @@
+ENCOUNTER RECORD
+
+Patient 4e5c99af-2e75-9df7-977a-fa30b2790560. Date of birth: 1982-08-17. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 4e5c99af-2e75-9df7-ac01-c9b522e07a88 began 2025-06-24T21:38:33Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2025-06-24T22:38:33Z.
+
+Recorded reason: Fracture of bone (disorder) (code 125605004).
+
+Recorded diagnoses
+
+Diagnosis entry 2913: Fracture of bone (disorder) (SNOMED 125605004); onset 2025-06-25; 2025-08-10.
+
+Diagnosis entry 2914: Fracture of forearm (disorder) (SNOMED 65966004); onset 2025-06-25; 2025-08-10.
+
+Medication orders
+
+Medication order 2504: Naproxen sodium 220 MG Oral Tablet (RxNorm 849574); started 2025-06-24T22:16:39Z; 2025-08-09T22:16:39Z.
+
+Procedures
+
+Procedure entry 11176: Plain X-ray of humerus (procedure) (SNOMED 713026007); began 2025-06-24T21:38:33Z; ended 2025-06-24T22:08:33Z.
+
+Procedure entry 11177: Bone immobilization (procedure) (SNOMED 274474001); began 2025-06-24T21:38:33Z; ended 2025-06-24T22:16:39Z.

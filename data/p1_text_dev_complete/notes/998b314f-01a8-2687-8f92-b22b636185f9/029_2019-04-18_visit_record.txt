@@ -1,0 +1,183 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-938d-69aa862a2244 began 2019-04-18T23:46:26Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2019-04-19T00:46:16Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2929: Medication review due (situation) (SNOMED 314529007); onset 2019-04-19; 2019-06-14.
+
+Diagnosis entry 2930: Unemployed (finding) (SNOMED 73438004); onset 2019-04-19; 2019-06-14.
+
+Diagnosis entry 2931: Gingivitis (disorder) (SNOMED 66383009); onset 2019-04-19; 2019-05-03.
+
+Medication orders
+
+Medication order 2516: insulin isophane human 70 UNT/ML / insulin regular human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm 106892); started 2019-04-18T23:46:26Z; 2019-06-13T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Medication order 2526: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet (RxNorm 860975); started 2019-04-18T23:46:26Z; 2019-06-13T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Procedures
+
+Procedure entry 11229: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2019-04-18T23:46:26Z; ended 2019-04-19T00:46:16Z.
+
+Procedure entry 11230: Assessment of anxiety (procedure) (SNOMED 710841007); began 2019-04-19T00:46:16Z; ended 2019-04-19T01:11:20Z.
+
+Procedure entry 11231: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2019-04-19T01:11:20Z; ended 2019-04-19T01:21:23Z.
+
+Procedure entry 11232: Screening for drug abuse (procedure) (SNOMED 713106006); began 2019-04-19T01:21:23Z; ended 2019-04-19T01:44:47Z.
+
+Procedure entry 11233: Patient referral for dental care (procedure) (SNOMED 103697008); began 2019-04-19T01:44:47Z; ended 2019-04-19T02:00:41Z.
+
+Observations and measurements
+
+Observation entry 46230 on 2019-04-18: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 101.3 mg/dL; type numeric; parsed numeric 101.3; category laboratory.
+
+Observation entry 46231 on 2019-04-18: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 11.8 mg/dL; type numeric; parsed numeric 11.8; category laboratory.
+
+Observation entry 46232 on 2019-04-18: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 46233 on 2019-04-18: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 10.0 mg/dL; type numeric; parsed numeric 10.0; category laboratory.
+
+Observation entry 46234 on 2019-04-18: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 142.6 mmol/L; type numeric; parsed numeric 142.6; category laboratory.
+
+Observation entry 46235 on 2019-04-18: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.5 mmol/L; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 46236 on 2019-04-18: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.0 mmol/L; type numeric; parsed numeric 106.0; category laboratory.
+
+Observation entry 46237 on 2019-04-18: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 23.2 mmol/L; type numeric; parsed numeric 23.2; category laboratory.
+
+Observation entry 46238 on 2019-04-18: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 71.8 mL/min/{1.73_m2}; type numeric; parsed numeric 71.8; category laboratory.
+
+Observation entry 46239 on 2019-04-18: Appearance of Urine (LOINC 5767-9) = Cloudy urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46240 on 2019-04-18: Odor of Urine (LOINC 34533-0) = Urine smell ammoniacal (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46241 on 2019-04-18: Clarity of Urine (LOINC 32167-9) = Translucent (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 46242 on 2019-04-18: Color of Urine (LOINC 5778-6) = Brown color (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 46243 on 2019-04-18: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 1.0 mg/dL; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 46244 on 2019-04-18: Glucose [Presence] in Urine by Test strip (LOINC 25428-4) = Urine glucose test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46245 on 2019-04-18: Bilirubin.total [Mass/volume] in Urine by Test strip (LOINC 20505-4) = 0.2 mg/dL; type numeric; parsed numeric 0.2; category laboratory.
+
+Observation entry 46246 on 2019-04-18: Bilirubin.total [Presence] in Urine by Test strip (LOINC 5770-3) = Finding of bilirubin in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46247 on 2019-04-18: Ketones [Mass/volume] in Urine by Test strip (LOINC 5797-6) = 17.2 mg/dL; type numeric; parsed numeric 17.2; category laboratory.
+
+Observation entry 46248 on 2019-04-18: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketone test = + (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46249 on 2019-04-18: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 46250 on 2019-04-18: pH of Urine by Test strip (LOINC 5803-2) = 5.6 pH; type numeric; parsed numeric 5.6; category laboratory.
+
+Observation entry 46251 on 2019-04-18: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 339.5 mg/dL; type numeric; parsed numeric 339.5; category laboratory.
+
+Observation entry 46252 on 2019-04-18: Protein [Presence] in Urine by Test strip (LOINC 20454-5) = Urine protein test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46253 on 2019-04-18: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46254 on 2019-04-18: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Blood not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46255 on 2019-04-18: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocytes not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 46256 on 2019-04-18: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 4.0 %; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 46257 on 2019-04-18: Body Height (LOINC 8302-2) = 173.9 cm; type numeric; parsed numeric 173.9; category vital-signs.
+
+Observation entry 46258 on 2019-04-18: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 46259 on 2019-04-18: Body Weight (LOINC 29463-7) = 102.5 kg; type numeric; parsed numeric 102.5; category vital-signs.
+
+Observation entry 46260 on 2019-04-18: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 33.9 kg/m2; type numeric; parsed numeric 33.9; category vital-signs.
+
+Observation entry 46261 on 2019-04-18: Diastolic Blood Pressure (LOINC 8462-4) = 56.0 mm[Hg]; type numeric; parsed numeric 56.0; category vital-signs.
+
+Observation entry 46262 on 2019-04-18: Systolic Blood Pressure (LOINC 8480-6) = 112.0 mm[Hg]; type numeric; parsed numeric 112.0; category vital-signs.
+
+Observation entry 46263 on 2019-04-18: Heart rate (LOINC 8867-4) = 70.0 /min; type numeric; parsed numeric 70.0; category vital-signs.
+
+Observation entry 46264 on 2019-04-18: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 46265 on 2019-04-18: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 101.3 mg/dL; type numeric; parsed numeric 101.3; category laboratory.
+
+Observation entry 46266 on 2019-04-18: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 11.8 mg/dL; type numeric; parsed numeric 11.8; category laboratory.
+
+Observation entry 46267 on 2019-04-18: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 2.4 mg/dL; type numeric; parsed numeric 2.4; category laboratory.
+
+Observation entry 46268 on 2019-04-18: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 10.0 mg/dL; type numeric; parsed numeric 10.0; category laboratory.
+
+Observation entry 46269 on 2019-04-18: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 142.6 mmol/L; type numeric; parsed numeric 142.6; category laboratory.
+
+Observation entry 46270 on 2019-04-18: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.5 mmol/L; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 46271 on 2019-04-18: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 106.0 mmol/L; type numeric; parsed numeric 106.0; category laboratory.
+
+Observation entry 46272 on 2019-04-18: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 23.2 mmol/L; type numeric; parsed numeric 23.2; category laboratory.
+
+Observation entry 46273 on 2019-04-18: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 236.9 mg/dL; type numeric; parsed numeric 236.9; category laboratory.
+
+Observation entry 46274 on 2019-04-18: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 198.1 mg/dL; type numeric; parsed numeric 198.1; category laboratory.
+
+Observation entry 46275 on 2019-04-18: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 152.7 mg/dL; type numeric; parsed numeric 152.7; category laboratory.
+
+Observation entry 46276 on 2019-04-18: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 44.6 mg/dL; type numeric; parsed numeric 44.6; category laboratory.
+
+Observation entry 46277 on 2019-04-18: Microalbumin/Creatinine [Mass Ratio] in Urine (LOINC 14959-1) = 19.2 mg/g; type numeric; parsed numeric 19.2; category laboratory.
+
+Observation entry 46278 on 2019-04-18: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 37.8 mL/min/{1.73_m2}; type numeric; parsed numeric 37.8; category laboratory.
+
+Observation entry 46279 on 2019-04-18: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 46280 on 2019-04-19: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 46281 on 2019-04-19: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 46282 on 2019-04-19: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 46283 on 2019-04-19: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 46284 on 2019-04-19: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 46285 on 2019-04-19: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 46286 on 2019-04-19: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = Yes it has kept me from non-medical meetings appointments work or from getting things that I need; type text; category survey.
+
+Observation entry 46287 on 2019-04-19: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 46288 on 2019-04-19: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 695158 /a; type text; category survey.
+
+Observation entry 46290 on 2019-04-19: Employment status - current (LOINC 67875-5) = Unemployed; type text; category survey.
+
+Observation entry 46291 on 2019-04-19: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 46292 on 2019-04-19: Address (LOINC 56799-0) = 392 Rowe Alley; type text; category survey.
+
+Observation entry 46293 on 2019-04-19: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 46294 on 2019-04-19: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 46295 on 2019-04-19: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 46296 on 2019-04-19: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 46297 on 2019-04-19: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 46298 on 2019-04-19: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 46299 on 2019-04-19: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 46300 on 2019-04-19: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 46301 on 2019-04-19: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 12.0 {score}; type numeric; parsed numeric 12.0; category survey.
+
+Observation entry 46302 on 2019-04-19: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1571 on 2019-04-18: pneumococcal polysaccharide vaccine 23 valent (CVX 33).

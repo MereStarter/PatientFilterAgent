@@ -1,0 +1,95 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-0381-49e8c5681664 began 2024-08-11T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2024-08-11T14:32:41Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3449: Stress (finding) (SNOMED 73595000); onset 2024-08-11; 2026-08-23.
+
+Medication orders
+
+Medication order 2973: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm 1049625); started 2024-08-11T13:51:07Z; 2025-08-17T13:51:07Z.
+
+Medication order 2976: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2024-08-11T13:51:07Z; 2025-08-17T13:51:07Z.
+
+Medication order 2977: 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler (RxNorm 896209); started 2024-08-11T13:51:07Z; 2025-08-17T13:51:07Z; reason Pulmonary emphysema (disorder) (code 87433001).
+
+Medication order 2978: albuterol 5 MG/ML Inhalation Solution (RxNorm 245314); started 2024-08-11T13:51:07Z; 2025-08-17T13:51:07Z; reason Pulmonary emphysema (disorder) (code 87433001).
+
+Procedures
+
+Procedure entry 13290: Spirometry (procedure) (SNOMED 127783003); began 2024-08-11T13:51:07Z; ended 2024-08-11T14:06:07Z.
+
+Procedure entry 13291: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2024-08-11T13:51:07Z; ended 2024-08-11T14:32:41Z.
+
+Procedure entry 13292: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2024-08-11T14:32:41Z; ended 2024-08-11T14:44:08Z.
+
+Procedure entry 13293: Screening for drug abuse (procedure) (SNOMED 713106006); began 2024-08-11T14:44:08Z; ended 2024-08-11T15:11:23Z.
+
+Procedure entry 13294: Patient referral for dental care (procedure) (SNOMED 103697008); began 2024-08-11T15:11:23Z; ended 2024-08-11T15:22:40Z.
+
+Observations and measurements
+
+Observation entry 54510 on 2024-08-11: FEV1/FVC (LOINC 19926-5) = 61.8 %; type numeric; parsed numeric 61.8; category procedure.
+
+Observation entry 54511 on 2024-08-11: Body Height (LOINC 8302-2) = 165.5 cm; type numeric; parsed numeric 165.5; category vital-signs.
+
+Observation entry 54512 on 2024-08-11: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 0.0 {score}; type numeric; parsed numeric 0.0; category vital-signs.
+
+Observation entry 54513 on 2024-08-11: Body Weight (LOINC 29463-7) = 104.5 kg; type numeric; parsed numeric 104.5; category vital-signs.
+
+Observation entry 54514 on 2024-08-11: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 38.2 kg/m2; type numeric; parsed numeric 38.2; category vital-signs.
+
+Observation entry 54515 on 2024-08-11: Diastolic Blood Pressure (LOINC 8462-4) = 81.0 mm[Hg]; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 54517 on 2024-08-11: Heart rate (LOINC 8867-4) = 100.0 /min; type numeric; parsed numeric 100.0; category vital-signs.
+
+Observation entry 54518 on 2024-08-11: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 54519 on 2024-08-11: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 54520 on 2024-08-11: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 54521 on 2024-08-11: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 54522 on 2024-08-11: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 54523 on 2024-08-11: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 54524 on 2024-08-11: Stress level (LOINC 93038-8) = Very much; type text; category survey.
+
+Observation entry 54525 on 2024-08-11: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 54526 on 2024-08-11: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 54527 on 2024-08-11: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 54528 on 2024-08-11: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 126958 /a; type text; category survey.
+
+Observation entry 54668 on 2024-08-11: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 54669 on 2024-08-11: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 54670 on 2024-08-11: Address (LOINC 56799-0) = 761 Yost Gardens; type text; category survey.
+
+Observation entry 54671 on 2024-08-11: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 54672 on 2024-08-11: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 54673 on 2024-08-11: How many people are living or staying at this address [#] (LOINC 63512-8) = 3.0 {#}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 54674 on 2024-08-11: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 54675 on 2024-08-11: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 54676 on 2024-08-11: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 54677 on 2024-08-11: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 54678 on 2024-08-11: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 54679 on 2024-08-11: Total score [DAST-10] (LOINC 82667-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.

@@ -1,0 +1,37 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-b525-ec3d6746f56e began 2021-03-31T09:49:34Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2021-03-31T14:15:52Z.
+
+Recorded reason: Patient referral for dental care (procedure) (code 103697008).
+
+Recorded diagnoses
+
+Diagnosis entry 3709: Fractured dental filling (finding) (SNOMED 278588009); onset 2021-03-31; 2021-03-31.
+
+Medication orders
+
+Medication order 3277: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2021-03-31T13:34:37Z; 2021-03-31T13:34:37Z; reason Patient referral for dental care (procedure) (code 103697008).
+
+Procedures
+
+Procedure entry 14568: Dental consultation and report (procedure) (SNOMED 34043003); began 2021-03-31T09:49:34Z; ended 2021-03-31T10:26:13Z.
+
+Procedure entry 14569: Dental care (regime/therapy) (SNOMED 225362009); began 2021-03-31T10:26:13Z; ended 2021-03-31T11:16:02Z.
+
+Procedure entry 14570: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2021-03-31T11:16:02Z; ended 2021-03-31T11:52:29Z.
+
+Procedure entry 14571: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2021-03-31T11:52:29Z; ended 2021-03-31T12:15:02Z.
+
+Procedure entry 14572: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2021-03-31T12:15:02Z; ended 2021-03-31T12:45:02Z.
+
+Procedure entry 14573: Examination of gingivae (procedure) (SNOMED 274788003); began 2021-03-31T12:15:02Z; ended 2021-03-31T12:55:59Z.
+
+Procedure entry 14574: Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) (SNOMED 1259293006); began 2021-03-31T12:55:59Z; ended 2021-03-31T13:34:37Z.
+
+Procedure entry 14575: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2021-03-31T13:34:37Z; ended 2021-03-31T13:58:40Z.
+
+Procedure entry 14576: Oral health education (procedure) (SNOMED 243085009); began 2021-03-31T13:58:40Z; ended 2021-03-31T14:15:52Z.

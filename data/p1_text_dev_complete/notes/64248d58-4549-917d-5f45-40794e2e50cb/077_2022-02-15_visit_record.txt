@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-706b-97c1a3390250 began 2022-02-15T22:32:43Z; class: ambulatory; recorded as Outpatient procedure (procedure) (SNOMED code 371883000).
+
+Encounter ended 2022-02-15T23:09:04Z.
+
+Recorded reason: Allergic disposition (finding) (code 609328004).
+
+Procedures
+
+Procedure entry 4222: Subcutaneous immunotherapy (procedure) (SNOMED 180256009); began 2022-02-15T22:32:43Z; ended 2022-02-15T23:09:04Z.

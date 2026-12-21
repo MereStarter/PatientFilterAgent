@@ -1,0 +1,127 @@
+ENCOUNTER RECORD
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 281509f7-d367-59e6-6391-cae1009c66d2 began 2019-10-24T05:22:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2019-10-24T05:54:19Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3739: Medication review due (situation) (SNOMED 314529007); onset 2019-10-24; 2023-11-16.
+
+Diagnosis entry 3740: Severe anxiety (panic) (finding) (SNOMED 80583007); onset 2019-10-24; 2020-10-29.
+
+Medication orders
+
+Medication order 3314: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2019-10-24T05:22:25Z; 2020-10-29T05:22:25Z.
+
+Procedures
+
+Procedure entry 14692: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2019-10-24T05:22:25Z; ended 2019-10-24T05:54:19Z.
+
+Procedure entry 14693: Assessment of anxiety (procedure) (SNOMED 710841007); began 2019-10-24T05:54:19Z; ended 2019-10-24T06:20:34Z.
+
+Procedure entry 14694: Depression screening (procedure) (SNOMED 171207006); began 2019-10-24T06:20:34Z; ended 2019-10-24T06:35:23Z.
+
+Procedure entry 14695: Depression screening (procedure) (SNOMED 171207006); began 2019-10-24T06:35:23Z; ended 2019-10-24T06:56:42Z.
+
+Procedure entry 14696: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2019-10-24T06:56:42Z; ended 2019-10-24T07:11:36Z.
+
+Procedure entry 14697: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2019-10-24T07:11:36Z; ended 2019-10-24T07:36:18Z.
+
+Observations and measurements
+
+Observation entry 60888 on 2019-10-24: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.3 %; type numeric; parsed numeric 6.3; category laboratory.
+
+Observation entry 60889 on 2019-10-24: Body Height (LOINC 8302-2) = 150.0 cm; type numeric; parsed numeric 150.0; category vital-signs.
+
+Observation entry 60890 on 2019-10-24: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 4.0 {score}; type numeric; parsed numeric 4.0; category vital-signs.
+
+Observation entry 60891 on 2019-10-24: Body Weight (LOINC 29463-7) = 63.4 kg; type numeric; parsed numeric 63.4; category vital-signs.
+
+Observation entry 60892 on 2019-10-24: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.2 kg/m2; type numeric; parsed numeric 28.2; category vital-signs.
+
+Observation entry 60893 on 2019-10-24: Diastolic Blood Pressure (LOINC 8462-4) = 86.0 mm[Hg]; type numeric; parsed numeric 86.0; category vital-signs.
+
+Observation entry 60894 on 2019-10-24: Systolic Blood Pressure (LOINC 8480-6) = 118.0 mm[Hg]; type numeric; parsed numeric 118.0; category vital-signs.
+
+Observation entry 60895 on 2019-10-24: Heart rate (LOINC 8867-4) = 84.0 /min; type numeric; parsed numeric 84.0; category vital-signs.
+
+Observation entry 60896 on 2019-10-24: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 60897 on 2019-10-24: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 88.1 mg/dL; type numeric; parsed numeric 88.1; category laboratory.
+
+Observation entry 60898 on 2019-10-24: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 7.1 mg/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 60899 on 2019-10-24: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 0.7 mg/dL; type numeric; parsed numeric 0.7; category laboratory.
+
+Observation entry 60900 on 2019-10-24: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.8 mg/dL; type numeric; parsed numeric 9.8; category laboratory.
+
+Observation entry 60901 on 2019-10-24: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 138.0 mmol/L; type numeric; parsed numeric 138.0; category laboratory.
+
+Observation entry 60902 on 2019-10-24: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 60903 on 2019-10-24: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 110.3 mmol/L; type numeric; parsed numeric 110.3; category laboratory.
+
+Observation entry 60904 on 2019-10-24: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 28.9 mmol/L; type numeric; parsed numeric 28.9; category laboratory.
+
+Observation entry 60905 on 2019-10-24: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 144.3 mg/dL; type numeric; parsed numeric 144.3; category laboratory.
+
+Observation entry 60906 on 2019-10-24: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 104.1 mg/dL; type numeric; parsed numeric 104.1; category laboratory.
+
+Observation entry 60907 on 2019-10-24: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 65.6 mg/dL; type numeric; parsed numeric 65.6; category laboratory.
+
+Observation entry 60908 on 2019-10-24: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 57.9 mg/dL; type numeric; parsed numeric 57.9; category laboratory.
+
+Observation entry 60909 on 2019-10-24: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 60910 on 2019-10-24: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 60911 on 2019-10-24: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 60912 on 2019-10-24: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 60913 on 2019-10-24: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 60914 on 2019-10-24: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 60915 on 2019-10-24: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 60916 on 2019-10-24: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 60917 on 2019-10-24: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 60918 on 2019-10-24: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 119356 /a; type text; category survey.
+
+Observation entry 60920 on 2019-10-24: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 60921 on 2019-10-24: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 60922 on 2019-10-24: Address (LOINC 56799-0) = 665 Nitzsche Gardens; type text; category survey.
+
+Observation entry 60923 on 2019-10-24: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 60924 on 2019-10-24: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 60925 on 2019-10-24: How many people are living or staying at this address [#] (LOINC 63512-8) = 8.0 {#}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 60926 on 2019-10-24: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 60927 on 2019-10-24: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 60928 on 2019-10-24: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 60929 on 2019-10-24: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 60930 on 2019-10-24: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 60931 on 2019-10-24: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 19.0 {score}; type numeric; parsed numeric 19.0; category survey.
+
+Observation entry 60932 on 2019-10-24: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 60933 on 2019-10-24: Total score [AUDIT-C] (LOINC 75626-2) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Immunizations
+
+Immunization entry 1869 on 2019-10-24: Influenza split virus trivalent PF (CVX 140).

@@ -1,0 +1,109 @@
+ENCOUNTER RECORD
+
+Patient 4e5c99af-2e75-9df7-977a-fa30b2790560. Date of birth: 1982-08-17. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 4e5c99af-2e75-9df7-2895-6c53dbbecc4e began 2022-12-19T20:35:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2022-12-19T21:14:57Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2863: Full-time employment (finding) (SNOMED 160903007); onset 2022-12-20; 2024-12-31.
+
+Diagnosis entry 2864: Stress (finding) (SNOMED 73595000); onset 2022-12-20; 2024-12-31.
+
+Medication orders
+
+Medication order 2478: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2022-12-19T20:35:25Z; 2023-12-25T20:35:25Z; reason Essential hypertension (disorder) (code 59621000).
+
+Medication order 2479: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm 856987); started 2022-12-19T20:35:25Z; 2023-12-25T20:35:25Z.
+
+Medication order 2480: amLODIPine 2.5 MG Oral Tablet (RxNorm 308136); started 2022-12-19T20:35:25Z; 2023-12-25T20:35:25Z; reason Essential hypertension (disorder) (code 59621000).
+
+Procedures
+
+Procedure entry 11019: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2022-12-19T20:35:25Z; ended 2022-12-19T21:14:57Z.
+
+Procedure entry 11020: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2022-12-19T21:14:57Z; ended 2022-12-19T21:28:52Z.
+
+Procedure entry 11021: Screening for drug abuse (procedure) (SNOMED 713106006); began 2022-12-19T21:28:52Z; ended 2022-12-19T21:54:30Z.
+
+Procedure entry 11022: Patient referral for dental care (procedure) (SNOMED 103697008); began 2022-12-19T21:54:30Z; ended 2022-12-19T22:16:17Z.
+
+Observations and measurements
+
+Observation entry 45148 on 2022-12-19: Body Height (LOINC 8302-2) = 162.2 cm; type numeric; parsed numeric 162.2; category vital-signs.
+
+Observation entry 45149 on 2022-12-19: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 45150 on 2022-12-19: Body Weight (LOINC 29463-7) = 71.7 kg; type numeric; parsed numeric 71.7; category vital-signs.
+
+Observation entry 45151 on 2022-12-19: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.3 kg/m2; type numeric; parsed numeric 27.3; category vital-signs.
+
+Observation entry 45152 on 2022-12-19: Diastolic Blood Pressure (LOINC 8462-4) = 62.0 mm[Hg]; type numeric; parsed numeric 62.0; category vital-signs.
+
+Observation entry 45352 on 2022-12-19: Systolic Blood Pressure (LOINC 8480-6) = 104.0 mm[Hg]; type numeric; parsed numeric 104.0; category vital-signs.
+
+Observation entry 45353 on 2022-12-19: Heart rate (LOINC 8867-4) = 66.0 /min; type numeric; parsed numeric 66.0; category vital-signs.
+
+Observation entry 45354 on 2022-12-19: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 45355 on 2022-12-19: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 226.7 mg/dL; type numeric; parsed numeric 226.7; category laboratory.
+
+Observation entry 45356 on 2022-12-19: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 128.3 mg/dL; type numeric; parsed numeric 128.3; category laboratory.
+
+Observation entry 45357 on 2022-12-19: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 143.9 mg/dL; type numeric; parsed numeric 143.9; category laboratory.
+
+Observation entry 45358 on 2022-12-19: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 57.1 mg/dL; type numeric; parsed numeric 57.1; category laboratory.
+
+Observation entry 45359 on 2022-12-19: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 88.4 mL/min/{1.73_m2}; type numeric; parsed numeric 88.4; category laboratory.
+
+Observation entry 45360 on 2022-12-19: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 45361 on 2022-12-19: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 45362 on 2022-12-19: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 45363 on 2022-12-19: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 45364 on 2022-12-19: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 45365 on 2022-12-19: Stress level (LOINC 93038-8) = A little bit; type text; category survey.
+
+Observation entry 45366 on 2022-12-19: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 45367 on 2022-12-19: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 45368 on 2022-12-19: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 45369 on 2022-12-19: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 48721 /a; type text; category survey.
+
+Observation entry 45371 on 2022-12-19: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 45372 on 2022-12-19: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 45373 on 2022-12-19: Address (LOINC 56799-0) = 809 Cronin Fork Suite 38; type text; category survey.
+
+Observation entry 45374 on 2022-12-19: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 45375 on 2022-12-19: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 45376 on 2022-12-19: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 45377 on 2022-12-19: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 45378 on 2022-12-19: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 45379 on 2022-12-19: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 45380 on 2022-12-19: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 45381 on 2022-12-19: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 45382 on 2022-12-19: Total score [DAST-10] (LOINC 82667-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1525 on 2022-12-19: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 1526 on 2022-12-19: Hep A adult (CVX 52).

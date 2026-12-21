@@ -1,0 +1,131 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-7378-5de69f645355 began 2019-12-09T16:05:40Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2019-12-09T16:44:39Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5368: Gingivitis (disorder) (SNOMED 66383009); onset 2019-12-10; 2019-12-24.
+
+Procedures
+
+Procedure entry 21756: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2019-12-09T16:05:40Z; ended 2019-12-09T16:44:39Z.
+
+Procedure entry 21757: Assessment of anxiety (procedure) (SNOMED 710841007); began 2019-12-09T16:44:39Z; ended 2019-12-09T17:06:28Z.
+
+Procedure entry 21758: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2019-12-09T17:06:28Z; ended 2019-12-09T17:19:54Z.
+
+Procedure entry 21759: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2019-12-09T17:19:54Z; ended 2019-12-09T17:44:20Z.
+
+Procedure entry 21760: Patient referral for dental care (procedure) (SNOMED 103697008); began 2019-12-09T17:44:20Z; ended 2019-12-09T17:49:20Z.
+
+Observations and measurements
+
+Observation entry 86307 on 2019-12-09: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.0 %; type numeric; parsed numeric 6.0; category laboratory.
+
+Observation entry 86309 on 2019-12-09: Body Height (LOINC 8302-2) = 180.0 cm; type numeric; parsed numeric 180.0; category vital-signs.
+
+Observation entry 86311 on 2019-12-09: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 0.0 {score}; type numeric; parsed numeric 0.0; category vital-signs.
+
+Observation entry 86313 on 2019-12-09: Body Weight (LOINC 29463-7) = 88.8 kg; type numeric; parsed numeric 88.8; category vital-signs.
+
+Observation entry 86314 on 2019-12-09: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.4 kg/m2; type numeric; parsed numeric 27.4; category vital-signs.
+
+Observation entry 86315 on 2019-12-09: Diastolic Blood Pressure (LOINC 8462-4) = 85.0 mm[Hg]; type numeric; parsed numeric 85.0; category vital-signs.
+
+Observation entry 86316 on 2019-12-09: Systolic Blood Pressure (LOINC 8480-6) = 135.0 mm[Hg]; type numeric; parsed numeric 135.0; category vital-signs.
+
+Observation entry 86317 on 2019-12-09: Heart rate (LOINC 8867-4) = 86.0 /min; type numeric; parsed numeric 86.0; category vital-signs.
+
+Observation entry 86319 on 2019-12-09: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 86341 on 2019-12-09: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 96.3 mg/dL; type numeric; parsed numeric 96.3; category laboratory.
+
+Observation entry 86344 on 2019-12-09: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 17.1 mg/dL; type numeric; parsed numeric 17.1; category laboratory.
+
+Observation entry 86345 on 2019-12-09: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.0 mg/dL; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 86346 on 2019-12-09: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 8.9 mg/dL; type numeric; parsed numeric 8.9; category laboratory.
+
+Observation entry 86347 on 2019-12-09: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 138.7 mmol/L; type numeric; parsed numeric 138.7; category laboratory.
+
+Observation entry 86348 on 2019-12-09: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.9 mmol/L; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 86349 on 2019-12-09: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 109.8 mmol/L; type numeric; parsed numeric 109.8; category laboratory.
+
+Observation entry 86350 on 2019-12-09: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 22.6 mmol/L; type numeric; parsed numeric 22.6; category laboratory.
+
+Observation entry 86351 on 2019-12-09: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 5.9 10*3/uL; type numeric; parsed numeric 5.9; category laboratory.
+
+Observation entry 86352 on 2019-12-09: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.4 10*6/uL; type numeric; parsed numeric 5.4; category laboratory.
+
+Observation entry 86353 on 2019-12-09: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.1 g/dL; type numeric; parsed numeric 13.1; category laboratory.
+
+Observation entry 86354 on 2019-12-09: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 49.1 %; type numeric; parsed numeric 49.1; category laboratory.
+
+Observation entry 86355 on 2019-12-09: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 81.5 fL; type numeric; parsed numeric 81.5; category laboratory.
+
+Observation entry 86356 on 2019-12-09: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.0 pg; type numeric; parsed numeric 29.0; category laboratory.
+
+Observation entry 86357 on 2019-12-09: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.3 g/dL; type numeric; parsed numeric 33.3; category laboratory.
+
+Observation entry 86358 on 2019-12-09: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 39.2 fL; type numeric; parsed numeric 39.2; category laboratory.
+
+Observation entry 86359 on 2019-12-09: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 307.8 10*3/uL; type numeric; parsed numeric 307.8; category laboratory.
+
+Observation entry 86360 on 2019-12-09: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 12.0 fL; type numeric; parsed numeric 12.0; category laboratory.
+
+Observation entry 86361 on 2019-12-09: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 10.3 fL; type numeric; parsed numeric 10.3; category laboratory.
+
+Observation entry 86362 on 2019-12-09: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 86363 on 2019-12-09: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 86364 on 2019-12-09: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 86365 on 2019-12-09: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 86366 on 2019-12-09: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 86367 on 2019-12-09: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 86368 on 2019-12-09: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 86369 on 2019-12-09: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 86370 on 2019-12-09: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 86371 on 2019-12-09: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 88118 /a; type text; category survey.
+
+Observation entry 86373 on 2019-12-09: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 86374 on 2019-12-09: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 86375 on 2019-12-09: Address (LOINC 56799-0) = 894 Marquardt Esplanade Suite 26; type text; category survey.
+
+Observation entry 86376 on 2019-12-09: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 86377 on 2019-12-09: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 86378 on 2019-12-09: How many people are living or staying at this address [#] (LOINC 63512-8) = 7.0 {#}; type numeric; parsed numeric 7.0; category survey.
+
+Observation entry 86379 on 2019-12-09: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 86380 on 2019-12-09: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 86381 on 2019-12-09: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 86382 on 2019-12-09: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 86383 on 2019-12-09: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 86384 on 2019-12-09: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 86385 on 2019-12-09: Total score [AUDIT-C] (LOINC 75626-2) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 2518 on 2019-12-09: Influenza split virus trivalent PF (CVX 140).

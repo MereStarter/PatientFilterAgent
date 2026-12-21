@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-ca7a-df12eeecd0fe began 2019-06-05T09:49:34Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
+
+Encounter ended 2019-06-05T10:48:47Z.
+
+Observations and measurements
+
+Observation entry 58150 on 2019-06-05: Primary insurance (LOINC 76437-3) = I choose not to answer this question; type text; category survey.

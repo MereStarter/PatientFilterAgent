@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-9f99-184dce8588f7 began 2011-10-20T08:08:43Z; class: emergency; recorded as Emergency hospital admission (procedure) (SNOMED code 183452005).
+
+Encounter ended 2011-10-20T09:08:43Z.
+
+Recorded reason: Chronic pain (finding) (code 82423001).
+
+Recorded diagnoses
+
+Diagnosis entry 141: Chronic pain (finding) (SNOMED 82423001); onset 2011-10-20; no end recorded by assessment date.

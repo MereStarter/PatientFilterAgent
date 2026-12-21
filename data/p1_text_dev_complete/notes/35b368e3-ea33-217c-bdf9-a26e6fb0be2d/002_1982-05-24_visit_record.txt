@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter 35b368e3-ea33-217c-7479-f87b075d8f4f began 1982-05-24T11:12:35Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 1982-05-24T13:31:05Z.
+
+Recorded reason: Seizure disorder (disorder) (code 128613002).
+
+Recorded diagnoses
+
+Diagnosis entry 3244: Epilepsy (disorder) (SNOMED 84757009); onset 1982-05-24; no end recorded by assessment date.

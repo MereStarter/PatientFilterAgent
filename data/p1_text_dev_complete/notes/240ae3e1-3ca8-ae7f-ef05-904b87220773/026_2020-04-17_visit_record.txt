@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-40bf-80252b5f4214 began 2020-04-17T08:08:43Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2020-04-17T08:23:43Z.
+
+Immunizations
+
+Immunization entry 236 on 2020-04-17: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 237 on 2020-04-17: Hep B adult (CVX 43).

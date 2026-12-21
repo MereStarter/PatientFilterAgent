@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-212e-67b9983206d8 began 2025-08-28T08:25:42Z; class: outpatient; recorded as Consultation for treatment (procedure) (SNOMED code 698314001).
+
+Encounter ended 2025-08-28T09:02:01Z.
+
+Recorded reason: Contraception care (regime/therapy) (code 389095005).
+
+Medication orders
+
+Medication order 74: Etonogestrel 68 MG Drug Implant (RxNorm 389221); started 2025-08-28T08:25:42Z; 2026-08-23T09:02:01Z.
+
+Procedures
+
+Procedure entry 798: Implantation of subcutaneous contraceptive (procedure) (SNOMED 169553002); began 2025-08-28T08:25:42Z; ended 2025-08-28T09:02:01Z.

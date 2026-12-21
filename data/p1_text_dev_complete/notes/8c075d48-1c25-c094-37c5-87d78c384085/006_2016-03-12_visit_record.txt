@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8c075d48-1c25-c094-b7ee-dd596d3ccb14 began 2016-03-12T08:38:34Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
+
+Encounter ended 2016-03-12T09:10:19Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2319: Part-time employment (finding) (SNOMED 160904001); onset 2016-03-12; 2018-03-10.
+
+Diagnosis entry 2320: Reports of violence in the environment (finding) (SNOMED 424393004); onset 2016-03-12; 2017-03-04.

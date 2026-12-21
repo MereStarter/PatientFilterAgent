@@ -1,0 +1,125 @@
+ENCOUNTER RECORD
+
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter da39f7fb-e1f9-52b4-c78c-1feee50dd8a4 began 2025-04-16T21:46:53Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2025-04-16T22:42:21Z.
+
+Recorded diagnoses
+
+Diagnosis entry 410: Medication review due (situation) (SNOMED 314529007); onset 2025-04-17; 2025-04-17.
+
+Diagnosis entry 411: Social isolation (finding) (SNOMED 422650009); onset 2025-04-17; no end recorded by assessment date.
+
+Diagnosis entry 412: Stress (finding) (SNOMED 73595000); onset 2025-04-17; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 187: Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin] (RxNorm 1049504); started 2025-04-16T21:46:53Z; 2026-04-22T21:46:53Z.
+
+Medication order 188: 72 HR Fentanyl 0.025 MG/HR Transdermal System (RxNorm 245134); started 2025-04-16T21:46:53Z; 2026-04-22T21:46:53Z.
+
+Medication order 189: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm 856987); started 2025-04-16T21:46:53Z; 2026-04-22T21:46:53Z.
+
+Procedures
+
+Procedure entry 1425: Medication reconciliation (procedure) (SNOMED 430193006); began 2025-04-16T21:46:53Z; ended 2025-04-16T22:01:53Z.
+
+Procedure entry 1426: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2025-04-16T21:46:53Z; ended 2025-04-16T22:42:21Z.
+
+Procedure entry 1427: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2025-04-16T22:42:21Z; ended 2025-04-16T22:52:23Z.
+
+Procedure entry 1428: Screening for drug abuse (procedure) (SNOMED 713106006); began 2025-04-16T22:52:23Z; ended 2025-04-16T23:21:02Z.
+
+Observations and measurements
+
+Observation entry 3938 on 2025-04-16: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.1 %; type numeric; parsed numeric 6.1; category laboratory.
+
+Observation entry 3939 on 2025-04-16: Body Height (LOINC 8302-2) = 179.6 cm; type numeric; parsed numeric 179.6; category vital-signs.
+
+Observation entry 3940 on 2025-04-16: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 3941 on 2025-04-16: Body Weight (LOINC 29463-7) = 90.3 kg; type numeric; parsed numeric 90.3; category vital-signs.
+
+Observation entry 3942 on 2025-04-16: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.0 kg/m2; type numeric; parsed numeric 28.0; category vital-signs.
+
+Observation entry 3943 on 2025-04-16: Diastolic Blood Pressure (LOINC 8462-4) = 79.0 mm[Hg]; type numeric; parsed numeric 79.0; category vital-signs.
+
+Observation entry 3944 on 2025-04-16: Systolic Blood Pressure (LOINC 8480-6) = 109.0 mm[Hg]; type numeric; parsed numeric 109.0; category vital-signs.
+
+Observation entry 3945 on 2025-04-16: Heart rate (LOINC 8867-4) = 75.0 /min; type numeric; parsed numeric 75.0; category vital-signs.
+
+Observation entry 3946 on 2025-04-16: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 3947 on 2025-04-16: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 77.4 mg/dL; type numeric; parsed numeric 77.4; category laboratory.
+
+Observation entry 3948 on 2025-04-16: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 11.7 mg/dL; type numeric; parsed numeric 11.7; category laboratory.
+
+Observation entry 3949 on 2025-04-16: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.2 mg/dL; type numeric; parsed numeric 1.2; category laboratory.
+
+Observation entry 3950 on 2025-04-16: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.3 mg/dL; type numeric; parsed numeric 9.3; category laboratory.
+
+Observation entry 3951 on 2025-04-16: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 138.8 mmol/L; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 3952 on 2025-04-16: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 3953 on 2025-04-16: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 106.4 mmol/L; type numeric; parsed numeric 106.4; category laboratory.
+
+Observation entry 3954 on 2025-04-16: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 26.1 mmol/L; type numeric; parsed numeric 26.1; category laboratory.
+
+Observation entry 3955 on 2025-04-16: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 279.4 mg/dL; type numeric; parsed numeric 279.4; category laboratory.
+
+Observation entry 3956 on 2025-04-16: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 100.4 mg/dL; type numeric; parsed numeric 100.4; category laboratory.
+
+Observation entry 3957 on 2025-04-16: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 204.4 mg/dL; type numeric; parsed numeric 204.4; category laboratory.
+
+Observation entry 3958 on 2025-04-16: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 54.9 mg/dL; type numeric; parsed numeric 54.9; category laboratory.
+
+Observation entry 3959 on 2025-04-16: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 3960 on 2025-04-16: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 3961 on 2025-04-16: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 3962 on 2025-04-16: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 3963 on 2025-04-16: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 3964 on 2025-04-16: Stress level (LOINC 93038-8) = Very much; type text; category survey.
+
+Observation entry 3965 on 2025-04-16: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 3966 on 2025-04-16: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 3967 on 2025-04-16: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 3968 on 2025-04-16: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 102009 /a; type text; category survey.
+
+Observation entry 3970 on 2025-04-16: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 3971 on 2025-04-16: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 3972 on 2025-04-16: Address (LOINC 56799-0) = 713 Waters Mews; type text; category survey.
+
+Observation entry 3973 on 2025-04-16: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 3974 on 2025-04-16: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 3975 on 2025-04-16: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 3976 on 2025-04-16: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 3977 on 2025-04-16: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 3978 on 2025-04-16: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 3979 on 2025-04-16: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 3980 on 2025-04-16: Hispanic or Latino (LOINC 56051-6) = I choose not to answer this question; type text; category survey.
+
+Observation entry 3981 on 2025-04-16: Total score [DAST-10] (LOINC 82667-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Immunizations
+
+Immunization entry 347 on 2025-04-16: Influenza split virus trivalent PF (CVX 140).

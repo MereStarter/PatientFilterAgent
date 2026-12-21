@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-6bc5-179ac020018c began 2024-04-28T13:51:07Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2024-04-28T14:51:07Z.
+
+Observations and measurements
+
+Observation entry 54497 on 2024-04-28: Primary insurance (LOINC 76437-3) = Private insurance; type text; category survey.

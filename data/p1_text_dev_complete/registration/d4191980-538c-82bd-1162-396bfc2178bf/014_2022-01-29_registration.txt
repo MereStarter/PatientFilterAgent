@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter d4191980-538c-82bd-2731-bd1c9f7ed0fd began 2022-01-29T10:50:05Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2022-01-29T11:24:24Z.
+
+Observations and measurements
+
+Observation entry 24605 on 2022-01-29: Primary insurance (LOINC 76437-3) = Private insurance; type text; category survey.

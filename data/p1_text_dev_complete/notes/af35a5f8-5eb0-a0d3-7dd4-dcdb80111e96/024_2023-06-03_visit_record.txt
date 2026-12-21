@@ -1,0 +1,55 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-cc1a-a5ca3ba7db86 began 2023-06-03T12:27:48Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
+
+Encounter ended 2023-06-03T12:47:07Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3227: Risk activity involvement (finding) (SNOMED 160968000); onset 2023-06-03; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 12519: Assessment of anxiety (procedure) (SNOMED 710841007); began 2023-06-03T12:27:48Z; ended 2023-06-03T12:47:07Z.
+
+Procedure entry 12520: Depression screening (procedure) (SNOMED 171207006); began 2023-06-03T12:47:07Z; ended 2023-06-03T13:01:19Z.
+
+Procedure entry 12521: Depression screening using Patient Health Questionnaire Nine Item score (procedure) (SNOMED 715252007); began 2023-06-03T13:01:19Z; ended 2023-06-03T13:24:23Z.
+
+Procedure entry 12522: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2023-06-03T13:24:23Z; ended 2023-06-03T13:34:49Z.
+
+Procedure entry 12547: Assessment using Car Relax Alone Forget Friends Trouble Screening Test (procedure) (SNOMED 868187001); began 2023-06-03T13:34:49Z; ended 2023-06-03T13:58:38Z.
+
+Procedure entry 12548: Health risks education (procedure) (SNOMED 370995009); began 2023-06-03T13:58:38Z; ended 2023-06-03T14:11:17Z.
+
+Observations and measurements
+
+Observation entry 51443 on 2023-06-03: Body Height (LOINC 8302-2) = 156.5 cm; type numeric; parsed numeric 156.5; category vital-signs.
+
+Observation entry 51444 on 2023-06-03: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 51445 on 2023-06-03: Body Weight (LOINC 29463-7) = 58.0 kg; type numeric; parsed numeric 58.0; category vital-signs.
+
+Observation entry 51446 on 2023-06-03: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 23.7 kg/m2; type numeric; parsed numeric 23.7; category vital-signs.
+
+Observation entry 51447 on 2023-06-03: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 76.8 %; type numeric; parsed numeric 76.8; category vital-signs.
+
+Observation entry 51448 on 2023-06-03: Diastolic Blood Pressure (LOINC 8462-4) = 85.0 mm[Hg]; type numeric; parsed numeric 85.0; category vital-signs.
+
+Observation entry 51449 on 2023-06-03: Systolic Blood Pressure (LOINC 8480-6) = 120.0 mm[Hg]; type numeric; parsed numeric 120.0; category vital-signs.
+
+Observation entry 51450 on 2023-06-03: Heart rate (LOINC 8867-4) = 83.0 /min; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 51451 on 2023-06-03: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 51452 on 2023-06-03: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 51453 on 2023-06-03: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 4.0 {score}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 51454 on 2023-06-03: Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] (LOINC 89204-2) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1667 on 2023-06-03: Influenza split virus trivalent PF (CVX 140).

@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-122e-762ec824735f began 2016-05-11T07:17:17Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2016-05-11T07:53:59Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5505: Unemployed (finding) (SNOMED 73438004); onset 2016-05-11; 2017-05-17.
+
+Diagnosis entry 5506: Limited social contact (finding) (SNOMED 423315002); onset 2016-05-11; 2023-06-21.
+
+Diagnosis entry 5507: Reports of violence in the environment (finding) (SNOMED 424393004); onset 2016-05-11; 2017-05-17.

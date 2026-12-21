@@ -1,0 +1,87 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-a9ca-7d4571f4c5d5 began 2023-07-18T17:52:18Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2023-07-18T18:34:06Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1154: Medication review due (situation) (SNOMED 314529007); onset 2023-07-19; 2024-07-17.
+
+Diagnosis entry 1155: Educated to high school level (finding) (SNOMED 473461003); onset 2023-07-19; no end recorded by assessment date.
+
+Diagnosis entry 1156: Full-time employment (finding) (SNOMED 160903007); onset 2023-07-19; no end recorded by assessment date.
+
+Diagnosis entry 1157: Limited social contact (finding) (SNOMED 423315002); onset 2023-07-19; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 4344: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-07-18T17:52:18Z; ended 2023-07-18T18:34:06Z.
+
+Observations and measurements
+
+Observation entry 13779 on 2023-07-18: Body Height (LOINC 8302-2) = 180.5 cm; type numeric; parsed numeric 180.5; category vital-signs.
+
+Observation entry 13780 on 2023-07-18: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 13781 on 2023-07-18: Body Weight (LOINC 29463-7) = 66.7 kg; type numeric; parsed numeric 66.7; category vital-signs.
+
+Observation entry 13782 on 2023-07-18: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 20.5 kg/m2; type numeric; parsed numeric 20.5; category vital-signs.
+
+Observation entry 13783 on 2023-07-18: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 26.1 %; type numeric; parsed numeric 26.1; category vital-signs.
+
+Observation entry 13784 on 2023-07-18: Diastolic Blood Pressure (LOINC 8462-4) = 81.0 mm[Hg]; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 13785 on 2023-07-18: Systolic Blood Pressure (LOINC 8480-6) = 116.0 mm[Hg]; type numeric; parsed numeric 116.0; category vital-signs.
+
+Observation entry 13786 on 2023-07-18: Heart rate (LOINC 8867-4) = 83.0 /min; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 13787 on 2023-07-18: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 13788 on 2023-07-18: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 13789 on 2023-07-18: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 13790 on 2023-07-18: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 13791 on 2023-07-18: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 13792 on 2023-07-18: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 13793 on 2023-07-18: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 13794 on 2023-07-18: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 1 or 2 times a week; type text; category survey.
+
+Observation entry 13795 on 2023-07-18: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 13796 on 2023-07-18: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 13797 on 2023-07-18: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 35181 /a; type text; category survey.
+
+Observation entry 13799 on 2023-07-18: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 13800 on 2023-07-18: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 13801 on 2023-07-18: Address (LOINC 56799-0) = 211 Schultz Spur Apt 73; type text; category survey.
+
+Observation entry 13802 on 2023-07-18: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 13803 on 2023-07-18: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 13804 on 2023-07-18: How many people are living or staying at this address [#] (LOINC 63512-8) = 5.0 {#}; type numeric; parsed numeric 5.0; category survey.
+
+Observation entry 13805 on 2023-07-18: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 13806 on 2023-07-18: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 13807 on 2023-07-18: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 13808 on 2023-07-18: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 13809 on 2023-07-18: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Immunizations
+
+Immunization entry 748 on 2023-07-18: Influenza split virus trivalent PF (CVX 140).

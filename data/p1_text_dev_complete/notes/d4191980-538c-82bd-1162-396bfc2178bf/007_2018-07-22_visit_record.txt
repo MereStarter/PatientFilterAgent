@@ -1,0 +1,25 @@
+ENCOUNTER RECORD
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter d4191980-538c-82bd-3f65-d0fdd5d14d87 began 2018-07-22T10:50:05Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2018-07-22T11:50:05Z.
+
+Recorded reason: Laceration - injury (disorder) (code 312608009).
+
+Recorded diagnoses
+
+Diagnosis entry 1753: Laceration - injury (disorder) (SNOMED 312608009); onset 2018-07-22; 2018-08-14.
+
+Diagnosis entry 1754: Laceration of hand (disorder) (SNOMED 284549007); onset 2018-07-22; 2018-08-14.
+
+Medication orders
+
+Medication order 1059: Acetaminophen 325 MG Oral Tablet (RxNorm 313782); started 2018-07-22T11:16:50Z; 2018-08-14T11:16:50Z.
+
+Procedures
+
+Procedure entry 6349: Suture open wound (procedure) (SNOMED 288086009); began 2018-07-22T10:50:05Z; ended 2018-07-22T11:03:56Z.
+
+Procedure entry 6350: Injection of tetanus antitoxin (procedure) (SNOMED 384700001); began 2018-07-22T11:03:56Z; ended 2018-07-22T11:16:50Z.

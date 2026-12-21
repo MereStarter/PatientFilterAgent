@@ -1,0 +1,113 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-2268-5be4fba1f8fd began 2017-03-17T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2017-03-17T13:55:31Z.
+
+Recorded diagnoses
+
+Diagnosis entry 894: Part-time employment (finding) (SNOMED 160904001); onset 2017-03-17; 2018-03-23.
+
+Diagnosis entry 895: Limited social contact (finding) (SNOMED 423315002); onset 2017-03-17; 2019-03-29.
+
+Diagnosis entry 896: Stress (finding) (SNOMED 73595000); onset 2017-03-17; 2018-03-23.
+
+Procedures
+
+Procedure entry 3149: Medication reconciliation (procedure) (SNOMED 430193006); began 2017-03-17T13:18:42Z; ended 2017-03-17T13:33:42Z.
+
+Procedure entry 3165: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2017-03-17T13:18:42Z; ended 2017-03-17T13:55:31Z.
+
+Procedure entry 3166: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2017-03-17T13:55:31Z; ended 2017-03-17T14:07:09Z.
+
+Procedure entry 3167: Screening for drug abuse (procedure) (SNOMED 713106006); began 2017-03-17T14:07:09Z; ended 2017-03-17T14:29:41Z.
+
+Observations and measurements
+
+Observation entry 10401 on 2017-03-17: Body Height (LOINC 8302-2) = 161.0 cm; type numeric; parsed numeric 161.0; category vital-signs.
+
+Observation entry 10402 on 2017-03-17: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 10403 on 2017-03-17: Body Weight (LOINC 29463-7) = 76.3 kg; type numeric; parsed numeric 76.3; category vital-signs.
+
+Observation entry 10404 on 2017-03-17: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 29.5 kg/m2; type numeric; parsed numeric 29.5; category vital-signs.
+
+Observation entry 10405 on 2017-03-17: Diastolic Blood Pressure (LOINC 8462-4) = 78.0 mm[Hg]; type numeric; parsed numeric 78.0; category vital-signs.
+
+Observation entry 10406 on 2017-03-17: Systolic Blood Pressure (LOINC 8480-6) = 97.0 mm[Hg]; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 10407 on 2017-03-17: Heart rate (LOINC 8867-4) = 83.0 /min; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 10408 on 2017-03-17: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 10409 on 2017-03-17: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 9.4 10*3/uL; type numeric; parsed numeric 9.4; category laboratory.
+
+Observation entry 10410 on 2017-03-17: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.6 10*6/uL; type numeric; parsed numeric 4.6; category laboratory.
+
+Observation entry 10411 on 2017-03-17: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 17.0 g/dL; type numeric; parsed numeric 17.0; category laboratory.
+
+Observation entry 10412 on 2017-03-17: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 41.5 %; type numeric; parsed numeric 41.5; category laboratory.
+
+Observation entry 10413 on 2017-03-17: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 85.8 fL; type numeric; parsed numeric 85.8; category laboratory.
+
+Observation entry 10414 on 2017-03-17: MCH [Entitic mass] by Automated count (LOINC 785-6) = 30.9 pg; type numeric; parsed numeric 30.9; category laboratory.
+
+Observation entry 10415 on 2017-03-17: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 36.0 g/dL; type numeric; parsed numeric 36.0; category laboratory.
+
+Observation entry 10416 on 2017-03-17: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 43.0 fL; type numeric; parsed numeric 43.0; category laboratory.
+
+Observation entry 10417 on 2017-03-17: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 294.5 10*3/uL; type numeric; parsed numeric 294.5; category laboratory.
+
+Observation entry 10418 on 2017-03-17: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 10.0 fL; type numeric; parsed numeric 10.0; category laboratory.
+
+Observation entry 10419 on 2017-03-17: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 12.1 fL; type numeric; parsed numeric 12.1; category laboratory.
+
+Observation entry 10420 on 2017-03-17: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 10421 on 2017-03-17: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 10422 on 2017-03-17: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 10423 on 2017-03-17: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 10424 on 2017-03-17: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 10425 on 2017-03-17: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 10426 on 2017-03-17: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 1 or 2 times a week; type text; category survey.
+
+Observation entry 10427 on 2017-03-17: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 10428 on 2017-03-17: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 10429 on 2017-03-17: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 98408 /a; type text; category survey.
+
+Observation entry 10431 on 2017-03-17: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 10432 on 2017-03-17: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 10433 on 2017-03-17: Address (LOINC 56799-0) = 952 Swift Overpass; type text; category survey.
+
+Observation entry 10434 on 2017-03-17: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 10435 on 2017-03-17: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 10436 on 2017-03-17: How many people are living or staying at this address [#] (LOINC 63512-8) = 2.0 {#}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 10437 on 2017-03-17: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 10438 on 2017-03-17: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 10439 on 2017-03-17: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 10440 on 2017-03-17: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 10441 on 2017-03-17: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 10442 on 2017-03-17: Total score [DAST-10] (LOINC 82667-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 629 on 2017-03-17: Influenza split virus trivalent PF (CVX 140).

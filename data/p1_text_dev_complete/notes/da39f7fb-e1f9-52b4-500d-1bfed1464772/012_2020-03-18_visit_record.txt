@@ -1,0 +1,137 @@
+ENCOUNTER RECORD
+
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter da39f7fb-e1f9-52b4-a1cf-8469289c0405 began 2020-03-18T21:46:53Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2020-03-18T22:39:16Z.
+
+Recorded diagnoses
+
+Diagnosis entry 269: Medication review due (situation) (SNOMED 314529007); onset 2020-03-19; 2022-03-31.
+
+Diagnosis entry 270: Anemia (disorder) (SNOMED 271737000); onset 2020-03-19; no end recorded by assessment date.
+
+Diagnosis entry 271: Not in labor force (finding) (SNOMED 741062008); onset 2020-03-19; 2021-03-25.
+
+Diagnosis entry 273: Gingivitis (disorder) (SNOMED 66383009); onset 2020-03-19; 2020-04-09.
+
+Medication orders
+
+Medication order 94: Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin] (RxNorm 1049504); started 2020-03-18T21:46:53Z; 2021-03-24T21:46:53Z.
+
+Medication order 97: 72 HR Fentanyl 0.025 MG/HR Transdermal System (RxNorm 245134); started 2020-03-18T21:46:53Z; 2021-03-24T21:46:53Z.
+
+Medication order 98: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm 856987); started 2020-03-18T21:46:53Z; 2021-03-24T21:46:53Z.
+
+Procedures
+
+Procedure entry 910: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2020-03-18T21:46:53Z; ended 2020-03-18T22:39:16Z.
+
+Procedure entry 911: Assessment of anxiety (procedure) (SNOMED 710841007); began 2020-03-18T22:39:16Z; ended 2020-03-18T22:56:26Z.
+
+Procedure entry 912: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2020-03-18T22:56:26Z; ended 2020-03-18T23:38:10Z.
+
+Procedure entry 913: Depression screening (procedure) (SNOMED 171207006); began 2020-03-18T23:38:10Z; ended 2020-03-18T23:49:33Z.
+
+Procedure entry 914: Depression screening (procedure) (SNOMED 171207006); began 2020-03-18T23:49:33Z; ended 2020-03-19T00:12:20Z.
+
+Procedure entry 915: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2020-03-19T00:12:20Z; ended 2020-03-19T00:27:02Z.
+
+Procedure entry 916: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2020-03-19T00:27:02Z; ended 2020-03-19T00:52:18Z.
+
+Procedure entry 917: Patient referral for dental care (procedure) (SNOMED 103697008); began 2020-03-19T00:52:18Z; ended 2020-03-19T01:11:13Z.
+
+Observations and measurements
+
+Observation entry 2512 on 2020-03-18: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.1 %; type numeric; parsed numeric 6.1; category laboratory.
+
+Observation entry 2513 on 2020-03-18: Body Height (LOINC 8302-2) = 179.6 cm; type numeric; parsed numeric 179.6; category vital-signs.
+
+Observation entry 2514 on 2020-03-18: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 2515 on 2020-03-18: Body Weight (LOINC 29463-7) = 90.3 kg; type numeric; parsed numeric 90.3; category vital-signs.
+
+Observation entry 2516 on 2020-03-18: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.0 kg/m2; type numeric; parsed numeric 28.0; category vital-signs.
+
+Observation entry 2517 on 2020-03-18: Diastolic Blood Pressure (LOINC 8462-4) = 81.0 mm[Hg]; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 2518 on 2020-03-18: Systolic Blood Pressure (LOINC 8480-6) = 115.0 mm[Hg]; type numeric; parsed numeric 115.0; category vital-signs.
+
+Observation entry 2519 on 2020-03-18: Heart rate (LOINC 8867-4) = 70.0 /min; type numeric; parsed numeric 70.0; category vital-signs.
+
+Observation entry 2520 on 2020-03-18: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 2521 on 2020-03-18: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 69.8 mg/dL; type numeric; parsed numeric 69.8; category laboratory.
+
+Observation entry 2522 on 2020-03-18: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 9.9 mg/dL; type numeric; parsed numeric 9.9; category laboratory.
+
+Observation entry 2523 on 2020-03-18: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.2 mg/dL; type numeric; parsed numeric 1.2; category laboratory.
+
+Observation entry 2524 on 2020-03-18: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.8 mg/dL; type numeric; parsed numeric 9.8; category laboratory.
+
+Observation entry 2525 on 2020-03-18: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 137.6 mmol/L; type numeric; parsed numeric 137.6; category laboratory.
+
+Observation entry 2526 on 2020-03-18: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 2527 on 2020-03-18: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 101.2 mmol/L; type numeric; parsed numeric 101.2; category laboratory.
+
+Observation entry 2528 on 2020-03-18: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 25.6 mmol/L; type numeric; parsed numeric 25.6; category laboratory.
+
+Observation entry 2529 on 2020-03-18: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 2530 on 2020-03-18: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 2531 on 2020-03-18: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 2532 on 2020-03-18: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 2533 on 2020-03-18: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 2534 on 2020-03-18: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 2535 on 2020-03-18: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 2536 on 2020-03-18: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 2537 on 2020-03-18: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 2538 on 2020-03-18: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 102009 /a; type text; category survey.
+
+Observation entry 2540 on 2020-03-18: Employment status - current (LOINC 67875-5) = Otherwise unemployed but not seeking work (ex: student retired disabled unpaid primary care giver); type text; category survey.
+
+Observation entry 2541 on 2020-03-18: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 2542 on 2020-03-18: Address (LOINC 56799-0) = 713 Waters Mews; type text; category survey.
+
+Observation entry 2543 on 2020-03-18: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 2544 on 2020-03-18: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 2545 on 2020-03-18: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 2546 on 2020-03-18: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 2547 on 2020-03-18: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 2548 on 2020-03-18: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 2549 on 2020-03-18: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 2550 on 2020-03-18: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 2551 on 2020-03-18: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 2552 on 2020-03-18: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 2553 on 2020-03-19: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 2554 on 2020-03-19: Total score [AUDIT-C] (LOINC 75626-2) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Immunizations
+
+Immunization entry 261 on 2020-03-18: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 262 on 2020-03-18: Td (adult) 5 Lf tetanus toxoid preservative free adsorbed (CVX 113).
+
+Immunization entry 263 on 2020-03-18: Hep A adult (CVX 52).

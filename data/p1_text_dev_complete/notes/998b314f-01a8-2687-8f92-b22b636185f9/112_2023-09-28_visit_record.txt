@@ -1,0 +1,47 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-c04e-6e59564062ab began 2023-09-28T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2023-09-29T08:34:49Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3633: Infection of tooth (disorder) (SNOMED 427898007); onset 2023-09-29; 2023-09-29.
+
+Diagnosis entry 3634: Gingival disease (disorder) (SNOMED 18718003); onset 2023-09-29; 2023-09-29.
+
+Procedures
+
+Procedure entry 14260: Dental consultation and report (procedure) (SNOMED 34043003); began 2023-09-28T23:46:26Z; ended 2023-09-29T00:16:43Z.
+
+Procedure entry 14261: Dental care (regime/therapy) (SNOMED 225362009); began 2023-09-29T00:16:43Z; ended 2023-09-29T00:53:03Z.
+
+Procedure entry 14262: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2023-09-29T00:53:03Z; ended 2023-09-29T01:02:48Z.
+
+Procedure entry 14263: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2023-09-29T01:02:48Z; ended 2023-09-29T01:30:36Z.
+
+Procedure entry 14264: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2023-09-29T01:30:36Z; ended 2023-09-29T02:00:36Z.
+
+Procedure entry 14265: Dental surgical procedure (procedure) (SNOMED 81733005); began 2023-09-29T01:30:36Z; ended 2023-09-29T01:35:36Z.
+
+Procedure entry 14266: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2023-09-29T01:35:36Z; ended 2023-09-29T02:43:22Z.
+
+Procedure entry 14267: Simple extraction of tooth (procedure) (SNOMED 173291009); began 2023-09-29T02:43:22Z; ended 2023-09-29T03:06:15Z.
+
+Procedure entry 14268: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2023-09-29T03:06:15Z; ended 2023-09-29T04:37:46Z.
+
+Procedure entry 14269: Examination of gingivae (procedure) (SNOMED 274788003); began 2023-09-29T04:37:46Z; ended 2023-09-29T05:24:32Z.
+
+Procedure entry 14270: Dental surgical procedure (procedure) (SNOMED 81733005); began 2023-09-29T05:24:32Z; ended 2023-09-29T05:36:25Z.
+
+Procedure entry 14271: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2023-09-29T05:36:25Z; ended 2023-09-29T06:43:30Z.
+
+Procedure entry 14272: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2023-09-29T06:43:30Z; ended 2023-09-29T07:31:12Z.
+
+Procedure entry 14273: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2023-09-29T07:31:12Z; ended 2023-09-29T08:18:45Z.
+
+Procedure entry 14274: Oral health education (procedure) (SNOMED 243085009); began 2023-09-29T08:18:45Z; ended 2023-09-29T08:34:49Z.

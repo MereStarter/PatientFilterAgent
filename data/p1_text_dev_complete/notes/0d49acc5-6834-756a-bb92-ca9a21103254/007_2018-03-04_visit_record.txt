@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-c906-b17230004428 began 2018-03-04T20:13:36Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2018-03-04T21:13:36Z.
+
+Recorded reason: Laceration - injury (disorder) (code 312608009).
+
+Recorded diagnoses
+
+Diagnosis entry 1508: Laceration - injury (disorder) (SNOMED 312608009); onset 2018-03-05; 2018-03-22.
+
+Diagnosis entry 1509: Laceration of hand (disorder) (SNOMED 284549007); onset 2018-03-05; 2018-03-22.
+
+Medication orders
+
+Medication order 871: Ibuprofen 200 MG Oral Tablet (RxNorm 310965); started 2018-03-04T20:40:33Z; 2018-03-21T20:40:33Z.
+
+Procedures
+
+Procedure entry 5545: Suture open wound (procedure) (SNOMED 288086009); began 2018-03-04T20:13:36Z; ended 2018-03-04T20:40:33Z.

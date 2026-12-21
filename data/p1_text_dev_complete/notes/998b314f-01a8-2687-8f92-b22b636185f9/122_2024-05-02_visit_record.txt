@@ -1,0 +1,35 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-50a3-2ca74cbc0b31 began 2024-05-02T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-05-03T03:55:06Z.
+
+Recorded reason: Patient referral for dental care (procedure) (code 103697008).
+
+Recorded diagnoses
+
+Diagnosis entry 3784: Fractured dental filling (finding) (SNOMED 278588009); onset 2024-05-03; 2024-05-03.
+
+Medication orders
+
+Medication order 3342: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2024-05-03T03:12:01Z; 2024-05-03T03:12:01Z; reason Patient referral for dental care (procedure) (code 103697008).
+
+Procedures
+
+Procedure entry 14855: Dental consultation and report (procedure) (SNOMED 34043003); began 2024-05-02T23:46:26Z; ended 2024-05-03T00:24:16Z.
+
+Procedure entry 14856: Dental care (regime/therapy) (SNOMED 225362009); began 2024-05-03T00:24:16Z; ended 2024-05-03T00:33:50Z.
+
+Procedure entry 14857: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2024-05-03T00:33:50Z; ended 2024-05-03T01:00:05Z.
+
+Procedure entry 14858: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2024-05-03T01:00:05Z; ended 2024-05-03T01:31:23Z.
+
+Procedure entry 14859: Examination of gingivae (procedure) (SNOMED 274788003); began 2024-05-03T01:31:23Z; ended 2024-05-03T02:20:45Z.
+
+Procedure entry 14860: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2024-05-03T02:20:45Z; ended 2024-05-03T03:12:01Z.
+
+Procedure entry 14861: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2024-05-03T03:12:01Z; ended 2024-05-03T03:38:41Z.
+
+Procedure entry 14862: Oral health education (procedure) (SNOMED 243085009); began 2024-05-03T03:38:41Z; ended 2024-05-03T03:55:06Z.

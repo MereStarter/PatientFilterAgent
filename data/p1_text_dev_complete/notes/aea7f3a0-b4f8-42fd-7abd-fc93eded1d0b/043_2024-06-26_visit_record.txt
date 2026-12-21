@@ -1,0 +1,127 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-1eab-c51798f473e0 began 2024-06-26T07:17:17Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2024-06-26T07:55:18Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5556: Hyperlipidemia (disorder) (SNOMED 55822004); onset 2024-06-26; no end recorded by assessment date.
+
+Diagnosis entry 5557: Limited social contact (finding) (SNOMED 423315002); onset 2024-06-26; 2026-07-08.
+
+Procedures
+
+Procedure entry 22495: Medication reconciliation (procedure) (SNOMED 430193006); began 2024-06-26T07:17:17Z; ended 2024-06-26T07:32:17Z.
+
+Procedure entry 22496: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2024-06-26T07:17:17Z; ended 2024-06-26T07:55:18Z.
+
+Procedure entry 22497: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2024-06-26T07:55:18Z; ended 2024-06-26T08:30:46Z.
+
+Observations and measurements
+
+Observation entry 89656 on 2024-06-26: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 274.0 mg/dL; type numeric; parsed numeric 274.0; category laboratory.
+
+Observation entry 89657 on 2024-06-26: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 320.5 mg/dL; type numeric; parsed numeric 320.5; category laboratory.
+
+Observation entry 89658 on 2024-06-26: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 124.0 mg/dL; type numeric; parsed numeric 124.0; category laboratory.
+
+Observation entry 89659 on 2024-06-26: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 45.0 mg/dL; type numeric; parsed numeric 45.0; category laboratory.
+
+Observation entry 89660 on 2024-06-26: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 96.7 mg/dL; type numeric; parsed numeric 96.7; category laboratory.
+
+Observation entry 89661 on 2024-06-26: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 16.4 mg/dL; type numeric; parsed numeric 16.4; category laboratory.
+
+Observation entry 89662 on 2024-06-26: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 3.5 mg/dL; type numeric; parsed numeric 3.5; category laboratory.
+
+Observation entry 89663 on 2024-06-26: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.3 mg/dL; type numeric; parsed numeric 9.3; category laboratory.
+
+Observation entry 89664 on 2024-06-26: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 137.0 mmol/L; type numeric; parsed numeric 137.0; category laboratory.
+
+Observation entry 89665 on 2024-06-26: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 89666 on 2024-06-26: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 105.1 mmol/L; type numeric; parsed numeric 105.1; category laboratory.
+
+Observation entry 89667 on 2024-06-26: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 22.7 mmol/L; type numeric; parsed numeric 22.7; category laboratory.
+
+Observation entry 89668 on 2024-06-26: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 72.7 mL/min; type numeric; parsed numeric 72.7; category laboratory.
+
+Observation entry 89669 on 2024-06-26: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.8 g/dL; type numeric; parsed numeric 7.8; category laboratory.
+
+Observation entry 89670 on 2024-06-26: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 5.4 g/dL; type numeric; parsed numeric 5.4; category laboratory.
+
+Observation entry 89673 on 2024-06-26: Globulin [Mass/volume] in Serum by calculation (LOINC 10834-0) = 2.9 g/dL; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 89674 on 2024-06-26: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 0.3 mg/dL; type numeric; parsed numeric 0.3; category laboratory.
+
+Observation entry 89676 on 2024-06-26: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 136.0 U/L; type numeric; parsed numeric 136.0; category laboratory.
+
+Observation entry 89677 on 2024-06-26: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 44.6 U/L; type numeric; parsed numeric 44.6; category laboratory.
+
+Observation entry 89678 on 2024-06-26: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 34.9 U/L; type numeric; parsed numeric 34.9; category laboratory.
+
+Observation entry 89679 on 2024-06-26: Body Height (LOINC 8302-2) = 178.3 cm; type numeric; parsed numeric 178.3; category vital-signs.
+
+Observation entry 89680 on 2024-06-26: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 89681 on 2024-06-26: Body Weight (LOINC 29463-7) = 95.0 kg; type numeric; parsed numeric 95.0; category vital-signs.
+
+Observation entry 89682 on 2024-06-26: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 29.9 kg/m2; type numeric; parsed numeric 29.9; category vital-signs.
+
+Observation entry 89683 on 2024-06-26: Diastolic Blood Pressure (LOINC 8462-4) = 74.0 mm[Hg]; type numeric; parsed numeric 74.0; category vital-signs.
+
+Observation entry 89684 on 2024-06-26: Systolic Blood Pressure (LOINC 8480-6) = 99.0 mm[Hg]; type numeric; parsed numeric 99.0; category vital-signs.
+
+Observation entry 89685 on 2024-06-26: Heart rate (LOINC 8867-4) = 64.0 /min; type numeric; parsed numeric 64.0; category vital-signs.
+
+Observation entry 89686 on 2024-06-26: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 89687 on 2024-06-26: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 89688 on 2024-06-26: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 89689 on 2024-06-26: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 89690 on 2024-06-26: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 89691 on 2024-06-26: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 89692 on 2024-06-26: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 89693 on 2024-06-26: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 1 or 2 times a week; type text; category survey.
+
+Observation entry 89694 on 2024-06-26: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 89695 on 2024-06-26: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 89696 on 2024-06-26: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 21261 /a; type text; category survey.
+
+Observation entry 89698 on 2024-06-26: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 89699 on 2024-06-26: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 89700 on 2024-06-26: Address (LOINC 56799-0) = 189 Cremin Bridge Apt 85; type text; category survey.
+
+Observation entry 89702 on 2024-06-26: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 89703 on 2024-06-26: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 89705 on 2024-06-26: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 89707 on 2024-06-26: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 89709 on 2024-06-26: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 89710 on 2024-06-26: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 89711 on 2024-06-26: Race (LOINC 32624-9) = I choose not to answer this question; type text; category survey.
+
+Observation entry 89712 on 2024-06-26: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 89713 on 2024-06-26: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Immunizations
+
+Immunization entry 2581 on 2024-06-26: Influenza split virus trivalent PF (CVX 140).

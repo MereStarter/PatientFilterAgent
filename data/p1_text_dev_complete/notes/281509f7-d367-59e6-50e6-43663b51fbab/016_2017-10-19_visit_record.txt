@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 281509f7-d367-59e6-ff39-146962911559 began 2017-10-19T05:22:25Z; class: outpatient; recorded as Consultation for treatment (procedure) (SNOMED code 698314001).
+
+Encounter ended 2017-10-19T05:37:57Z.
+
+Recorded reason: Contraception care (regime/therapy) (code 389095005).
+
+Medication orders
+
+Medication order 3287: 1 ML medroxyPROGESTERone acetate 150 MG/ML Injection (RxNorm 1000126); started 2017-10-19T05:22:25Z; 2018-10-14T05:37:57Z.
+
+Procedures
+
+Procedure entry 14599: Intramuscular injection (procedure) (SNOMED 76601001); began 2017-10-19T05:22:25Z; ended 2017-10-19T05:37:57Z.

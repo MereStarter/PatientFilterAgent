@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-bbe4-cc2cb48d90b9 began 2015-06-26T08:08:43Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2015-06-26T08:41:18Z.
+
+Recorded diagnoses
+
+Diagnosis entry 149: Only received primary school education (finding) (SNOMED 224295006); onset 2015-06-26; no end recorded by assessment date.
+
+Diagnosis entry 150: Has a criminal record (finding) (SNOMED 266948004); onset 2015-06-26; no end recorded by assessment date.

@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter 35b368e3-ea33-217c-6e58-22bfccb76e33 began 1998-12-13T11:12:35Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 1998-12-13T11:51:32Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3245: Received higher education (finding) (SNOMED 224299000); onset 1998-12-13; no end recorded by assessment date.
+
+Diagnosis entry 3246: Transport problem (finding) (SNOMED 266934004); onset 1998-12-13; no end recorded by assessment date.

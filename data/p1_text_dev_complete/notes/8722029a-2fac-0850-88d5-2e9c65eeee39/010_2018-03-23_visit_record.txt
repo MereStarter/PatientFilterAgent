@@ -1,0 +1,143 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-4cc8-9c1469692ba7 began 2018-03-23T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2018-03-23T14:04:43Z.
+
+Recorded diagnoses
+
+Diagnosis entry 899: Medication review due (situation) (SNOMED 314529007); onset 2018-03-23; 2019-03-29.
+
+Diagnosis entry 900: Hyperlipidemia (disorder) (SNOMED 55822004); onset 2018-03-23; no end recorded by assessment date.
+
+Diagnosis entry 901: Full-time employment (finding) (SNOMED 160903007); onset 2018-03-23; 2019-03-29.
+
+Diagnosis entry 902: Gingivitis (disorder) (SNOMED 66383009); onset 2018-03-23; 2018-04-07.
+
+Procedures
+
+Procedure entry 3168: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2018-03-23T13:18:42Z; ended 2018-03-23T14:04:43Z.
+
+Procedure entry 3169: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2018-03-23T14:04:43Z; ended 2018-03-23T14:21:45Z.
+
+Procedure entry 3170: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2018-03-23T14:21:45Z; ended 2018-03-23T15:00:13Z.
+
+Procedure entry 3171: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2018-03-23T15:00:13Z; ended 2018-03-23T15:14:39Z.
+
+Procedure entry 3172: Screening for drug abuse (procedure) (SNOMED 713106006); began 2018-03-23T15:14:39Z; ended 2018-03-23T15:35:07Z.
+
+Procedure entry 3173: Patient referral for dental care (procedure) (SNOMED 103697008); began 2018-03-23T15:35:07Z; ended 2018-03-23T15:45:05Z.
+
+Observations and measurements
+
+Observation entry 10471 on 2018-03-23: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 260.6 mg/dL; type numeric; parsed numeric 260.6; category laboratory.
+
+Observation entry 10472 on 2018-03-23: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 290.1 mg/dL; type numeric; parsed numeric 290.1; category laboratory.
+
+Observation entry 10473 on 2018-03-23: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 173.4 mg/dL; type numeric; parsed numeric 173.4; category laboratory.
+
+Observation entry 10474 on 2018-03-23: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 36.9 mg/dL; type numeric; parsed numeric 36.9; category laboratory.
+
+Observation entry 10475 on 2018-03-23: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 71.2 mg/dL; type numeric; parsed numeric 71.2; category laboratory.
+
+Observation entry 10476 on 2018-03-23: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 17.8 mg/dL; type numeric; parsed numeric 17.8; category laboratory.
+
+Observation entry 10477 on 2018-03-23: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 3.1 mg/dL; type numeric; parsed numeric 3.1; category laboratory.
+
+Observation entry 10478 on 2018-03-23: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.7 mg/dL; type numeric; parsed numeric 9.7; category laboratory.
+
+Observation entry 10479 on 2018-03-23: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 136.3 mmol/L; type numeric; parsed numeric 136.3; category laboratory.
+
+Observation entry 10480 on 2018-03-23: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.6 mmol/L; type numeric; parsed numeric 4.6; category laboratory.
+
+Observation entry 10481 on 2018-03-23: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 104.3 mmol/L; type numeric; parsed numeric 104.3; category laboratory.
+
+Observation entry 10482 on 2018-03-23: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 26.2 mmol/L; type numeric; parsed numeric 26.2; category laboratory.
+
+Observation entry 10483 on 2018-03-23: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 70.5 mL/min; type numeric; parsed numeric 70.5; category laboratory.
+
+Observation entry 10484 on 2018-03-23: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 6.4 g/dL; type numeric; parsed numeric 6.4; category laboratory.
+
+Observation entry 10485 on 2018-03-23: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 5.2 g/dL; type numeric; parsed numeric 5.2; category laboratory.
+
+Observation entry 10486 on 2018-03-23: Globulin [Mass/volume] in Serum by calculation (LOINC 10834-0) = 3.4 g/dL; type numeric; parsed numeric 3.4; category laboratory.
+
+Observation entry 10487 on 2018-03-23: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 0.7 mg/dL; type numeric; parsed numeric 0.7; category laboratory.
+
+Observation entry 10488 on 2018-03-23: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 86.4 U/L; type numeric; parsed numeric 86.4; category laboratory.
+
+Observation entry 10489 on 2018-03-23: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 43.2 U/L; type numeric; parsed numeric 43.2; category laboratory.
+
+Observation entry 10490 on 2018-03-23: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 30.2 U/L; type numeric; parsed numeric 30.2; category laboratory.
+
+Observation entry 10491 on 2018-03-23: Body Height (LOINC 8302-2) = 161.0 cm; type numeric; parsed numeric 161.0; category vital-signs.
+
+Observation entry 10492 on 2018-03-23: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 10493 on 2018-03-23: Body Weight (LOINC 29463-7) = 77.2 kg; type numeric; parsed numeric 77.2; category vital-signs.
+
+Observation entry 10494 on 2018-03-23: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 29.8 kg/m2; type numeric; parsed numeric 29.8; category vital-signs.
+
+Observation entry 10495 on 2018-03-23: Diastolic Blood Pressure (LOINC 8462-4) = 75.0 mm[Hg]; type numeric; parsed numeric 75.0; category vital-signs.
+
+Observation entry 10496 on 2018-03-23: Systolic Blood Pressure (LOINC 8480-6) = 94.0 mm[Hg]; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 10497 on 2018-03-23: Heart rate (LOINC 8867-4) = 61.0 /min; type numeric; parsed numeric 61.0; category vital-signs.
+
+Observation entry 10498 on 2018-03-23: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 10499 on 2018-03-23: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 10500 on 2018-03-23: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 10501 on 2018-03-23: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 10502 on 2018-03-23: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 10503 on 2018-03-23: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 10504 on 2018-03-23: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 10505 on 2018-03-23: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 10506 on 2018-03-23: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 10507 on 2018-03-23: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 10508 on 2018-03-23: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 98408 /a; type text; category survey.
+
+Observation entry 10510 on 2018-03-23: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 10511 on 2018-03-23: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 10512 on 2018-03-23: Address (LOINC 56799-0) = 952 Swift Overpass; type text; category survey.
+
+Observation entry 10513 on 2018-03-23: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 10514 on 2018-03-23: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 10515 on 2018-03-23: How many people are living or staying at this address [#] (LOINC 63512-8) = 2.0 {#}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 10516 on 2018-03-23: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 10517 on 2018-03-23: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 10518 on 2018-03-23: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 10519 on 2018-03-23: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 10520 on 2018-03-23: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 10521 on 2018-03-23: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 91.0 {#}; type numeric; parsed numeric 91.0; category survey.
+
+Observation entry 10522 on 2018-03-23: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = High Risk (MFS Score 50+); type text; category survey.
+
+Observation entry 10523 on 2018-03-23: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 10524 on 2018-03-23: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 630 on 2018-03-23: Influenza split virus trivalent PF (CVX 140).

@@ -1,0 +1,63 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-6883-bdddbacfc9b7 began 2022-05-12T12:27:48Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2022-05-12T13:56:59Z.
+
+Recorded reason: Acute infective cystitis (disorder) (code 307426000).
+
+Medication orders
+
+Medication order 2764: cephalexin 500 MG Oral Tablet (RxNorm 197454); started 2022-05-12T13:56:59Z; 2022-05-13T12:56:59Z; reason Acute infective cystitis (disorder) (code 307426000).
+
+Procedures
+
+Procedure entry 12504: History taking (procedure) (SNOMED 84100007); began 2022-05-12T12:27:48Z; ended 2022-05-12T12:41:40Z.
+
+Procedure entry 12505: Discussion about signs and symptoms (procedure) (SNOMED 223470000); began 2022-05-12T12:41:40Z; ended 2022-05-12T12:46:59Z.
+
+Procedure entry 12506: History and physical examination limited (procedure) (SNOMED 67879005); began 2022-05-12T12:46:59Z; ended 2022-05-12T13:01:59Z.
+
+Procedure entry 12507: Evaluation procedure (procedure) (SNOMED 386053000); began 2022-05-12T13:01:59Z; ended 2022-05-12T13:16:59Z.
+
+Procedure entry 12508: Discussion about pregnancy (procedure) (SNOMED 440546007); began 2022-05-12T13:16:59Z; ended 2022-05-12T13:26:59Z.
+
+Procedure entry 12509: Urine specimen collection (procedure) (SNOMED 57617002); began 2022-05-12T13:26:59Z; ended 2022-05-12T13:36:59Z.
+
+Procedure entry 12510: Urinalysis with reflex to microscopy and culture (procedure) (SNOMED 441550005); began 2022-05-12T13:36:59Z; ended 2022-05-12T13:46:59Z.
+
+Procedure entry 12511: Antibiotic therapy (procedure) (SNOMED 281789004); began 2022-05-12T13:46:59Z; ended 2022-05-12T13:56:59Z.
+
+Observations and measurements
+
+Observation entry 51406 on 2022-05-12: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 7.9 mg/dL; type numeric; parsed numeric 7.9; category laboratory.
+
+Observation entry 51407 on 2022-05-12: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketones not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 51408 on 2022-05-12: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 51409 on 2022-05-12: pH of Urine by Test strip (LOINC 5803-2) = 5.3 pH; type numeric; parsed numeric 5.3; category laboratory.
+
+Observation entry 51410 on 2022-05-12: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 8.4 mg/dL; type numeric; parsed numeric 8.4; category laboratory.
+
+Observation entry 51411 on 2022-05-12: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 51412 on 2022-05-12: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Urine blood test = + (finding) {nominal}; type text; category laboratory.
+
+Observation entry 51413 on 2022-05-12: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocyte test one plus (finding) {nominal}; type text; category laboratory.
+
+Observation entry 51414 on 2022-05-12: Leukocytes [#/area] in Urine sediment by Microscopy high power field (LOINC 5821-4) = 36.5 /[HPF]; type numeric; parsed numeric 36.5; category laboratory.
+
+Observation entry 51415 on 2022-05-12: Erythrocytes [#/area] in Urine sediment by Microscopy high power field (LOINC 13945-1) = 2.9 /[HPF]; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 51416 on 2022-05-12: Epithelial cells [#/area] in Urine sediment by Microscopy high power field (LOINC 5787-7) = 2.5 /[HPF]; type numeric; parsed numeric 2.5; category laboratory.
+
+Observation entry 51417 on 2022-05-12: Casts [Presence] in Urine sediment by Light microscopy (LOINC 24124-0) = Urine microscopy: no casts (finding) {nominal}; type text; category laboratory.
+
+Observation entry 51418 on 2022-05-12: Mucus [Presence] in Urine sediment by Light microscopy (LOINC 8247-9) = Mucus in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 51419 on 2022-05-12: Bacteria [#/area] in Urine sediment by Microscopy high power field (LOINC 5769-5) = Finding of presence of bacteria (finding) {nominal}; type text; category laboratory.
+
+Observation entry 51420 on 2022-05-12: Bacteria identified in Urine by Culture (LOINC 630-4) = Greater than 100 000 colony forming units per mL Escherichia coli; type text; category laboratory.

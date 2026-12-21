@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-3aa3-55f1a173bd52 began 2026-02-02T05:51:27Z; class: inpatient; recorded as Drug rehabilitation and detoxification (regime/therapy) (SNOMED code 56876005).
+
+Encounter ended 2026-02-10T05:51:27Z.
+
+Recorded reason: Dependent drug abuse (disorder) (code 6525002).
+
+Observations and measurements
+
+Observation entry 72846 on 2026-02-02: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 4.0 {score}; type numeric; parsed numeric 4.0; category vital-signs.

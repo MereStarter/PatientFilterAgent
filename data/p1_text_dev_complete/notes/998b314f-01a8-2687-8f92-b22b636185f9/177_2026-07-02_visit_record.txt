@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-71d0-6338da8fb176 began 2026-07-02T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2026-07-03T03:24:47Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 18274: Dental consultation and report (procedure) (SNOMED 34043003); began 2026-07-02T23:46:26Z; ended 2026-07-03T00:39:53Z.
+
+Procedure entry 18275: Dental care (regime/therapy) (SNOMED 225362009); began 2026-07-03T00:39:53Z; ended 2026-07-03T00:52:27Z.
+
+Procedure entry 18276: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2026-07-03T00:52:27Z; ended 2026-07-03T01:33:13Z.
+
+Procedure entry 18277: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2026-07-03T01:33:13Z; ended 2026-07-03T02:09:33Z.
+
+Procedure entry 18278: Examination of gingivae (procedure) (SNOMED 274788003); began 2026-07-03T02:09:33Z; ended 2026-07-03T03:08:32Z.
+
+Procedure entry 18279: Oral health education (procedure) (SNOMED 243085009); began 2026-07-03T03:08:32Z; ended 2026-07-03T03:24:47Z.

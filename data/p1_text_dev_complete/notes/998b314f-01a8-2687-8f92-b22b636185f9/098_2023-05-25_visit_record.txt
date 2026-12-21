@@ -1,0 +1,169 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-cdcf-45ee62f359fe began 2023-05-25T23:46:26Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2023-05-26T00:38:36Z.
+
+Medication orders
+
+Medication order 3144: insulin isophane human 70 UNT/ML / insulin regular human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm 106892); started 2023-05-25T23:46:26Z; 2023-06-22T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Medication order 3146: 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet (RxNorm 860975); started 2023-05-25T23:46:26Z; 2023-06-22T23:46:26Z; reason Diabetes mellitus type 2 (disorder) (code 44054006).
+
+Procedures
+
+Procedure entry 13973: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-05-25T23:46:26Z; ended 2023-05-26T00:38:36Z.
+
+Procedure entry 13974: Assessment of anxiety (procedure) (SNOMED 710841007); began 2023-05-26T00:38:36Z; ended 2023-05-26T00:58:34Z.
+
+Procedure entry 13975: Depression screening (procedure) (SNOMED 171207006); began 2023-05-26T00:58:34Z; ended 2023-05-26T01:11:35Z.
+
+Procedure entry 13976: Depression screening (procedure) (SNOMED 171207006); began 2023-05-26T01:11:35Z; ended 2023-05-26T01:33:32Z.
+
+Observations and measurements
+
+Observation entry 57525 on 2023-05-25: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 102.1 mg/dL; type numeric; parsed numeric 102.1; category laboratory.
+
+Observation entry 57526 on 2023-05-25: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 17.9 mg/dL; type numeric; parsed numeric 17.9; category laboratory.
+
+Observation entry 57527 on 2023-05-25: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.1 mg/dL; type numeric; parsed numeric 2.1; category laboratory.
+
+Observation entry 57528 on 2023-05-25: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.7 mg/dL; type numeric; parsed numeric 9.7; category laboratory.
+
+Observation entry 57529 on 2023-05-25: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 142.1 mmol/L; type numeric; parsed numeric 142.1; category laboratory.
+
+Observation entry 57530 on 2023-05-25: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 5.0 mmol/L; type numeric; parsed numeric 5.0; category laboratory.
+
+Observation entry 57531 on 2023-05-25: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 107.7 mmol/L; type numeric; parsed numeric 107.7; category laboratory.
+
+Observation entry 57532 on 2023-05-25: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 23.8 mmol/L; type numeric; parsed numeric 23.8; category laboratory.
+
+Observation entry 57533 on 2023-05-25: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 34.6 mL/min/{1.73_m2}; type numeric; parsed numeric 34.6; category laboratory.
+
+Observation entry 57534 on 2023-05-25: Appearance of Urine (LOINC 5767-9) = Cloudy urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57535 on 2023-05-25: Odor of Urine (LOINC 34533-0) = Urine smell ammoniacal (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57536 on 2023-05-25: Clarity of Urine (LOINC 32167-9) = Translucent (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 57537 on 2023-05-25: Color of Urine (LOINC 5778-6) = Brown color (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 57538 on 2023-05-25: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 2.2 mg/dL; type numeric; parsed numeric 2.2; category laboratory.
+
+Observation entry 57539 on 2023-05-25: Glucose [Presence] in Urine by Test strip (LOINC 25428-4) = Urine glucose test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57540 on 2023-05-25: Bilirubin.total [Mass/volume] in Urine by Test strip (LOINC 20505-4) = 1.4 mg/dL; type numeric; parsed numeric 1.4; category laboratory.
+
+Observation entry 57541 on 2023-05-25: Bilirubin.total [Presence] in Urine by Test strip (LOINC 5770-3) = Finding of bilirubin in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57542 on 2023-05-25: Ketones [Mass/volume] in Urine by Test strip (LOINC 5797-6) = 17.2 mg/dL; type numeric; parsed numeric 17.2; category laboratory.
+
+Observation entry 57543 on 2023-05-25: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketone test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57544 on 2023-05-25: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 57545 on 2023-05-25: pH of Urine by Test strip (LOINC 5803-2) = 5.3 pH; type numeric; parsed numeric 5.3; category laboratory.
+
+Observation entry 57546 on 2023-05-25: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 310.7 mg/dL; type numeric; parsed numeric 310.7; category laboratory.
+
+Observation entry 57547 on 2023-05-25: Protein [Presence] in Urine by Test strip (LOINC 20454-5) = Urine protein test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57548 on 2023-05-25: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57549 on 2023-05-25: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Blood not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57550 on 2023-05-25: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocytes not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 57551 on 2023-05-25: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 4.0 %; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 57552 on 2023-05-25: Body Height (LOINC 8302-2) = 173.9 cm; type numeric; parsed numeric 173.9; category vital-signs.
+
+Observation entry 57553 on 2023-05-25: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 57554 on 2023-05-25: Body Weight (LOINC 29463-7) = 102.5 kg; type numeric; parsed numeric 102.5; category vital-signs.
+
+Observation entry 57555 on 2023-05-25: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 33.9 kg/m2; type numeric; parsed numeric 33.9; category vital-signs.
+
+Observation entry 57556 on 2023-05-25: Diastolic Blood Pressure (LOINC 8462-4) = 55.0 mm[Hg]; type numeric; parsed numeric 55.0; category vital-signs.
+
+Observation entry 57557 on 2023-05-25: Systolic Blood Pressure (LOINC 8480-6) = 107.0 mm[Hg]; type numeric; parsed numeric 107.0; category vital-signs.
+
+Observation entry 57558 on 2023-05-25: Heart rate (LOINC 8867-4) = 81.0 /min; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 57559 on 2023-05-25: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 57560 on 2023-05-25: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 102.1 mg/dL; type numeric; parsed numeric 102.1; category laboratory.
+
+Observation entry 57561 on 2023-05-25: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 17.9 mg/dL; type numeric; parsed numeric 17.9; category laboratory.
+
+Observation entry 57562 on 2023-05-25: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 3.7 mg/dL; type numeric; parsed numeric 3.7; category laboratory.
+
+Observation entry 57563 on 2023-05-25: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.7 mg/dL; type numeric; parsed numeric 9.7; category laboratory.
+
+Observation entry 57564 on 2023-05-25: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 142.1 mmol/L; type numeric; parsed numeric 142.1; category laboratory.
+
+Observation entry 57565 on 2023-05-25: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 5.0 mmol/L; type numeric; parsed numeric 5.0; category laboratory.
+
+Observation entry 57566 on 2023-05-25: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 107.7 mmol/L; type numeric; parsed numeric 107.7; category laboratory.
+
+Observation entry 57567 on 2023-05-25: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 23.8 mmol/L; type numeric; parsed numeric 23.8; category laboratory.
+
+Observation entry 57568 on 2023-05-25: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 203.7 mg/dL; type numeric; parsed numeric 203.7; category laboratory.
+
+Observation entry 57569 on 2023-05-25: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 187.2 mg/dL; type numeric; parsed numeric 187.2; category laboratory.
+
+Observation entry 57570 on 2023-05-25: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 118.5 mg/dL; type numeric; parsed numeric 118.5; category laboratory.
+
+Observation entry 57571 on 2023-05-25: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 57572 on 2023-05-25: Microalbumin/Creatinine [Mass Ratio] in Urine (LOINC 14959-1) = 230.1 mg/g; type numeric; parsed numeric 230.1; category laboratory.
+
+Observation entry 57573 on 2023-05-25: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 22.8 mL/min/{1.73_m2}; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 57574 on 2023-05-25: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 57575 on 2023-05-26: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 57576 on 2023-05-26: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 57577 on 2023-05-26: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 57578 on 2023-05-26: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 57579 on 2023-05-26: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 57580 on 2023-05-26: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 57581 on 2023-05-26: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = Yes it has kept me from non-medical meetings appointments work or from getting things that I need; type text; category survey.
+
+Observation entry 57582 on 2023-05-26: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 57583 on 2023-05-26: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 695158 /a; type text; category survey.
+
+Observation entry 57585 on 2023-05-26: Employment status - current (LOINC 67875-5) = Unemployed; type text; category survey.
+
+Observation entry 57586 on 2023-05-26: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 57587 on 2023-05-26: Address (LOINC 56799-0) = 392 Rowe Alley; type text; category survey.
+
+Observation entry 57588 on 2023-05-26: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 57589 on 2023-05-26: Housing status (LOINC 71802-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 57590 on 2023-05-26: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 57591 on 2023-05-26: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 57592 on 2023-05-26: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 57593 on 2023-05-26: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 57594 on 2023-05-26: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 57595 on 2023-05-26: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 57596 on 2023-05-26: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 57597 on 2023-05-26: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.

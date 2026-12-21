@@ -1,0 +1,105 @@
+ENCOUNTER RECORD
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8c075d48-1c25-c094-f171-ce881d37d97c began 2021-03-27T08:38:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2021-03-27T09:26:19Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2401: Medication review due (situation) (SNOMED 314529007); onset 2021-03-27; 2021-03-27.
+
+Diagnosis entry 2402: Stress (finding) (SNOMED 73595000); onset 2021-03-27; 2022-04-02.
+
+Medication orders
+
+Medication order 1862: Ibuprofen 400 MG Oral Tablet [Ibu] (RxNorm 206905); started 2021-03-27T08:38:34Z; 2022-04-02T08:38:34Z.
+
+Procedures
+
+Procedure entry 8777: Medication reconciliation (procedure) (SNOMED 430193006); began 2021-03-27T08:38:34Z; ended 2021-03-27T08:53:34Z.
+
+Procedure entry 8778: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2021-03-27T08:38:34Z; ended 2021-03-27T09:26:19Z.
+
+Procedure entry 8779: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2021-03-27T09:26:19Z; ended 2021-03-27T09:57:20Z.
+
+Procedure entry 8780: Depression screening (procedure) (SNOMED 171207006); began 2021-03-27T09:57:20Z; ended 2021-03-27T10:07:30Z.
+
+Procedure entry 8781: Depression screening (procedure) (SNOMED 171207006); began 2021-03-27T10:07:30Z; ended 2021-03-27T10:32:21Z.
+
+Procedure entry 8782: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2021-03-27T10:32:21Z; ended 2021-03-27T10:43:17Z.
+
+Procedure entry 8783: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2021-03-27T10:43:17Z; ended 2021-03-27T11:08:45Z.
+
+Observations and measurements
+
+Observation entry 35344 on 2021-03-27: Body Height (LOINC 8302-2) = 176.1 cm; type numeric; parsed numeric 176.1; category vital-signs.
+
+Observation entry 35345 on 2021-03-27: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 4.0 {score}; type numeric; parsed numeric 4.0; category vital-signs.
+
+Observation entry 35346 on 2021-03-27: Body Weight (LOINC 29463-7) = 93.6 kg; type numeric; parsed numeric 93.6; category vital-signs.
+
+Observation entry 35347 on 2021-03-27: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 30.2 kg/m2; type numeric; parsed numeric 30.2; category vital-signs.
+
+Observation entry 35348 on 2021-03-27: Diastolic Blood Pressure (LOINC 8462-4) = 80.0 mm[Hg]; type numeric; parsed numeric 80.0; category vital-signs.
+
+Observation entry 35349 on 2021-03-27: Systolic Blood Pressure (LOINC 8480-6) = 112.0 mm[Hg]; type numeric; parsed numeric 112.0; category vital-signs.
+
+Observation entry 35350 on 2021-03-27: Heart rate (LOINC 8867-4) = 69.0 /min; type numeric; parsed numeric 69.0; category vital-signs.
+
+Observation entry 35351 on 2021-03-27: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 35352 on 2021-03-27: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 35353 on 2021-03-27: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 35354 on 2021-03-27: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 35355 on 2021-03-27: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 35356 on 2021-03-27: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 35357 on 2021-03-27: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 35358 on 2021-03-27: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 35359 on 2021-03-27: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = Yes it has kept me from medical appointments or from getting my medications; type text; category survey.
+
+Observation entry 35360 on 2021-03-27: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 35361 on 2021-03-27: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 105729 /a; type text; category survey.
+
+Observation entry 35363 on 2021-03-27: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 35364 on 2021-03-27: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 35365 on 2021-03-27: Address (LOINC 56799-0) = 757 McCullough Glen Unit 10; type text; category survey.
+
+Observation entry 35366 on 2021-03-27: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 35367 on 2021-03-27: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 35368 on 2021-03-27: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 35369 on 2021-03-27: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 35370 on 2021-03-27: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 35371 on 2021-03-27: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 35372 on 2021-03-27: Race (LOINC 32624-9) = Other; type text; category survey.
+
+Observation entry 35373 on 2021-03-27: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 35374 on 2021-03-27: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 35375 on 2021-03-27: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 35376 on 2021-03-27: Total score [AUDIT-C] (LOINC 75626-2) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1314 on 2021-03-27: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 1315 on 2021-03-27: Td (adult) 5 Lf tetanus toxoid preservative free adsorbed (CVX 113).

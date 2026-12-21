@@ -1,0 +1,25 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-9eb0-91eeabcf2950 began 2024-01-13T03:41:51Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2024-01-13T08:17:48Z.
+
+Recorded reason: Ischemic heart disease (disorder) (code 414545008).
+
+Recorded diagnoses
+
+Diagnosis entry 5391: Abnormal findings diagnostic imaging heart+coronary circulat (finding) (SNOMED 274531002); onset 2024-01-13; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 21844: Consultation for treatment (procedure) (SNOMED 698314001); began 2024-01-13T03:41:51Z; ended 2024-01-13T04:33:36Z.
+
+Procedure entry 21845: Angiography of coronary artery (procedure) (SNOMED 33367005); began 2024-01-13T04:33:36Z; ended 2024-01-13T05:32:25Z.
+
+Procedure entry 21846: Post anesthesia care management (procedure) (SNOMED 736169004); began 2024-01-13T05:32:25Z; ended 2024-01-13T07:54:25Z.
+
+Procedure entry 21847: Referral to service (procedure) (SNOMED 306206005); began 2024-01-13T07:54:25Z; ended 2024-01-13T08:03:01Z.
+
+Procedure entry 21848: Referral to cardiac surgery service (procedure) (SNOMED 306185001); began 2024-01-13T08:03:01Z; ended 2024-01-13T08:17:48Z.

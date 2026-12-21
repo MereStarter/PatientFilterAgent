@@ -1,0 +1,163 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-e946-2cf3adb6c2c0 began 2019-11-15T13:18:42Z; class: snf; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2020-01-02T13:33:42Z.
+
+Recorded reason: Patient transfer to skilled nursing facility (procedure) (code 25675004).
+
+Procedures
+
+Procedure entry 3620: History AND physical examination (procedure) (SNOMED 63332003); began 2019-11-15T13:18:42Z; ended 2019-11-15T13:33:42Z.
+
+Procedure entry 3621: Initial patient assessment (procedure) (SNOMED 315639002); began 2019-11-15T13:18:42Z; ended 2019-11-15T13:33:42Z.
+
+Procedure entry 3622: Development of individualized plan of care (procedure) (SNOMED 370789001); began 2019-11-15T13:18:42Z; ended 2019-11-15T13:33:42Z.
+
+Procedure entry 3623: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-15T13:18:42Z; ended 2019-11-15T13:33:42Z.
+
+Procedure entry 3624: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-11-15T13:18:42Z; ended 2019-11-15T13:33:42Z.
+
+Procedure entry 3625: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-16T13:18:42Z; ended 2019-11-16T13:33:42Z.
+
+Procedure entry 3626: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-17T13:18:42Z; ended 2019-11-17T13:33:42Z.
+
+Procedure entry 3627: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-18T13:18:42Z; ended 2019-11-18T13:33:42Z.
+
+Procedure entry 3628: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-19T13:18:42Z; ended 2019-11-19T13:33:42Z.
+
+Procedure entry 3629: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-20T13:18:42Z; ended 2019-11-20T13:33:42Z.
+
+Procedure entry 3630: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-11-20T13:18:42Z; ended 2019-11-20T13:33:42Z.
+
+Procedure entry 3631: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-21T13:18:42Z; ended 2019-11-21T13:33:42Z.
+
+Procedure entry 3632: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-22T13:18:42Z; ended 2019-11-22T13:33:42Z.
+
+Procedure entry 3633: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-23T13:18:42Z; ended 2019-11-23T13:33:42Z.
+
+Procedure entry 3634: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-11-23T13:18:42Z; ended 2019-11-23T13:33:42Z.
+
+Procedure entry 3635: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-24T13:18:42Z; ended 2019-11-24T13:33:42Z.
+
+Procedure entry 3636: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-25T13:18:42Z; ended 2019-11-25T13:33:42Z.
+
+Procedure entry 3637: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-11-25T13:18:42Z; ended 2019-11-25T13:33:42Z.
+
+Procedure entry 3638: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-26T13:18:42Z; ended 2019-11-26T13:33:42Z.
+
+Procedure entry 3639: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-27T13:18:42Z; ended 2019-11-27T13:33:42Z.
+
+Procedure entry 3640: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-11-27T13:18:42Z; ended 2019-11-27T13:33:42Z.
+
+Procedure entry 3641: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-28T13:18:42Z; ended 2019-11-28T13:33:42Z.
+
+Procedure entry 3642: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-11-28T13:18:42Z; ended 2019-11-28T13:33:42Z.
+
+Procedure entry 3643: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-29T13:18:42Z; ended 2019-11-29T13:33:42Z.
+
+Procedure entry 3644: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-11-30T13:18:42Z; ended 2019-11-30T13:33:42Z.
+
+Procedure entry 3645: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-01T13:18:42Z; ended 2019-12-01T13:33:42Z.
+
+Procedure entry 3646: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-12-01T13:18:42Z; ended 2019-12-01T13:33:42Z.
+
+Procedure entry 3647: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-02T13:18:42Z; ended 2019-12-02T13:33:42Z.
+
+Procedure entry 3648: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-03T13:18:42Z; ended 2019-12-03T13:33:42Z.
+
+Procedure entry 3649: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2019-12-03T13:18:42Z; ended 2019-12-03T13:33:42Z.
+
+Procedure entry 3650: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-04T13:18:42Z; ended 2019-12-04T13:33:42Z.
+
+Procedure entry 3651: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-05T13:18:42Z; ended 2019-12-05T13:33:42Z.
+
+Procedure entry 3652: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-06T13:18:42Z; ended 2019-12-06T13:33:42Z.
+
+Procedure entry 3653: Speech and language therapy regime (regime/therapy) (SNOMED 311555007); began 2019-12-06T13:18:42Z; ended 2019-12-06T13:33:42Z.
+
+Procedure entry 3654: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-12-06T13:18:42Z; ended 2019-12-06T13:33:42Z.
+
+Procedure entry 3655: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-07T13:18:42Z; ended 2019-12-07T13:33:42Z.
+
+Procedure entry 3656: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-08T13:18:42Z; ended 2019-12-08T13:33:42Z.
+
+Procedure entry 3657: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-09T13:18:42Z; ended 2019-12-09T13:33:42Z.
+
+Procedure entry 3658: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-12-09T13:18:42Z; ended 2019-12-09T13:33:42Z.
+
+Procedure entry 3659: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-10T13:18:42Z; ended 2019-12-10T13:33:42Z.
+
+Procedure entry 3660: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-12-10T13:18:42Z; ended 2019-12-10T13:33:42Z.
+
+Procedure entry 3661: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-11T13:18:42Z; ended 2019-12-11T13:33:42Z.
+
+Procedure entry 3662: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-12T13:18:42Z; ended 2019-12-12T13:33:42Z.
+
+Procedure entry 3663: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-13T13:18:42Z; ended 2019-12-13T13:33:42Z.
+
+Procedure entry 3664: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2019-12-13T13:18:42Z; ended 2019-12-13T13:33:42Z.
+
+Procedure entry 3665: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-14T13:18:42Z; ended 2019-12-14T13:33:42Z.
+
+Procedure entry 3666: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-15T13:18:42Z; ended 2019-12-15T13:33:42Z.
+
+Procedure entry 3667: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-16T13:18:42Z; ended 2019-12-16T13:33:42Z.
+
+Procedure entry 3668: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-12-16T13:18:42Z; ended 2019-12-16T13:33:42Z.
+
+Procedure entry 3669: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-17T13:18:42Z; ended 2019-12-17T13:33:42Z.
+
+Procedure entry 3670: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-18T13:18:42Z; ended 2019-12-18T13:33:42Z.
+
+Procedure entry 3671: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-19T13:18:42Z; ended 2019-12-19T13:33:42Z.
+
+Procedure entry 3672: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-20T13:18:42Z; ended 2019-12-20T13:33:42Z.
+
+Procedure entry 3673: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-21T13:18:42Z; ended 2019-12-21T13:33:42Z.
+
+Procedure entry 3674: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-22T13:18:42Z; ended 2019-12-22T13:33:42Z.
+
+Procedure entry 3675: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2019-12-22T13:18:42Z; ended 2019-12-22T13:33:42Z.
+
+Procedure entry 3676: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-23T13:18:42Z; ended 2019-12-23T13:33:42Z.
+
+Procedure entry 3677: Speech and language therapy regime (regime/therapy) (SNOMED 311555007); began 2019-12-23T13:18:42Z; ended 2019-12-23T13:33:42Z.
+
+Procedure entry 3678: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-24T13:18:42Z; ended 2019-12-24T13:33:42Z.
+
+Procedure entry 3679: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2019-12-24T13:18:42Z; ended 2019-12-24T13:33:42Z.
+
+Procedure entry 3680: Speech and language therapy regime (regime/therapy) (SNOMED 311555007); began 2019-12-24T13:18:42Z; ended 2019-12-24T13:33:42Z.
+
+Procedure entry 3681: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-25T13:18:42Z; ended 2019-12-25T13:33:42Z.
+
+Procedure entry 3682: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-26T13:18:42Z; ended 2019-12-26T13:33:42Z.
+
+Procedure entry 3683: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2019-12-26T13:18:42Z; ended 2019-12-26T13:33:42Z.
+
+Procedure entry 3684: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-27T13:18:42Z; ended 2019-12-27T13:33:42Z.
+
+Procedure entry 3685: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-28T13:18:42Z; ended 2019-12-28T13:33:42Z.
+
+Procedure entry 3686: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-29T13:18:42Z; ended 2019-12-29T13:33:42Z.
+
+Procedure entry 3687: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2019-12-29T13:18:42Z; ended 2019-12-29T13:33:42Z.
+
+Procedure entry 3688: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-30T13:18:42Z; ended 2019-12-30T13:33:42Z.
+
+Procedure entry 3689: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2019-12-30T13:18:42Z; ended 2019-12-30T13:33:42Z.
+
+Procedure entry 3690: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2019-12-31T13:18:42Z; ended 2019-12-31T13:33:42Z.
+
+Procedure entry 3691: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2019-12-31T13:18:42Z; ended 2019-12-31T13:33:42Z.
+
+Procedure entry 3692: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2020-01-01T13:18:42Z; ended 2020-01-01T13:33:42Z.
+
+Procedure entry 3693: Speech and language therapy regime (regime/therapy) (SNOMED 311555007); began 2020-01-01T13:18:42Z; ended 2020-01-01T13:33:42Z.
+
+Procedure entry 3694: Pre-discharge assessment (procedure) (SNOMED 225386006); began 2020-01-02T13:18:42Z; ended 2020-01-02T13:33:42Z.
+
+Procedure entry 3695: Discharge from hospital (procedure) (SNOMED 308283009); began 2020-01-02T13:18:42Z; ended 2020-01-02T13:33:42Z.

@@ -1,0 +1,47 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-9fe1-e624a6b3dd8a began 2019-05-02T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2019-05-03T07:03:46Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 2993: Infection of tooth (disorder) (SNOMED 427898007); onset 2019-05-03; 2019-05-03.
+
+Diagnosis entry 2994: Primary dental caries (disorder) (SNOMED 109570002); onset 2019-05-03; 2019-05-03.
+
+Medication orders
+
+Medication order 2576: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2019-05-03T06:09:35Z; 2019-05-03T06:09:35Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 11573: Dental consultation and report (procedure) (SNOMED 34043003); began 2019-05-02T23:46:26Z; ended 2019-05-03T00:22:26Z.
+
+Procedure entry 11574: Dental care (regime/therapy) (SNOMED 225362009); began 2019-05-03T00:22:26Z; ended 2019-05-03T00:53:17Z.
+
+Procedure entry 11575: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2019-05-03T00:53:17Z; ended 2019-05-03T01:22:04Z.
+
+Procedure entry 11576: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2019-05-03T01:22:04Z; ended 2019-05-03T02:03:31Z.
+
+Procedure entry 11577: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2019-05-03T02:03:31Z; ended 2019-05-03T02:33:31Z.
+
+Procedure entry 11578: Dental surgical procedure (procedure) (SNOMED 81733005); began 2019-05-03T02:03:31Z; ended 2019-05-03T02:12:43Z.
+
+Procedure entry 11579: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2019-05-03T02:12:43Z; ended 2019-05-03T02:58:26Z.
+
+Procedure entry 11580: Simple extraction of tooth (procedure) (SNOMED 173291009); began 2019-05-03T02:58:26Z; ended 2019-05-03T03:34:12Z.
+
+Procedure entry 11581: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2019-05-03T03:34:12Z; ended 2019-05-03T04:48:21Z.
+
+Procedure entry 11582: Examination of gingivae (procedure) (SNOMED 274788003); began 2019-05-03T04:48:21Z; ended 2019-05-03T05:47:43Z.
+
+Procedure entry 11583: Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) (SNOMED 1259293006); began 2019-05-03T05:47:43Z; ended 2019-05-03T06:09:35Z.
+
+Procedure entry 11584: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2019-05-03T06:09:35Z; ended 2019-05-03T06:44:17Z.
+
+Procedure entry 11585: Oral health education (procedure) (SNOMED 243085009); began 2019-05-03T06:44:17Z; ended 2019-05-03T07:03:46Z.

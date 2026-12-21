@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-b378-04114f0a30ae began 2014-02-28T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2014-02-28T14:08:40Z.
+
+Recorded diagnoses
+
+Diagnosis entry 892: Medication review due (situation) (SNOMED 314529007); onset 2014-02-28; 2017-03-17.

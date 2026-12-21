@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-499a-2917e830a2c1 began 2026-12-09T08:08:43Z; class: ambulatory; recorded as Prenatal visit (regime/therapy) (SNOMED code 424619006).
+
+Encounter ended 2026-12-09T08:23:43Z.
+
+Recorded reason: Complete miscarriage (disorder) (code 156073000).
+
+Recorded diagnoses
+
+Diagnosis entry 244: Past pregnancy history of miscarriage (situation) (SNOMED 161744009); onset 2026-12-09; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 856: Physical examination procedure (procedure) (SNOMED 5880005); began 2026-12-09T08:08:43Z; ended 2026-12-09T08:23:43Z.
+
+Procedure entry 857: Depression screening (procedure) (SNOMED 171207006); began 2026-12-09T08:08:43Z; ended 2026-12-09T08:23:43Z.

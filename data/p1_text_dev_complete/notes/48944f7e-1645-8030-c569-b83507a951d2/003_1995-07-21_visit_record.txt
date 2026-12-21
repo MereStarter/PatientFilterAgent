@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-08c0-d5cbb90c37cf began 1995-07-21T16:24:03Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 1995-07-21T16:59:27Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2570: Essential hypertension (disorder) (SNOMED 59621000); onset 1995-07-22; no end recorded by assessment date.

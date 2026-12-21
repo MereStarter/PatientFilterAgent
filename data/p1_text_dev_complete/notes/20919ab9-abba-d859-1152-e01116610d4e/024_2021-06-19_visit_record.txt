@@ -1,0 +1,25 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-0ed0-f29f50be374a began 2021-06-19T23:04:34Z; class: outpatient; recorded as Administration of vaccine to produce active immunity (procedure) (SNOMED code 33879002).
+
+Encounter ended 2021-06-19T23:19:34Z.
+
+Medication orders
+
+Medication order 3460: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2021-12-05T23:06:40Z; 2022-12-17T23:04:34Z.
+
+Procedures
+
+Procedure entry 15549: Digital examination of rectum (procedure) (SNOMED 410006001); began 2021-12-05T23:06:40Z; ended 2021-12-05T23:10:13Z.
+
+Observations and measurements
+
+Observation entry 64090 on 2021-12-05: Physical findings of Prostate (LOINC 32465-7) = Normal sized prostate (finding) {nominal}; type text; category exam.
+
+Observation entry 64091 on 2021-12-05: Prostate specific Ag [Mass/volume] in Serum or Plasma (LOINC 2857-1) = 2.9 ng/mL; type numeric; parsed numeric 2.9; category laboratory.
+
+Immunizations
+
+Immunization entry 1939 on 2021-06-19: COVID-19 mRNA LNP-S PF 100 mcg/0.5mL dose or 50 mcg/0.25mL dose (CVX 207).

@@ -1,0 +1,25 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-3198-1c0f39170998 began 2019-11-08T00:57:12Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2019-11-08T01:37:24Z.
+
+Recorded reason: Screening for malignant neoplasm of colon (procedure) (code 275978004).
+
+Medication orders
+
+Medication order 3349: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2019-11-24T23:06:44Z; 2020-12-05T23:04:34Z.
+
+Procedures
+
+Procedure entry 14888: Colonoscopy (procedure) (SNOMED 73761001); began 2019-11-08T00:57:12Z; ended 2019-11-08T01:37:24Z.
+
+Procedure entry 14889: Digital examination of rectum (procedure) (SNOMED 410006001); began 2019-11-24T23:06:44Z; ended 2019-11-24T23:10:59Z.
+
+Observations and measurements
+
+Observation entry 61741 on 2019-11-24: Physical findings of Prostate (LOINC 32465-7) = Normal sized prostate (finding) {nominal}; type text; category exam.
+
+Observation entry 61742 on 2019-11-24: Prostate specific Ag [Mass/volume] in Serum or Plasma (LOINC 2857-1) = 1.5 ng/mL; type numeric; parsed numeric 1.5; category laboratory.

@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-a429-3dabce61a103 began 2015-07-18T12:27:48Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2015-07-18T13:36:38Z.
+
+Recorded reason: Loss of teeth (disorder) (code 37320007).
+
+Recorded diagnoses
+
+Diagnosis entry 3141: Loss of teeth (disorder) (SNOMED 37320007); onset 2015-07-18; no end recorded by assessment date.

@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-1206-6cebf916ed79 began 2016-11-18T16:24:03Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2016-11-18T17:00:15Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2582: Medication review due (situation) (SNOMED 314529007); onset 2016-11-19; 2017-11-25.
+
+Diagnosis entry 2583: Stress (finding) (SNOMED 73595000); onset 2016-11-19; 2017-11-25.
+
+Medication orders
+
+Medication order 2147: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2016-11-18T16:24:03Z; 2017-11-24T16:24:03Z; reason Essential hypertension (disorder) (code 59621000).

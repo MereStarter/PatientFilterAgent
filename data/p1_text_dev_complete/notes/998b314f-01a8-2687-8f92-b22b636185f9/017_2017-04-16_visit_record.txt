@@ -1,0 +1,159 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-30f6-b0da199813a2 began 2017-04-16T13:59:20Z; class: inpatient; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2017-04-17T13:59:20Z.
+
+Recorded reason: Abnormal findings diagnostic imaging heart+coronary circulat (finding) (code 274531002).
+
+Recorded diagnoses
+
+Diagnosis entry 2750: History of coronary artery bypass grafting (situation) (SNOMED 399261000); onset 2017-04-17; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 2336: cefazolin 2000 MG Injection (RxNorm 1665060); started 2017-04-16T15:13:22Z; 2017-04-16T15:13:22Z.
+
+Medication order 2337: 1 ML heparin sodium porcine 5000 UNT/ML Injection (RxNorm 1659263); started 2017-04-16T15:13:22Z; 2017-04-16T15:13:22Z.
+
+Medication order 2338: 25 ML protamine sulfate (USP) 10 MG/ML Injection (RxNorm 1796676); started 2017-04-16T15:13:22Z; 2017-04-16T15:13:22Z.
+
+Medication order 2339: insulin regular human 100 UNT/ML Injectable Solution (RxNorm 311034); started 2017-04-16T15:16:22Z; 2017-04-16T15:16:22Z.
+
+Medication order 2340: 2 ML Ondansetron 2 MG/ML Injection (RxNorm 1740467); started 2017-04-16T16:27:14Z; 2017-04-16T16:27:14Z.
+
+Medication order 2341: Midazolam 1 MG/ML Injectable Solution (RxNorm 311700); started 2017-04-16T16:27:14Z; 2017-04-16T16:27:14Z.
+
+Medication order 2342: 100 ML Propofol 10 MG/ML Injection (RxNorm 1808217); started 2017-04-16T16:27:14Z; 2017-04-16T16:27:14Z.
+
+Medication order 2343: Rocuronium bromide 10 MG/ML Injectable Solution (RxNorm 1234995); started 2017-04-16T16:27:14Z; 2017-04-16T16:27:14Z.
+
+Medication order 2344: desflurane 1000 MG/ML Inhalation Solution (RxNorm 562366); started 2017-04-16T16:27:14Z; 2017-04-16T16:27:14Z.
+
+Medication order 2345: 10 ML Fentanyl 0.05 MG/ML Injection (RxNorm 1735006); started 2017-04-16T16:27:14Z; 2017-04-16T16:27:14Z.
+
+Procedures
+
+Procedure entry 10381: Pre-surgery testing (procedure) (SNOMED 110467000); began 2017-04-16T13:59:20Z; ended 2017-04-16T15:13:22Z.
+
+Procedure entry 10382: Blood group typing (procedure) (SNOMED 44608003); began 2017-04-16T15:13:22Z; ended 2017-04-16T15:28:22Z.
+
+Procedure entry 10383: Notification of treatment plan (procedure) (SNOMED 709138001); began 2017-04-16T15:13:22Z; ended 2017-04-16T15:28:22Z.
+
+Procedure entry 10384: Scheduling (procedure) (SNOMED 410538000); began 2017-04-16T15:13:22Z; ended 2017-04-16T15:28:22Z.
+
+Procedure entry 10385: Continuous subcutaneous infusion of insulin (procedure) (SNOMED 180178009); began 2017-04-16T15:13:22Z; ended 2017-04-16T15:16:22Z.
+
+Procedure entry 10386: Insertion of catheter into artery (procedure) (SNOMED 392247006); began 2017-04-16T15:16:22Z; ended 2017-04-16T15:23:31Z.
+
+Procedure entry 10387: Administration of anesthesia for procedure (procedure) (SNOMED 410770002); began 2017-04-16T15:23:31Z; ended 2017-04-16T16:27:14Z.
+
+Procedure entry 10388: Intubation (procedure) (SNOMED 52765003); began 2017-04-16T16:27:14Z; ended 2017-04-16T16:42:14Z.
+
+Procedure entry 10389: Pulmonary catheterization with Swan-Ganz catheter (procedure) (SNOMED 65677008); began 2017-04-16T16:27:14Z; ended 2017-04-16T16:35:35Z.
+
+Procedure entry 10390: Preparation of patient for procedure (regime/therapy) (SNOMED 223495004); began 2017-04-16T16:35:35Z; ended 2017-04-16T16:45:14Z.
+
+Procedure entry 10391: Median sternotomy (procedure) (SNOMED 359672006); began 2017-04-16T16:45:14Z; ended 2017-04-16T16:51:14Z.
+
+Procedure entry 10392: Emergency coronary artery bypass graft (procedure) (SNOMED 414088005); began 2017-04-16T16:51:14Z; ended 2017-04-16T20:42:44Z.
+
+Procedure entry 10393: Documentation procedure (procedure) (SNOMED 23745001); began 2017-04-16T20:42:44Z; ended 2017-04-16T20:55:45Z.
+
+Observations and measurements
+
+Observation entry 42533 on 2017-04-16: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.3 10*3/uL; type numeric; parsed numeric 6.3; category laboratory.
+
+Observation entry 42534 on 2017-04-16: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.4 10*6/uL; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 42535 on 2017-04-16: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.0 g/dL; type numeric; parsed numeric 13.0; category laboratory.
+
+Observation entry 42536 on 2017-04-16: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 34.9 %; type numeric; parsed numeric 34.9; category laboratory.
+
+Observation entry 42537 on 2017-04-16: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 79.4 fL; type numeric; parsed numeric 79.4; category laboratory.
+
+Observation entry 42538 on 2017-04-16: MCH [Entitic mass] by Automated count (LOINC 785-6) = 31.9 pg; type numeric; parsed numeric 31.9; category laboratory.
+
+Observation entry 42539 on 2017-04-16: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.6 g/dL; type numeric; parsed numeric 34.6; category laboratory.
+
+Observation entry 42540 on 2017-04-16: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 14.3 %; type numeric; parsed numeric 14.3; category laboratory.
+
+Observation entry 42541 on 2017-04-16: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 237.4 10*3/uL; type numeric; parsed numeric 237.4; category laboratory.
+
+Observation entry 42542 on 2017-04-16: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 42543 on 2017-04-16: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 42544 on 2017-04-16: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.6 mg/dL; type numeric; parsed numeric 2.6; category laboratory.
+
+Observation entry 42545 on 2017-04-16: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 42546 on 2017-04-16: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 42547 on 2017-04-16: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 42548 on 2017-04-16: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 42549 on 2017-04-16: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 42550 on 2017-04-16: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 13.3 mL/min; type numeric; parsed numeric 13.3; category laboratory.
+
+Observation entry 42551 on 2017-04-16: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 6.1 g/dL; type numeric; parsed numeric 6.1; category laboratory.
+
+Observation entry 42552 on 2017-04-16: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.6 g/dL; type numeric; parsed numeric 4.6; category laboratory.
+
+Observation entry 42553 on 2017-04-16: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 12.2 mg/dL; type numeric; parsed numeric 12.2; category laboratory.
+
+Observation entry 42554 on 2017-04-16: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 82.7 U/L; type numeric; parsed numeric 82.7; category laboratory.
+
+Observation entry 42555 on 2017-04-16: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 40.6 U/L; type numeric; parsed numeric 40.6; category laboratory.
+
+Observation entry 42556 on 2017-04-16: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 30.3 U/L; type numeric; parsed numeric 30.3; category laboratory.
+
+Observation entry 42557 on 2017-04-16: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.1 mg/dL; type numeric; parsed numeric 2.1; category laboratory.
+
+Observation entry 42558 on 2017-04-16: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 3.8 mg/dL; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 42559 on 2017-04-16: Prothrombin time (PT) (LOINC 5902-2) = 12.0 s; type numeric; parsed numeric 12.0; category laboratory.
+
+Observation entry 42560 on 2017-04-16: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.1 {INR}; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 42561 on 2017-04-16: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 35.2 s; type numeric; parsed numeric 35.2; category laboratory.
+
+Observation entry 42562 on 2017-04-16: pH of Arterial blood (LOINC 2744-1) = 7.1 [pH]; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 42563 on 2017-04-16: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 35.7 mm[Hg]; type numeric; parsed numeric 35.7; category laboratory.
+
+Observation entry 42564 on 2017-04-16: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 91.2 mm[Hg]; type numeric; parsed numeric 91.2; category laboratory.
+
+Observation entry 42565 on 2017-04-16: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 23.9 mmol/L; type numeric; parsed numeric 23.9; category laboratory.
+
+Observation entry 42566 on 2017-04-16: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 42567 on 2017-04-16: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 42568 on 2017-04-16: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 42569 on 2017-04-16: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 42570 on 2017-04-16: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 42571 on 2017-04-16: Activated clotting time (ACT) of Blood by Coagulation assay (LOINC 3184-9) = 117.6 s; type numeric; parsed numeric 117.6; category laboratory.
+
+Observation entry 42572 on 2017-04-16: pH of Venous blood (LOINC 2746-6) = 7.4 [pH]; type numeric; parsed numeric 7.4; category laboratory.
+
+Observation entry 42573 on 2017-04-16: Carbon dioxide [Partial pressure] in Venous blood (LOINC 2021-4) = 45.4 mm[Hg]; type numeric; parsed numeric 45.4; category laboratory.
+
+Observation entry 42574 on 2017-04-16: Oxygen [Partial pressure] in Venous blood (LOINC 2705-2) = 39.5 mm[Hg]; type numeric; parsed numeric 39.5; category laboratory.
+
+Observation entry 42575 on 2017-04-16: Bicarbonate [Moles/volume] in Venous blood (LOINC 14627-4) = 23.5 mmol/L; type numeric; parsed numeric 23.5; category laboratory.
+
+Observation entry 42576 on 2017-04-16: Carbon dioxide total [Moles/volume] in Venous blood (LOINC 2027-1) = 0.9 mmol/L; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 42577 on 2017-04-16: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.7 mg/dL; type numeric; parsed numeric 1.7; category laboratory.
+
+Observation entry 42578 on 2017-04-16: Procedure Narrative (LOINC 29554-3) = CABG Grafts: 2 {#}; type text; category procedure.
+
+Observation entry 42579 on 2017-04-16: Procedure Narrative (LOINC 29554-3) = CABG Arterial Conduits: 4 {#}; type text; category procedure.

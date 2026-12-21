@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-4f0b-32a28ef42db4 began 2024-07-09T13:14:53Z; class: ambulatory; recorded as Patient encounter procedure (procedure) (SNOMED code 308335008).
+
+Encounter ended 2024-07-09T14:09:52Z.
+
+Recorded reason: Chronic pain (finding) (code 82423001).
+
+Procedures
+
+Procedure entry 12702: Movement therapy (regime/therapy) (SNOMED 229064008); began 2024-07-09T13:14:53Z; ended 2024-07-09T14:09:52Z.
+
+Observations and measurements
+
+Observation entry 52096 on 2024-07-09: Pain severity - Reported (LOINC 38208-5) = 1.2 {score}; type numeric; parsed numeric 1.2; category survey.

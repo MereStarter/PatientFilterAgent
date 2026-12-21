@@ -1,0 +1,117 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-749a-07a42ce77cf1 began 2017-04-06T22:11:55Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
+
+Encounter ended 2017-04-06T23:01:51Z.
+
+Recorded diagnoses
+
+Diagnosis entry 4382: Medication review due (situation) (SNOMED 314529007); onset 2017-04-07; 2017-04-21.
+
+Diagnosis entry 4383: Full-time employment (finding) (SNOMED 160903007); onset 2017-04-07; 2017-09-01.
+
+Diagnosis entry 4384: Social isolation (finding) (SNOMED 422650009); onset 2017-04-07; 2017-04-21.
+
+Diagnosis entry 4385: Gingivitis (disorder) (SNOMED 66383009); onset 2017-04-07; 2017-04-28.
+
+Medication orders
+
+Medication order 3943: budesonide 0.25 MG/ML Inhalation Suspension (RxNorm 351109); started 2017-04-06T22:11:55Z; 2017-04-13T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Medication order 3944: albuterol 0.83 MG/ML Inhalation Solution (RxNorm 630208); started 2017-04-06T22:11:55Z; 2017-04-13T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Procedures
+
+Procedure entry 17374: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2017-04-06T22:11:55Z; ended 2017-04-06T23:01:51Z.
+
+Procedure entry 17375: Depression screening (procedure) (SNOMED 171207006); began 2017-04-06T23:01:51Z; ended 2017-04-06T23:13:10Z.
+
+Procedure entry 17376: Depression screening (procedure) (SNOMED 171207006); began 2017-04-06T23:13:10Z; ended 2017-04-06T23:37:56Z.
+
+Procedure entry 17377: Patient referral for dental care (procedure) (SNOMED 103697008); began 2017-04-06T23:37:56Z; ended 2017-04-06T23:48:23Z.
+
+Observations and measurements
+
+Observation entry 70707 on 2017-04-06: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.3 %; type numeric; parsed numeric 6.3; category laboratory.
+
+Observation entry 70708 on 2017-04-06: Body Height (LOINC 8302-2) = 184.9 cm; type numeric; parsed numeric 184.9; category vital-signs.
+
+Observation entry 70709 on 2017-04-06: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 70710 on 2017-04-06: Body Weight (LOINC 29463-7) = 76.9 kg; type numeric; parsed numeric 76.9; category vital-signs.
+
+Observation entry 70711 on 2017-04-06: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 22.5 kg/m2; type numeric; parsed numeric 22.5; category vital-signs.
+
+Observation entry 70712 on 2017-04-06: Diastolic Blood Pressure (LOINC 8462-4) = 60.0 mm[Hg]; type numeric; parsed numeric 60.0; category vital-signs.
+
+Observation entry 70713 on 2017-04-06: Systolic Blood Pressure (LOINC 8480-6) = 122.0 mm[Hg]; type numeric; parsed numeric 122.0; category vital-signs.
+
+Observation entry 70714 on 2017-04-06: Heart rate (LOINC 8867-4) = 67.0 /min; type numeric; parsed numeric 67.0; category vital-signs.
+
+Observation entry 70715 on 2017-04-06: Respiratory rate (LOINC 9279-1) = 16.0 /min; type numeric; parsed numeric 16.0; category vital-signs.
+
+Observation entry 70716 on 2017-04-06: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 71.9 mg/dL; type numeric; parsed numeric 71.9; category laboratory.
+
+Observation entry 70717 on 2017-04-06: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 13.1 mg/dL; type numeric; parsed numeric 13.1; category laboratory.
+
+Observation entry 70718 on 2017-04-06: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.3 mg/dL; type numeric; parsed numeric 1.3; category laboratory.
+
+Observation entry 70719 on 2017-04-06: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.4 mg/dL; type numeric; parsed numeric 9.4; category laboratory.
+
+Observation entry 70720 on 2017-04-06: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 136.6 mmol/L; type numeric; parsed numeric 136.6; category laboratory.
+
+Observation entry 70721 on 2017-04-06: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.8 mmol/L; type numeric; parsed numeric 4.8; category laboratory.
+
+Observation entry 70722 on 2017-04-06: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 101.1 mmol/L; type numeric; parsed numeric 101.1; category laboratory.
+
+Observation entry 70723 on 2017-04-06: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 27.9 mmol/L; type numeric; parsed numeric 27.9; category laboratory.
+
+Observation entry 70724 on 2017-04-06: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 70725 on 2017-04-06: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 70726 on 2017-04-06: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 70727 on 2017-04-06: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 70728 on 2017-04-06: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 70729 on 2017-04-06: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 70730 on 2017-04-06: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 70731 on 2017-04-06: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 70732 on 2017-04-06: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 70733 on 2017-04-06: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 56741 /a; type text; category survey.
+
+Observation entry 70735 on 2017-04-06: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 70736 on 2017-04-06: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 70737 on 2017-04-06: Address (LOINC 56799-0) = 1061 Klein Loaf; type text; category survey.
+
+Observation entry 70738 on 2017-04-06: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 70739 on 2017-04-06: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 70740 on 2017-04-06: How many people are living or staying at this address [#] (LOINC 63512-8) = 7.0 {#}; type numeric; parsed numeric 7.0; category survey.
+
+Observation entry 70741 on 2017-04-06: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 70742 on 2017-04-06: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 70743 on 2017-04-06: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 70744 on 2017-04-06: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 70745 on 2017-04-06: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 70746 on 2017-04-06: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 2121 on 2017-04-06: Hep B adult (CVX 43).

@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-c0af-8696778c414f began 2024-10-31T23:46:26Z; class: urgentcare; recorded as Urgent care clinic (environment) (SNOMED code 702927004).
+
+Encounter ended 2024-11-01T00:42:29Z.
+
+Observations and measurements
+
+Observation entry 66356 on 2024-11-01: Primary insurance (LOINC 76437-3) = Medicare; type text; category survey.

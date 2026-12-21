@@ -1,0 +1,111 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-cfcf-42bc2067416d began 2024-12-28T23:04:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2024-12-28T23:40:54Z.
+
+Recorded diagnoses
+
+Diagnosis entry 4029: Social isolation (finding) (SNOMED 422650009); onset 2024-12-29; 2026-01-04.
+
+Medication orders
+
+Medication order 3548: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2024-12-28T23:04:34Z; 2026-01-03T23:04:34Z.
+
+Procedures
+
+Procedure entry 15875: Medication reconciliation (procedure) (SNOMED 430193006); began 2024-12-28T23:04:34Z; ended 2024-12-28T23:19:34Z.
+
+Procedure entry 15876: Digital examination of rectum (procedure) (SNOMED 410006001); began 2024-12-28T23:04:34Z; ended 2024-12-28T23:08:30Z.
+
+Procedure entry 15877: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2024-12-28T23:04:34Z; ended 2024-12-28T23:40:54Z.
+
+Procedure entry 15878: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2024-12-28T23:40:54Z; ended 2024-12-29T00:04:32Z.
+
+Procedure entry 15879: Depression screening (procedure) (SNOMED 171207006); began 2024-12-29T00:04:32Z; ended 2024-12-29T00:18:32Z.
+
+Procedure entry 15880: Depression screening (procedure) (SNOMED 171207006); began 2024-12-29T00:18:32Z; ended 2024-12-29T00:39:08Z.
+
+Procedure entry 15881: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2024-12-29T00:39:08Z; ended 2024-12-29T00:51:58Z.
+
+Procedure entry 15882: Screening for drug abuse (procedure) (SNOMED 713106006); began 2024-12-29T00:51:58Z; ended 2024-12-29T01:21:27Z.
+
+Observations and measurements
+
+Observation entry 65248 on 2024-12-28: Body Height (LOINC 8302-2) = 174.5 cm; type numeric; parsed numeric 174.5; category vital-signs.
+
+Observation entry 65249 on 2024-12-28: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 65250 on 2024-12-28: Body Weight (LOINC 29463-7) = 82.8 kg; type numeric; parsed numeric 82.8; category vital-signs.
+
+Observation entry 65251 on 2024-12-28: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.2 kg/m2; type numeric; parsed numeric 27.2; category vital-signs.
+
+Observation entry 65252 on 2024-12-28: Diastolic Blood Pressure (LOINC 8462-4) = 64.0 mm[Hg]; type numeric; parsed numeric 64.0; category vital-signs.
+
+Observation entry 65253 on 2024-12-28: Systolic Blood Pressure (LOINC 8480-6) = 110.0 mm[Hg]; type numeric; parsed numeric 110.0; category vital-signs.
+
+Observation entry 65254 on 2024-12-28: Heart rate (LOINC 8867-4) = 71.0 /min; type numeric; parsed numeric 71.0; category vital-signs.
+
+Observation entry 65256 on 2024-12-28: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 65257 on 2024-12-28: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 65259 on 2024-12-28: Physical findings of Prostate (LOINC 32465-7) = Normal sized prostate (finding) {nominal}; type text; category exam.
+
+Observation entry 65261 on 2024-12-28: Prostate specific Ag [Mass/volume] in Serum or Plasma (LOINC 2857-1) = 3.1 ng/mL; type numeric; parsed numeric 3.1; category laboratory.
+
+Observation entry 65263 on 2024-12-28: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 65266 on 2024-12-28: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 65267 on 2024-12-28: Are you a refugee (LOINC 93027-1) = Yes; type text; category survey.
+
+Observation entry 65268 on 2024-12-28: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 65269 on 2024-12-28: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 65270 on 2024-12-28: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 65271 on 2024-12-28: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 65272 on 2024-12-28: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 65273 on 2024-12-28: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 147144 /a; type text; category survey.
+
+Observation entry 65275 on 2024-12-28: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 65276 on 2024-12-28: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 65277 on 2024-12-28: Address (LOINC 56799-0) = 998 Reichert Heights Unit 74; type text; category survey.
+
+Observation entry 65278 on 2024-12-28: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = Yes; type text; category survey.
+
+Observation entry 65279 on 2024-12-28: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 65280 on 2024-12-28: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 65281 on 2024-12-28: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 65282 on 2024-12-28: Discharged from the U.S. Armed Forces (LOINC 93034-7) = Yes; type text; category survey.
+
+Observation entry 65283 on 2024-12-28: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 65284 on 2024-12-28: Race (LOINC 32624-9) = Asian; type text; category survey.
+
+Observation entry 65285 on 2024-12-28: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 65286 on 2024-12-29: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 21.0 {#}; type numeric; parsed numeric 21.0; category survey.
+
+Observation entry 65287 on 2024-12-29: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = Low Risk (MFS Score 0 - 24); type text; category survey.
+
+Observation entry 65288 on 2024-12-29: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 65289 on 2024-12-29: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1977 on 2024-12-28: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 1978 on 2024-12-28: pneumococcal polysaccharide vaccine 23 valent (CVX 33).

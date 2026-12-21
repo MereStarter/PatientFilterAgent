@@ -1,0 +1,69 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-f355-b38546f92bed began 2022-07-23T22:40:34Z; class: snf; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2022-08-12T22:55:34Z.
+
+Recorded reason: Patient transfer to skilled nursing facility (procedure) (code 25675004).
+
+Procedures
+
+Procedure entry 15598: History AND physical examination (procedure) (SNOMED 63332003); began 2022-07-23T22:40:34Z; ended 2022-07-23T22:55:34Z.
+
+Procedure entry 15599: Initial patient assessment (procedure) (SNOMED 315639002); began 2022-07-23T22:40:34Z; ended 2022-07-23T22:55:34Z.
+
+Procedure entry 15600: Development of individualized plan of care (procedure) (SNOMED 370789001); began 2022-07-23T22:40:34Z; ended 2022-07-23T22:55:34Z.
+
+Procedure entry 15601: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-23T22:40:34Z; ended 2022-07-23T22:55:34Z.
+
+Procedure entry 15602: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-24T22:40:34Z; ended 2022-07-24T22:55:34Z.
+
+Procedure entry 15603: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-25T22:40:34Z; ended 2022-07-25T22:55:34Z.
+
+Procedure entry 15604: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-26T22:40:34Z; ended 2022-07-26T22:55:34Z.
+
+Procedure entry 15605: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-27T22:40:34Z; ended 2022-07-27T22:55:34Z.
+
+Procedure entry 15606: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-28T22:40:34Z; ended 2022-07-28T22:55:34Z.
+
+Procedure entry 15607: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-29T22:40:34Z; ended 2022-07-29T22:55:34Z.
+
+Procedure entry 15608: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-30T22:40:34Z; ended 2022-07-30T22:55:34Z.
+
+Procedure entry 15609: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-07-31T22:40:34Z; ended 2022-07-31T22:55:34Z.
+
+Procedure entry 15610: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-01T22:40:34Z; ended 2022-08-01T22:55:34Z.
+
+Procedure entry 15611: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-02T22:40:34Z; ended 2022-08-02T22:55:34Z.
+
+Procedure entry 15612: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-03T22:40:34Z; ended 2022-08-03T22:55:34Z.
+
+Procedure entry 15613: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-04T22:40:34Z; ended 2022-08-04T22:55:34Z.
+
+Procedure entry 15614: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2022-08-04T22:40:34Z; ended 2022-08-04T22:55:34Z.
+
+Procedure entry 15615: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-05T22:40:34Z; ended 2022-08-05T22:55:34Z.
+
+Procedure entry 15616: Care regimes assessment (procedure) (SNOMED 392091000); began 2022-08-05T22:40:34Z; ended 2022-08-05T22:55:34Z.
+
+Procedure entry 15617: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-06T22:40:34Z; ended 2022-08-06T22:55:34Z.
+
+Procedure entry 15618: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-07T22:40:34Z; ended 2022-08-07T22:55:34Z.
+
+Procedure entry 15619: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2022-08-07T22:40:34Z; ended 2022-08-07T22:55:34Z.
+
+Procedure entry 15620: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-08T22:40:34Z; ended 2022-08-08T22:55:34Z.
+
+Procedure entry 15621: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-09T22:40:34Z; ended 2022-08-09T22:55:34Z.
+
+Procedure entry 15622: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-10T22:40:34Z; ended 2022-08-10T22:55:34Z.
+
+Procedure entry 15623: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2022-08-10T22:40:34Z; ended 2022-08-10T22:55:34Z.
+
+Procedure entry 15624: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-08-11T22:40:34Z; ended 2022-08-11T22:55:34Z.
+
+Procedure entry 15625: Pre-discharge assessment (procedure) (SNOMED 225386006); began 2022-08-12T22:40:34Z; ended 2022-08-12T22:55:34Z.
+
+Procedure entry 15626: Discharge from hospital (procedure) (SNOMED 308283009); began 2022-08-12T22:40:34Z; ended 2022-08-12T22:55:34Z.

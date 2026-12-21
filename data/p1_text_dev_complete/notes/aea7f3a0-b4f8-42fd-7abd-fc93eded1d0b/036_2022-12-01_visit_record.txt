@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-65ce-ebecb6eded76 began 2022-12-01T22:51:17Z; class: home; recorded as Home visit (procedure) (SNOMED code 439708006).
+
+Encounter ended 2022-12-01T23:06:17Z.
+
+Recorded reason: Transition from acute care to home-health care (finding) (code 1871000124103).
+
+Procedures
+
+Procedure entry 22470: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2022-12-01T22:51:17Z; ended 2022-12-01T23:06:17Z.

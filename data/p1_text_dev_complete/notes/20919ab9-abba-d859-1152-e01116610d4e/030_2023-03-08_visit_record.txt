@@ -1,0 +1,105 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-3bd8-29d0d91df73f began 2023-03-08T06:04:34Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2023-03-15T07:05:30Z.
+
+Recorded reason: Acute cholecystitis (disorder) (code 65275009).
+
+Recorded diagnoses
+
+Diagnosis entry 4000: Acute cholecystitis (disorder) (SNOMED 65275009); onset 2023-03-08; 2023-03-08.
+
+Diagnosis entry 4001: Gallbladder calculus (disorder) (SNOMED 235919008); onset 2023-03-08; 2023-03-08.
+
+Medication orders
+
+Medication order 3522: 1 ML heparin sodium porcine 5000 UNT/ML Injection (RxNorm 1659263); started 2023-03-08T06:04:34Z; 2023-03-08T06:04:34Z.
+
+Medication order 3523: Sodium Chloride 9 MG/ML Injectable Solution (RxNorm 313002); started 2023-03-08T06:04:34Z; 2023-03-15T07:05:30Z.
+
+Medication order 3524: 2 ML Ondansetron 2 MG/ML Injection (RxNorm 1740467); started 2023-03-08T06:04:34Z; 2023-03-08T06:04:34Z.
+
+Medication order 3525: 1 ML Morphine Sulfate 5 MG/ML Injection (RxNorm 1732136); started 2023-03-08T06:10:44Z; 2023-03-08T06:10:44Z.
+
+Medication order 3526: Piperacillin 4000 MG / tazobactam 500 MG Injection (RxNorm 1659149); started 2023-03-08T07:29:44Z; 2023-03-08T07:29:44Z.
+
+Medication order 3527: 2 ML Ondansetron 2 MG/ML Injection (RxNorm 1740467); started 2023-03-08T08:41:50Z; 2023-03-08T08:41:50Z.
+
+Medication order 3528: Midazolam 1 MG/ML Injectable Solution (RxNorm 311700); started 2023-03-08T08:41:50Z; 2023-03-08T08:41:50Z.
+
+Medication order 3529: 100 ML Propofol 10 MG/ML Injection (RxNorm 1808217); started 2023-03-08T08:41:50Z; 2023-03-08T08:41:50Z.
+
+Medication order 3530: Rocuronium bromide 10 MG/ML Injectable Solution (RxNorm 1234995); started 2023-03-08T08:41:50Z; 2023-03-08T08:41:50Z.
+
+Medication order 3531: isoflurane 999 MG/ML Inhalation Solution (RxNorm 542347); started 2023-03-08T08:41:50Z; 2023-03-08T08:41:50Z.
+
+Medication order 3532: 5 ML SUFentanil 0.05 MG/ML Injection (RxNorm 1809104); started 2023-03-08T08:41:50Z; 2023-03-08T08:41:50Z.
+
+Medication order 3533: Meperidine Hydrochloride 50 MG Oral Tablet (RxNorm 861467); started 2023-03-15T07:05:30Z; 2023-06-25T23:04:34Z.
+
+Procedures
+
+Procedure entry 15785: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2023-03-08T06:04:34Z; ended 2023-03-08T06:10:44Z.
+
+Procedure entry 15786: Ultrasonography of abdomen right upper quadrant and epigastrium (procedure) (SNOMED 426701000119108); began 2023-03-08T06:10:44Z; ended 2023-03-08T06:40:44Z.
+
+Procedure entry 15787: Administration of anesthesia for procedure (procedure) (SNOMED 410770002); began 2023-03-08T07:29:44Z; ended 2023-03-08T08:41:50Z.
+
+Procedure entry 15788: Intubation (procedure) (SNOMED 52765003); began 2023-03-08T08:41:50Z; ended 2023-03-08T08:56:50Z.
+
+Procedure entry 15789: Laparoscopic cholecystectomy (procedure) (SNOMED 45595009); began 2023-03-08T08:41:50Z; ended 2023-03-08T11:29:33Z.
+
+Procedure entry 15790: Cholecystectomy (procedure) (SNOMED 38102005); began 2023-03-08T11:29:33Z; ended 2023-03-08T15:05:30Z.
+
+Observations and measurements
+
+Observation entry 64922 on 2023-03-08: Leukocytes [#/volume] in Blood (LOINC 26464-8) = 13.8 10*3/uL; type numeric; parsed numeric 13.8; category laboratory.
+
+Observation entry 64924 on 2023-03-08: Erythrocytes [#/volume] in Blood (LOINC 26453-1) = 5.2 10*6/uL; type numeric; parsed numeric 5.2; category laboratory.
+
+Observation entry 64925 on 2023-03-08: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 15.5 g/dL; type numeric; parsed numeric 15.5; category laboratory.
+
+Observation entry 64926 on 2023-03-08: Hematocrit [Volume Fraction] of Blood by calculation (LOINC 20570-8) = 51.0 %; type numeric; parsed numeric 51.0; category laboratory.
+
+Observation entry 64927 on 2023-03-08: MCV [Entitic mean volume] in Red Blood Cells (LOINC 30428-7) = 92.8 fL; type numeric; parsed numeric 92.8; category laboratory.
+
+Observation entry 64929 on 2023-03-08: Erythrocyte [DistWidth] in Blood (LOINC 30385-9) = 13.3 %; type numeric; parsed numeric 13.3; category laboratory.
+
+Observation entry 64931 on 2023-03-08: Platelets [#/volume] in Blood (LOINC 26515-7) = 320.9 K/uL; type numeric; parsed numeric 320.9; category laboratory.
+
+Observation entry 64939 on 2023-03-08: Bilirubin.total [Mass/volume] in Blood (LOINC 42719-5) = 1.6 mg/dL; type numeric; parsed numeric 1.6; category laboratory.
+
+Observation entry 64943 on 2023-03-08: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 145.5 [iU]/L; type numeric; parsed numeric 145.5; category laboratory.
+
+Observation entry 64952 on 2023-03-08: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 104.2 [iU]/L; type numeric; parsed numeric 104.2; category laboratory.
+
+Observation entry 65075 on 2023-03-08: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 71.3 mg/dL; type numeric; parsed numeric 71.3; category laboratory.
+
+Observation entry 65117 on 2023-03-08: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 7.2 mg/dL; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 65118 on 2023-03-08: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 0.9 mg/dL; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 65119 on 2023-03-08: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.6 mg/dL; type numeric; parsed numeric 8.6; category laboratory.
+
+Observation entry 65120 on 2023-03-08: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 137.5 mmol/L; type numeric; parsed numeric 137.5; category laboratory.
+
+Observation entry 65121 on 2023-03-08: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.7 mmol/L; type numeric; parsed numeric 3.7; category laboratory.
+
+Observation entry 65122 on 2023-03-08: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 108.8 mmol/L; type numeric; parsed numeric 108.8; category laboratory.
+
+Observation entry 65123 on 2023-03-08: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 21.6 mmol/L; type numeric; parsed numeric 21.6; category laboratory.
+
+Observation entry 65124 on 2023-03-08: Anion gap in Serum or Plasma by calculation (LOINC 33037-3) = 9.8 mmol/L; type numeric; parsed numeric 9.8; category laboratory.
+
+Observation entry 65125 on 2023-03-08: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.5 g/dL; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 65126 on 2023-03-08: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 3.9 g/dL; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 65127 on 2023-03-08: Globulin [Mass/volume] in Serum by calculation (LOINC 10834-0) = 3.3 g/dL; type numeric; parsed numeric 3.3; category laboratory.
+
+Observation entry 65128 on 2023-03-08: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 96.8 [iU]/L; type numeric; parsed numeric 96.8; category laboratory.
+
+Observation entry 65129 on 2023-03-08: Physical findings of Abdomen by Palpation (LOINC 80271-0) = Murphy's sign (finding); type text; category exam.

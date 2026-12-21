@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 281509f7-d367-59e6-c786-8636101dcc97 began 2016-10-06T05:22:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2016-10-06T06:16:40Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3680: Full-time employment (finding) (SNOMED 160903007); onset 2016-10-06; 2017-10-12.
+
+Diagnosis entry 3681: Stress (finding) (SNOMED 73595000); onset 2016-10-06; 2017-10-12.
+
+Medication orders
+
+Medication order 3245: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2016-10-06T05:22:25Z; 2017-02-09T05:22:25Z.

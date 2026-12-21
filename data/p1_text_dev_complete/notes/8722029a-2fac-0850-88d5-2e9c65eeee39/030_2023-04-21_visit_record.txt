@@ -1,0 +1,95 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-2f69-96b59c245379 began 2023-04-21T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2023-04-21T13:49:23Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1050: Medication review due (situation) (SNOMED 314529007); onset 2023-04-21; 2023-05-12.
+
+Procedures
+
+Procedure entry 3860: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-04-21T13:18:42Z; ended 2023-04-21T13:49:23Z.
+
+Procedure entry 3861: Assessment of anxiety (procedure) (SNOMED 710841007); began 2023-04-21T13:49:23Z; ended 2023-04-21T14:07:00Z.
+
+Procedure entry 3862: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2023-04-21T14:07:00Z; ended 2023-04-21T14:25:22Z.
+
+Procedure entry 3863: Depression screening (procedure) (SNOMED 171207006); began 2023-04-21T14:25:22Z; ended 2023-04-21T14:40:05Z.
+
+Procedure entry 3864: Depression screening (procedure) (SNOMED 171207006); began 2023-04-21T14:40:05Z; ended 2023-04-21T15:03:03Z.
+
+Observations and measurements
+
+Observation entry 12317 on 2023-04-21: Body Height (LOINC 8302-2) = 161.0 cm; type numeric; parsed numeric 161.0; category vital-signs.
+
+Observation entry 12318 on 2023-04-21: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 12319 on 2023-04-21: Body Weight (LOINC 29463-7) = 76.6 kg; type numeric; parsed numeric 76.6; category vital-signs.
+
+Observation entry 12320 on 2023-04-21: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 29.5 kg/m2; type numeric; parsed numeric 29.5; category vital-signs.
+
+Observation entry 12321 on 2023-04-21: Diastolic Blood Pressure (LOINC 8462-4) = 73.0 mm[Hg]; type numeric; parsed numeric 73.0; category vital-signs.
+
+Observation entry 12322 on 2023-04-21: Systolic Blood Pressure (LOINC 8480-6) = 94.0 mm[Hg]; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 12323 on 2023-04-21: Heart rate (LOINC 8867-4) = 96.0 /min; type numeric; parsed numeric 96.0; category vital-signs.
+
+Observation entry 12324 on 2023-04-21: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 12325 on 2023-04-21: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 12326 on 2023-04-21: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 12327 on 2023-04-21: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 12328 on 2023-04-21: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 12329 on 2023-04-21: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 12330 on 2023-04-21: Stress level (LOINC 93038-8) = Very much; type text; category survey.
+
+Observation entry 12331 on 2023-04-21: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 12332 on 2023-04-21: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 12333 on 2023-04-21: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Medicine or Any Health Care (Medical Dental Mental Health Vision); type text; category survey.
+
+Observation entry 12334 on 2023-04-21: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 98408 /a; type text; category survey.
+
+Observation entry 12336 on 2023-04-21: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 12337 on 2023-04-21: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 12338 on 2023-04-21: Address (LOINC 56799-0) = 952 Swift Overpass; type text; category survey.
+
+Observation entry 12339 on 2023-04-21: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = I choose not to answer this question; type text; category survey.
+
+Observation entry 12340 on 2023-04-21: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 12341 on 2023-04-21: How many people are living or staying at this address [#] (LOINC 63512-8) = 2.0 {#}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 12342 on 2023-04-21: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 12343 on 2023-04-21: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 12344 on 2023-04-21: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 12345 on 2023-04-21: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 12346 on 2023-04-21: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 12347 on 2023-04-21: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 12348 on 2023-04-21: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 11.0 {#}; type numeric; parsed numeric 11.0; category survey.
+
+Observation entry 12349 on 2023-04-21: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = Low Risk (MFS Score 0 - 24); type text; category survey.
+
+Observation entry 12351 on 2023-04-21: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 701 on 2023-04-21: Influenza split virus trivalent PF (CVX 140).

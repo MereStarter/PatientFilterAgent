@@ -1,0 +1,9 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-8414-77e88a02e3b6 began 1979-01-23T12:23:26Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 1979-01-23T12:38:26Z.
+
+Recorded reason: Shellfish (substance) (code 735029006).

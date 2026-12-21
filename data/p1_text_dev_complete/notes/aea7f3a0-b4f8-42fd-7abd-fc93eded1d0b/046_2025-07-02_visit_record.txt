@@ -1,0 +1,115 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-4565-7602c08fa93f began 2025-07-02T07:17:17Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2025-07-02T07:55:01Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5558: Medication review due (situation) (SNOMED 314529007); onset 2025-07-02; no end recorded by assessment date.
+
+Diagnosis entry 5559: Stress (finding) (SNOMED 73595000); onset 2025-07-02; 2026-07-08.
+
+Diagnosis entry 5560: Victim of intimate partner abuse (finding) (SNOMED 706893006); onset 2025-07-02; 2026-07-08.
+
+Procedures
+
+Procedure entry 22513: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2025-07-02T07:17:17Z; ended 2025-07-02T07:55:01Z.
+
+Procedure entry 22514: Assessment of anxiety (procedure) (SNOMED 710841007); began 2025-07-02T07:55:01Z; ended 2025-07-02T08:23:12Z.
+
+Procedure entry 22515: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2025-07-02T08:23:12Z; ended 2025-07-02T08:53:05Z.
+
+Procedure entry 22516: Depression screening (procedure) (SNOMED 171207006); began 2025-07-02T08:53:05Z; ended 2025-07-02T09:06:03Z.
+
+Procedure entry 22517: Depression screening (procedure) (SNOMED 171207006); began 2025-07-02T09:06:03Z; ended 2025-07-02T09:29:00Z.
+
+Procedure entry 22518: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2025-07-02T09:29:00Z; ended 2025-07-02T09:40:28Z.
+
+Procedure entry 22519: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2025-07-02T09:40:28Z; ended 2025-07-02T10:04:00Z.
+
+Observations and measurements
+
+Observation entry 89735 on 2025-07-02: Body Height (LOINC 8302-2) = 178.3 cm; type numeric; parsed numeric 178.3; category vital-signs.
+
+Observation entry 89736 on 2025-07-02: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 89737 on 2025-07-02: Body Weight (LOINC 29463-7) = 87.5 kg; type numeric; parsed numeric 87.5; category vital-signs.
+
+Observation entry 89738 on 2025-07-02: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.5 kg/m2; type numeric; parsed numeric 27.5; category vital-signs.
+
+Observation entry 89739 on 2025-07-02: Diastolic Blood Pressure (LOINC 8462-4) = 74.0 mm[Hg]; type numeric; parsed numeric 74.0; category vital-signs.
+
+Observation entry 89740 on 2025-07-02: Systolic Blood Pressure (LOINC 8480-6) = 94.0 mm[Hg]; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 89741 on 2025-07-02: Heart rate (LOINC 8867-4) = 63.0 /min; type numeric; parsed numeric 63.0; category vital-signs.
+
+Observation entry 89742 on 2025-07-02: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 89743 on 2025-07-02: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 292.1 mg/dL; type numeric; parsed numeric 292.1; category laboratory.
+
+Observation entry 89744 on 2025-07-02: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 108.5 mg/dL; type numeric; parsed numeric 108.5; category laboratory.
+
+Observation entry 89745 on 2025-07-02: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 237.4 mg/dL; type numeric; parsed numeric 237.4; category laboratory.
+
+Observation entry 89746 on 2025-07-02: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 33.0 mg/dL; type numeric; parsed numeric 33.0; category laboratory.
+
+Observation entry 89747 on 2025-07-02: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 89748 on 2025-07-02: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = Yes; type text; category survey.
+
+Observation entry 89749 on 2025-07-02: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 89750 on 2025-07-02: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 89751 on 2025-07-02: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 89752 on 2025-07-02: Stress level (LOINC 93038-8) = A little bit; type text; category survey.
+
+Observation entry 89753 on 2025-07-02: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 89754 on 2025-07-02: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 89755 on 2025-07-02: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Food; type text; category survey.
+
+Observation entry 89756 on 2025-07-02: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 21261 /a; type text; category survey.
+
+Observation entry 89758 on 2025-07-02: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 89759 on 2025-07-02: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 89760 on 2025-07-02: Address (LOINC 56799-0) = 189 Cremin Bridge Apt 85; type text; category survey.
+
+Observation entry 89761 on 2025-07-02: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 89762 on 2025-07-02: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 89763 on 2025-07-02: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 89764 on 2025-07-02: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 89765 on 2025-07-02: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 89766 on 2025-07-02: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 89767 on 2025-07-02: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 89768 on 2025-07-02: Hispanic or Latino (LOINC 56051-6) = I choose not to answer this question; type text; category survey.
+
+Observation entry 89769 on 2025-07-02: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 89770 on 2025-07-02: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 43.0 {#}; type numeric; parsed numeric 43.0; category survey.
+
+Observation entry 89771 on 2025-07-02: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = Moderate Risk (MFS Score 25 - 45); type text; category survey.
+
+Observation entry 89772 on 2025-07-02: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 89773 on 2025-07-02: Total score [AUDIT-C] (LOINC 75626-2) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 2583 on 2025-07-02: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 2584 on 2025-07-02: Td (adult) 5 Lf tetanus toxoid preservative free adsorbed (CVX 113).

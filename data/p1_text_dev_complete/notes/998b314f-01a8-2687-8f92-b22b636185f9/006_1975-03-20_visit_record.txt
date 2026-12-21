@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-2bc2-a621e916719f began 1975-03-20T23:46:26Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 1975-03-21T00:35:34Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2621: Prediabetes (finding) (SNOMED 714628002); onset 1975-03-21; no end recorded by assessment date.
+
+Diagnosis entry 2622: Anemia (disorder) (SNOMED 271737000); onset 1975-03-21; no end recorded by assessment date.
+
+Diagnosis entry 2623: Body mass index 30+ - obesity (finding) (SNOMED 162864005); onset 1975-03-21; no end recorded by assessment date.

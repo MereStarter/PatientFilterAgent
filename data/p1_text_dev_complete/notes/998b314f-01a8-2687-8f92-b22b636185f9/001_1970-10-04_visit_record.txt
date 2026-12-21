@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-8bc3-0b6b8159ca50 began 1970-10-04T23:46:26Z; class: emergency; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 1970-10-05T01:52:12Z.
+
+Recorded reason: Acute infective cystitis (disorder) (code 307426000).
+
+Recorded diagnoses
+
+Diagnosis entry 2617: Recurrent urinary tract infection (disorder) (SNOMED 197927001); onset 1971-02-03; no end recorded by assessment date.

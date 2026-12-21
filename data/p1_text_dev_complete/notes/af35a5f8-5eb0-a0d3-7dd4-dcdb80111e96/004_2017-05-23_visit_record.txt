@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-68de-a5839ec1cfa1 began 2017-05-23T12:27:48Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2017-05-23T13:27:48Z.
+
+Recorded reason: Sprain (morphologic abnormality) (code 384709000).
+
+Recorded diagnoses
+
+Diagnosis entry 3150: Sprain (morphologic abnormality) (SNOMED 384709000); onset 2017-05-23; 2017-06-17.
+
+Diagnosis entry 3151: Sprain of ankle (disorder) (SNOMED 44465007); onset 2017-05-23; 2017-06-17.
+
+Medication orders
+
+Medication order 2690: Acetaminophen 160 MG Chewable Tablet (RxNorm 313820); started 2017-05-23T12:27:48Z; 2017-06-17T12:27:48Z.

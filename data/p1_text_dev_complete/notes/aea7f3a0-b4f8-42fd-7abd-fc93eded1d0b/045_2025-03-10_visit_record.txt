@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-9131-b34d64c365d6 began 2025-03-10T10:44:45Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2025-03-10T11:10:05Z.
+
+Recorded reason: Polyp of colon (disorder) (code 68496003).
+
+Procedures
+
+Procedure entry 22498: Colonoscopy (procedure) (SNOMED 73761001); began 2025-03-10T10:44:45Z; ended 2025-03-10T11:10:05Z.

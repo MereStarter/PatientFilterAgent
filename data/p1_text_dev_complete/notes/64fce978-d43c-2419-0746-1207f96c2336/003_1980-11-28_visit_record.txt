@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-2e3b-517df5bb2654 began 1980-11-28T09:49:34Z; class: ambulatory; recorded as Prenatal visit (regime/therapy) (SNOMED code 424619006).
+
+Encounter ended 1980-11-28T10:04:34Z.
+
+Recorded reason: Blighted ovum (disorder) (code 35999006).
+
+Recorded diagnoses
+
+Diagnosis entry 3310: Past pregnancy history of miscarriage (situation) (SNOMED 161744009); onset 1980-11-28; no end recorded by assessment date.

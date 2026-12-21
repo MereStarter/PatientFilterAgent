@@ -1,0 +1,11 @@
+REGISTRATION RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-9792-6d1b49fe8a99 began 2022-12-17T23:04:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2022-12-18T00:00:44Z.
+
+Observations and measurements
+
+Observation entry 64525 on 2022-12-18: Primary insurance (LOINC 76437-3) = Private insurance; type text; category survey.

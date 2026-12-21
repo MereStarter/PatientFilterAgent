@@ -1,0 +1,41 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-02e7-89d6df7ccdaa began 2022-02-03T23:46:26Z; class: snf; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2022-02-10T00:01:26Z.
+
+Recorded reason: Patient transfer to skilled nursing facility (procedure) (code 25675004).
+
+Procedures
+
+Procedure entry 12573: History AND physical examination (procedure) (SNOMED 63332003); began 2022-02-03T23:46:26Z; ended 2022-02-04T00:01:26Z.
+
+Procedure entry 12574: Initial patient assessment (procedure) (SNOMED 315639002); began 2022-02-03T23:46:26Z; ended 2022-02-04T00:01:26Z.
+
+Procedure entry 12575: Development of individualized plan of care (procedure) (SNOMED 370789001); began 2022-02-03T23:46:26Z; ended 2022-02-04T00:01:26Z.
+
+Procedure entry 12576: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-02-03T23:46:26Z; ended 2022-02-04T00:01:26Z.
+
+Procedure entry 12577: Speech and language therapy regime (regime/therapy) (SNOMED 311555007); began 2022-02-03T23:46:26Z; ended 2022-02-04T00:01:26Z.
+
+Procedure entry 12578: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-02-04T23:46:26Z; ended 2022-02-05T00:01:26Z.
+
+Procedure entry 12579: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2022-02-04T23:46:26Z; ended 2022-02-05T00:01:26Z.
+
+Procedure entry 12580: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-02-05T23:46:26Z; ended 2022-02-06T00:01:26Z.
+
+Procedure entry 12581: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-02-06T23:46:26Z; ended 2022-02-07T00:01:26Z.
+
+Procedure entry 12582: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-02-07T23:46:26Z; ended 2022-02-08T00:01:26Z.
+
+Procedure entry 12583: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2022-02-07T23:46:26Z; ended 2022-02-08T00:01:26Z.
+
+Procedure entry 12584: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-02-08T23:46:26Z; ended 2022-02-09T00:01:26Z.
+
+Procedure entry 12585: Speech and language therapy regime (regime/therapy) (SNOMED 311555007); began 2022-02-08T23:46:26Z; ended 2022-02-09T00:01:26Z.
+
+Procedure entry 12586: Pre-discharge assessment (procedure) (SNOMED 225386006); began 2022-02-09T23:46:26Z; ended 2022-02-10T00:01:26Z.
+
+Procedure entry 12587: Discharge from hospital (procedure) (SNOMED 308283009); began 2022-02-09T23:46:26Z; ended 2022-02-10T00:01:26Z.

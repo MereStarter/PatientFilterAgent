@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-508a-8db864319e97 began 1952-12-30T13:18:42Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 1952-12-30T13:33:42Z.
+
+Recorded reason: Acute bacterial sinusitis (disorder) (code 75498004).
+
+Recorded diagnoses
+
+Diagnosis entry 881: Chronic sinusitis (disorder) (SNOMED 40055000); onset 1952-12-30; no end recorded by assessment date.

@@ -1,0 +1,37 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-6996-8522ea8c54db began 2024-01-22T16:05:40Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-01-22T22:00:37Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 5393: Gingival disease (disorder) (SNOMED 18718003); onset 2024-01-23; 2024-01-23.
+
+Procedures
+
+Procedure entry 21868: Dental consultation and report (procedure) (SNOMED 34043003); began 2024-01-22T16:05:40Z; ended 2024-01-22T16:59:46Z.
+
+Procedure entry 21869: Dental care (regime/therapy) (SNOMED 225362009); began 2024-01-22T16:59:46Z; ended 2024-01-22T17:39:14Z.
+
+Procedure entry 21870: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2024-01-22T17:39:14Z; ended 2024-01-22T18:23:46Z.
+
+Procedure entry 21871: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2024-01-22T18:23:46Z; ended 2024-01-22T18:28:46Z.
+
+Procedure entry 21872: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2024-01-22T18:28:46Z; ended 2024-01-22T18:58:46Z.
+
+Procedure entry 21873: Examination of gingivae (procedure) (SNOMED 274788003); began 2024-01-22T18:28:46Z; ended 2024-01-22T19:18:29Z.
+
+Procedure entry 21874: Dental surgical procedure (procedure) (SNOMED 81733005); began 2024-01-22T19:18:29Z; ended 2024-01-22T19:34:30Z.
+
+Procedure entry 21875: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2024-01-22T19:34:30Z; ended 2024-01-22T20:39:13Z.
+
+Procedure entry 21876: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2024-01-22T20:39:13Z; ended 2024-01-22T21:12:57Z.
+
+Procedure entry 21877: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2024-01-22T21:12:57Z; ended 2024-01-22T21:55:37Z.
+
+Procedure entry 21878: Oral health education (procedure) (SNOMED 243085009); began 2024-01-22T21:55:37Z; ended 2024-01-22T22:00:37Z.

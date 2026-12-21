@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-064a-348d7fda2e67 began 2017-10-09T08:08:43Z; class: outpatient; recorded as Consultation for treatment (procedure) (SNOMED code 698314001).
+
+Encounter ended 2017-10-09T08:23:43Z.
+
+Recorded reason: Contraception care (regime/therapy) (code 389095005).
+
+Medication orders
+
+Medication order 44: {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day] (RxNorm 748962); started 2017-10-09T08:08:43Z; 2018-10-04T08:08:43Z.

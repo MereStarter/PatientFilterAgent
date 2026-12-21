@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-df14-d1537e58960d began 2019-04-12T12:27:48Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2019-04-12T13:26:09Z.
+
+Recorded reason: Aortic valve regurgitation (disorder) (code 60234000).
+
+Procedures
+
+Procedure entry 12233: Referral for echocardiography (procedure) (SNOMED 390791001); began 2019-04-12T12:27:48Z; ended 2019-04-12T12:56:09Z.
+
+Procedure entry 12234: Transthoracic echocardiography (procedure) (SNOMED 433236007); began 2019-04-12T12:56:09Z; ended 2019-04-12T13:26:09Z.

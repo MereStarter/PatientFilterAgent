@@ -1,0 +1,53 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-d1ad-aef60c1879e3 began 2021-07-20T17:52:18Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2021-07-21T03:46:58Z.
+
+Recorded reason: Patient referral for dental care (procedure) (code 103697008).
+
+Recorded diagnoses
+
+Diagnosis entry 1098: Infection of tooth (disorder) (SNOMED 427898007); onset 2021-07-21; 2021-07-21.
+
+Diagnosis entry 1099: Gingival disease (disorder) (SNOMED 18718003); onset 2021-07-21; 2021-07-21.
+
+Medication orders
+
+Medication order 569: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2021-07-21T03:03:08Z; 2021-07-21T03:03:08Z; reason Patient referral for dental care (procedure) (code 103697008).
+
+Procedures
+
+Procedure entry 4120: Dental consultation and report (procedure) (SNOMED 34043003); began 2021-07-20T17:52:18Z; ended 2021-07-20T18:26:30Z.
+
+Procedure entry 4122: Dental care (regime/therapy) (SNOMED 225362009); began 2021-07-20T18:26:30Z; ended 2021-07-20T19:02:10Z.
+
+Procedure entry 4124: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2021-07-20T19:02:10Z; ended 2021-07-20T19:21:57Z.
+
+Procedure entry 4125: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2021-07-20T19:21:57Z; ended 2021-07-20T19:58:17Z.
+
+Procedure entry 4126: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2021-07-20T19:58:17Z; ended 2021-07-20T20:28:17Z.
+
+Procedure entry 4128: Dental surgical procedure (procedure) (SNOMED 81733005); began 2021-07-20T19:58:17Z; ended 2021-07-20T20:10:45Z.
+
+Procedure entry 4129: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2021-07-20T20:10:45Z; ended 2021-07-20T21:17:39Z.
+
+Procedure entry 4130: Simple extraction of tooth (procedure) (SNOMED 173291009); began 2021-07-20T21:17:39Z; ended 2021-07-20T21:39:14Z.
+
+Procedure entry 4131: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2021-07-20T21:39:14Z; ended 2021-07-20T22:56:04Z.
+
+Procedure entry 4132: Examination of gingivae (procedure) (SNOMED 274788003); began 2021-07-20T22:56:04Z; ended 2021-07-20T23:45:20Z.
+
+Procedure entry 4133: Dental surgical procedure (procedure) (SNOMED 81733005); began 2021-07-20T23:45:20Z; ended 2021-07-20T23:56:22Z.
+
+Procedure entry 4134: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2021-07-20T23:56:22Z; ended 2021-07-21T01:25:38Z.
+
+Procedure entry 4135: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2021-07-21T01:25:38Z; ended 2021-07-21T02:11:28Z.
+
+Procedure entry 4136: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2021-07-21T02:11:28Z; ended 2021-07-21T03:03:08Z.
+
+Procedure entry 4137: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2021-07-21T03:03:08Z; ended 2021-07-21T03:31:26Z.
+
+Procedure entry 4138: Oral health education (procedure) (SNOMED 243085009); began 2021-07-21T03:31:26Z; ended 2021-07-21T03:46:58Z.

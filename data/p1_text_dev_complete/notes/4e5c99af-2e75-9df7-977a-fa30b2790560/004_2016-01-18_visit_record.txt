@@ -1,0 +1,9 @@
+ENCOUNTER RECORD
+
+Patient 4e5c99af-2e75-9df7-977a-fa30b2790560. Date of birth: 1982-08-17. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 4e5c99af-2e75-9df7-fb54-79cf35d6d502 began 2016-01-18T20:35:25Z; class: ambulatory; recorded as Prenatal initial visit (regime/therapy) (SNOMED code 424441002).
+
+Encounter ended 2016-01-18T20:50:25Z.
+
+Recorded reason: Normal pregnancy (finding) (code 72892002).

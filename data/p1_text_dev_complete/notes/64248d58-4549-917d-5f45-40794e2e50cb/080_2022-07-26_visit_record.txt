@@ -1,0 +1,29 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-9b37-8ae5527906d2 began 2022-07-26T17:52:18Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2022-07-26T21:07:19Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 1152: Primary dental caries (disorder) (SNOMED 109570002); onset 2022-07-27; 2022-07-27.
+
+Procedures
+
+Procedure entry 4326: Dental consultation and report (procedure) (SNOMED 34043003); began 2022-07-26T17:52:18Z; ended 2022-07-26T18:16:53Z.
+
+Procedure entry 4327: Dental care (regime/therapy) (SNOMED 225362009); began 2022-07-26T18:16:53Z; ended 2022-07-26T18:50:20Z.
+
+Procedure entry 4328: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2022-07-26T18:50:20Z; ended 2022-07-26T19:12:37Z.
+
+Procedure entry 4329: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2022-07-26T19:12:37Z; ended 2022-07-26T19:42:54Z.
+
+Procedure entry 4330: Examination of gingivae (procedure) (SNOMED 274788003); began 2022-07-26T19:42:54Z; ended 2022-07-26T20:27:38Z.
+
+Procedure entry 4331: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2022-07-26T20:27:38Z; ended 2022-07-26T20:41:36Z.
+
+Procedure entry 4332: Oral health education (procedure) (SNOMED 243085009); began 2022-07-26T20:41:36Z; ended 2022-07-26T21:07:19Z.

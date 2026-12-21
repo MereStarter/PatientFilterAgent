@@ -1,0 +1,107 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-41b7-b553202959b7 began 2025-05-02T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2025-05-02T14:10:17Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1163: Medication review due (situation) (SNOMED 314529007); onset 2025-05-02; 2025-05-02.
+
+Diagnosis entry 1164: Unemployed (finding) (SNOMED 73438004); onset 2025-05-02; 2026-05-08.
+
+Diagnosis entry 1165: Victim of intimate partner abuse (finding) (SNOMED 706893006); onset 2025-05-02; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 4352: Medication reconciliation (procedure) (SNOMED 430193006); began 2025-05-02T13:18:42Z; ended 2025-05-02T13:33:42Z.
+
+Procedure entry 4353: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2025-05-02T13:18:42Z; ended 2025-05-02T14:10:17Z.
+
+Procedure entry 4354: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2025-05-02T14:10:17Z; ended 2025-05-02T14:47:10Z.
+
+Procedure entry 4355: Depression screening (procedure) (SNOMED 171207006); began 2025-05-02T14:47:10Z; ended 2025-05-02T14:59:01Z.
+
+Procedure entry 4357: Depression screening (procedure) (SNOMED 171207006); began 2025-05-02T14:59:01Z; ended 2025-05-02T15:28:24Z.
+
+Procedure entry 4358: Depression screening using Patient Health Questionnaire Nine Item score (procedure) (SNOMED 715252007); began 2025-05-02T15:28:24Z; ended 2025-05-02T15:55:44Z.
+
+Observations and measurements
+
+Observation entry 13863 on 2025-05-02: Body Height (LOINC 8302-2) = 161.0 cm; type numeric; parsed numeric 161.0; category vital-signs.
+
+Observation entry 13864 on 2025-05-02: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 13865 on 2025-05-02: Body Weight (LOINC 29463-7) = 72.5 kg; type numeric; parsed numeric 72.5; category vital-signs.
+
+Observation entry 13866 on 2025-05-02: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.0 kg/m2; type numeric; parsed numeric 28.0; category vital-signs.
+
+Observation entry 13867 on 2025-05-02: Diastolic Blood Pressure (LOINC 8462-4) = 60.0 mm[Hg]; type numeric; parsed numeric 60.0; category vital-signs.
+
+Observation entry 13868 on 2025-05-02: Systolic Blood Pressure (LOINC 8480-6) = 84.0 mm[Hg]; type numeric; parsed numeric 84.0; category vital-signs.
+
+Observation entry 13869 on 2025-05-02: Heart rate (LOINC 8867-4) = 100.0 /min; type numeric; parsed numeric 100.0; category vital-signs.
+
+Observation entry 13870 on 2025-05-02: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 13871 on 2025-05-02: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 175.9 mg/dL; type numeric; parsed numeric 175.9; category laboratory.
+
+Observation entry 13872 on 2025-05-02: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 136.9 mg/dL; type numeric; parsed numeric 136.9; category laboratory.
+
+Observation entry 13873 on 2025-05-02: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 87.3 mg/dL; type numeric; parsed numeric 87.3; category laboratory.
+
+Observation entry 13874 on 2025-05-02: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 61.2 mg/dL; type numeric; parsed numeric 61.2; category laboratory.
+
+Observation entry 13875 on 2025-05-02: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 13876 on 2025-05-02: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 13877 on 2025-05-02: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 13878 on 2025-05-02: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 13879 on 2025-05-02: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 13880 on 2025-05-02: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 13881 on 2025-05-02: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 13882 on 2025-05-02: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 13883 on 2025-05-02: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 13884 on 2025-05-02: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 98408 /a; type text; category survey.
+
+Observation entry 13886 on 2025-05-02: Employment status - current (LOINC 67875-5) = Unemployed; type text; category survey.
+
+Observation entry 13887 on 2025-05-02: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 13888 on 2025-05-02: Address (LOINC 56799-0) = 952 Swift Overpass; type text; category survey.
+
+Observation entry 13889 on 2025-05-02: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 13890 on 2025-05-02: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 13891 on 2025-05-02: How many people are living or staying at this address [#] (LOINC 63512-8) = 2.0 {#}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 13892 on 2025-05-02: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 13893 on 2025-05-02: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 13894 on 2025-05-02: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 13895 on 2025-05-02: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 13896 on 2025-05-02: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 13897 on 2025-05-02: Total score [HARK] (LOINC 76504-0) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 13898 on 2025-05-02: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 6.0 {score}; type numeric; parsed numeric 6.0; category survey.
+
+Observation entry 13899 on 2025-05-02: Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] (LOINC 44261-6) = 17.0 {score}; type numeric; parsed numeric 17.0; category survey.
+
+Immunizations
+
+Immunization entry 751 on 2025-05-02: Influenza split virus trivalent PF (CVX 140).

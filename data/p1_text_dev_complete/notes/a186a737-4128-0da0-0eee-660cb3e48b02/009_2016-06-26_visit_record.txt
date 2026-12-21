@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-3dae-b8bc0d806924 began 2016-06-26T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2016-06-26T14:24:12Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3262: Limited social contact (finding) (SNOMED 423315002); onset 2016-06-26; 2017-07-02.
+
+Diagnosis entry 3263: Reports of violence in the environment (finding) (SNOMED 424393004); onset 2016-06-26; 2017-07-02.
+
+Medication orders
+
+Medication order 2785: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm 1049625); started 2016-06-26T13:51:07Z; 2017-07-02T13:51:07Z.
+
+Medication order 2791: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2016-06-26T13:51:07Z; 2017-07-02T13:51:07Z.

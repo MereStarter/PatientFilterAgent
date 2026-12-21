@@ -1,0 +1,101 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-efaa-ed350c60d963 began 2020-12-14T16:05:40Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2020-12-14T16:59:38Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5381: Full-time employment (finding) (SNOMED 160903007); onset 2020-12-15; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 21806: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2020-12-14T16:05:40Z; ended 2020-12-14T16:59:38Z.
+
+Procedure entry 21807: Assessment of anxiety (procedure) (SNOMED 710841007); began 2020-12-14T16:59:38Z; ended 2020-12-14T17:18:20Z.
+
+Observations and measurements
+
+Observation entry 86501 on 2020-12-14: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.1 %; type numeric; parsed numeric 6.1; category laboratory.
+
+Observation entry 86502 on 2020-12-14: Body Height (LOINC 8302-2) = 180.0 cm; type numeric; parsed numeric 180.0; category vital-signs.
+
+Observation entry 86503 on 2020-12-14: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 86504 on 2020-12-14: Body Weight (LOINC 29463-7) = 88.3 kg; type numeric; parsed numeric 88.3; category vital-signs.
+
+Observation entry 86505 on 2020-12-14: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.3 kg/m2; type numeric; parsed numeric 27.3; category vital-signs.
+
+Observation entry 86506 on 2020-12-14: Diastolic Blood Pressure (LOINC 8462-4) = 84.0 mm[Hg]; type numeric; parsed numeric 84.0; category vital-signs.
+
+Observation entry 86507 on 2020-12-14: Systolic Blood Pressure (LOINC 8480-6) = 135.0 mm[Hg]; type numeric; parsed numeric 135.0; category vital-signs.
+
+Observation entry 86508 on 2020-12-14: Heart rate (LOINC 8867-4) = 99.0 /min; type numeric; parsed numeric 99.0; category vital-signs.
+
+Observation entry 86509 on 2020-12-14: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 86510 on 2020-12-14: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 82.5 mg/dL; type numeric; parsed numeric 82.5; category laboratory.
+
+Observation entry 86511 on 2020-12-14: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 15.5 mg/dL; type numeric; parsed numeric 15.5; category laboratory.
+
+Observation entry 86512 on 2020-12-14: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.0 mg/dL; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 86513 on 2020-12-14: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.8 mg/dL; type numeric; parsed numeric 9.8; category laboratory.
+
+Observation entry 86514 on 2020-12-14: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 142.7 mmol/L; type numeric; parsed numeric 142.7; category laboratory.
+
+Observation entry 86515 on 2020-12-14: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.5 mmol/L; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 86516 on 2020-12-14: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 103.2 mmol/L; type numeric; parsed numeric 103.2; category laboratory.
+
+Observation entry 86517 on 2020-12-14: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 26.6 mmol/L; type numeric; parsed numeric 26.6; category laboratory.
+
+Observation entry 86518 on 2020-12-14: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 86519 on 2020-12-14: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 86520 on 2020-12-14: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 86521 on 2020-12-14: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 86522 on 2020-12-14: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 86523 on 2020-12-14: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 86524 on 2020-12-14: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 86525 on 2020-12-14: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 86526 on 2020-12-14: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 86527 on 2020-12-14: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 88118 /a; type text; category survey.
+
+Observation entry 86529 on 2020-12-14: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 86530 on 2020-12-14: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 86531 on 2020-12-14: Address (LOINC 56799-0) = 894 Marquardt Esplanade Suite 26; type text; category survey.
+
+Observation entry 86532 on 2020-12-14: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 86533 on 2020-12-14: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 86534 on 2020-12-14: How many people are living or staying at this address [#] (LOINC 63512-8) = 7.0 {#}; type numeric; parsed numeric 7.0; category survey.
+
+Observation entry 86535 on 2020-12-14: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 86536 on 2020-12-14: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 86537 on 2020-12-14: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 86538 on 2020-12-14: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 86539 on 2020-12-14: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 86540 on 2020-12-14: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 4.0 {score}; type numeric; parsed numeric 4.0; category survey.
+
+Immunizations
+
+Immunization entry 2522 on 2020-12-14: Influenza split virus trivalent PF (CVX 140).

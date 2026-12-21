@@ -1,0 +1,35 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-d456-5c1f54038541 began 2020-04-13T16:05:40Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2020-04-13T21:06:22Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 5379: Infection of tooth (disorder) (SNOMED 427898007); onset 2020-04-14; 2020-04-14.
+
+Procedures
+
+Procedure entry 21791: Dental consultation and report (procedure) (SNOMED 34043003); began 2020-04-13T16:05:40Z; ended 2020-04-13T16:22:05Z.
+
+Procedure entry 21792: Dental care (regime/therapy) (SNOMED 225362009); began 2020-04-13T16:22:05Z; ended 2020-04-13T16:41:14Z.
+
+Procedure entry 21793: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2020-04-13T16:41:14Z; ended 2020-04-13T17:04:54Z.
+
+Procedure entry 21794: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2020-04-13T17:04:54Z; ended 2020-04-13T17:28:59Z.
+
+Procedure entry 21795: Dental surgical procedure (procedure) (SNOMED 81733005); began 2020-04-13T17:28:59Z; ended 2020-04-13T17:34:42Z.
+
+Procedure entry 21796: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2020-04-13T17:34:42Z; ended 2020-04-13T18:50:47Z.
+
+Procedure entry 21797: Simple extraction of tooth (procedure) (SNOMED 173291009); began 2020-04-13T18:50:47Z; ended 2020-04-13T19:23:58Z.
+
+Procedure entry 21798: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2020-04-13T19:23:58Z; ended 2020-04-13T20:17:57Z.
+
+Procedure entry 21799: Examination of gingivae (procedure) (SNOMED 274788003); began 2020-04-13T20:17:57Z; ended 2020-04-13T20:48:58Z.
+
+Procedure entry 21800: Oral health education (procedure) (SNOMED 243085009); began 2020-04-13T20:48:58Z; ended 2020-04-13T21:06:22Z.

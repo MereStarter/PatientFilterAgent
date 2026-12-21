@@ -1,0 +1,25 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-35c8-65ac3246cff6 began 2022-03-07T09:27:48Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2022-03-07T09:42:48Z.
+
+Recorded reason: Streptococcal sore throat (disorder) (code 43878008).
+
+Recorded diagnoses
+
+Diagnosis entry 3215: Streptococcal sore throat (disorder) (SNOMED 43878008); onset 2022-03-07; 2022-03-16.
+
+Medication orders
+
+Medication order 2749: Penicillin V Potassium 250 MG Oral Tablet (RxNorm 834061); started 2022-03-07T09:27:48Z; 2022-03-15T23:27:48Z; reason Streptococcal sore throat (disorder) (code 43878008).
+
+Procedures
+
+Procedure entry 12443: Throat culture (procedure) (SNOMED 117015009); began 2022-03-07T09:27:48Z; ended 2022-03-07T09:42:48Z.
+
+Observations and measurements
+
+Observation entry 51210 on 2022-03-07: Body temperature (LOINC 8310-5) = 37.9 Cel; type numeric; parsed numeric 37.9; category vital-signs.

@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-13e0-48db25639e45 began 2006-11-08T12:15:41Z; class: ambulatory; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2006-11-08T17:16:08Z.
+
+Recorded reason: Abnormal findings diagnostic imaging heart+coronary circulat (finding) (code 274531002).
+
+Recorded diagnoses
+
+Diagnosis entry 2575: History of coronary artery bypass grafting (situation) (SNOMED 399261000); onset 2006-11-09; no end recorded by assessment date.

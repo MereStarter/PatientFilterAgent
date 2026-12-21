@@ -1,0 +1,43 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-3116-398cb7c23e80 began 2023-04-27T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2023-04-28T05:52:32Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3587: Gingival disease (disorder) (SNOMED 18718003); onset 2023-04-28; 2023-04-28.
+
+Medication orders
+
+Medication order 3138: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2023-04-28T05:04:13Z; 2023-04-28T05:04:13Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 13934: Dental consultation and report (procedure) (SNOMED 34043003); began 2023-04-27T23:46:26Z; ended 2023-04-28T00:24:12Z.
+
+Procedure entry 13935: Dental care (regime/therapy) (SNOMED 225362009); began 2023-04-28T00:24:12Z; ended 2023-04-28T00:48:33Z.
+
+Procedure entry 13936: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2023-04-28T00:48:33Z; ended 2023-04-28T01:12:12Z.
+
+Procedure entry 13937: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2023-04-28T01:12:12Z; ended 2023-04-28T01:47:19Z.
+
+Procedure entry 13938: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2023-04-28T01:47:19Z; ended 2023-04-28T02:17:19Z.
+
+Procedure entry 13939: Examination of gingivae (procedure) (SNOMED 274788003); began 2023-04-28T01:47:19Z; ended 2023-04-28T02:37:23Z.
+
+Procedure entry 13940: Dental surgical procedure (procedure) (SNOMED 81733005); began 2023-04-28T02:37:23Z; ended 2023-04-28T02:44:55Z.
+
+Procedure entry 13941: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2023-04-28T02:44:55Z; ended 2023-04-28T03:46:05Z.
+
+Procedure entry 13942: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2023-04-28T03:46:05Z; ended 2023-04-28T04:14:08Z.
+
+Procedure entry 13943: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2023-04-28T04:14:08Z; ended 2023-04-28T05:04:13Z.
+
+Procedure entry 13944: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2023-04-28T05:04:13Z; ended 2023-04-28T05:35:17Z.
+
+Procedure entry 13945: Oral health education (procedure) (SNOMED 243085009); began 2023-04-28T05:35:17Z; ended 2023-04-28T05:52:32Z.

@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter da39f7fb-e1f9-52b4-ab28-6da24f1014fe began 2012-10-03T21:46:53Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2012-10-03T22:34:25Z.
+
+Recorded diagnoses
+
+Diagnosis entry 209: Stress (finding) (SNOMED 73595000); onset 2012-10-04; 2018-03-08.

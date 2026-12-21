@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-4483-93ac721d23ee began 2011-03-03T23:46:26Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2011-03-04T00:19:10Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2634: Chronic kidney disease stage 1 (disorder) (SNOMED 431855005); onset 2011-03-04; no end recorded by assessment date.
+
+Diagnosis entry 2635: Disorder of kidney due to diabetes mellitus (disorder) (SNOMED 127013003); onset 2011-03-04; no end recorded by assessment date.
+
+Diagnosis entry 2636: Hyperglycemia (disorder) (SNOMED 80394007); onset 2011-03-04; no end recorded by assessment date.
+
+Diagnosis entry 2637: Hypertriglyceridemia (disorder) (SNOMED 302870006); onset 2011-03-04; no end recorded by assessment date.
+
+Diagnosis entry 2638: Metabolic syndrome X (disorder) (SNOMED 237602007); onset 2011-03-04; no end recorded by assessment date.

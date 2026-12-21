@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-7dfd-7d83b2baf2dc began 2016-03-11T13:18:42Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2016-03-11T14:07:49Z.
+
+Recorded diagnoses
+
+Diagnosis entry 893: Reports of violence in the environment (finding) (SNOMED 424393004); onset 2016-03-11; 2017-03-17.

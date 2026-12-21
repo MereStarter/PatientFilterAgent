@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-3e79-9076b8715620 began 2014-02-04T13:51:07Z; class: outpatient; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2014-02-04T14:06:07Z.
+
+Recorded reason: Chronic pain (finding) (code 82423001).
+
+Recorded diagnoses
+
+Diagnosis entry 3256: Chronic pain (finding) (SNOMED 82423001); onset 2014-02-04; no end recorded by assessment date.
+
+Diagnosis entry 3257: Chronic low back pain (finding) (SNOMED 278860009); onset 2014-02-04; no end recorded by assessment date.
+
+Diagnosis entry 3258: Chronic neck pain (finding) (SNOMED 1121000119107); onset 2014-02-04; no end recorded by assessment date.

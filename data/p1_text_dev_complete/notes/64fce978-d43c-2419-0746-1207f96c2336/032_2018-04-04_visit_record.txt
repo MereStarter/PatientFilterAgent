@@ -1,0 +1,41 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-72c7-d651ed3f424b began 2018-04-04T09:49:34Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2018-04-04T17:00:34Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3523: Gingival disease (disorder) (SNOMED 18718003); onset 2018-04-04; 2018-04-04.
+
+Medication orders
+
+Medication order 3072: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2018-04-04T16:17:39Z; 2018-04-04T16:17:39Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 13590: Dental consultation and report (procedure) (SNOMED 34043003); began 2018-04-04T09:49:34Z; ended 2018-04-04T10:30:01Z.
+
+Procedure entry 13591: Dental care (regime/therapy) (SNOMED 225362009); began 2018-04-04T10:30:01Z; ended 2018-04-04T10:59:33Z.
+
+Procedure entry 13592: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2018-04-04T10:59:33Z; ended 2018-04-04T11:38:36Z.
+
+Procedure entry 13593: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2018-04-04T11:38:36Z; ended 2018-04-04T11:46:08Z.
+
+Procedure entry 13594: Examination of gingivae (procedure) (SNOMED 274788003); began 2018-04-04T11:46:08Z; ended 2018-04-04T12:43:03Z.
+
+Procedure entry 13595: Dental surgical procedure (procedure) (SNOMED 81733005); began 2018-04-04T12:43:03Z; ended 2018-04-04T12:52:37Z.
+
+Procedure entry 13596: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2018-04-04T12:52:37Z; ended 2018-04-04T13:56:21Z.
+
+Procedure entry 13597: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2018-04-04T13:56:21Z; ended 2018-04-04T14:59:03Z.
+
+Procedure entry 13598: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2018-04-04T14:59:03Z; ended 2018-04-04T16:17:39Z.
+
+Procedure entry 13599: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2018-04-04T16:17:39Z; ended 2018-04-04T16:48:44Z.
+
+Procedure entry 13600: Oral health education (procedure) (SNOMED 243085009); began 2018-04-04T16:48:44Z; ended 2018-04-04T17:00:34Z.

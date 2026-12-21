@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-b7d3-391b8a9217ce began 2025-03-26T14:08:55Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2025-03-26T15:08:55Z.
+
+Recorded reason: Laceration - injury (disorder) (code 312608009).
+
+Recorded diagnoses
+
+Diagnosis entry 3468: Laceration - injury (disorder) (SNOMED 312608009); onset 2025-03-26; 2025-04-19.
+
+Diagnosis entry 3469: Facial laceration (disorder) (SNOMED 370247008); onset 2025-03-26; 2025-04-19.
+
+Medication orders
+
+Medication order 2989: Naproxen sodium 220 MG Oral Tablet (RxNorm 849574); started 2025-03-26T14:30:28Z; 2025-04-19T14:30:28Z.
+
+Procedures
+
+Procedure entry 13324: Suture open wound (procedure) (SNOMED 288086009); began 2025-03-26T14:08:55Z; ended 2025-03-26T14:30:28Z.

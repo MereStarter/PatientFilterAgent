@@ -1,0 +1,25 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-3608-44bea67f8574 began 2020-02-19T09:49:34Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2020-02-19T12:31:59Z.
+
+Recorded reason: Patient referral for dental care (procedure) (code 103697008).
+
+Procedures
+
+Procedure entry 14405: Dental consultation and report (procedure) (SNOMED 34043003); began 2020-02-19T09:49:34Z; ended 2020-02-19T10:20:57Z.
+
+Procedure entry 14406: Dental care (regime/therapy) (SNOMED 225362009); began 2020-02-19T10:20:57Z; ended 2020-02-19T10:27:13Z.
+
+Procedure entry 14407: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2020-02-19T10:27:13Z; ended 2020-02-19T10:39:50Z.
+
+Procedure entry 14408: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2020-02-19T10:39:50Z; ended 2020-02-19T11:22:00Z.
+
+Procedure entry 14409: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2020-02-19T11:22:00Z; ended 2020-02-19T11:52:00Z.
+
+Procedure entry 14410: Examination of gingivae (procedure) (SNOMED 274788003); began 2020-02-19T11:22:00Z; ended 2020-02-19T12:17:40Z.
+
+Procedure entry 14411: Oral health education (procedure) (SNOMED 243085009); began 2020-02-19T12:17:40Z; ended 2020-02-19T12:31:59Z.

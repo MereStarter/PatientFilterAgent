@@ -1,0 +1,1123 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-820a-da1da030765c began 2017-04-16T20:55:45Z; class: inpatient; recorded as Patient transfer to intensive care unit (procedure) (SNOMED code 397821002).
+
+Encounter ended 2017-04-24T02:56:55Z.
+
+Recorded reason: History of coronary artery bypass grafting (situation) (code 399261000).
+
+Procedures
+
+Procedure entry 10663: Removal of endotracheal tube (procedure) (SNOMED 271280005); began 2017-04-16T20:55:45Z; ended 2017-04-16T21:25:51Z.
+
+Procedure entry 10666: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2017-04-16T21:25:51Z; ended 2017-04-16T22:10:02Z.
+
+Procedure entry 10667: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2017-04-16T22:10:02Z; ended 2017-04-16T22:40:02Z.
+
+Procedure entry 10668: Transfusion of packed red blood cells (procedure) (SNOMED 71493000); began 2017-04-16T22:10:02Z; ended 2017-04-16T22:25:02Z.
+
+Procedure entry 10669: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2017-04-17T22:10:02Z; ended 2017-04-17T22:50:32Z.
+
+Procedure entry 10670: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2017-04-17T22:50:32Z; ended 2017-04-17T23:20:32Z.
+
+Procedure entry 10671: Transfusion of packed red blood cells (procedure) (SNOMED 71493000); began 2017-04-17T22:50:32Z; ended 2017-04-17T23:05:32Z.
+
+Procedure entry 10672: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2017-04-18T22:50:32Z; ended 2017-04-18T23:32:39Z.
+
+Procedure entry 10673: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2017-04-18T23:32:39Z; ended 2017-04-19T00:02:39Z.
+
+Procedure entry 10674: Transfusion of packed red blood cells (procedure) (SNOMED 71493000); began 2017-04-18T23:32:39Z; ended 2017-04-18T23:47:39Z.
+
+Procedure entry 10675: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2017-04-19T23:32:39Z; ended 2017-04-20T00:22:16Z.
+
+Procedure entry 10676: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2017-04-20T00:22:16Z; ended 2017-04-20T00:52:16Z.
+
+Procedure entry 10677: Transfusion of packed red blood cells (procedure) (SNOMED 71493000); began 2017-04-20T00:22:16Z; ended 2017-04-20T00:37:16Z.
+
+Procedure entry 10678: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2017-04-21T00:22:16Z; ended 2017-04-21T01:10:37Z.
+
+Procedure entry 10679: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2017-04-21T01:10:37Z; ended 2017-04-21T01:40:37Z.
+
+Procedure entry 10680: Transfusion of packed red blood cells (procedure) (SNOMED 71493000); began 2017-04-21T01:10:37Z; ended 2017-04-21T01:25:37Z.
+
+Procedure entry 10681: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2017-04-22T01:10:37Z; ended 2017-04-22T01:53:30Z.
+
+Procedure entry 10682: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2017-04-22T01:53:30Z; ended 2017-04-22T02:23:30Z.
+
+Procedure entry 10683: Transfusion of packed red blood cells (procedure) (SNOMED 71493000); began 2017-04-22T01:53:30Z; ended 2017-04-22T02:08:30Z.
+
+Procedure entry 10684: Electrocardiographic procedure (procedure) (SNOMED 29303009); began 2017-04-23T01:53:30Z; ended 2017-04-23T02:41:55Z.
+
+Procedure entry 10685: Plain X-ray of chest (procedure) (SNOMED 399208008); began 2017-04-23T02:41:55Z; ended 2017-04-23T03:11:55Z.
+
+Procedure entry 10686: Transfusion of packed red blood cells (procedure) (SNOMED 71493000); began 2017-04-23T02:41:55Z; ended 2017-04-23T02:56:55Z.
+
+Procedure entry 10687: Discharge to ward (procedure) (SNOMED 306706006); began 2017-04-24T02:41:55Z; ended 2017-04-24T02:56:55Z.
+
+Observations and measurements
+
+Observation entry 43432 on 2017-04-16: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 8.3 10*3/uL; type numeric; parsed numeric 8.3; category laboratory.
+
+Observation entry 43433 on 2017-04-16: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.3 10*6/uL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 43434 on 2017-04-16: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 11.9 g/dL; type numeric; parsed numeric 11.9; category laboratory.
+
+Observation entry 43435 on 2017-04-16: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 34.5 %; type numeric; parsed numeric 34.5; category laboratory.
+
+Observation entry 43436 on 2017-04-16: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 91.2 fL; type numeric; parsed numeric 91.2; category laboratory.
+
+Observation entry 43437 on 2017-04-16: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.8 pg; type numeric; parsed numeric 27.8; category laboratory.
+
+Observation entry 43438 on 2017-04-16: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.8 g/dL; type numeric; parsed numeric 33.8; category laboratory.
+
+Observation entry 43439 on 2017-04-16: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 15.4 %; type numeric; parsed numeric 15.4; category laboratory.
+
+Observation entry 43440 on 2017-04-16: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 205.5 10*3/uL; type numeric; parsed numeric 205.5; category laboratory.
+
+Observation entry 43441 on 2017-04-16: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43442 on 2017-04-16: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43443 on 2017-04-16: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 3.0 mg/dL; type numeric; parsed numeric 3.0; category laboratory.
+
+Observation entry 43444 on 2017-04-16: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43445 on 2017-04-16: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43446 on 2017-04-16: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43447 on 2017-04-16: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43448 on 2017-04-16: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43449 on 2017-04-16: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 7.2 mL/min; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 43450 on 2017-04-16: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 8.5 g/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43451 on 2017-04-16: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.9 g/dL; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 43452 on 2017-04-16: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 11.0 mg/dL; type numeric; parsed numeric 11.0; category laboratory.
+
+Observation entry 43453 on 2017-04-16: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 79.3 U/L; type numeric; parsed numeric 79.3; category laboratory.
+
+Observation entry 43454 on 2017-04-16: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 42.0 U/L; type numeric; parsed numeric 42.0; category laboratory.
+
+Observation entry 43455 on 2017-04-16: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 14.8 U/L; type numeric; parsed numeric 14.8; category laboratory.
+
+Observation entry 43456 on 2017-04-16: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 43457 on 2017-04-16: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.7 mg/dL; type numeric; parsed numeric 2.7; category laboratory.
+
+Observation entry 43458 on 2017-04-16: Prothrombin time (PT) (LOINC 5902-2) = 9.5 s; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 43459 on 2017-04-16: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.1 {INR}; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 43460 on 2017-04-16: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 36.5 s; type numeric; parsed numeric 36.5; category laboratory.
+
+Observation entry 43461 on 2017-04-16: pH of Arterial blood (LOINC 2744-1) = 7.0 [pH]; type numeric; parsed numeric 7.0; category laboratory.
+
+Observation entry 43462 on 2017-04-16: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 38.7 mm[Hg]; type numeric; parsed numeric 38.7; category laboratory.
+
+Observation entry 43463 on 2017-04-16: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 93.6 mm[Hg]; type numeric; parsed numeric 93.6; category laboratory.
+
+Observation entry 43464 on 2017-04-16: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 24.1 mmol/L; type numeric; parsed numeric 24.1; category laboratory.
+
+Observation entry 43465 on 2017-04-16: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43466 on 2017-04-16: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43467 on 2017-04-16: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43468 on 2017-04-16: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43469 on 2017-04-16: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43470 on 2017-04-17: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.4 10*3/uL; type numeric; parsed numeric 6.4; category laboratory.
+
+Observation entry 43471 on 2017-04-17: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.5 10*6/uL; type numeric; parsed numeric 5.5; category laboratory.
+
+Observation entry 43472 on 2017-04-17: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.8 g/dL; type numeric; parsed numeric 13.8; category laboratory.
+
+Observation entry 43473 on 2017-04-17: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 36.3 %; type numeric; parsed numeric 36.3; category laboratory.
+
+Observation entry 43474 on 2017-04-17: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 87.6 fL; type numeric; parsed numeric 87.6; category laboratory.
+
+Observation entry 43475 on 2017-04-17: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.5 pg; type numeric; parsed numeric 29.5; category laboratory.
+
+Observation entry 43476 on 2017-04-17: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 32.7 g/dL; type numeric; parsed numeric 32.7; category laboratory.
+
+Observation entry 43477 on 2017-04-17: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 14.8 %; type numeric; parsed numeric 14.8; category laboratory.
+
+Observation entry 43478 on 2017-04-17: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 304.3 10*3/uL; type numeric; parsed numeric 304.3; category laboratory.
+
+Observation entry 43479 on 2017-04-17: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43480 on 2017-04-17: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43481 on 2017-04-17: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.8 mg/dL; type numeric; parsed numeric 2.8; category laboratory.
+
+Observation entry 43482 on 2017-04-17: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43483 on 2017-04-17: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43484 on 2017-04-17: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43485 on 2017-04-17: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43486 on 2017-04-17: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43487 on 2017-04-17: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 7.8 mL/min; type numeric; parsed numeric 7.8; category laboratory.
+
+Observation entry 43488 on 2017-04-17: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.3 g/dL; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 43489 on 2017-04-17: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.4 g/dL; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43490 on 2017-04-17: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 8.9 mg/dL; type numeric; parsed numeric 8.9; category laboratory.
+
+Observation entry 43491 on 2017-04-17: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 57.5 U/L; type numeric; parsed numeric 57.5; category laboratory.
+
+Observation entry 43492 on 2017-04-17: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 29.1 U/L; type numeric; parsed numeric 29.1; category laboratory.
+
+Observation entry 43493 on 2017-04-17: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 28.7 U/L; type numeric; parsed numeric 28.7; category laboratory.
+
+Observation entry 43494 on 2017-04-17: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.1 mg/dL; type numeric; parsed numeric 2.1; category laboratory.
+
+Observation entry 43495 on 2017-04-17: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 4.0 mg/dL; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 43496 on 2017-04-17: Prothrombin time (PT) (LOINC 5902-2) = 11.2 s; type numeric; parsed numeric 11.2; category laboratory.
+
+Observation entry 43497 on 2017-04-17: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 0.9 {INR}; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 43498 on 2017-04-17: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 37.7 s; type numeric; parsed numeric 37.7; category laboratory.
+
+Observation entry 43499 on 2017-04-17: pH of Arterial blood (LOINC 2744-1) = 7.2 [pH]; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 43500 on 2017-04-17: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 38.2 mm[Hg]; type numeric; parsed numeric 38.2; category laboratory.
+
+Observation entry 43501 on 2017-04-17: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 83.1 mm[Hg]; type numeric; parsed numeric 83.1; category laboratory.
+
+Observation entry 43502 on 2017-04-17: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 24.7 mmol/L; type numeric; parsed numeric 24.7; category laboratory.
+
+Observation entry 43503 on 2017-04-17: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43504 on 2017-04-17: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43505 on 2017-04-17: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43506 on 2017-04-17: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43507 on 2017-04-17: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43508 on 2017-04-17: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 4.5 10*3/uL; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 43509 on 2017-04-17: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 3.8 10*6/uL; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 43510 on 2017-04-17: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 11.4 g/dL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 43511 on 2017-04-17: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 36.6 %; type numeric; parsed numeric 36.6; category laboratory.
+
+Observation entry 43512 on 2017-04-17: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 83.1 fL; type numeric; parsed numeric 83.1; category laboratory.
+
+Observation entry 43513 on 2017-04-17: MCH [Entitic mass] by Automated count (LOINC 785-6) = 30.2 pg; type numeric; parsed numeric 30.2; category laboratory.
+
+Observation entry 43514 on 2017-04-17: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.1 g/dL; type numeric; parsed numeric 33.1; category laboratory.
+
+Observation entry 43515 on 2017-04-17: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 12.5 %; type numeric; parsed numeric 12.5; category laboratory.
+
+Observation entry 43516 on 2017-04-17: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 420.4 10*3/uL; type numeric; parsed numeric 420.4; category laboratory.
+
+Observation entry 43517 on 2017-04-17: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43518 on 2017-04-17: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43519 on 2017-04-17: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.7 mg/dL; type numeric; parsed numeric 2.7; category laboratory.
+
+Observation entry 43520 on 2017-04-17: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43521 on 2017-04-17: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43522 on 2017-04-17: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43523 on 2017-04-17: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43524 on 2017-04-17: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43525 on 2017-04-17: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 12.0 mL/min; type numeric; parsed numeric 12.0; category laboratory.
+
+Observation entry 43526 on 2017-04-17: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 6.0 g/dL; type numeric; parsed numeric 6.0; category laboratory.
+
+Observation entry 43527 on 2017-04-17: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.9 g/dL; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 43528 on 2017-04-17: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 7.2 mg/dL; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 43529 on 2017-04-17: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 102.4 U/L; type numeric; parsed numeric 102.4; category laboratory.
+
+Observation entry 43530 on 2017-04-17: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 0.8 U/L; type numeric; parsed numeric 0.8; category laboratory.
+
+Observation entry 43531 on 2017-04-17: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 0.2 U/L; type numeric; parsed numeric 0.2; category laboratory.
+
+Observation entry 43532 on 2017-04-17: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.0 mg/dL; type numeric; parsed numeric 2.0; category laboratory.
+
+Observation entry 43533 on 2017-04-17: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 4.1 mg/dL; type numeric; parsed numeric 4.1; category laboratory.
+
+Observation entry 43534 on 2017-04-17: Prothrombin time (PT) (LOINC 5902-2) = 10.4 s; type numeric; parsed numeric 10.4; category laboratory.
+
+Observation entry 43535 on 2017-04-17: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.0 {INR}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 43536 on 2017-04-17: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 34.2 s; type numeric; parsed numeric 34.2; category laboratory.
+
+Observation entry 43537 on 2017-04-17: pH of Arterial blood (LOINC 2744-1) = 7.0 [pH]; type numeric; parsed numeric 7.0; category laboratory.
+
+Observation entry 43538 on 2017-04-17: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 36.7 mm[Hg]; type numeric; parsed numeric 36.7; category laboratory.
+
+Observation entry 43539 on 2017-04-17: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 93.3 mm[Hg]; type numeric; parsed numeric 93.3; category laboratory.
+
+Observation entry 43540 on 2017-04-17: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 26.9 mmol/L; type numeric; parsed numeric 26.9; category laboratory.
+
+Observation entry 43541 on 2017-04-17: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43542 on 2017-04-17: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43543 on 2017-04-17: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43544 on 2017-04-17: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43545 on 2017-04-17: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43546 on 2017-04-18: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.8 10*3/uL; type numeric; parsed numeric 6.8; category laboratory.
+
+Observation entry 43547 on 2017-04-18: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.3 10*6/uL; type numeric; parsed numeric 5.3; category laboratory.
+
+Observation entry 43548 on 2017-04-18: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 16.6 g/dL; type numeric; parsed numeric 16.6; category laboratory.
+
+Observation entry 43549 on 2017-04-18: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 48.7 %; type numeric; parsed numeric 48.7; category laboratory.
+
+Observation entry 43550 on 2017-04-18: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 79.7 fL; type numeric; parsed numeric 79.7; category laboratory.
+
+Observation entry 43551 on 2017-04-18: MCH [Entitic mass] by Automated count (LOINC 785-6) = 28.6 pg; type numeric; parsed numeric 28.6; category laboratory.
+
+Observation entry 43552 on 2017-04-18: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.7 g/dL; type numeric; parsed numeric 33.7; category laboratory.
+
+Observation entry 43553 on 2017-04-18: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 15.3 %; type numeric; parsed numeric 15.3; category laboratory.
+
+Observation entry 43554 on 2017-04-18: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 249.1 10*3/uL; type numeric; parsed numeric 249.1; category laboratory.
+
+Observation entry 43555 on 2017-04-18: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43556 on 2017-04-18: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43557 on 2017-04-18: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.9 mg/dL; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 43558 on 2017-04-18: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43559 on 2017-04-18: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43560 on 2017-04-18: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43561 on 2017-04-18: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43562 on 2017-04-18: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43563 on 2017-04-18: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 12.4 mL/min; type numeric; parsed numeric 12.4; category laboratory.
+
+Observation entry 43564 on 2017-04-18: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 8.2 g/dL; type numeric; parsed numeric 8.2; category laboratory.
+
+Observation entry 43565 on 2017-04-18: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.2 g/dL; type numeric; parsed numeric 4.2; category laboratory.
+
+Observation entry 43566 on 2017-04-18: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 6.1 mg/dL; type numeric; parsed numeric 6.1; category laboratory.
+
+Observation entry 43567 on 2017-04-18: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 113.6 U/L; type numeric; parsed numeric 113.6; category laboratory.
+
+Observation entry 43568 on 2017-04-18: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 16.5 U/L; type numeric; parsed numeric 16.5; category laboratory.
+
+Observation entry 43569 on 2017-04-18: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 39.3 U/L; type numeric; parsed numeric 39.3; category laboratory.
+
+Observation entry 43570 on 2017-04-18: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.2 mg/dL; type numeric; parsed numeric 2.2; category laboratory.
+
+Observation entry 43571 on 2017-04-18: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 3.6 mg/dL; type numeric; parsed numeric 3.6; category laboratory.
+
+Observation entry 43572 on 2017-04-18: Prothrombin time (PT) (LOINC 5902-2) = 10.9 s; type numeric; parsed numeric 10.9; category laboratory.
+
+Observation entry 43573 on 2017-04-18: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 0.9 {INR}; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 43574 on 2017-04-18: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 30.6 s; type numeric; parsed numeric 30.6; category laboratory.
+
+Observation entry 43575 on 2017-04-18: pH of Arterial blood (LOINC 2744-1) = 7.2 [pH]; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 43576 on 2017-04-18: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 43.8 mm[Hg]; type numeric; parsed numeric 43.8; category laboratory.
+
+Observation entry 43577 on 2017-04-18: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 89.5 mm[Hg]; type numeric; parsed numeric 89.5; category laboratory.
+
+Observation entry 43578 on 2017-04-18: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 23.4 mmol/L; type numeric; parsed numeric 23.4; category laboratory.
+
+Observation entry 43579 on 2017-04-18: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43580 on 2017-04-18: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43722 on 2017-04-18: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43723 on 2017-04-18: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43724 on 2017-04-18: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43725 on 2017-04-18: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 10.1 10*3/uL; type numeric; parsed numeric 10.1; category laboratory.
+
+Observation entry 43726 on 2017-04-18: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.6 10*6/uL; type numeric; parsed numeric 5.6; category laboratory.
+
+Observation entry 43727 on 2017-04-18: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.7 g/dL; type numeric; parsed numeric 14.7; category laboratory.
+
+Observation entry 43728 on 2017-04-18: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 46.0 %; type numeric; parsed numeric 46.0; category laboratory.
+
+Observation entry 43729 on 2017-04-18: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 95.3 fL; type numeric; parsed numeric 95.3; category laboratory.
+
+Observation entry 43730 on 2017-04-18: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.3 pg; type numeric; parsed numeric 27.3; category laboratory.
+
+Observation entry 43731 on 2017-04-18: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.0 g/dL; type numeric; parsed numeric 33.0; category laboratory.
+
+Observation entry 43732 on 2017-04-18: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 12.9 %; type numeric; parsed numeric 12.9; category laboratory.
+
+Observation entry 43733 on 2017-04-18: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 302.1 10*3/uL; type numeric; parsed numeric 302.1; category laboratory.
+
+Observation entry 43734 on 2017-04-18: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43735 on 2017-04-18: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43736 on 2017-04-18: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.7 mg/dL; type numeric; parsed numeric 2.7; category laboratory.
+
+Observation entry 43737 on 2017-04-18: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43738 on 2017-04-18: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43739 on 2017-04-18: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43740 on 2017-04-18: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43741 on 2017-04-18: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43742 on 2017-04-18: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 9.4 mL/min; type numeric; parsed numeric 9.4; category laboratory.
+
+Observation entry 43743 on 2017-04-18: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.3 g/dL; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 43744 on 2017-04-18: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.5 g/dL; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 43745 on 2017-04-18: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 8.1 mg/dL; type numeric; parsed numeric 8.1; category laboratory.
+
+Observation entry 43746 on 2017-04-18: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 45.6 U/L; type numeric; parsed numeric 45.6; category laboratory.
+
+Observation entry 43747 on 2017-04-18: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 18.7 U/L; type numeric; parsed numeric 18.7; category laboratory.
+
+Observation entry 43748 on 2017-04-18: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 5.1 U/L; type numeric; parsed numeric 5.1; category laboratory.
+
+Observation entry 43749 on 2017-04-18: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.3 mg/dL; type numeric; parsed numeric 2.3; category laboratory.
+
+Observation entry 43750 on 2017-04-18: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.7 mg/dL; type numeric; parsed numeric 2.7; category laboratory.
+
+Observation entry 43751 on 2017-04-18: Prothrombin time (PT) (LOINC 5902-2) = 9.3 s; type numeric; parsed numeric 9.3; category laboratory.
+
+Observation entry 43752 on 2017-04-18: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.2 {INR}; type numeric; parsed numeric 1.2; category laboratory.
+
+Observation entry 43753 on 2017-04-18: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 34.2 s; type numeric; parsed numeric 34.2; category laboratory.
+
+Observation entry 43754 on 2017-04-18: pH of Arterial blood (LOINC 2744-1) = 7.2 [pH]; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 43755 on 2017-04-18: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 37.9 mm[Hg]; type numeric; parsed numeric 37.9; category laboratory.
+
+Observation entry 43756 on 2017-04-18: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 95.4 mm[Hg]; type numeric; parsed numeric 95.4; category laboratory.
+
+Observation entry 43757 on 2017-04-18: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 23.9 mmol/L; type numeric; parsed numeric 23.9; category laboratory.
+
+Observation entry 43758 on 2017-04-18: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43759 on 2017-04-18: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43760 on 2017-04-18: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43761 on 2017-04-18: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43762 on 2017-04-18: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43763 on 2017-04-19: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 7.5 10*3/uL; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 43764 on 2017-04-19: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 3.8 10*6/uL; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 43765 on 2017-04-19: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.4 g/dL; type numeric; parsed numeric 13.4; category laboratory.
+
+Observation entry 43766 on 2017-04-19: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 41.9 %; type numeric; parsed numeric 41.9; category laboratory.
+
+Observation entry 43767 on 2017-04-19: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 91.2 fL; type numeric; parsed numeric 91.2; category laboratory.
+
+Observation entry 43768 on 2017-04-19: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.9 pg; type numeric; parsed numeric 27.9; category laboratory.
+
+Observation entry 43769 on 2017-04-19: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.2 g/dL; type numeric; parsed numeric 35.2; category laboratory.
+
+Observation entry 43770 on 2017-04-19: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 13.6 %; type numeric; parsed numeric 13.6; category laboratory.
+
+Observation entry 43771 on 2017-04-19: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 300.5 10*3/uL; type numeric; parsed numeric 300.5; category laboratory.
+
+Observation entry 43772 on 2017-04-19: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43773 on 2017-04-19: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43774 on 2017-04-19: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.8 mg/dL; type numeric; parsed numeric 2.8; category laboratory.
+
+Observation entry 43775 on 2017-04-19: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43776 on 2017-04-19: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43777 on 2017-04-19: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43778 on 2017-04-19: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43779 on 2017-04-19: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43780 on 2017-04-19: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 7.8 mL/min; type numeric; parsed numeric 7.8; category laboratory.
+
+Observation entry 43781 on 2017-04-19: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 8.2 g/dL; type numeric; parsed numeric 8.2; category laboratory.
+
+Observation entry 43782 on 2017-04-19: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.4 g/dL; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43783 on 2017-04-19: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 12.0 mg/dL; type numeric; parsed numeric 12.0; category laboratory.
+
+Observation entry 43784 on 2017-04-19: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 101.7 U/L; type numeric; parsed numeric 101.7; category laboratory.
+
+Observation entry 43785 on 2017-04-19: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 9.2 U/L; type numeric; parsed numeric 9.2; category laboratory.
+
+Observation entry 43786 on 2017-04-19: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 12.1 U/L; type numeric; parsed numeric 12.1; category laboratory.
+
+Observation entry 43787 on 2017-04-19: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.3 mg/dL; type numeric; parsed numeric 2.3; category laboratory.
+
+Observation entry 43788 on 2017-04-19: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 3.6 mg/dL; type numeric; parsed numeric 3.6; category laboratory.
+
+Observation entry 43789 on 2017-04-19: Prothrombin time (PT) (LOINC 5902-2) = 11.3 s; type numeric; parsed numeric 11.3; category laboratory.
+
+Observation entry 43790 on 2017-04-19: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 0.9 {INR}; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 43791 on 2017-04-19: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 35.0 s; type numeric; parsed numeric 35.0; category laboratory.
+
+Observation entry 43792 on 2017-04-19: pH of Arterial blood (LOINC 2744-1) = 6.8 [pH]; type numeric; parsed numeric 6.8; category laboratory.
+
+Observation entry 43793 on 2017-04-19: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 41.5 mm[Hg]; type numeric; parsed numeric 41.5; category laboratory.
+
+Observation entry 43794 on 2017-04-19: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 81.8 mm[Hg]; type numeric; parsed numeric 81.8; category laboratory.
+
+Observation entry 43795 on 2017-04-19: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 26.6 mmol/L; type numeric; parsed numeric 26.6; category laboratory.
+
+Observation entry 43796 on 2017-04-19: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43797 on 2017-04-19: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43798 on 2017-04-19: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43799 on 2017-04-19: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43800 on 2017-04-19: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43801 on 2017-04-19: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 7.8 10*3/uL; type numeric; parsed numeric 7.8; category laboratory.
+
+Observation entry 43802 on 2017-04-19: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.2 10*6/uL; type numeric; parsed numeric 4.2; category laboratory.
+
+Observation entry 43803 on 2017-04-19: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.4 g/dL; type numeric; parsed numeric 14.4; category laboratory.
+
+Observation entry 43804 on 2017-04-19: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 40.0 %; type numeric; parsed numeric 40.0; category laboratory.
+
+Observation entry 43805 on 2017-04-19: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 85.0 fL; type numeric; parsed numeric 85.0; category laboratory.
+
+Observation entry 43806 on 2017-04-19: MCH [Entitic mass] by Automated count (LOINC 785-6) = 28.1 pg; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 43807 on 2017-04-19: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.3 g/dL; type numeric; parsed numeric 34.3; category laboratory.
+
+Observation entry 43808 on 2017-04-19: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 12.8 %; type numeric; parsed numeric 12.8; category laboratory.
+
+Observation entry 43809 on 2017-04-19: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 170.5 10*3/uL; type numeric; parsed numeric 170.5; category laboratory.
+
+Observation entry 43810 on 2017-04-19: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43811 on 2017-04-19: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43812 on 2017-04-19: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.6 mg/dL; type numeric; parsed numeric 2.6; category laboratory.
+
+Observation entry 43813 on 2017-04-19: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43814 on 2017-04-19: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43815 on 2017-04-19: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43816 on 2017-04-19: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43817 on 2017-04-19: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43818 on 2017-04-19: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 7.5 mL/min; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 43819 on 2017-04-19: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 8.0 g/dL; type numeric; parsed numeric 8.0; category laboratory.
+
+Observation entry 43820 on 2017-04-19: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.3 g/dL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 43821 on 2017-04-19: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43822 on 2017-04-19: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 58.0 U/L; type numeric; parsed numeric 58.0; category laboratory.
+
+Observation entry 43823 on 2017-04-19: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 34.1 U/L; type numeric; parsed numeric 34.1; category laboratory.
+
+Observation entry 43824 on 2017-04-19: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 13.4 U/L; type numeric; parsed numeric 13.4; category laboratory.
+
+Observation entry 43825 on 2017-04-19: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.7 mg/dL; type numeric; parsed numeric 1.7; category laboratory.
+
+Observation entry 43826 on 2017-04-19: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.6 mg/dL; type numeric; parsed numeric 2.6; category laboratory.
+
+Observation entry 43827 on 2017-04-19: Prothrombin time (PT) (LOINC 5902-2) = 9.5 s; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 43828 on 2017-04-19: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 0.8 {INR}; type numeric; parsed numeric 0.8; category laboratory.
+
+Observation entry 43829 on 2017-04-19: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 37.8 s; type numeric; parsed numeric 37.8; category laboratory.
+
+Observation entry 43830 on 2017-04-19: pH of Arterial blood (LOINC 2744-1) = 7.1 [pH]; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 43831 on 2017-04-19: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 41.8 mm[Hg]; type numeric; parsed numeric 41.8; category laboratory.
+
+Observation entry 43832 on 2017-04-19: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 85.0 mm[Hg]; type numeric; parsed numeric 85.0; category laboratory.
+
+Observation entry 43833 on 2017-04-19: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 22.4 mmol/L; type numeric; parsed numeric 22.4; category laboratory.
+
+Observation entry 43834 on 2017-04-19: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43835 on 2017-04-19: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43836 on 2017-04-19: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43837 on 2017-04-19: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43838 on 2017-04-19: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43839 on 2017-04-20: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.5 10*3/uL; type numeric; parsed numeric 6.5; category laboratory.
+
+Observation entry 43840 on 2017-04-20: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.7 10*6/uL; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 43841 on 2017-04-20: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 11.5 g/dL; type numeric; parsed numeric 11.5; category laboratory.
+
+Observation entry 43842 on 2017-04-20: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 48.5 %; type numeric; parsed numeric 48.5; category laboratory.
+
+Observation entry 43843 on 2017-04-20: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 94.2 fL; type numeric; parsed numeric 94.2; category laboratory.
+
+Observation entry 43844 on 2017-04-20: MCH [Entitic mass] by Automated count (LOINC 785-6) = 31.5 pg; type numeric; parsed numeric 31.5; category laboratory.
+
+Observation entry 43845 on 2017-04-20: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 32.7 g/dL; type numeric; parsed numeric 32.7; category laboratory.
+
+Observation entry 43846 on 2017-04-20: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 14.6 %; type numeric; parsed numeric 14.6; category laboratory.
+
+Observation entry 43847 on 2017-04-20: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 381.3 10*3/uL; type numeric; parsed numeric 381.3; category laboratory.
+
+Observation entry 43848 on 2017-04-20: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 114.6 mg/dL; type numeric; parsed numeric 114.6; category laboratory.
+
+Observation entry 43849 on 2017-04-20: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 16.1 mg/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 43850 on 2017-04-20: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.9 mg/dL; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 43851 on 2017-04-20: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.5 mg/dL; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 43854 on 2017-04-20: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 136.5 mmol/L; type numeric; parsed numeric 136.5; category laboratory.
+
+Observation entry 43856 on 2017-04-20: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.4 mmol/L; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43858 on 2017-04-20: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 106.7 mmol/L; type numeric; parsed numeric 106.7; category laboratory.
+
+Observation entry 43861 on 2017-04-20: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 22.8 mmol/L; type numeric; parsed numeric 22.8; category laboratory.
+
+Observation entry 43863 on 2017-04-20: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 9.3 mL/min; type numeric; parsed numeric 9.3; category laboratory.
+
+Observation entry 43868 on 2017-04-20: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 6.6 g/dL; type numeric; parsed numeric 6.6; category laboratory.
+
+Observation entry 43871 on 2017-04-20: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 5.0 g/dL; type numeric; parsed numeric 5.0; category laboratory.
+
+Observation entry 43873 on 2017-04-20: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 6.2 mg/dL; type numeric; parsed numeric 6.2; category laboratory.
+
+Observation entry 43874 on 2017-04-20: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 111.1 U/L; type numeric; parsed numeric 111.1; category laboratory.
+
+Observation entry 43875 on 2017-04-20: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 29.4 U/L; type numeric; parsed numeric 29.4; category laboratory.
+
+Observation entry 43876 on 2017-04-20: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 5.2 U/L; type numeric; parsed numeric 5.2; category laboratory.
+
+Observation entry 43877 on 2017-04-20: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 43878 on 2017-04-20: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 4.5 mg/dL; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 43879 on 2017-04-20: Prothrombin time (PT) (LOINC 5902-2) = 9.3 s; type numeric; parsed numeric 9.3; category laboratory.
+
+Observation entry 43880 on 2017-04-20: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.1 {INR}; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 43881 on 2017-04-20: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 34.3 s; type numeric; parsed numeric 34.3; category laboratory.
+
+Observation entry 43882 on 2017-04-20: pH of Arterial blood (LOINC 2744-1) = 6.9 [pH]; type numeric; parsed numeric 6.9; category laboratory.
+
+Observation entry 43883 on 2017-04-20: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 35.6 mm[Hg]; type numeric; parsed numeric 35.6; category laboratory.
+
+Observation entry 43884 on 2017-04-20: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 82.9 mm[Hg]; type numeric; parsed numeric 82.9; category laboratory.
+
+Observation entry 43885 on 2017-04-20: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 26.3 mmol/L; type numeric; parsed numeric 26.3; category laboratory.
+
+Observation entry 43886 on 2017-04-20: Oxygen saturation in Arterial blood (LOINC 2708-6) = 98.0 %; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 43887 on 2017-04-20: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 222.2 mg/dL; type numeric; parsed numeric 222.2; category laboratory.
+
+Observation entry 43888 on 2017-04-20: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 178.3 mg/dL; type numeric; parsed numeric 178.3; category laboratory.
+
+Observation entry 43889 on 2017-04-20: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 138.8 mg/dL; type numeric; parsed numeric 138.8; category laboratory.
+
+Observation entry 43890 on 2017-04-20: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 47.8 mg/dL; type numeric; parsed numeric 47.8; category laboratory.
+
+Observation entry 43891 on 2017-04-21: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.4 10*3/uL; type numeric; parsed numeric 6.4; category laboratory.
+
+Observation entry 43892 on 2017-04-21: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.5 10*6/uL; type numeric; parsed numeric 5.5; category laboratory.
+
+Observation entry 43893 on 2017-04-21: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 15.4 g/dL; type numeric; parsed numeric 15.4; category laboratory.
+
+Observation entry 43894 on 2017-04-21: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 45.0 %; type numeric; parsed numeric 45.0; category laboratory.
+
+Observation entry 43895 on 2017-04-21: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 93.3 fL; type numeric; parsed numeric 93.3; category laboratory.
+
+Observation entry 43896 on 2017-04-21: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.4 pg; type numeric; parsed numeric 27.4; category laboratory.
+
+Observation entry 43897 on 2017-04-21: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.3 g/dL; type numeric; parsed numeric 35.3; category laboratory.
+
+Observation entry 43898 on 2017-04-21: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 12.6 %; type numeric; parsed numeric 12.6; category laboratory.
+
+Observation entry 43899 on 2017-04-21: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 234.4 10*3/uL; type numeric; parsed numeric 234.4; category laboratory.
+
+Observation entry 43900 on 2017-04-21: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 115.1 mg/dL; type numeric; parsed numeric 115.1; category laboratory.
+
+Observation entry 43901 on 2017-04-21: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 11.4 mg/dL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 43902 on 2017-04-21: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.8 mg/dL; type numeric; parsed numeric 2.8; category laboratory.
+
+Observation entry 43903 on 2017-04-21: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.6 mg/dL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 43904 on 2017-04-21: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 141.3 mmol/L; type numeric; parsed numeric 141.3; category laboratory.
+
+Observation entry 43905 on 2017-04-21: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 43906 on 2017-04-21: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 108.9 mmol/L; type numeric; parsed numeric 108.9; category laboratory.
+
+Observation entry 43907 on 2017-04-21: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 28.1 mmol/L; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 43908 on 2017-04-21: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 5.9 mL/min; type numeric; parsed numeric 5.9; category laboratory.
+
+Observation entry 43909 on 2017-04-21: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 8.0 g/dL; type numeric; parsed numeric 8.0; category laboratory.
+
+Observation entry 43910 on 2017-04-21: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.7 g/dL; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 43911 on 2017-04-21: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 6.0 mg/dL; type numeric; parsed numeric 6.0; category laboratory.
+
+Observation entry 43912 on 2017-04-21: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 94.6 U/L; type numeric; parsed numeric 94.6; category laboratory.
+
+Observation entry 43913 on 2017-04-21: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 23.0 U/L; type numeric; parsed numeric 23.0; category laboratory.
+
+Observation entry 43914 on 2017-04-21: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 33.4 U/L; type numeric; parsed numeric 33.4; category laboratory.
+
+Observation entry 43915 on 2017-04-21: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.6 mg/dL; type numeric; parsed numeric 1.6; category laboratory.
+
+Observation entry 43916 on 2017-04-21: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.9 mg/dL; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 43917 on 2017-04-21: Prothrombin time (PT) (LOINC 5902-2) = 9.2 s; type numeric; parsed numeric 9.2; category laboratory.
+
+Observation entry 43918 on 2017-04-21: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.0 {INR}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 43919 on 2017-04-21: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 31.5 s; type numeric; parsed numeric 31.5; category laboratory.
+
+Observation entry 43920 on 2017-04-21: pH of Arterial blood (LOINC 2744-1) = 6.9 [pH]; type numeric; parsed numeric 6.9; category laboratory.
+
+Observation entry 43921 on 2017-04-21: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 44.9 mm[Hg]; type numeric; parsed numeric 44.9; category laboratory.
+
+Observation entry 43922 on 2017-04-21: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 99.3 mm[Hg]; type numeric; parsed numeric 99.3; category laboratory.
+
+Observation entry 43923 on 2017-04-21: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 26.9 mmol/L; type numeric; parsed numeric 26.9; category laboratory.
+
+Observation entry 43924 on 2017-04-21: Oxygen saturation in Arterial blood (LOINC 2708-6) = 94.0 %; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 43925 on 2017-04-21: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 200.0 mg/dL; type numeric; parsed numeric 200.0; category laboratory.
+
+Observation entry 43926 on 2017-04-21: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 164.3 mg/dL; type numeric; parsed numeric 164.3; category laboratory.
+
+Observation entry 43927 on 2017-04-21: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 113.8 mg/dL; type numeric; parsed numeric 113.8; category laboratory.
+
+Observation entry 43928 on 2017-04-21: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 53.4 mg/dL; type numeric; parsed numeric 53.4; category laboratory.
+
+Observation entry 43929 on 2017-04-21: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 6.7 10*3/uL; type numeric; parsed numeric 6.7; category laboratory.
+
+Observation entry 43930 on 2017-04-21: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.1 10*6/uL; type numeric; parsed numeric 5.1; category laboratory.
+
+Observation entry 43931 on 2017-04-21: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.4 g/dL; type numeric; parsed numeric 14.4; category laboratory.
+
+Observation entry 43932 on 2017-04-21: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 39.4 %; type numeric; parsed numeric 39.4; category laboratory.
+
+Observation entry 43933 on 2017-04-21: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 83.5 fL; type numeric; parsed numeric 83.5; category laboratory.
+
+Observation entry 43934 on 2017-04-21: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.7 pg; type numeric; parsed numeric 29.7; category laboratory.
+
+Observation entry 43935 on 2017-04-21: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 32.7 g/dL; type numeric; parsed numeric 32.7; category laboratory.
+
+Observation entry 43936 on 2017-04-21: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 13.6 %; type numeric; parsed numeric 13.6; category laboratory.
+
+Observation entry 43937 on 2017-04-21: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 379.9 10*3/uL; type numeric; parsed numeric 379.9; category laboratory.
+
+Observation entry 43938 on 2017-04-21: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 115.1 mg/dL; type numeric; parsed numeric 115.1; category laboratory.
+
+Observation entry 43939 on 2017-04-21: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 11.4 mg/dL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 43940 on 2017-04-21: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.8 mg/dL; type numeric; parsed numeric 2.8; category laboratory.
+
+Observation entry 43941 on 2017-04-21: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.6 mg/dL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 43942 on 2017-04-21: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 141.3 mmol/L; type numeric; parsed numeric 141.3; category laboratory.
+
+Observation entry 43943 on 2017-04-21: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 43944 on 2017-04-21: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 108.9 mmol/L; type numeric; parsed numeric 108.9; category laboratory.
+
+Observation entry 43945 on 2017-04-21: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 28.1 mmol/L; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 43946 on 2017-04-21: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 6.4 mL/min; type numeric; parsed numeric 6.4; category laboratory.
+
+Observation entry 43947 on 2017-04-21: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 6.4 g/dL; type numeric; parsed numeric 6.4; category laboratory.
+
+Observation entry 43948 on 2017-04-21: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.4 g/dL; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 43949 on 2017-04-21: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 14.1 mg/dL; type numeric; parsed numeric 14.1; category laboratory.
+
+Observation entry 43950 on 2017-04-21: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 97.1 U/L; type numeric; parsed numeric 97.1; category laboratory.
+
+Observation entry 43951 on 2017-04-21: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 43.4 U/L; type numeric; parsed numeric 43.4; category laboratory.
+
+Observation entry 43952 on 2017-04-21: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 27.2 U/L; type numeric; parsed numeric 27.2; category laboratory.
+
+Observation entry 43953 on 2017-04-21: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.3 mg/dL; type numeric; parsed numeric 2.3; category laboratory.
+
+Observation entry 43954 on 2017-04-21: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 4.1 mg/dL; type numeric; parsed numeric 4.1; category laboratory.
+
+Observation entry 43955 on 2017-04-21: Prothrombin time (PT) (LOINC 5902-2) = 10.7 s; type numeric; parsed numeric 10.7; category laboratory.
+
+Observation entry 43956 on 2017-04-21: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.1 {INR}; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 43957 on 2017-04-21: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 38.3 s; type numeric; parsed numeric 38.3; category laboratory.
+
+Observation entry 43958 on 2017-04-21: pH of Arterial blood (LOINC 2744-1) = 7.3 [pH]; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 43959 on 2017-04-21: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 41.4 mm[Hg]; type numeric; parsed numeric 41.4; category laboratory.
+
+Observation entry 43960 on 2017-04-21: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 86.6 mm[Hg]; type numeric; parsed numeric 86.6; category laboratory.
+
+Observation entry 43961 on 2017-04-21: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 22.7 mmol/L; type numeric; parsed numeric 22.7; category laboratory.
+
+Observation entry 43962 on 2017-04-21: Oxygen saturation in Arterial blood (LOINC 2708-6) = 94.0 %; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 43963 on 2017-04-21: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 200.0 mg/dL; type numeric; parsed numeric 200.0; category laboratory.
+
+Observation entry 43964 on 2017-04-21: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 164.3 mg/dL; type numeric; parsed numeric 164.3; category laboratory.
+
+Observation entry 43965 on 2017-04-21: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 113.8 mg/dL; type numeric; parsed numeric 113.8; category laboratory.
+
+Observation entry 43966 on 2017-04-21: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 53.4 mg/dL; type numeric; parsed numeric 53.4; category laboratory.
+
+Observation entry 43967 on 2017-04-22: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 7.2 10*3/uL; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 43968 on 2017-04-22: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.0 10*6/uL; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 43969 on 2017-04-22: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.5 g/dL; type numeric; parsed numeric 13.5; category laboratory.
+
+Observation entry 43970 on 2017-04-22: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 36.9 %; type numeric; parsed numeric 36.9; category laboratory.
+
+Observation entry 43971 on 2017-04-22: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 85.9 fL; type numeric; parsed numeric 85.9; category laboratory.
+
+Observation entry 43972 on 2017-04-22: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.2 pg; type numeric; parsed numeric 29.2; category laboratory.
+
+Observation entry 43973 on 2017-04-22: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 31.7 g/dL; type numeric; parsed numeric 31.7; category laboratory.
+
+Observation entry 43974 on 2017-04-22: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 12.8 %; type numeric; parsed numeric 12.8; category laboratory.
+
+Observation entry 43975 on 2017-04-22: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 334.4 10*3/uL; type numeric; parsed numeric 334.4; category laboratory.
+
+Observation entry 43976 on 2017-04-22: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 115.1 mg/dL; type numeric; parsed numeric 115.1; category laboratory.
+
+Observation entry 43977 on 2017-04-22: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 11.4 mg/dL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 43978 on 2017-04-22: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.9 mg/dL; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 43979 on 2017-04-22: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.6 mg/dL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 43980 on 2017-04-22: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 141.3 mmol/L; type numeric; parsed numeric 141.3; category laboratory.
+
+Observation entry 43981 on 2017-04-22: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 43982 on 2017-04-22: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 108.9 mmol/L; type numeric; parsed numeric 108.9; category laboratory.
+
+Observation entry 43983 on 2017-04-22: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 28.1 mmol/L; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 43984 on 2017-04-22: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 10.2 mL/min; type numeric; parsed numeric 10.2; category laboratory.
+
+Observation entry 43985 on 2017-04-22: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.5 g/dL; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 43986 on 2017-04-22: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.1 g/dL; type numeric; parsed numeric 4.1; category laboratory.
+
+Observation entry 43987 on 2017-04-22: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 12.1 mg/dL; type numeric; parsed numeric 12.1; category laboratory.
+
+Observation entry 43988 on 2017-04-22: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 101.3 U/L; type numeric; parsed numeric 101.3; category laboratory.
+
+Observation entry 43989 on 2017-04-22: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 19.3 U/L; type numeric; parsed numeric 19.3; category laboratory.
+
+Observation entry 43990 on 2017-04-22: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 38.8 U/L; type numeric; parsed numeric 38.8; category laboratory.
+
+Observation entry 43991 on 2017-04-22: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.9 mg/dL; type numeric; parsed numeric 1.9; category laboratory.
+
+Observation entry 43992 on 2017-04-22: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.7 mg/dL; type numeric; parsed numeric 2.7; category laboratory.
+
+Observation entry 43993 on 2017-04-22: Prothrombin time (PT) (LOINC 5902-2) = 11.7 s; type numeric; parsed numeric 11.7; category laboratory.
+
+Observation entry 43994 on 2017-04-22: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.0 {INR}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 43995 on 2017-04-22: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 36.5 s; type numeric; parsed numeric 36.5; category laboratory.
+
+Observation entry 43996 on 2017-04-22: pH of Arterial blood (LOINC 2744-1) = 7.0 [pH]; type numeric; parsed numeric 7.0; category laboratory.
+
+Observation entry 43997 on 2017-04-22: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 38.7 mm[Hg]; type numeric; parsed numeric 38.7; category laboratory.
+
+Observation entry 43998 on 2017-04-22: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 98.8 mm[Hg]; type numeric; parsed numeric 98.8; category laboratory.
+
+Observation entry 43999 on 2017-04-22: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 25.9 mmol/L; type numeric; parsed numeric 25.9; category laboratory.
+
+Observation entry 44000 on 2017-04-22: Oxygen saturation in Arterial blood (LOINC 2708-6) = 94.0 %; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 44001 on 2017-04-22: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 200.0 mg/dL; type numeric; parsed numeric 200.0; category laboratory.
+
+Observation entry 44002 on 2017-04-22: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 164.3 mg/dL; type numeric; parsed numeric 164.3; category laboratory.
+
+Observation entry 44003 on 2017-04-22: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 113.8 mg/dL; type numeric; parsed numeric 113.8; category laboratory.
+
+Observation entry 44004 on 2017-04-22: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 53.4 mg/dL; type numeric; parsed numeric 53.4; category laboratory.
+
+Observation entry 44005 on 2017-04-22: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 4.1 10*3/uL; type numeric; parsed numeric 4.1; category laboratory.
+
+Observation entry 44006 on 2017-04-22: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.6 10*6/uL; type numeric; parsed numeric 4.6; category laboratory.
+
+Observation entry 44007 on 2017-04-22: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 16.1 g/dL; type numeric; parsed numeric 16.1; category laboratory.
+
+Observation entry 44008 on 2017-04-22: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 36.4 %; type numeric; parsed numeric 36.4; category laboratory.
+
+Observation entry 44009 on 2017-04-22: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 87.9 fL; type numeric; parsed numeric 87.9; category laboratory.
+
+Observation entry 44010 on 2017-04-22: MCH [Entitic mass] by Automated count (LOINC 785-6) = 27.7 pg; type numeric; parsed numeric 27.7; category laboratory.
+
+Observation entry 44011 on 2017-04-22: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 31.9 g/dL; type numeric; parsed numeric 31.9; category laboratory.
+
+Observation entry 44012 on 2017-04-22: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 13.6 %; type numeric; parsed numeric 13.6; category laboratory.
+
+Observation entry 44013 on 2017-04-22: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 367.6 10*3/uL; type numeric; parsed numeric 367.6; category laboratory.
+
+Observation entry 44014 on 2017-04-22: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 115.1 mg/dL; type numeric; parsed numeric 115.1; category laboratory.
+
+Observation entry 44015 on 2017-04-22: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 11.4 mg/dL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 44016 on 2017-04-22: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.9 mg/dL; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 44017 on 2017-04-22: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.6 mg/dL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 44018 on 2017-04-22: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 141.3 mmol/L; type numeric; parsed numeric 141.3; category laboratory.
+
+Observation entry 44019 on 2017-04-22: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 44020 on 2017-04-22: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 108.9 mmol/L; type numeric; parsed numeric 108.9; category laboratory.
+
+Observation entry 44021 on 2017-04-22: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 28.1 mmol/L; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 44022 on 2017-04-22: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 13.4 mL/min; type numeric; parsed numeric 13.4; category laboratory.
+
+Observation entry 44023 on 2017-04-22: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 8.1 g/dL; type numeric; parsed numeric 8.1; category laboratory.
+
+Observation entry 44024 on 2017-04-22: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.4 g/dL; type numeric; parsed numeric 4.4; category laboratory.
+
+Observation entry 44025 on 2017-04-22: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 6.6 mg/dL; type numeric; parsed numeric 6.6; category laboratory.
+
+Observation entry 44026 on 2017-04-22: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 81.6 U/L; type numeric; parsed numeric 81.6; category laboratory.
+
+Observation entry 44027 on 2017-04-22: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 35.2 U/L; type numeric; parsed numeric 35.2; category laboratory.
+
+Observation entry 44028 on 2017-04-22: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 22.9 U/L; type numeric; parsed numeric 22.9; category laboratory.
+
+Observation entry 44029 on 2017-04-22: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.3 mg/dL; type numeric; parsed numeric 2.3; category laboratory.
+
+Observation entry 44030 on 2017-04-22: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 2.5 mg/dL; type numeric; parsed numeric 2.5; category laboratory.
+
+Observation entry 44031 on 2017-04-22: Prothrombin time (PT) (LOINC 5902-2) = 11.7 s; type numeric; parsed numeric 11.7; category laboratory.
+
+Observation entry 44032 on 2017-04-22: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.1 {INR}; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 44033 on 2017-04-22: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 35.9 s; type numeric; parsed numeric 35.9; category laboratory.
+
+Observation entry 44034 on 2017-04-22: pH of Arterial blood (LOINC 2744-1) = 7.0 [pH]; type numeric; parsed numeric 7.0; category laboratory.
+
+Observation entry 44035 on 2017-04-22: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 38.3 mm[Hg]; type numeric; parsed numeric 38.3; category laboratory.
+
+Observation entry 44036 on 2017-04-22: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 81.4 mm[Hg]; type numeric; parsed numeric 81.4; category laboratory.
+
+Observation entry 44037 on 2017-04-22: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 23.2 mmol/L; type numeric; parsed numeric 23.2; category laboratory.
+
+Observation entry 44038 on 2017-04-22: Oxygen saturation in Arterial blood (LOINC 2708-6) = 94.0 %; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 44039 on 2017-04-22: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 200.0 mg/dL; type numeric; parsed numeric 200.0; category laboratory.
+
+Observation entry 44040 on 2017-04-22: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 164.3 mg/dL; type numeric; parsed numeric 164.3; category laboratory.
+
+Observation entry 44041 on 2017-04-22: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 113.8 mg/dL; type numeric; parsed numeric 113.8; category laboratory.
+
+Observation entry 44042 on 2017-04-22: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 53.4 mg/dL; type numeric; parsed numeric 53.4; category laboratory.
+
+Observation entry 44043 on 2017-04-23: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 9.7 10*3/uL; type numeric; parsed numeric 9.7; category laboratory.
+
+Observation entry 44044 on 2017-04-23: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 5.4 10*6/uL; type numeric; parsed numeric 5.4; category laboratory.
+
+Observation entry 44045 on 2017-04-23: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 13.8 g/dL; type numeric; parsed numeric 13.8; category laboratory.
+
+Observation entry 44046 on 2017-04-23: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 44.1 %; type numeric; parsed numeric 44.1; category laboratory.
+
+Observation entry 44047 on 2017-04-23: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 84.6 fL; type numeric; parsed numeric 84.6; category laboratory.
+
+Observation entry 44048 on 2017-04-23: MCH [Entitic mass] by Automated count (LOINC 785-6) = 32.8 pg; type numeric; parsed numeric 32.8; category laboratory.
+
+Observation entry 44049 on 2017-04-23: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 34.5 g/dL; type numeric; parsed numeric 34.5; category laboratory.
+
+Observation entry 44050 on 2017-04-23: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 12.6 %; type numeric; parsed numeric 12.6; category laboratory.
+
+Observation entry 44051 on 2017-04-23: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 425.8 10*3/uL; type numeric; parsed numeric 425.8; category laboratory.
+
+Observation entry 44052 on 2017-04-23: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 115.1 mg/dL; type numeric; parsed numeric 115.1; category laboratory.
+
+Observation entry 44053 on 2017-04-23: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 11.4 mg/dL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 44054 on 2017-04-23: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.8 mg/dL; type numeric; parsed numeric 2.8; category laboratory.
+
+Observation entry 44055 on 2017-04-23: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.6 mg/dL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 44056 on 2017-04-23: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 141.3 mmol/L; type numeric; parsed numeric 141.3; category laboratory.
+
+Observation entry 44057 on 2017-04-23: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 44058 on 2017-04-23: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 108.9 mmol/L; type numeric; parsed numeric 108.9; category laboratory.
+
+Observation entry 44059 on 2017-04-23: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 28.1 mmol/L; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 44060 on 2017-04-23: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 7.1 mL/min; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 44061 on 2017-04-23: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.1 g/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 44062 on 2017-04-23: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.7 g/dL; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 44063 on 2017-04-23: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 10.3 mg/dL; type numeric; parsed numeric 10.3; category laboratory.
+
+Observation entry 44064 on 2017-04-23: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 70.3 U/L; type numeric; parsed numeric 70.3; category laboratory.
+
+Observation entry 44065 on 2017-04-23: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 23.7 U/L; type numeric; parsed numeric 23.7; category laboratory.
+
+Observation entry 44066 on 2017-04-23: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 14.3 U/L; type numeric; parsed numeric 14.3; category laboratory.
+
+Observation entry 44067 on 2017-04-23: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 2.0 mg/dL; type numeric; parsed numeric 2.0; category laboratory.
+
+Observation entry 44068 on 2017-04-23: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 3.8 mg/dL; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 44069 on 2017-04-23: Prothrombin time (PT) (LOINC 5902-2) = 10.2 s; type numeric; parsed numeric 10.2; category laboratory.
+
+Observation entry 44070 on 2017-04-23: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.1 {INR}; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 44071 on 2017-04-23: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 29.1 s; type numeric; parsed numeric 29.1; category laboratory.
+
+Observation entry 44072 on 2017-04-23: pH of Arterial blood (LOINC 2744-1) = 7.2 [pH]; type numeric; parsed numeric 7.2; category laboratory.
+
+Observation entry 44073 on 2017-04-23: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 42.9 mm[Hg]; type numeric; parsed numeric 42.9; category laboratory.
+
+Observation entry 44074 on 2017-04-23: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 86.3 mm[Hg]; type numeric; parsed numeric 86.3; category laboratory.
+
+Observation entry 44075 on 2017-04-23: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 22.7 mmol/L; type numeric; parsed numeric 22.7; category laboratory.
+
+Observation entry 44076 on 2017-04-23: Oxygen saturation in Arterial blood (LOINC 2708-6) = 94.0 %; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 44077 on 2017-04-23: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 200.0 mg/dL; type numeric; parsed numeric 200.0; category laboratory.
+
+Observation entry 44078 on 2017-04-23: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 164.3 mg/dL; type numeric; parsed numeric 164.3; category laboratory.
+
+Observation entry 44079 on 2017-04-23: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 113.8 mg/dL; type numeric; parsed numeric 113.8; category laboratory.
+
+Observation entry 44080 on 2017-04-23: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 53.4 mg/dL; type numeric; parsed numeric 53.4; category laboratory.
+
+Observation entry 44081 on 2017-04-23: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 8.2 10*3/uL; type numeric; parsed numeric 8.2; category laboratory.
+
+Observation entry 44082 on 2017-04-23: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.0 10*6/uL; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 44083 on 2017-04-23: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 14.4 g/dL; type numeric; parsed numeric 14.4; category laboratory.
+
+Observation entry 44084 on 2017-04-23: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 44.9 %; type numeric; parsed numeric 44.9; category laboratory.
+
+Observation entry 44085 on 2017-04-23: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 82.8 fL; type numeric; parsed numeric 82.8; category laboratory.
+
+Observation entry 44086 on 2017-04-23: MCH [Entitic mass] by Automated count (LOINC 785-6) = 32.7 pg; type numeric; parsed numeric 32.7; category laboratory.
+
+Observation entry 44087 on 2017-04-23: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.3 g/dL; type numeric; parsed numeric 35.3; category laboratory.
+
+Observation entry 44088 on 2017-04-23: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 13.6 %; type numeric; parsed numeric 13.6; category laboratory.
+
+Observation entry 44089 on 2017-04-23: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 286.2 10*3/uL; type numeric; parsed numeric 286.2; category laboratory.
+
+Observation entry 44090 on 2017-04-23: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 115.1 mg/dL; type numeric; parsed numeric 115.1; category laboratory.
+
+Observation entry 44091 on 2017-04-23: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 11.4 mg/dL; type numeric; parsed numeric 11.4; category laboratory.
+
+Observation entry 44092 on 2017-04-23: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.6 mg/dL; type numeric; parsed numeric 2.6; category laboratory.
+
+Observation entry 44093 on 2017-04-23: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 9.6 mg/dL; type numeric; parsed numeric 9.6; category laboratory.
+
+Observation entry 44094 on 2017-04-23: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 141.3 mmol/L; type numeric; parsed numeric 141.3; category laboratory.
+
+Observation entry 44095 on 2017-04-23: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 44096 on 2017-04-23: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 108.9 mmol/L; type numeric; parsed numeric 108.9; category laboratory.
+
+Observation entry 44097 on 2017-04-23: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 28.1 mmol/L; type numeric; parsed numeric 28.1; category laboratory.
+
+Observation entry 44098 on 2017-04-23: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 8.5 mL/min; type numeric; parsed numeric 8.5; category laboratory.
+
+Observation entry 44099 on 2017-04-23: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.9 g/dL; type numeric; parsed numeric 7.9; category laboratory.
+
+Observation entry 44100 on 2017-04-23: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.3 g/dL; type numeric; parsed numeric 4.3; category laboratory.
+
+Observation entry 44101 on 2017-04-23: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 7.1 mg/dL; type numeric; parsed numeric 7.1; category laboratory.
+
+Observation entry 44102 on 2017-04-23: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 46.1 U/L; type numeric; parsed numeric 46.1; category laboratory.
+
+Observation entry 44103 on 2017-04-23: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 1.3 U/L; type numeric; parsed numeric 1.3; category laboratory.
+
+Observation entry 44104 on 2017-04-23: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 7.5 U/L; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 44105 on 2017-04-23: Magnesium [Mass/volume] in Serum or Plasma (LOINC 19123-9) = 1.8 mg/dL; type numeric; parsed numeric 1.8; category laboratory.
+
+Observation entry 44106 on 2017-04-23: Phosphate [Mass/volume] in Serum or Plasma (LOINC 2777-1) = 3.3 mg/dL; type numeric; parsed numeric 3.3; category laboratory.
+
+Observation entry 44107 on 2017-04-23: Prothrombin time (PT) (LOINC 5902-2) = 9.1 s; type numeric; parsed numeric 9.1; category laboratory.
+
+Observation entry 44108 on 2017-04-23: INR in Platelet poor plasma by Coagulation assay (LOINC 6301-6) = 1.1 {INR}; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 44109 on 2017-04-23: aPTT in Blood by Coagulation assay (LOINC 3173-2) = 35.8 s; type numeric; parsed numeric 35.8; category laboratory.
+
+Observation entry 44110 on 2017-04-23: pH of Arterial blood (LOINC 2744-1) = 7.3 [pH]; type numeric; parsed numeric 7.3; category laboratory.
+
+Observation entry 44111 on 2017-04-23: Carbon dioxide [Partial pressure] in Arterial blood (LOINC 2019-8) = 41.1 mm[Hg]; type numeric; parsed numeric 41.1; category laboratory.
+
+Observation entry 44112 on 2017-04-23: Oxygen [Partial pressure] in Arterial blood (LOINC 2703-7) = 86.9 mm[Hg]; type numeric; parsed numeric 86.9; category laboratory.
+
+Observation entry 44113 on 2017-04-23: Bicarbonate [Moles/volume] in Arterial blood (LOINC 1960-4) = 26.0 mmol/L; type numeric; parsed numeric 26.0; category laboratory.
+
+Observation entry 44114 on 2017-04-23: Oxygen saturation in Arterial blood (LOINC 2708-6) = 94.0 %; type numeric; parsed numeric 94.0; category vital-signs.
+
+Observation entry 44115 on 2017-04-23: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 200.0 mg/dL; type numeric; parsed numeric 200.0; category laboratory.
+
+Observation entry 44116 on 2017-04-23: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 164.3 mg/dL; type numeric; parsed numeric 164.3; category laboratory.
+
+Observation entry 44117 on 2017-04-23: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 113.8 mg/dL; type numeric; parsed numeric 113.8; category laboratory.
+
+Observation entry 44118 on 2017-04-23: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 53.4 mg/dL; type numeric; parsed numeric 53.4; category laboratory.

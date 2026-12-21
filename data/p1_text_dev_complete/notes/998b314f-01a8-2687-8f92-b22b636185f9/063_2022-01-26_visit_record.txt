@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-8111-c3f91b121705 began 2022-01-26T06:03:41Z; class: ambulatory; recorded as Follow-up encounter (procedure) (SNOMED code 390906007).
+
+Encounter ended 2022-01-26T06:49:07Z.
+
+Recorded reason: Loss of teeth (disorder) (code 37320007).
+
+Procedures
+
+Procedure entry 12546: Fitting of denture (procedure) (SNOMED 1269321004); began 2022-01-26T06:03:41Z; ended 2022-01-26T06:49:07Z.

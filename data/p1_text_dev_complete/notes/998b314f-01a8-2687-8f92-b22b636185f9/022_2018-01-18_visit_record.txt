@@ -1,0 +1,37 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-8a7a-5de3341eef9d began 2018-01-18T23:46:26Z; class: snf; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2018-01-24T00:01:26Z.
+
+Recorded reason: Patient transfer to skilled nursing facility (procedure) (code 25675004).
+
+Procedures
+
+Procedure entry 10822: History AND physical examination (procedure) (SNOMED 63332003); began 2018-01-18T23:46:26Z; ended 2018-01-19T00:01:26Z.
+
+Procedure entry 10823: Initial patient assessment (procedure) (SNOMED 315639002); began 2018-01-18T23:46:26Z; ended 2018-01-19T00:01:26Z.
+
+Procedure entry 10824: Development of individualized plan of care (procedure) (SNOMED 370789001); began 2018-01-18T23:46:26Z; ended 2018-01-19T00:01:26Z.
+
+Procedure entry 10825: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2018-01-18T23:46:26Z; ended 2018-01-19T00:01:26Z.
+
+Procedure entry 10826: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2018-01-19T23:46:26Z; ended 2018-01-20T00:01:26Z.
+
+Procedure entry 10827: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2018-01-20T23:46:26Z; ended 2018-01-21T00:01:26Z.
+
+Procedure entry 10828: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2018-01-20T23:46:26Z; ended 2018-01-21T00:01:26Z.
+
+Procedure entry 10829: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2018-01-21T23:46:26Z; ended 2018-01-22T00:01:26Z.
+
+Procedure entry 10830: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2018-01-21T23:46:26Z; ended 2018-01-22T00:01:26Z.
+
+Procedure entry 10831: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2018-01-22T23:46:26Z; ended 2018-01-23T00:01:26Z.
+
+Procedure entry 10832: Physical therapy procedure (regime/therapy) (SNOMED 91251008); began 2018-01-22T23:46:26Z; ended 2018-01-23T00:01:26Z.
+
+Procedure entry 10833: Pre-discharge assessment (procedure) (SNOMED 225386006); began 2018-01-23T23:46:26Z; ended 2018-01-24T00:01:26Z.
+
+Procedure entry 10834: Discharge from hospital (procedure) (SNOMED 308283009); began 2018-01-23T23:46:26Z; ended 2018-01-24T00:01:26Z.

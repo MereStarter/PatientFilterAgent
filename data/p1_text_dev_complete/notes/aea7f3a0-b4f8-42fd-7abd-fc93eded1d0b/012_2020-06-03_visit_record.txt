@@ -1,0 +1,103 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-4620-093fe578ca68 began 2020-06-03T07:17:17Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2020-06-03T07:56:43Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5524: Medication review due (situation) (SNOMED 314529007); onset 2020-06-03; 2021-06-09.
+
+Diagnosis entry 5525: Not in labor force (finding) (SNOMED 741062008); onset 2020-06-03; 2021-06-09.
+
+Diagnosis entry 5526: Social isolation (finding) (SNOMED 422650009); onset 2020-06-03; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 22389: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2020-06-03T07:17:17Z; ended 2020-06-03T07:56:43Z.
+
+Procedure entry 22390: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2020-06-03T07:56:43Z; ended 2020-06-03T08:20:24Z.
+
+Procedure entry 22391: Depression screening (procedure) (SNOMED 171207006); began 2020-06-03T08:20:24Z; ended 2020-06-03T08:33:32Z.
+
+Procedure entry 22392: Depression screening (procedure) (SNOMED 171207006); began 2020-06-03T08:33:32Z; ended 2020-06-03T08:54:42Z.
+
+Procedure entry 22393: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2020-06-03T08:54:42Z; ended 2020-06-03T09:07:04Z.
+
+Procedure entry 22394: Screening for drug abuse (procedure) (SNOMED 713106006); began 2020-06-03T09:07:04Z; ended 2020-06-03T09:31:06Z.
+
+Observations and measurements
+
+Observation entry 89293 on 2020-06-03: Body Height (LOINC 8302-2) = 178.3 cm; type numeric; parsed numeric 178.3; category vital-signs.
+
+Observation entry 89294 on 2020-06-03: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 89295 on 2020-06-03: Body Weight (LOINC 29463-7) = 96.0 kg; type numeric; parsed numeric 96.0; category vital-signs.
+
+Observation entry 89296 on 2020-06-03: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 30.2 kg/m2; type numeric; parsed numeric 30.2; category vital-signs.
+
+Observation entry 89297 on 2020-06-03: Diastolic Blood Pressure (LOINC 8462-4) = 76.0 mm[Hg]; type numeric; parsed numeric 76.0; category vital-signs.
+
+Observation entry 89298 on 2020-06-03: Systolic Blood Pressure (LOINC 8480-6) = 97.0 mm[Hg]; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 89299 on 2020-06-03: Heart rate (LOINC 8867-4) = 97.0 /min; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 89300 on 2020-06-03: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 89301 on 2020-06-03: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 89302 on 2020-06-03: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 89303 on 2020-06-03: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 89304 on 2020-06-03: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 89305 on 2020-06-03: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 89306 on 2020-06-03: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 89307 on 2020-06-03: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 89308 on 2020-06-03: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 89309 on 2020-06-03: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Utilities; type text; category survey.
+
+Observation entry 89310 on 2020-06-03: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 21261 /a; type text; category survey.
+
+Observation entry 89312 on 2020-06-03: Employment status - current (LOINC 67875-5) = Otherwise unemployed but not seeking work (ex: student retired disabled unpaid primary care giver); type text; category survey.
+
+Observation entry 89313 on 2020-06-03: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 89314 on 2020-06-03: Address (LOINC 56799-0) = 189 Cremin Bridge Apt 85; type text; category survey.
+
+Observation entry 89315 on 2020-06-03: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 89316 on 2020-06-03: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 89317 on 2020-06-03: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 89318 on 2020-06-03: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 89319 on 2020-06-03: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 89320 on 2020-06-03: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 89321 on 2020-06-03: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 89322 on 2020-06-03: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 89323 on 2020-06-03: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 59.0 {#}; type numeric; parsed numeric 59.0; category survey.
+
+Observation entry 89324 on 2020-06-03: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = High Risk (MFS Score 50+); type text; category survey.
+
+Observation entry 89325 on 2020-06-03: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 89326 on 2020-06-03: Total score [DAST-10] (LOINC 82667-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Immunizations
+
+Immunization entry 2570 on 2020-06-03: Influenza split virus trivalent PF (CVX 140).
+
+Immunization entry 2571 on 2020-06-03: pneumococcal polysaccharide vaccine 23 valent (CVX 33).

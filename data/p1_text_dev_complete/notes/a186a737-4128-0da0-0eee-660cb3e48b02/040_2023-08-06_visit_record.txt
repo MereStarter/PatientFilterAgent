@@ -1,0 +1,99 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-27c4-4fe98c8c1366 began 2023-08-06T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2023-08-06T14:34:47Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3444: Stress (finding) (SNOMED 73595000); onset 2023-08-06; 2024-04-28.
+
+Diagnosis entry 3445: Gingivitis (disorder) (SNOMED 66383009); onset 2023-08-06; 2023-08-21.
+
+Medication orders
+
+Medication order 2964: Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet] (RxNorm 1049625); started 2023-08-06T13:51:07Z; 2024-04-28T13:51:07Z.
+
+Medication order 2965: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2023-08-06T13:51:07Z; 2024-04-28T13:51:07Z.
+
+Procedures
+
+Procedure entry 13256: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-08-06T13:51:07Z; ended 2023-08-06T14:34:47Z.
+
+Procedure entry 13257: Assessment of anxiety (procedure) (SNOMED 710841007); began 2023-08-06T14:34:47Z; ended 2023-08-06T15:01:14Z.
+
+Procedure entry 13258: Depression screening (procedure) (SNOMED 171207006); began 2023-08-06T15:01:14Z; ended 2023-08-06T15:13:20Z.
+
+Procedure entry 13259: Depression screening (procedure) (SNOMED 171207006); began 2023-08-06T15:13:20Z; ended 2023-08-06T15:34:43Z.
+
+Procedure entry 13260: Patient referral for dental care (procedure) (SNOMED 103697008); began 2023-08-06T15:34:43Z; ended 2023-08-06T15:39:43Z.
+
+Observations and measurements
+
+Observation entry 54446 on 2023-08-06: Body Height (LOINC 8302-2) = 165.5 cm; type numeric; parsed numeric 165.5; category vital-signs.
+
+Observation entry 54447 on 2023-08-06: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 54448 on 2023-08-06: Body Weight (LOINC 29463-7) = 102.1 kg; type numeric; parsed numeric 102.1; category vital-signs.
+
+Observation entry 54449 on 2023-08-06: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 37.3 kg/m2; type numeric; parsed numeric 37.3; category vital-signs.
+
+Observation entry 54450 on 2023-08-06: Diastolic Blood Pressure (LOINC 8462-4) = 79.0 mm[Hg]; type numeric; parsed numeric 79.0; category vital-signs.
+
+Observation entry 54451 on 2023-08-06: Systolic Blood Pressure (LOINC 8480-6) = 131.0 mm[Hg]; type numeric; parsed numeric 131.0; category vital-signs.
+
+Observation entry 54452 on 2023-08-06: Heart rate (LOINC 8867-4) = 69.0 /min; type numeric; parsed numeric 69.0; category vital-signs.
+
+Observation entry 54453 on 2023-08-06: Respiratory rate (LOINC 9279-1) = 16.0 /min; type numeric; parsed numeric 16.0; category vital-signs.
+
+Observation entry 54454 on 2023-08-06: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 54455 on 2023-08-06: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 54456 on 2023-08-06: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 54457 on 2023-08-06: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 54458 on 2023-08-06: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 54459 on 2023-08-06: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 54460 on 2023-08-06: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 54461 on 2023-08-06: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 54462 on 2023-08-06: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 54463 on 2023-08-06: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 126958 /a; type text; category survey.
+
+Observation entry 54465 on 2023-08-06: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 54466 on 2023-08-06: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 54467 on 2023-08-06: Address (LOINC 56799-0) = 761 Yost Gardens; type text; category survey.
+
+Observation entry 54468 on 2023-08-06: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 54469 on 2023-08-06: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 54470 on 2023-08-06: How many people are living or staying at this address [#] (LOINC 63512-8) = 3.0 {#}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 54471 on 2023-08-06: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 54472 on 2023-08-06: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 54473 on 2023-08-06: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 54474 on 2023-08-06: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 54475 on 2023-08-06: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 54476 on 2023-08-06: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 5.0 {score}; type numeric; parsed numeric 5.0; category survey.
+
+Observation entry 54477 on 2023-08-06: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1767 on 2023-08-06: Influenza split virus trivalent PF (CVX 140).

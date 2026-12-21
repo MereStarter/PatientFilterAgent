@@ -1,0 +1,35 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-a699-f097bcc4feab began 2020-10-01T22:11:55Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2020-10-02T02:12:46Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 4422: Primary dental caries (disorder) (SNOMED 109570002); onset 2020-10-02; 2020-10-02.
+
+Medication orders
+
+Medication order 4008: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2020-10-02T01:30:45Z; 2020-10-02T01:30:45Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 17622: Dental consultation and report (procedure) (SNOMED 34043003); began 2020-10-01T22:11:55Z; ended 2020-10-01T22:40:25Z.
+
+Procedure entry 17623: Dental care (regime/therapy) (SNOMED 225362009); began 2020-10-01T22:40:25Z; ended 2020-10-01T22:57:29Z.
+
+Procedure entry 17624: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2020-10-01T22:57:29Z; ended 2020-10-01T23:30:17Z.
+
+Procedure entry 17625: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2020-10-01T23:30:17Z; ended 2020-10-02T00:06:25Z.
+
+Procedure entry 17626: Examination of gingivae (procedure) (SNOMED 274788003); began 2020-10-02T00:06:25Z; ended 2020-10-02T00:53:53Z.
+
+Procedure entry 17627: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2020-10-02T00:53:53Z; ended 2020-10-02T01:30:45Z.
+
+Procedure entry 17628: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2020-10-02T01:30:45Z; ended 2020-10-02T01:53:44Z.
+
+Procedure entry 17629: Oral health education (procedure) (SNOMED 243085009); began 2020-10-02T01:53:44Z; ended 2020-10-02T02:12:46Z.

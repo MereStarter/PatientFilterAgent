@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-655a-363855859b92 began 2023-05-19T13:18:42Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2023-05-19T13:33:42Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1084: Medication review due (situation) (SNOMED 314529007); onset 2023-05-19; 2023-05-19.
+
+Procedures
+
+Procedure entry 4045: Medication reconciliation (procedure) (SNOMED 430193006); began 2023-05-19T13:18:42Z; ended 2023-05-19T13:33:42Z.

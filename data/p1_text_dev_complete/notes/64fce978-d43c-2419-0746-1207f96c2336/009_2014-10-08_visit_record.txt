@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-e2b5-3916816d7af1 began 2014-10-08T09:49:34Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2014-10-08T10:23:53Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3322: Metabolic syndrome X (disorder) (SNOMED 237602007); onset 2014-10-08; no end recorded by assessment date.

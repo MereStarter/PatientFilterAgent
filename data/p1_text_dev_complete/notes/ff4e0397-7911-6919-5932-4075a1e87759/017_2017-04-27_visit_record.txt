@@ -1,0 +1,35 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-3474-f62176b373fd began 2017-04-27T22:11:55Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2017-04-28T03:05:40Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 4407: Gingival disease (disorder) (SNOMED 18718003); onset 2017-04-28; 2017-04-28.
+
+Procedures
+
+Procedure entry 17522: Dental consultation and report (procedure) (SNOMED 34043003); began 2017-04-27T22:11:55Z; ended 2017-04-27T22:34:05Z.
+
+Procedure entry 17523: Dental care (regime/therapy) (SNOMED 225362009); began 2017-04-27T22:34:05Z; ended 2017-04-27T23:01:45Z.
+
+Procedure entry 17524: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2017-04-27T23:01:45Z; ended 2017-04-27T23:20:23Z.
+
+Procedure entry 17525: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2017-04-27T23:20:23Z; ended 2017-04-27T23:57:19Z.
+
+Procedure entry 17526: Examination of gingivae (procedure) (SNOMED 274788003); began 2017-04-27T23:57:19Z; ended 2017-04-28T00:40:30Z.
+
+Procedure entry 17527: Dental surgical procedure (procedure) (SNOMED 81733005); began 2017-04-28T00:40:30Z; ended 2017-04-28T00:48:21Z.
+
+Procedure entry 17528: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2017-04-28T00:48:21Z; ended 2017-04-28T01:26:32Z.
+
+Procedure entry 17529: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2017-04-28T01:26:32Z; ended 2017-04-28T01:46:30Z.
+
+Procedure entry 17530: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2017-04-28T01:46:30Z; ended 2017-04-28T02:53:27Z.
+
+Procedure entry 17531: Oral health education (procedure) (SNOMED 243085009); began 2017-04-28T02:53:27Z; ended 2017-04-28T03:05:40Z.

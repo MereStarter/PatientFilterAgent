@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-cc12-bd5e44ecb221 began 2013-03-21T22:11:55Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2013-03-21T23:11:55Z.
+
+Recorded diagnoses
+
+Diagnosis entry 4366: Prediabetes (finding) (SNOMED 714628002); onset 2013-03-22; no end recorded by assessment date.
+
+Diagnosis entry 4367: Anemia (disorder) (SNOMED 271737000); onset 2013-03-22; no end recorded by assessment date.
+
+Diagnosis entry 4368: Educated to high school level (finding) (SNOMED 473461003); onset 2013-03-22; no end recorded by assessment date.
+
+Diagnosis entry 4369: Limited social contact (finding) (SNOMED 423315002); onset 2013-03-22; 2026-10-23.

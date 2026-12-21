@@ -1,0 +1,15 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-c658-05fbd21ed867 began 2022-12-05T22:51:17Z; class: home; recorded as Home visit (procedure) (SNOMED code 439708006).
+
+Encounter ended 2022-12-05T23:06:17Z.
+
+Recorded reason: Transition from acute care to home-health care (finding) (code 1871000124103).
+
+Procedures
+
+Procedure entry 22481: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2022-12-05T22:51:17Z; ended 2022-12-05T23:06:17Z.
+
+Procedure entry 22482: Patient discharge (procedure) (SNOMED 58000006); began 2022-12-05T22:51:17Z; ended 2022-12-05T23:06:17Z.

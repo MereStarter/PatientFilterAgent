@@ -1,0 +1,91 @@
+ENCOUNTER RECORD
+
+Patient aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b. Date of birth: 1954-03-03. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter aea7f3a0-b4f8-42fd-e999-5317c9138e95 began 2023-06-21T07:17:17Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2023-06-21T07:54:47Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5553: Medication review due (situation) (SNOMED 314529007); onset 2023-06-21; 2024-06-26.
+
+Diagnosis entry 5554: Full-time employment (finding) (SNOMED 160903007); onset 2023-06-21; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 22488: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-06-21T07:17:17Z; ended 2023-06-21T07:54:47Z.
+
+Procedure entry 22489: Assessment of anxiety (procedure) (SNOMED 710841007); began 2023-06-21T07:54:47Z; ended 2023-06-21T08:18:56Z.
+
+Procedure entry 22490: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2023-06-21T08:18:56Z; ended 2023-06-21T08:30:10Z.
+
+Procedure entry 22491: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2023-06-21T08:30:10Z; ended 2023-06-21T08:52:39Z.
+
+Observations and measurements
+
+Observation entry 89622 on 2023-06-21: Body Height (LOINC 8302-2) = 178.3 cm; type numeric; parsed numeric 178.3; category vital-signs.
+
+Observation entry 89623 on 2023-06-21: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 89624 on 2023-06-21: Body Weight (LOINC 29463-7) = 96.0 kg; type numeric; parsed numeric 96.0; category vital-signs.
+
+Observation entry 89625 on 2023-06-21: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 30.2 kg/m2; type numeric; parsed numeric 30.2; category vital-signs.
+
+Observation entry 89626 on 2023-06-21: Diastolic Blood Pressure (LOINC 8462-4) = 78.0 mm[Hg]; type numeric; parsed numeric 78.0; category vital-signs.
+
+Observation entry 89627 on 2023-06-21: Systolic Blood Pressure (LOINC 8480-6) = 93.0 mm[Hg]; type numeric; parsed numeric 93.0; category vital-signs.
+
+Observation entry 89628 on 2023-06-21: Heart rate (LOINC 8867-4) = 71.0 /min; type numeric; parsed numeric 71.0; category vital-signs.
+
+Observation entry 89629 on 2023-06-21: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 89630 on 2023-06-21: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 89631 on 2023-06-21: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 89632 on 2023-06-21: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 89633 on 2023-06-21: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 89634 on 2023-06-21: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 89635 on 2023-06-21: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 89636 on 2023-06-21: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 89637 on 2023-06-21: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 89638 on 2023-06-21: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Food; type text; category survey.
+
+Observation entry 89639 on 2023-06-21: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 21261 /a; type text; category survey.
+
+Observation entry 89641 on 2023-06-21: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 89642 on 2023-06-21: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 89643 on 2023-06-21: Address (LOINC 56799-0) = 189 Cremin Bridge Apt 85; type text; category survey.
+
+Observation entry 89644 on 2023-06-21: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 89645 on 2023-06-21: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 89646 on 2023-06-21: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 89647 on 2023-06-21: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 89648 on 2023-06-21: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 89649 on 2023-06-21: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 89650 on 2023-06-21: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 89651 on 2023-06-21: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 89652 on 2023-06-21: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 89653 on 2023-06-21: Total score [AUDIT-C] (LOINC 75626-2) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 2580 on 2023-06-21: Influenza split virus trivalent PF (CVX 140).

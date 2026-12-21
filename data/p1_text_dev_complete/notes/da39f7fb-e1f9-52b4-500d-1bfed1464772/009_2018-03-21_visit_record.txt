@@ -1,0 +1,37 @@
+ENCOUNTER RECORD
+
+Patient da39f7fb-e1f9-52b4-500d-1bfed1464772. Date of birth: 1978-07-20. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter da39f7fb-e1f9-52b4-0893-06011de549ad began 2018-03-21T21:46:53Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2018-03-22T03:44:39Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 254: Gingival disease (disorder) (SNOMED 18718003); onset 2018-03-22; 2018-03-22.
+
+Procedures
+
+Procedure entry 870: Dental consultation and report (procedure) (SNOMED 34043003); began 2018-03-21T21:46:53Z; ended 2018-03-21T22:14:11Z.
+
+Procedure entry 871: Dental care (regime/therapy) (SNOMED 225362009); began 2018-03-21T22:14:11Z; ended 2018-03-21T22:31:49Z.
+
+Procedure entry 872: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2018-03-21T22:31:49Z; ended 2018-03-21T23:10:24Z.
+
+Procedure entry 873: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2018-03-21T23:10:24Z; ended 2018-03-21T23:40:21Z.
+
+Procedure entry 874: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2018-03-21T23:40:21Z; ended 2018-03-22T00:10:21Z.
+
+Procedure entry 875: Examination of gingivae (procedure) (SNOMED 274788003); began 2018-03-21T23:40:21Z; ended 2018-03-22T00:34:10Z.
+
+Procedure entry 876: Dental surgical procedure (procedure) (SNOMED 81733005); began 2018-03-22T00:34:10Z; ended 2018-03-22T00:49:52Z.
+
+Procedure entry 877: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2018-03-22T00:49:52Z; ended 2018-03-22T01:36:10Z.
+
+Procedure entry 878: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2018-03-22T01:36:10Z; ended 2018-03-22T02:34:24Z.
+
+Procedure entry 879: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2018-03-22T02:34:24Z; ended 2018-03-22T03:39:26Z.
+
+Procedure entry 880: Oral health education (procedure) (SNOMED 243085009); began 2018-03-22T03:39:26Z; ended 2018-03-22T03:44:39Z.

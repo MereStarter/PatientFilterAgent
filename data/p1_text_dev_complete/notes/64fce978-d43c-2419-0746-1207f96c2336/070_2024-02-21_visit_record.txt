@@ -1,0 +1,65 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-bf81-ad153cd01fb5 began 2024-02-21T11:13:34Z; class: snf; recorded as Hospital admission (procedure) (SNOMED code 32485007).
+
+Encounter ended 2024-03-08T11:28:34Z.
+
+Recorded reason: Patient transfer to skilled nursing facility (procedure) (code 25675004).
+
+Procedures
+
+Procedure entry 14967: History AND physical examination (procedure) (SNOMED 63332003); began 2024-02-21T11:13:34Z; ended 2024-02-21T11:28:34Z.
+
+Procedure entry 14968: Initial patient assessment (procedure) (SNOMED 315639002); began 2024-02-21T11:13:34Z; ended 2024-02-21T11:28:34Z.
+
+Procedure entry 14969: Development of individualized plan of care (procedure) (SNOMED 370789001); began 2024-02-21T11:13:34Z; ended 2024-02-21T11:28:34Z.
+
+Procedure entry 14970: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-21T11:13:34Z; ended 2024-02-21T11:28:34Z.
+
+Procedure entry 14971: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2024-02-21T11:13:34Z; ended 2024-02-21T11:28:34Z.
+
+Procedure entry 14972: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-22T11:13:34Z; ended 2024-02-22T11:28:34Z.
+
+Procedure entry 14973: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-23T11:13:34Z; ended 2024-02-23T11:28:34Z.
+
+Procedure entry 14974: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2024-02-23T11:13:34Z; ended 2024-02-23T11:28:34Z.
+
+Procedure entry 14975: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2024-02-23T11:13:34Z; ended 2024-02-23T11:28:34Z.
+
+Procedure entry 14976: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-24T11:13:34Z; ended 2024-02-24T11:28:34Z.
+
+Procedure entry 14977: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-25T11:13:34Z; ended 2024-02-25T11:28:34Z.
+
+Procedure entry 14978: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-26T11:13:34Z; ended 2024-02-26T11:28:34Z.
+
+Procedure entry 14979: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-27T11:13:34Z; ended 2024-02-27T11:28:34Z.
+
+Procedure entry 14980: Occupational therapy (regime/therapy) (SNOMED 84478008); began 2024-02-27T11:13:34Z; ended 2024-02-27T11:28:34Z.
+
+Procedure entry 14981: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2024-02-27T11:13:34Z; ended 2024-02-27T11:28:34Z.
+
+Procedure entry 14982: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-28T11:13:34Z; ended 2024-02-28T11:28:34Z.
+
+Procedure entry 14983: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-02-29T11:13:34Z; ended 2024-02-29T11:28:34Z.
+
+Procedure entry 14984: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-03-01T11:13:34Z; ended 2024-03-01T11:28:34Z.
+
+Procedure entry 14985: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-03-02T11:13:34Z; ended 2024-03-02T11:28:34Z.
+
+Procedure entry 14986: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-03-03T11:13:34Z; ended 2024-03-03T11:28:34Z.
+
+Procedure entry 14987: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-03-04T11:13:34Z; ended 2024-03-04T11:28:34Z.
+
+Procedure entry 14988: Professional / ancillary services care (regime/therapy) (SNOMED 409023009); began 2024-03-04T11:13:34Z; ended 2024-03-04T11:28:34Z.
+
+Procedure entry 14989: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-03-05T11:13:34Z; ended 2024-03-05T11:28:34Z.
+
+Procedure entry 14990: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-03-06T11:13:34Z; ended 2024-03-06T11:28:34Z.
+
+Procedure entry 14991: Nursing care/supplementary surveillance (regime/therapy) (SNOMED 410401003); began 2024-03-07T11:13:34Z; ended 2024-03-07T11:28:34Z.
+
+Procedure entry 14992: Pre-discharge assessment (procedure) (SNOMED 225386006); began 2024-03-08T11:13:34Z; ended 2024-03-08T11:28:34Z.
+
+Procedure entry 14993: Discharge from hospital (procedure) (SNOMED 308283009); began 2024-03-08T11:13:34Z; ended 2024-03-08T11:28:34Z.

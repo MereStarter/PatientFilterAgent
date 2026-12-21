@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-a210-c62d2aab0d68 began 2019-05-30T13:51:07Z; class: ambulatory; recorded as Prenatal visit (regime/therapy) (SNOMED code 424619006).
+
+Encounter ended 2019-05-30T14:06:07Z.
+
+Recorded reason: Normal pregnancy (finding) (code 72892002).
+
+Procedures
+
+Procedure entry 13038: Pregnancy termination care (regime/therapy) (SNOMED 386394001); began 2019-05-30T13:51:07Z; ended 2019-05-30T14:06:07Z.
+
+Procedure entry 13039: Physical examination procedure (procedure) (SNOMED 5880005); began 2019-05-30T13:51:07Z; ended 2019-05-30T14:06:07Z.
+
+Procedure entry 13040: Depression screening (procedure) (SNOMED 171207006); began 2019-05-30T13:51:07Z; ended 2019-05-30T14:06:07Z.

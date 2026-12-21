@@ -1,0 +1,199 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-8eb7-c6f3b7d9c5f0 began 2022-03-23T09:49:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2022-03-23T10:37:05Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3736: Part-time employment (finding) (SNOMED 160904001); onset 2022-03-23; 2022-10-19.
+
+Medication orders
+
+Medication order 3306: insulin isophane human 70 UNT/ML / insulin regular human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm 106892); started 2022-03-23T09:49:34Z; 2022-03-30T09:49:34Z; reason Prediabetes (finding) (code 714628002).
+
+Medication order 3307: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2022-03-23T09:49:34Z; 2022-03-30T09:49:34Z; reason Essential hypertension (disorder) (code 59621000).
+
+Medication order 3308: Alendronic acid 10 MG Oral Tablet (RxNorm 904419); started 2022-03-23T09:49:34Z; 2022-03-30T09:49:34Z; reason Osteoporosis (disorder) (code 64859006).
+
+Procedures
+
+Procedure entry 14674: Medication reconciliation (procedure) (SNOMED 430193006); began 2022-03-23T09:49:34Z; ended 2022-03-23T10:04:34Z.
+
+Procedure entry 14675: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2022-03-23T09:49:34Z; ended 2022-03-23T10:37:05Z.
+
+Procedure entry 14676: Assessment of anxiety (procedure) (SNOMED 710841007); began 2022-03-23T10:37:05Z; ended 2022-03-23T10:59:53Z.
+
+Procedure entry 14677: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2022-03-23T10:59:53Z; ended 2022-03-23T11:28:56Z.
+
+Procedure entry 14678: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2022-03-23T11:28:56Z; ended 2022-03-23T12:09:18Z.
+
+Procedure entry 14679: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2022-03-23T12:09:18Z; ended 2022-03-23T12:21:51Z.
+
+Procedure entry 14680: Screening for drug abuse (procedure) (SNOMED 713106006); began 2022-03-23T12:21:51Z; ended 2022-03-23T12:44:52Z.
+
+Observations and measurements
+
+Observation entry 60671 on 2022-03-23: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 87.8 mg/dL; type numeric; parsed numeric 87.8; category laboratory.
+
+Observation entry 60672 on 2022-03-23: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 18.1 mg/dL; type numeric; parsed numeric 18.1; category laboratory.
+
+Observation entry 60673 on 2022-03-23: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 1.8 mg/dL; type numeric; parsed numeric 1.8; category laboratory.
+
+Observation entry 60674 on 2022-03-23: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.7 mg/dL; type numeric; parsed numeric 8.7; category laboratory.
+
+Observation entry 60675 on 2022-03-23: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 137.2 mmol/L; type numeric; parsed numeric 137.2; category laboratory.
+
+Observation entry 60676 on 2022-03-23: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 60677 on 2022-03-23: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 103.9 mmol/L; type numeric; parsed numeric 103.9; category laboratory.
+
+Observation entry 60678 on 2022-03-23: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 26.8 mmol/L; type numeric; parsed numeric 26.8; category laboratory.
+
+Observation entry 60679 on 2022-03-23: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 79.1 mL/min/{1.73_m2}; type numeric; parsed numeric 79.1; category laboratory.
+
+Observation entry 60680 on 2022-03-23: Appearance of Urine (LOINC 5767-9) = Cloudy urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60681 on 2022-03-23: Odor of Urine (LOINC 34533-0) = Urine smell ammoniacal (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60682 on 2022-03-23: Clarity of Urine (LOINC 32167-9) = Translucent (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 60683 on 2022-03-23: Color of Urine (LOINC 5778-6) = Brown color (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 60684 on 2022-03-23: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 2.1 mg/dL; type numeric; parsed numeric 2.1; category laboratory.
+
+Observation entry 60685 on 2022-03-23: Glucose [Presence] in Urine by Test strip (LOINC 25428-4) = Urine glucose test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60686 on 2022-03-23: Bilirubin.total [Mass/volume] in Urine by Test strip (LOINC 20505-4) = 1.1 mg/dL; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 60687 on 2022-03-23: Bilirubin.total [Presence] in Urine by Test strip (LOINC 5770-3) = Finding of bilirubin in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60688 on 2022-03-23: Ketones [Mass/volume] in Urine by Test strip (LOINC 5797-6) = 7.7 mg/dL; type numeric; parsed numeric 7.7; category laboratory.
+
+Observation entry 60689 on 2022-03-23: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketone test = + (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60690 on 2022-03-23: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 60691 on 2022-03-23: pH of Urine by Test strip (LOINC 5803-2) = 6.7 pH; type numeric; parsed numeric 6.7; category laboratory.
+
+Observation entry 60692 on 2022-03-23: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 292.7 mg/dL; type numeric; parsed numeric 292.7; category laboratory.
+
+Observation entry 60693 on 2022-03-23: Protein [Presence] in Urine by Test strip (LOINC 20454-5) = Urine protein test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60694 on 2022-03-23: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60695 on 2022-03-23: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Blood not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60696 on 2022-03-23: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocytes not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 60697 on 2022-03-23: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 3.3 %; type numeric; parsed numeric 3.3; category laboratory.
+
+Observation entry 60698 on 2022-03-23: Body Height (LOINC 8302-2) = 164.5 cm; type numeric; parsed numeric 164.5; category vital-signs.
+
+Observation entry 60699 on 2022-03-23: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 60700 on 2022-03-23: Body Weight (LOINC 29463-7) = 74.4 kg; type numeric; parsed numeric 74.4; category vital-signs.
+
+Observation entry 60701 on 2022-03-23: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.5 kg/m2; type numeric; parsed numeric 27.5; category vital-signs.
+
+Observation entry 60702 on 2022-03-23: Diastolic Blood Pressure (LOINC 8462-4) = 95.0 mm[Hg]; type numeric; parsed numeric 95.0; category vital-signs.
+
+Observation entry 60703 on 2022-03-23: Systolic Blood Pressure (LOINC 8480-6) = 108.0 mm[Hg]; type numeric; parsed numeric 108.0; category vital-signs.
+
+Observation entry 60704 on 2022-03-23: Heart rate (LOINC 8867-4) = 70.0 /min; type numeric; parsed numeric 70.0; category vital-signs.
+
+Observation entry 60705 on 2022-03-23: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 60706 on 2022-03-23: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 87.8 mg/dL; type numeric; parsed numeric 87.8; category laboratory.
+
+Observation entry 60707 on 2022-03-23: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 18.1 mg/dL; type numeric; parsed numeric 18.1; category laboratory.
+
+Observation entry 60708 on 2022-03-23: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.2 mg/dL; type numeric; parsed numeric 1.2; category laboratory.
+
+Observation entry 60709 on 2022-03-23: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 8.7 mg/dL; type numeric; parsed numeric 8.7; category laboratory.
+
+Observation entry 60710 on 2022-03-23: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 137.2 mmol/L; type numeric; parsed numeric 137.2; category laboratory.
+
+Observation entry 60711 on 2022-03-23: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 60712 on 2022-03-23: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 103.9 mmol/L; type numeric; parsed numeric 103.9; category laboratory.
+
+Observation entry 60713 on 2022-03-23: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 26.8 mmol/L; type numeric; parsed numeric 26.8; category laboratory.
+
+Observation entry 60714 on 2022-03-23: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 3.9 10*3/uL; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 60715 on 2022-03-23: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.5 10*6/uL; type numeric; parsed numeric 4.5; category laboratory.
+
+Observation entry 60716 on 2022-03-23: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 15.6 g/dL; type numeric; parsed numeric 15.6; category laboratory.
+
+Observation entry 60717 on 2022-03-23: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 38.1 %; type numeric; parsed numeric 38.1; category laboratory.
+
+Observation entry 60718 on 2022-03-23: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 82.3 fL; type numeric; parsed numeric 82.3; category laboratory.
+
+Observation entry 60719 on 2022-03-23: MCH [Entitic mass] by Automated count (LOINC 785-6) = 29.6 pg; type numeric; parsed numeric 29.6; category laboratory.
+
+Observation entry 60720 on 2022-03-23: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 35.3 g/dL; type numeric; parsed numeric 35.3; category laboratory.
+
+Observation entry 60721 on 2022-03-23: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 44.6 fL; type numeric; parsed numeric 44.6; category laboratory.
+
+Observation entry 60722 on 2022-03-23: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 197.3 10*3/uL; type numeric; parsed numeric 197.3; category laboratory.
+
+Observation entry 60723 on 2022-03-23: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 13.4 fL; type numeric; parsed numeric 13.4; category laboratory.
+
+Observation entry 60724 on 2022-03-23: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 11.9 fL; type numeric; parsed numeric 11.9; category laboratory.
+
+Observation entry 60725 on 2022-03-23: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 50.0 mL/min/{1.73_m2}; type numeric; parsed numeric 50.0; category laboratory.
+
+Observation entry 60726 on 2022-03-23: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 60727 on 2022-03-23: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 60728 on 2022-03-23: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 60729 on 2022-03-23: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 60730 on 2022-03-23: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 60731 on 2022-03-23: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 60732 on 2022-03-23: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 60733 on 2022-03-23: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 60734 on 2022-03-23: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 60735 on 2022-03-23: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 10563 /a; type text; category survey.
+
+Observation entry 60737 on 2022-03-23: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 60738 on 2022-03-23: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 60739 on 2022-03-23: Address (LOINC 56799-0) = 492 Bode Lock; type text; category survey.
+
+Observation entry 60740 on 2022-03-23: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 60741 on 2022-03-23: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 60742 on 2022-03-23: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 60743 on 2022-03-23: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 60744 on 2022-03-23: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 60745 on 2022-03-23: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 60746 on 2022-03-23: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 60747 on 2022-03-23: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 60748 on 2022-03-23: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 8.0 {score}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 60749 on 2022-03-23: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 35.0 {#}; type numeric; parsed numeric 35.0; category survey.
+
+Observation entry 60750 on 2022-03-23: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = Moderate Risk (MFS Score 25 - 45); type text; category survey.
+
+Observation entry 60751 on 2022-03-23: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 60752 on 2022-03-23: Total score [DAST-10] (LOINC 82667-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.

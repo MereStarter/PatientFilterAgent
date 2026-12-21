@@ -1,0 +1,41 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-c9e0-10e9978c522e began 2025-06-03T00:24:18Z; class: ambulatory; recorded as Ophthalmic examination and evaluation (procedure) (SNOMED code 36228007).
+
+Encounter ended 2025-06-03T01:10:43Z.
+
+Medication orders
+
+Medication order 3770: tropicamide 5 MG/ML Ophthalmic Solution (RxNorm 313521); started 2025-06-03T00:28:18Z; 2025-06-03T00:28:18Z.
+
+Procedures
+
+Procedure entry 16780: Visual acuity testing (procedure) (SNOMED 16830007); began 2025-06-03T00:24:18Z; ended 2025-06-03T00:25:18Z.
+
+Procedure entry 16781: Intraocular pressure test (procedure) (SNOMED 252832004); began 2025-06-03T00:25:18Z; ended 2025-06-03T00:26:18Z.
+
+Procedure entry 16782: Ocular slit lamp examination (procedure) (SNOMED 55468007); began 2025-06-03T00:26:18Z; ended 2025-06-03T00:28:18Z.
+
+Procedure entry 16783: Indirect gonioscopy (procedure) (SNOMED 389153003); began 2025-06-03T00:28:18Z; ended 2025-06-03T00:38:18Z.
+
+Procedure entry 16784: Camera fundoscopy (procedure) (SNOMED 314971001); began 2025-06-03T00:38:18Z; ended 2025-06-03T01:08:18Z.
+
+Procedure entry 16785: Diabetic retinal eye exam (procedure) (SNOMED 722161008); began 2025-06-03T00:38:18Z; ended 2025-06-03T00:40:43Z.
+
+Procedure entry 16786: Optical coherence tomography of retina (procedure) (SNOMED 700070005); began 2025-06-03T00:40:43Z; ended 2025-06-03T01:10:43Z.
+
+Observations and measurements
+
+Observation entry 68305 on 2025-06-03: Left eye Intraocular pressure (LOINC 79893-4) = 16.0 mm[Hg]; type numeric; parsed numeric 16.0; category vital-signs.
+
+Observation entry 68306 on 2025-06-03: Right eye Intraocular pressure (LOINC 79892-6) = 16.0 mm[Hg]; type numeric; parsed numeric 16.0; category vital-signs.
+
+Observation entry 68308 on 2025-06-03: Study observation Left retina by OCT (LOINC 79819-9) = No abnormal findings {nominal}; type text; category imaging.
+
+Observation entry 68309 on 2025-06-03: Study observation Right retina by OCT (LOINC 79818-1) = No abnormal findings {nominal}; type text; category imaging.
+
+Observation entry 68311 on 2025-06-03: Left eye Diabetic retinopathy severity level by Ophthalmoscopy (LOINC 71490-7) = Severe non-proliferative retinopathy; type text; category exam.
+
+Observation entry 68312 on 2025-06-03: Right eye Diabetic retinopathy severity level by Ophthalmoscopy (LOINC 71491-5) = Severe non-proliferative retinopathy; type text; category exam.

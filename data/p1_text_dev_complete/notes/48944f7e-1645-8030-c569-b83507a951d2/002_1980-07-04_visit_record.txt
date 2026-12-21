@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-2599-6e774999c42e began 1980-07-04T16:24:03Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 1980-07-04T17:05:54Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2569: Received higher education (finding) (SNOMED 224299000); onset 1980-07-05; no end recorded by assessment date.

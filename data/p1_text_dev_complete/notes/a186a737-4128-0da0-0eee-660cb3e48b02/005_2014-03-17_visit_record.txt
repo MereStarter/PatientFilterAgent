@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-4557-c7b0ad1164f1 began 2014-03-17T08:51:07Z; class: ambulatory; recorded as Follow-up encounter (procedure) (SNOMED code 390906007).
+
+Encounter ended 2014-03-17T09:06:07Z.
+
+Recorded reason: Chronic pain (finding) (code 82423001).
+
+Medication orders
+
+Medication order 2781: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm 856987); started 2014-03-17T08:51:07Z; no end recorded by assessment date.

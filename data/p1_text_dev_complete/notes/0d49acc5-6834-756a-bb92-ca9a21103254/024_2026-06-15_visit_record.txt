@@ -1,0 +1,91 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-8c4d-d4942b392765 began 2026-06-15T19:54:26Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2026-06-15T20:29:28Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1612: Medication review due (situation) (SNOMED 314529007); onset 2026-06-16; no end recorded by assessment date.
+
+Diagnosis entry 1613: Unemployed (finding) (SNOMED 73438004); onset 2026-06-16; no end recorded by assessment date.
+
+Diagnosis entry 1614: Stress (finding) (SNOMED 73595000); onset 2026-06-16; no end recorded by assessment date.
+
+Procedures
+
+Procedure entry 6010: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2026-06-15T19:54:26Z; ended 2026-06-15T20:29:28Z.
+
+Procedure entry 6011: Assessment of anxiety (procedure) (SNOMED 710841007); began 2026-06-15T20:29:28Z; ended 2026-06-15T20:55:30Z.
+
+Procedure entry 6012: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2026-06-15T20:55:30Z; ended 2026-06-15T21:08:47Z.
+
+Procedure entry 6013: Screening for drug abuse (procedure) (SNOMED 713106006); began 2026-06-15T21:08:47Z; ended 2026-06-15T21:38:31Z.
+
+Observations and measurements
+
+Observation entry 21307 on 2026-06-15: Body Height (LOINC 8302-2) = 187.9 cm; type numeric; parsed numeric 187.9; category vital-signs.
+
+Observation entry 21308 on 2026-06-15: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 21309 on 2026-06-15: Body Weight (LOINC 29463-7) = 107.1 kg; type numeric; parsed numeric 107.1; category vital-signs.
+
+Observation entry 21310 on 2026-06-15: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 30.3 kg/m2; type numeric; parsed numeric 30.3; category vital-signs.
+
+Observation entry 21311 on 2026-06-15: Diastolic Blood Pressure (LOINC 8462-4) = 73.0 mm[Hg]; type numeric; parsed numeric 73.0; category vital-signs.
+
+Observation entry 21313 on 2026-06-15: Heart rate (LOINC 8867-4) = 84.0 /min; type numeric; parsed numeric 84.0; category vital-signs.
+
+Observation entry 21314 on 2026-06-15: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 21315 on 2026-06-15: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 21316 on 2026-06-15: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 21317 on 2026-06-15: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 21318 on 2026-06-15: Are you a refugee (LOINC 93027-1) = Yes; type text; category survey.
+
+Observation entry 21319 on 2026-06-15: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 21320 on 2026-06-15: Stress level (LOINC 93038-8) = Somewhat; type text; category survey.
+
+Observation entry 21321 on 2026-06-15: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 21322 on 2026-06-15: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 21323 on 2026-06-15: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Other; type text; category survey.
+
+Observation entry 21324 on 2026-06-15: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 43013 /a; type text; category survey.
+
+Observation entry 21326 on 2026-06-15: Employment status - current (LOINC 67875-5) = Unemployed; type text; category survey.
+
+Observation entry 21327 on 2026-06-15: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 21328 on 2026-06-15: Address (LOINC 56799-0) = 273 Mayer Crossing; type text; category survey.
+
+Observation entry 21329 on 2026-06-15: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 21330 on 2026-06-15: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 21331 on 2026-06-15: How many people are living or staying at this address [#] (LOINC 63512-8) = 2.0 {#}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 21332 on 2026-06-15: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 21333 on 2026-06-15: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 21334 on 2026-06-15: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 21335 on 2026-06-15: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 21336 on 2026-06-15: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 21337 on 2026-06-15: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 21338 on 2026-06-15: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1013 on 2026-06-15: Influenza split virus trivalent PF (CVX 140).

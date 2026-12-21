@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-3a36-f20ed9073858 began 2025-08-07T22:11:55Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2025-08-07T22:26:55Z.
+
+Medication orders
+
+Medication order 4070: budesonide 0.25 MG/ML Inhalation Suspension (RxNorm 351109); started 2025-08-07T22:11:55Z; 2025-10-16T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Medication order 4071: albuterol 0.83 MG/ML Inhalation Solution (RxNorm 630208); started 2025-08-07T22:11:55Z; 2025-10-16T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Observations and measurements
+
+Observation entry 72667 on 2025-08-07: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 5.9 %; type numeric; parsed numeric 5.9; category laboratory.

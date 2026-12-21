@@ -1,0 +1,119 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-1d62-edd60ece6476 began 2019-09-12T22:11:55Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2019-09-12T22:43:21Z.
+
+Recorded diagnoses
+
+Diagnosis entry 4415: Full-time employment (finding) (SNOMED 160903007); onset 2019-09-13; 2024-10-11.
+
+Diagnosis entry 4416: Severe anxiety (panic) (finding) (SNOMED 80583007); onset 2019-09-13; 2021-09-24.
+
+Diagnosis entry 4417: Gingivitis (disorder) (SNOMED 66383009); onset 2019-09-13; 2019-09-27.
+
+Medication orders
+
+Medication order 3989: budesonide 0.25 MG/ML Inhalation Suspension (RxNorm 351109); started 2019-09-12T22:11:55Z; 2020-09-17T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Medication order 3990: albuterol 0.83 MG/ML Inhalation Solution (RxNorm 630208); started 2019-09-12T22:11:55Z; 2020-09-17T22:11:55Z; reason Childhood asthma (disorder) (code 233678006).
+
+Procedures
+
+Procedure entry 17561: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2019-09-12T22:11:55Z; ended 2019-09-12T22:43:21Z.
+
+Procedure entry 17562: Assessment of anxiety (procedure) (SNOMED 710841007); began 2019-09-12T22:43:21Z; ended 2019-09-12T22:58:38Z.
+
+Procedure entry 17563: Depression screening (procedure) (SNOMED 171207006); began 2019-09-12T22:58:38Z; ended 2019-09-12T23:11:50Z.
+
+Procedure entry 17564: Depression screening (procedure) (SNOMED 171207006); began 2019-09-12T23:11:50Z; ended 2019-09-12T23:37:58Z.
+
+Procedure entry 17565: Patient referral for dental care (procedure) (SNOMED 103697008); began 2019-09-12T23:37:58Z; ended 2019-09-12T23:43:33Z.
+
+Observations and measurements
+
+Observation entry 71387 on 2019-09-12: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 5.8 %; type numeric; parsed numeric 5.8; category laboratory.
+
+Observation entry 71388 on 2019-09-12: Body Height (LOINC 8302-2) = 184.9 cm; type numeric; parsed numeric 184.9; category vital-signs.
+
+Observation entry 71389 on 2019-09-12: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 0.0 {score}; type numeric; parsed numeric 0.0; category vital-signs.
+
+Observation entry 71390 on 2019-09-12: Body Weight (LOINC 29463-7) = 79.9 kg; type numeric; parsed numeric 79.9; category vital-signs.
+
+Observation entry 71391 on 2019-09-12: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 23.4 kg/m2; type numeric; parsed numeric 23.4; category vital-signs.
+
+Observation entry 71392 on 2019-09-12: Diastolic Blood Pressure (LOINC 8462-4) = 69.0 mm[Hg]; type numeric; parsed numeric 69.0; category vital-signs.
+
+Observation entry 71393 on 2019-09-12: Systolic Blood Pressure (LOINC 8480-6) = 118.0 mm[Hg]; type numeric; parsed numeric 118.0; category vital-signs.
+
+Observation entry 71394 on 2019-09-12: Heart rate (LOINC 8867-4) = 67.0 /min; type numeric; parsed numeric 67.0; category vital-signs.
+
+Observation entry 71395 on 2019-09-12: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 71396 on 2019-09-12: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 77.5 mg/dL; type numeric; parsed numeric 77.5; category laboratory.
+
+Observation entry 71397 on 2019-09-12: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 7.7 mg/dL; type numeric; parsed numeric 7.7; category laboratory.
+
+Observation entry 71398 on 2019-09-12: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.3 mg/dL; type numeric; parsed numeric 1.3; category laboratory.
+
+Observation entry 71399 on 2019-09-12: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.0 mg/dL; type numeric; parsed numeric 9.0; category laboratory.
+
+Observation entry 71400 on 2019-09-12: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 138.1 mmol/L; type numeric; parsed numeric 138.1; category laboratory.
+
+Observation entry 71401 on 2019-09-12: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.9 mmol/L; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 71402 on 2019-09-12: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 103.6 mmol/L; type numeric; parsed numeric 103.6; category laboratory.
+
+Observation entry 71403 on 2019-09-12: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 24.5 mmol/L; type numeric; parsed numeric 24.5; category laboratory.
+
+Observation entry 71404 on 2019-09-12: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 71405 on 2019-09-12: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 71406 on 2019-09-12: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 71407 on 2019-09-12: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 71408 on 2019-09-12: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 71409 on 2019-09-12: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 71410 on 2019-09-12: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 71411 on 2019-09-12: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 71412 on 2019-09-12: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Utilities; type text; category survey.
+
+Observation entry 71413 on 2019-09-12: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 56741 /a; type text; category survey.
+
+Observation entry 71415 on 2019-09-12: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 71416 on 2019-09-12: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 71417 on 2019-09-12: Address (LOINC 56799-0) = 1061 Klein Loaf; type text; category survey.
+
+Observation entry 71418 on 2019-09-12: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 71419 on 2019-09-12: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 71420 on 2019-09-12: How many people are living or staying at this address [#] (LOINC 63512-8) = 7.0 {#}; type numeric; parsed numeric 7.0; category survey.
+
+Observation entry 71421 on 2019-09-12: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 71422 on 2019-09-12: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 71423 on 2019-09-12: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 71424 on 2019-09-12: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 71425 on 2019-09-12: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 71426 on 2019-09-12: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 21.0 {score}; type numeric; parsed numeric 21.0; category survey.
+
+Observation entry 71427 on 2019-09-12: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 2137 on 2019-09-12: Influenza split virus trivalent PF (CVX 140).

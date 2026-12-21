@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-188e-4a3e8c5c06dc began 2025-04-09T16:05:40Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2025-04-09T17:05:40Z.
+
+Recorded reason: Burn injury (morphologic abnormality) (code 48333001).
+
+Recorded diagnoses
+
+Diagnosis entry 5397: Burn injury (morphologic abnormality) (SNOMED 48333001); onset 2025-04-10; 2025-05-15.
+
+Diagnosis entry 5398: Partial thickness burn (disorder) (SNOMED 403191005); onset 2025-04-10; 2025-05-15.
+
+Medication orders
+
+Medication order 5065: Cefuroxime 250 MG Oral Tablet (RxNorm 309097); started 2025-04-09T16:05:40Z; 2025-05-14T16:05:40Z.
+
+Medication order 5066: Meperidine Hydrochloride 50 MG Oral Tablet (RxNorm 861467); started 2025-04-09T16:05:40Z; 2025-05-25T16:05:40Z.
+
+Medication order 5067: Naproxen sodium 220 MG Oral Tablet (RxNorm 849574); started 2025-04-09T16:05:40Z; 2025-05-14T16:05:40Z.

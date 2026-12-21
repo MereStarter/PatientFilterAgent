@@ -1,0 +1,23 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-8a45-8fb97e972802 began 2018-12-23T13:51:07Z; class: ambulatory; recorded as Prenatal initial visit (regime/therapy) (SNOMED code 424441002).
+
+Encounter ended 2018-12-23T14:06:07Z.
+
+Recorded reason: Normal pregnancy (finding) (code 72892002).
+
+Recorded diagnoses
+
+Diagnosis entry 3354: Normal pregnancy (finding) (SNOMED 72892002); onset 2018-12-23; 2019-01-24.
+
+Diagnosis entry 3355: Miscarriage in first trimester (disorder) (SNOMED 19169002); onset 2018-12-23; 2019-01-24.
+
+Diagnosis entry 3356: Tubal pregnancy (disorder) (SNOMED 79586000); onset 2018-12-23; 2019-01-24.
+
+Procedures
+
+Procedure entry 12904: Standard pregnancy test (procedure) (SNOMED 252160004); began 2018-12-23T13:51:07Z; ended 2018-12-23T14:06:07Z.
+
+Procedure entry 12905: Ultrasound scan for fetal viability (procedure) (SNOMED 169230002); began 2018-12-23T13:51:07Z; ended 2018-12-23T14:06:07Z.

@@ -1,0 +1,145 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-4402-f112aadcfd2b began 2026-01-09T16:24:03Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2026-01-09T17:08:25Z.
+
+Medication orders
+
+Medication order 2327: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2026-01-09T16:24:03Z; no end recorded by assessment date; reason Essential hypertension (disorder) (code 59621000).
+
+Procedures
+
+Procedure entry 10359: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2026-01-09T16:24:03Z; ended 2026-01-09T17:08:25Z.
+
+Procedure entry 10360: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2026-01-09T17:08:25Z; ended 2026-01-09T17:49:40Z.
+
+Procedure entry 10361: Depression screening (procedure) (SNOMED 171207006); began 2026-01-09T17:49:40Z; ended 2026-01-09T18:03:36Z.
+
+Procedure entry 10362: Depression screening (procedure) (SNOMED 171207006); began 2026-01-09T18:03:36Z; ended 2026-01-09T18:33:05Z.
+
+Procedure entry 10363: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2026-01-09T18:33:05Z; ended 2026-01-09T18:43:58Z.
+
+Procedure entry 10364: Screening for drug abuse (procedure) (SNOMED 713106006); began 2026-01-09T18:43:58Z; ended 2026-01-09T19:08:58Z.
+
+Observations and measurements
+
+Observation entry 42087 on 2026-01-09: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.3 %; type numeric; parsed numeric 6.3; category laboratory.
+
+Observation entry 42090 on 2026-01-09: Body Height (LOINC 8302-2) = 170.9 cm; type numeric; parsed numeric 170.9; category vital-signs.
+
+Observation entry 42091 on 2026-01-09: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 4.0 {score}; type numeric; parsed numeric 4.0; category vital-signs.
+
+Observation entry 42092 on 2026-01-09: Body Weight (LOINC 29463-7) = 74.1 kg; type numeric; parsed numeric 74.1; category vital-signs.
+
+Observation entry 42093 on 2026-01-09: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 25.4 kg/m2; type numeric; parsed numeric 25.4; category vital-signs.
+
+Observation entry 42094 on 2026-01-09: Diastolic Blood Pressure (LOINC 8462-4) = 70.0 mm[Hg]; type numeric; parsed numeric 70.0; category vital-signs.
+
+Observation entry 42095 on 2026-01-09: Systolic Blood Pressure (LOINC 8480-6) = 117.0 mm[Hg]; type numeric; parsed numeric 117.0; category vital-signs.
+
+Observation entry 42096 on 2026-01-09: Heart rate (LOINC 8867-4) = 68.0 /min; type numeric; parsed numeric 68.0; category vital-signs.
+
+Observation entry 42097 on 2026-01-09: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 42098 on 2026-01-09: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 75.1 mg/dL; type numeric; parsed numeric 75.1; category laboratory.
+
+Observation entry 42099 on 2026-01-09: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 11.1 mg/dL; type numeric; parsed numeric 11.1; category laboratory.
+
+Observation entry 42100 on 2026-01-09: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.1 mg/dL; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 42101 on 2026-01-09: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 8.9 mg/dL; type numeric; parsed numeric 8.9; category laboratory.
+
+Observation entry 42102 on 2026-01-09: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 141.1 mmol/L; type numeric; parsed numeric 141.1; category laboratory.
+
+Observation entry 42103 on 2026-01-09: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 42104 on 2026-01-09: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 104.4 mmol/L; type numeric; parsed numeric 104.4; category laboratory.
+
+Observation entry 42105 on 2026-01-09: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 26.8 mmol/L; type numeric; parsed numeric 26.8; category laboratory.
+
+Observation entry 42106 on 2026-01-09: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 128.4 mg/dL; type numeric; parsed numeric 128.4; category laboratory.
+
+Observation entry 42107 on 2026-01-09: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 102.2 mg/dL; type numeric; parsed numeric 102.2; category laboratory.
+
+Observation entry 42108 on 2026-01-09: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 53.7 mg/dL; type numeric; parsed numeric 53.7; category laboratory.
+
+Observation entry 42109 on 2026-01-09: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 54.2 mg/dL; type numeric; parsed numeric 54.2; category laboratory.
+
+Observation entry 42110 on 2026-01-09: Leukocytes [#/volume] in Blood by Automated count (LOINC 6690-2) = 9.1 10*3/uL; type numeric; parsed numeric 9.1; category laboratory.
+
+Observation entry 42111 on 2026-01-09: Erythrocytes [#/volume] in Blood by Automated count (LOINC 789-8) = 4.0 10*6/uL; type numeric; parsed numeric 4.0; category laboratory.
+
+Observation entry 42112 on 2026-01-09: Hemoglobin [Mass/volume] in Blood (LOINC 718-7) = 15.1 g/dL; type numeric; parsed numeric 15.1; category laboratory.
+
+Observation entry 42113 on 2026-01-09: Hematocrit [Volume Fraction] of Blood by Automated count (LOINC 4544-3) = 44.5 %; type numeric; parsed numeric 44.5; category laboratory.
+
+Observation entry 42114 on 2026-01-09: MCV [Entitic mean volume] in Red Blood Cells by Automated count (LOINC 787-2) = 83.6 fL; type numeric; parsed numeric 83.6; category laboratory.
+
+Observation entry 42115 on 2026-01-09: MCH [Entitic mass] by Automated count (LOINC 785-6) = 28.5 pg; type numeric; parsed numeric 28.5; category laboratory.
+
+Observation entry 42116 on 2026-01-09: MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count (LOINC 786-4) = 33.3 g/dL; type numeric; parsed numeric 33.3; category laboratory.
+
+Observation entry 42117 on 2026-01-09: Erythrocyte [DistWidth] in Blood by Automated count (LOINC 788-0) = 45.7 fL; type numeric; parsed numeric 45.7; category laboratory.
+
+Observation entry 42118 on 2026-01-09: Platelets [#/volume] in Blood by Automated count (LOINC 777-3) = 311.5 10*3/uL; type numeric; parsed numeric 311.5; category laboratory.
+
+Observation entry 42119 on 2026-01-09: Platelet distribution width [Entitic volume] in Blood by Automated count (LOINC 32207-3) = 14.0 fL; type numeric; parsed numeric 14.0; category laboratory.
+
+Observation entry 42120 on 2026-01-09: Platelet [Entitic mean volume] in Blood by Automated count (LOINC 32623-1) = 12.1 fL; type numeric; parsed numeric 12.1; category laboratory.
+
+Observation entry 42121 on 2026-01-09: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 60.6 mL/min/{1.73_m2}; type numeric; parsed numeric 60.6; category laboratory.
+
+Observation entry 42122 on 2026-01-09: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 42123 on 2026-01-09: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 42124 on 2026-01-09: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 42125 on 2026-01-09: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 42126 on 2026-01-09: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 42127 on 2026-01-09: Stress level (LOINC 93038-8) = A little bit; type text; category survey.
+
+Observation entry 42128 on 2026-01-09: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 42129 on 2026-01-09: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 42130 on 2026-01-09: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Clothing; type text; category survey.
+
+Observation entry 42399 on 2026-01-09: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 784872 /a; type text; category survey.
+
+Observation entry 42403 on 2026-01-09: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 42404 on 2026-01-09: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 42405 on 2026-01-09: Address (LOINC 56799-0) = 395 Vandervort Street Suite 31; type text; category survey.
+
+Observation entry 42406 on 2026-01-09: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 42407 on 2026-01-09: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 42408 on 2026-01-09: How many people are living or staying at this address [#] (LOINC 63512-8) = 8.0 {#}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 42409 on 2026-01-09: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 42410 on 2026-01-09: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 42411 on 2026-01-09: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 42412 on 2026-01-09: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 42413 on 2026-01-09: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 42414 on 2026-01-09: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 42415 on 2026-01-09: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 42416 on 2026-01-09: Total score [DAST-10] (LOINC 82667-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1482 on 2026-01-09: Influenza split virus trivalent PF (CVX 140).

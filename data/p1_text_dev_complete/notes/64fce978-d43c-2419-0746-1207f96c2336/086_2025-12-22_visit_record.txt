@@ -1,0 +1,19 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-bbce-00b4bab5b86a began 2025-12-22T11:13:34Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2025-12-22T12:13:34Z.
+
+Recorded reason: Sprain (morphologic abnormality) (code 384709000).
+
+Recorded diagnoses
+
+Diagnosis entry 3964: Sprain (morphologic abnormality) (SNOMED 384709000); onset 2025-12-22; 2026-01-15.
+
+Diagnosis entry 3965: Sprain of ankle (disorder) (SNOMED 44465007); onset 2025-12-22; 2026-01-15.
+
+Medication orders
+
+Medication order 3472: Ibuprofen 200 MG Oral Tablet (RxNorm 310965); started 2025-12-22T11:13:34Z; 2026-01-15T11:13:34Z.

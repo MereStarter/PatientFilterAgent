@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient 8c075d48-1c25-c094-37c5-87d78c384085. Date of birth: 1989-11-18. Sex: M. Race: other. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8c075d48-1c25-c094-2306-754b0be98824 began 2009-01-17T08:38:34Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2009-01-17T09:18:33Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2275: Lack of access to transportation (finding) (SNOMED 713458007); onset 2009-01-17; no end recorded by assessment date.

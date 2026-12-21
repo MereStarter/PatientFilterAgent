@@ -1,0 +1,157 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-4f6a-d340cec528b2 began 2021-12-17T16:24:03Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2021-12-17T17:06:08Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2647: Medication review due (situation) (SNOMED 314529007); onset 2021-12-18; no end recorded by assessment date.
+
+Diagnosis entry 2648: Hyperlipidemia (disorder) (SNOMED 55822004); onset 2021-12-18; no end recorded by assessment date.
+
+Diagnosis entry 2649: Part-time employment (finding) (SNOMED 160904001); onset 2021-12-18; 2022-12-24.
+
+Medication orders
+
+Medication order 2204: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2021-12-17T16:24:03Z; 2022-12-23T16:24:03Z; reason Essential hypertension (disorder) (code 59621000).
+
+Procedures
+
+Procedure entry 9953: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2021-12-17T16:24:03Z; ended 2021-12-17T17:06:08Z.
+
+Procedure entry 9954: Assessment of anxiety (procedure) (SNOMED 710841007); began 2021-12-17T17:06:08Z; ended 2021-12-17T17:32:31Z.
+
+Procedure entry 9955: Depression screening (procedure) (SNOMED 171207006); began 2021-12-17T17:32:31Z; ended 2021-12-17T17:46:32Z.
+
+Procedure entry 9956: Depression screening (procedure) (SNOMED 171207006); began 2021-12-17T17:46:32Z; ended 2021-12-17T18:10:39Z.
+
+Observations and measurements
+
+Observation entry 40278 on 2021-12-17: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 5.9 %; type numeric; parsed numeric 5.9; category laboratory.
+
+Observation entry 40279 on 2021-12-17: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 275.8 mg/dL; type numeric; parsed numeric 275.8; category laboratory.
+
+Observation entry 40280 on 2021-12-17: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 359.8 mg/dL; type numeric; parsed numeric 359.8; category laboratory.
+
+Observation entry 40281 on 2021-12-17: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 114.1 mg/dL; type numeric; parsed numeric 114.1; category laboratory.
+
+Observation entry 40282 on 2021-12-17: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 48.3 mg/dL; type numeric; parsed numeric 48.3; category laboratory.
+
+Observation entry 40283 on 2021-12-17: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 93.0 mg/dL; type numeric; parsed numeric 93.0; category laboratory.
+
+Observation entry 40284 on 2021-12-17: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 7.5 mg/dL; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 40285 on 2021-12-17: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 3.4 mg/dL; type numeric; parsed numeric 3.4; category laboratory.
+
+Observation entry 40286 on 2021-12-17: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.5 mg/dL; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 40287 on 2021-12-17: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 139.5 mmol/L; type numeric; parsed numeric 139.5; category laboratory.
+
+Observation entry 40288 on 2021-12-17: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 40289 on 2021-12-17: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 101.7 mmol/L; type numeric; parsed numeric 101.7; category laboratory.
+
+Observation entry 40290 on 2021-12-17: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 22.1 mmol/L; type numeric; parsed numeric 22.1; category laboratory.
+
+Observation entry 40291 on 2021-12-17: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 70.6 mL/min; type numeric; parsed numeric 70.6; category laboratory.
+
+Observation entry 40292 on 2021-12-17: Protein [Mass/volume] in Serum or Plasma (LOINC 2885-2) = 7.9 g/dL; type numeric; parsed numeric 7.9; category laboratory.
+
+Observation entry 40293 on 2021-12-17: Albumin [Mass/volume] in Serum or Plasma (LOINC 1751-7) = 4.6 g/dL; type numeric; parsed numeric 4.6; category laboratory.
+
+Observation entry 40294 on 2021-12-17: Globulin [Mass/volume] in Serum by calculation (LOINC 10834-0) = 3.0 g/dL; type numeric; parsed numeric 3.0; category laboratory.
+
+Observation entry 40295 on 2021-12-17: Bilirubin.total [Mass/volume] in Serum or Plasma (LOINC 1975-2) = 0.6 mg/dL; type numeric; parsed numeric 0.6; category laboratory.
+
+Observation entry 40296 on 2021-12-17: Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma (LOINC 6768-6) = 41.8 U/L; type numeric; parsed numeric 41.8; category laboratory.
+
+Observation entry 40297 on 2021-12-17: Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1742-6) = 59.3 U/L; type numeric; parsed numeric 59.3; category laboratory.
+
+Observation entry 40298 on 2021-12-17: Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma (LOINC 1920-8) = 38.9 U/L; type numeric; parsed numeric 38.9; category laboratory.
+
+Observation entry 40299 on 2021-12-17: Body Height (LOINC 8302-2) = 170.9 cm; type numeric; parsed numeric 170.9; category vital-signs.
+
+Observation entry 40300 on 2021-12-17: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 0.0 {score}; type numeric; parsed numeric 0.0; category vital-signs.
+
+Observation entry 40301 on 2021-12-17: Body Weight (LOINC 29463-7) = 74.1 kg; type numeric; parsed numeric 74.1; category vital-signs.
+
+Observation entry 40302 on 2021-12-17: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 25.4 kg/m2; type numeric; parsed numeric 25.4; category vital-signs.
+
+Observation entry 40303 on 2021-12-17: Diastolic Blood Pressure (LOINC 8462-4) = 77.0 mm[Hg]; type numeric; parsed numeric 77.0; category vital-signs.
+
+Observation entry 40305 on 2021-12-17: Systolic Blood Pressure (LOINC 8480-6) = 115.0 mm[Hg]; type numeric; parsed numeric 115.0; category vital-signs.
+
+Observation entry 40308 on 2021-12-17: Heart rate (LOINC 8867-4) = 97.0 /min; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 40309 on 2021-12-17: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 40310 on 2021-12-17: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 93.0 mg/dL; type numeric; parsed numeric 93.0; category laboratory.
+
+Observation entry 40311 on 2021-12-17: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 7.5 mg/dL; type numeric; parsed numeric 7.5; category laboratory.
+
+Observation entry 40312 on 2021-12-17: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 0.7 mg/dL; type numeric; parsed numeric 0.7; category laboratory.
+
+Observation entry 40313 on 2021-12-17: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.5 mg/dL; type numeric; parsed numeric 9.5; category laboratory.
+
+Observation entry 40314 on 2021-12-17: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 139.5 mmol/L; type numeric; parsed numeric 139.5; category laboratory.
+
+Observation entry 40315 on 2021-12-17: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.7 mmol/L; type numeric; parsed numeric 4.7; category laboratory.
+
+Observation entry 40316 on 2021-12-17: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 101.7 mmol/L; type numeric; parsed numeric 101.7; category laboratory.
+
+Observation entry 40317 on 2021-12-17: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 22.1 mmol/L; type numeric; parsed numeric 22.1; category laboratory.
+
+Observation entry 40318 on 2021-12-17: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 141.1 mL/min/{1.73_m2}; type numeric; parsed numeric 141.1; category laboratory.
+
+Observation entry 40319 on 2021-12-17: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 40320 on 2021-12-17: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 40321 on 2021-12-17: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 40322 on 2021-12-17: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 40324 on 2021-12-17: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 40325 on 2021-12-17: Stress level (LOINC 93038-8) = A little bit; type text; category survey.
+
+Observation entry 40326 on 2021-12-17: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 40327 on 2021-12-17: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 40328 on 2021-12-17: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 40329 on 2021-12-17: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 784872 /a; type text; category survey.
+
+Observation entry 40331 on 2021-12-17: Employment status - current (LOINC 67875-5) = Part-time or temporary work; type text; category survey.
+
+Observation entry 40332 on 2021-12-17: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 40333 on 2021-12-17: Address (LOINC 56799-0) = 395 Vandervort Street Suite 31; type text; category survey.
+
+Observation entry 40334 on 2021-12-17: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 40381 on 2021-12-17: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 40384 on 2021-12-17: How many people are living or staying at this address [#] (LOINC 63512-8) = 8.0 {#}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 40385 on 2021-12-17: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 40389 on 2021-12-17: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 40402 on 2021-12-17: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 40423 on 2021-12-17: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 40425 on 2021-12-17: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 40427 on 2021-12-17: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 5.0 {score}; type numeric; parsed numeric 5.0; category survey.
+
+Observation entry 40429 on 2021-12-17: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1445 on 2021-12-17: Influenza split virus trivalent PF (CVX 140).

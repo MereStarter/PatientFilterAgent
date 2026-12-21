@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 240ae3e1-3ca8-ae7f-ef05-904b87220773. Date of birth: 1997-05-02. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 240ae3e1-3ca8-ae7f-e1ab-8597189ca319 began 2012-07-17T08:08:43Z; class: emergency; recorded as Emergency room admission (procedure) (SNOMED code 50849002).
+
+Encounter ended 2012-07-17T09:08:43Z.
+
+Recorded reason: Impacted molars (disorder) (code 196416002).
+
+Recorded diagnoses
+
+Diagnosis entry 148: Impacted molars (disorder) (SNOMED 196416002); onset 2012-07-17; no end recorded by assessment date.

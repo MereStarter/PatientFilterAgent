@@ -1,0 +1,45 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-9cdf-d7e0b9431302 began 2022-03-10T23:09:04Z; class: ambulatory; recorded as Allergic disorder follow-up assessment (regime/therapy) (SNOMED code 170838006).
+
+Encounter ended 2022-03-10T23:37:02Z.
+
+Recorded reason: Allergic disposition (finding) (code 609328004).
+
+Procedures
+
+Procedure entry 4252: Allergy screening test (procedure) (SNOMED 395142003); began 2022-03-10T23:09:04Z; ended 2022-03-10T23:37:02Z.
+
+Observations and measurements
+
+Observation entry 13412 on 2022-03-10: Peanut IgE Ab [Units/volume] in Serum (LOINC 6206-7) = 0.0 kU/L; type numeric; parsed numeric 0.0; category laboratory.
+
+Observation entry 13416 on 2022-03-10: Walnut IgE Ab [Units/volume] in Serum (LOINC 6273-7) = 0.1 kU/L; type numeric; parsed numeric 0.1; category laboratory.
+
+Observation entry 13453 on 2022-03-10: Codfish IgE Ab [Units/volume] in Serum (LOINC 6082-2) = 0.1 kU/L; type numeric; parsed numeric 0.1; category laboratory.
+
+Observation entry 13454 on 2022-03-10: Shrimp IgE Ab [Units/volume] in Serum (LOINC 6246-3) = 0.3 kU/L; type numeric; parsed numeric 0.3; category laboratory.
+
+Observation entry 13455 on 2022-03-10: Wheat IgE Ab [Units/volume] in Serum (LOINC 6276-0) = 0.1 kU/L; type numeric; parsed numeric 0.1; category laboratory.
+
+Observation entry 13456 on 2022-03-10: Egg white IgE Ab [Units/volume] in Serum (LOINC 6106-9) = 0.2 kU/L; type numeric; parsed numeric 0.2; category laboratory.
+
+Observation entry 13457 on 2022-03-10: Soybean IgE Ab [Units/volume] in Serum (LOINC 6248-9) = 0.0 kU/L; type numeric; parsed numeric 0.0; category laboratory.
+
+Observation entry 13458 on 2022-03-10: Cow milk IgE Ab [Units/volume] in Serum (LOINC 7258-7) = 0.0 kU/L; type numeric; parsed numeric 0.0; category laboratory.
+
+Observation entry 13459 on 2022-03-10: White oak IgE Ab [Units/volume] in Serum (LOINC 6189-5) = 0.1 kU/L; type numeric; parsed numeric 0.1; category laboratory.
+
+Observation entry 13460 on 2022-03-10: Common Ragweed IgE Ab [Units/volume] in Serum (LOINC 6085-5) = 0.2 kU/L; type numeric; parsed numeric 0.2; category laboratory.
+
+Observation entry 13461 on 2022-03-10: Cat dander IgE Ab [Units/volume] in Serum (LOINC 6833-8) = 0.0 kU/L; type numeric; parsed numeric 0.0; category laboratory.
+
+Observation entry 13462 on 2022-03-10: American house dust mite IgE Ab [Units/volume] in Serum (LOINC 6095-4) = 0.0 kU/L; type numeric; parsed numeric 0.0; category laboratory.
+
+Observation entry 13463 on 2022-03-10: Cladosporium herbarum IgE Ab [Units/volume] in Serum (LOINC 6075-6) = 0.3 kU/L; type numeric; parsed numeric 0.3; category laboratory.
+
+Observation entry 13464 on 2022-03-10: Honey bee IgE Ab [Units/volume] in Serum (LOINC 6844-5) = 0.3 kU/L; type numeric; parsed numeric 0.3; category laboratory.
+
+Observation entry 13465 on 2022-03-10: Latex IgE Ab [Units/volume] in Serum (LOINC 6158-0) = 0.2 kU/L; type numeric; parsed numeric 0.2; category laboratory.

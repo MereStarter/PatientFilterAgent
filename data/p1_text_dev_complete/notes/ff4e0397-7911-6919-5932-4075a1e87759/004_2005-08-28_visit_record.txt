@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-1787-62241d68875f began 2005-08-28T15:59:48Z; class: ambulatory; recorded as Follow-up encounter (procedure) (SNOMED code 390906007).
+
+Encounter ended 2005-08-28T16:19:30Z.
+
+Recorded reason: Adolescent idiopathic scoliosis (disorder) (code 203646004).
+
+Recorded diagnoses
+
+Diagnosis entry 4353: Adolescent idiopathic scoliosis (disorder) (SNOMED 203646004); onset 2005-08-28; no end recorded by assessment date.

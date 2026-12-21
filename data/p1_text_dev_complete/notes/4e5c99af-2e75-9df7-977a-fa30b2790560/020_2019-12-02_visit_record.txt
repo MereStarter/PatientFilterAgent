@@ -1,0 +1,117 @@
+ENCOUNTER RECORD
+
+Patient 4e5c99af-2e75-9df7-977a-fa30b2790560. Date of birth: 1982-08-17. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 4e5c99af-2e75-9df7-e1e7-e074a45e0495 began 2019-12-02T20:35:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2019-12-02T21:12:33Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2818: Essential hypertension (disorder) (SNOMED 59621000); onset 2019-12-03; no end recorded by assessment date.
+
+Diagnosis entry 2819: Medication review due (situation) (SNOMED 314529007); onset 2019-12-03; 2019-12-03.
+
+Medication orders
+
+Medication order 2409: Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet (RxNorm 856987); started 2019-12-02T20:35:25Z; 2020-09-14T20:35:25Z.
+
+Medication order 2410: amLODIPine 2.5 MG Oral Tablet (RxNorm 308136); started 2019-12-02T20:35:25Z; 2020-09-14T20:35:25Z; reason Essential hypertension (disorder) (code 59621000).
+
+Procedures
+
+Procedure entry 10662: Medication reconciliation (procedure) (SNOMED 430193006); began 2019-12-02T20:35:25Z; ended 2019-12-02T20:50:25Z.
+
+Procedure entry 10664: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2019-12-02T20:35:25Z; ended 2019-12-02T21:12:33Z.
+
+Procedure entry 10665: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2019-12-02T21:12:33Z; ended 2019-12-02T21:52:25Z.
+
+Procedure entry 10690: Depression screening (procedure) (SNOMED 171207006); began 2019-12-02T21:52:25Z; ended 2019-12-02T22:04:42Z.
+
+Procedure entry 10693: Depression screening (procedure) (SNOMED 171207006); began 2019-12-02T22:04:42Z; ended 2019-12-02T22:32:15Z.
+
+Procedure entry 10694: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2019-12-02T22:32:15Z; ended 2019-12-02T22:46:19Z.
+
+Procedure entry 10695: Screening for drug abuse (procedure) (SNOMED 713106006); began 2019-12-02T22:46:19Z; ended 2019-12-02T23:07:51Z.
+
+Procedure entry 10696: Patient referral for dental care (procedure) (SNOMED 103697008); began 2019-12-02T23:07:51Z; ended 2019-12-02T23:17:09Z.
+
+Observations and measurements
+
+Observation entry 44151 on 2019-12-02: Body Height (LOINC 8302-2) = 162.2 cm; type numeric; parsed numeric 162.2; category vital-signs.
+
+Observation entry 44152 on 2019-12-02: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 4.0 {score}; type numeric; parsed numeric 4.0; category vital-signs.
+
+Observation entry 44153 on 2019-12-02: Body Weight (LOINC 29463-7) = 71.7 kg; type numeric; parsed numeric 71.7; category vital-signs.
+
+Observation entry 44154 on 2019-12-02: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.3 kg/m2; type numeric; parsed numeric 27.3; category vital-signs.
+
+Observation entry 44155 on 2019-12-02: Diastolic Blood Pressure (LOINC 8462-4) = 90.0 mm[Hg]; type numeric; parsed numeric 90.0; category vital-signs.
+
+Observation entry 44156 on 2019-12-02: Systolic Blood Pressure (LOINC 8480-6) = 152.0 mm[Hg]; type numeric; parsed numeric 152.0; category vital-signs.
+
+Observation entry 44157 on 2019-12-02: Heart rate (LOINC 8867-4) = 84.0 /min; type numeric; parsed numeric 84.0; category vital-signs.
+
+Observation entry 44158 on 2019-12-02: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 44159 on 2019-12-02: Cholesterol [Mass/volume] in Serum or Plasma (LOINC 2093-3) = 181.6 mg/dL; type numeric; parsed numeric 181.6; category laboratory.
+
+Observation entry 44160 on 2019-12-02: Triglyceride [Mass/volume] in Serum or Plasma (LOINC 2571-8) = 113.5 mg/dL; type numeric; parsed numeric 113.5; category laboratory.
+
+Observation entry 44161 on 2019-12-02: Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay (LOINC 18262-6) = 103.9 mg/dL; type numeric; parsed numeric 103.9; category laboratory.
+
+Observation entry 44162 on 2019-12-02: Cholesterol in HDL [Mass/volume] in Serum or Plasma (LOINC 2085-9) = 55.0 mg/dL; type numeric; parsed numeric 55.0; category laboratory.
+
+Observation entry 44163 on 2019-12-02: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 59.5 mL/min/{1.73_m2}; type numeric; parsed numeric 59.5; category laboratory.
+
+Observation entry 44164 on 2019-12-02: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 44165 on 2019-12-02: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 44166 on 2019-12-02: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 44167 on 2019-12-02: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 44168 on 2019-12-02: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 44169 on 2019-12-02: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 44170 on 2019-12-02: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 44171 on 2019-12-02: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 44172 on 2019-12-02: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 44173 on 2019-12-02: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 48721 /a; type text; category survey.
+
+Observation entry 44175 on 2019-12-02: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 44176 on 2019-12-02: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 44177 on 2019-12-02: Address (LOINC 56799-0) = 809 Cronin Fork Suite 38; type text; category survey.
+
+Observation entry 44178 on 2019-12-02: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 44179 on 2019-12-02: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 44180 on 2019-12-02: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 44181 on 2019-12-02: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 44182 on 2019-12-02: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 44183 on 2019-12-02: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 44184 on 2019-12-02: Race (LOINC 32624-9) = White; type text; category survey.
+
+Observation entry 44185 on 2019-12-02: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 44186 on 2019-12-02: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 44187 on 2019-12-02: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 44188 on 2019-12-02: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.
+
+Immunizations
+
+Immunization entry 1498 on 2019-12-02: Influenza split virus trivalent PF (CVX 140).

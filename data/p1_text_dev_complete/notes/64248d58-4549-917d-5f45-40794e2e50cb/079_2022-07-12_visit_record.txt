@@ -1,0 +1,55 @@
+ENCOUNTER RECORD
+
+Patient 64248d58-4549-917d-5f45-40794e2e50cb. Date of birth: 2005-02-02. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter 64248d58-4549-917d-c2d8-07fd6924f373 began 2022-07-12T17:52:18Z; class: wellness; recorded as Well child visit (procedure) (SNOMED code 410620009).
+
+Encounter ended 2022-07-12T18:07:18Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1140: Gingivitis (disorder) (SNOMED 66383009); onset 2022-07-13; 2022-07-27.
+
+Procedures
+
+Procedure entry 4282: Medication reconciliation (procedure) (SNOMED 430193006); began 2022-07-12T17:52:18Z; ended 2022-07-12T18:07:18Z.
+
+Procedure entry 4283: Depression screening (procedure) (SNOMED 171207006); began 2022-07-12T17:52:18Z; ended 2022-07-12T18:02:39Z.
+
+Procedure entry 4284: Depression screening using Patient Health Questionnaire Nine Item score (procedure) (SNOMED 715252007); began 2022-07-12T18:02:39Z; ended 2022-07-12T18:30:40Z.
+
+Procedure entry 4285: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2022-07-12T18:30:40Z; ended 2022-07-12T18:44:23Z.
+
+Procedure entry 4286: Assessment using Car Relax Alone Forget Friends Trouble Screening Test (procedure) (SNOMED 868187001); began 2022-07-12T18:44:23Z; ended 2022-07-12T19:05:04Z.
+
+Procedure entry 4287: Anticipatory guidance (procedure) (SNOMED 386516004); began 2022-07-12T19:05:04Z; ended 2022-07-12T19:10:55Z.
+
+Procedure entry 4288: Patient referral for dental care (procedure) (SNOMED 103697008); began 2022-07-12T19:10:55Z; ended 2022-07-12T19:15:55Z.
+
+Observations and measurements
+
+Observation entry 13698 on 2022-07-12: Body Height (LOINC 8302-2) = 179.9 cm; type numeric; parsed numeric 179.9; category vital-signs.
+
+Observation entry 13699 on 2022-07-12: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 0.0 {score}; type numeric; parsed numeric 0.0; category vital-signs.
+
+Observation entry 13700 on 2022-07-12: Body Weight (LOINC 29463-7) = 67.0 kg; type numeric; parsed numeric 67.0; category vital-signs.
+
+Observation entry 13701 on 2022-07-12: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 20.7 kg/m2; type numeric; parsed numeric 20.7; category vital-signs.
+
+Observation entry 13702 on 2022-07-12: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 38.1 %; type numeric; parsed numeric 38.1; category vital-signs.
+
+Observation entry 13703 on 2022-07-12: Diastolic Blood Pressure (LOINC 8462-4) = 84.0 mm[Hg]; type numeric; parsed numeric 84.0; category vital-signs.
+
+Observation entry 13704 on 2022-07-12: Systolic Blood Pressure (LOINC 8480-6) = 131.0 mm[Hg]; type numeric; parsed numeric 131.0; category vital-signs.
+
+Observation entry 13705 on 2022-07-12: Heart rate (LOINC 8867-4) = 81.0 /min; type numeric; parsed numeric 81.0; category vital-signs.
+
+Observation entry 13706 on 2022-07-12: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 13707 on 2022-07-12: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 13708 on 2022-07-12: Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen] (LOINC 89204-2) = 4.0 {score}; type numeric; parsed numeric 4.0; category survey.
+
+Immunizations
+
+Immunization entry 740 on 2022-07-12: Influenza split virus trivalent PF (CVX 140).

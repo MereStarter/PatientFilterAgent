@@ -1,0 +1,9 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-56f9-0b53f11c27ea began 2025-10-06T18:11:55Z; class: ambulatory; recorded as Asthma follow-up (regime/therapy) (SNOMED code 394701000).
+
+Encounter ended 2025-10-06T18:26:55Z.
+
+Recorded reason: Asthma (disorder) (code 195967001).

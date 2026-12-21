@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-8300-aabfec71d187 began 2015-06-21T13:51:07Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2015-06-21T14:49:08Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3260: Body mass index 30+ - obesity (finding) (SNOMED 162864005); onset 2015-06-21; no end recorded by assessment date.
+
+Diagnosis entry 3261: Stress (finding) (SNOMED 73595000); onset 2015-06-21; 2017-07-02.

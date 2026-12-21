@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-45cf-58d59e85c795 began 2022-02-11T06:51:07Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2022-02-11T07:06:07Z.
+
+Recorded reason: Acute viral pharyngitis (disorder) (code 195662009).
+
+Recorded diagnoses
+
+Diagnosis entry 3437: Acute viral pharyngitis (disorder) (SNOMED 195662009); onset 2022-02-11; 2022-02-25.
+
+Observations and measurements
+
+Observation entry 54307 on 2022-02-11: Body temperature (LOINC 8310-5) = 37.3 Cel; type numeric; parsed numeric 37.3; category vital-signs.

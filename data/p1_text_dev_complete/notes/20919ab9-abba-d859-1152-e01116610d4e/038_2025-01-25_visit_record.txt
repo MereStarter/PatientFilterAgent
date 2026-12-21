@@ -1,0 +1,29 @@
+ENCOUNTER RECORD
+
+Patient 20919ab9-abba-d859-1152-e01116610d4e. Date of birth: 1958-09-28. Sex: M. Race: asian. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 20919ab9-abba-d859-e6d2-2fe5f93b784d began 2025-01-25T23:04:34Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2025-01-26T02:35:59Z.
+
+Recorded reason: Awaiting transplantation of bone marrow (situation) (code 698303004).
+
+Recorded diagnoses
+
+Diagnosis entry 4041: Primary dental caries (disorder) (SNOMED 109570002); onset 2025-01-26; 2025-01-26.
+
+Procedures
+
+Procedure entry 15943: Dental consultation and report (procedure) (SNOMED 34043003); began 2025-01-25T23:04:34Z; ended 2025-01-25T23:16:23Z.
+
+Procedure entry 15944: Dental care (regime/therapy) (SNOMED 225362009); began 2025-01-25T23:16:23Z; ended 2025-01-25T23:38:06Z.
+
+Procedure entry 15945: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2025-01-25T23:38:06Z; ended 2025-01-26T00:12:01Z.
+
+Procedure entry 15946: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2025-01-26T00:12:01Z; ended 2025-01-26T00:53:12Z.
+
+Procedure entry 15947: Examination of gingivae (procedure) (SNOMED 274788003); began 2025-01-26T00:53:12Z; ended 2025-01-26T01:45:44Z.
+
+Procedure entry 15949: Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) (SNOMED 1259293006); began 2025-01-26T01:45:44Z; ended 2025-01-26T02:20:31Z.
+
+Procedure entry 15950: Oral health education (procedure) (SNOMED 243085009); began 2025-01-26T02:20:31Z; ended 2025-01-26T02:35:59Z.

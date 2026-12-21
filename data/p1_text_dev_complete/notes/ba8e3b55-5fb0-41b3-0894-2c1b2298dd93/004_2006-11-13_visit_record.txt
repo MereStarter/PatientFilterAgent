@@ -1,0 +1,11 @@
+ENCOUNTER RECORD
+
+Patient ba8e3b55-5fb0-41b3-0894-2c1b2298dd93. Date of birth: 1962-10-30. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: W.
+
+Encounter ba8e3b55-5fb0-41b3-2308-1dad4962d702 began 2006-11-13T16:05:40Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2006-11-13T16:59:48Z.
+
+Recorded diagnoses
+
+Diagnosis entry 5351: Limited social contact (finding) (SNOMED 423315002); onset 2006-11-14; 2025-01-07.

@@ -1,0 +1,121 @@
+ENCOUNTER RECORD
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 281509f7-d367-59e6-8f64-83d8c9b98e12 began 2023-11-16T05:22:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2023-11-16T06:19:38Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3853: Full-time employment (finding) (SNOMED 160903007); onset 2023-11-16; no end recorded by assessment date.
+
+Diagnosis entry 3854: Reports of violence in the environment (finding) (SNOMED 424393004); onset 2023-11-16; 2024-11-21.
+
+Diagnosis entry 3855: Gingivitis (disorder) (SNOMED 66383009); onset 2023-11-16; 2023-11-30.
+
+Medication orders
+
+Medication order 3389: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2023-11-16T05:22:25Z; 2024-11-21T05:22:25Z.
+
+Procedures
+
+Procedure entry 15124: Medication reconciliation (procedure) (SNOMED 430193006); began 2023-11-16T05:22:25Z; ended 2023-11-16T05:37:25Z.
+
+Procedure entry 15125: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-11-16T05:22:25Z; ended 2023-11-16T06:19:38Z.
+
+Procedure entry 15126: Depression screening (procedure) (SNOMED 171207006); began 2023-11-16T06:19:38Z; ended 2023-11-16T06:31:34Z.
+
+Procedure entry 15127: Depression screening (procedure) (SNOMED 171207006); began 2023-11-16T06:31:34Z; ended 2023-11-16T06:52:57Z.
+
+Procedure entry 15128: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2023-11-16T06:52:57Z; ended 2023-11-16T07:03:13Z.
+
+Procedure entry 15129: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2023-11-16T07:03:13Z; ended 2023-11-16T07:23:25Z.
+
+Procedure entry 15130: Patient referral for dental care (procedure) (SNOMED 103697008); began 2023-11-16T07:23:25Z; ended 2023-11-16T07:39:14Z.
+
+Observations and measurements
+
+Observation entry 62527 on 2023-11-16: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 6.2 %; type numeric; parsed numeric 6.2; category laboratory.
+
+Observation entry 62528 on 2023-11-16: Body Height (LOINC 8302-2) = 150.0 cm; type numeric; parsed numeric 150.0; category vital-signs.
+
+Observation entry 62529 on 2023-11-16: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 62530 on 2023-11-16: Body Weight (LOINC 29463-7) = 63.4 kg; type numeric; parsed numeric 63.4; category vital-signs.
+
+Observation entry 62531 on 2023-11-16: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.2 kg/m2; type numeric; parsed numeric 28.2; category vital-signs.
+
+Observation entry 62532 on 2023-11-16: Diastolic Blood Pressure (LOINC 8462-4) = 82.0 mm[Hg]; type numeric; parsed numeric 82.0; category vital-signs.
+
+Observation entry 62533 on 2023-11-16: Systolic Blood Pressure (LOINC 8480-6) = 126.0 mm[Hg]; type numeric; parsed numeric 126.0; category vital-signs.
+
+Observation entry 62534 on 2023-11-16: Heart rate (LOINC 8867-4) = 78.0 /min; type numeric; parsed numeric 78.0; category vital-signs.
+
+Observation entry 62535 on 2023-11-16: Respiratory rate (LOINC 9279-1) = 15.0 /min; type numeric; parsed numeric 15.0; category vital-signs.
+
+Observation entry 62536 on 2023-11-16: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 98.2 mg/dL; type numeric; parsed numeric 98.2; category laboratory.
+
+Observation entry 62537 on 2023-11-16: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 12.6 mg/dL; type numeric; parsed numeric 12.6; category laboratory.
+
+Observation entry 62538 on 2023-11-16: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.2 mg/dL; type numeric; parsed numeric 1.2; category laboratory.
+
+Observation entry 62539 on 2023-11-16: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.4 mg/dL; type numeric; parsed numeric 9.4; category laboratory.
+
+Observation entry 62540 on 2023-11-16: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 138.9 mmol/L; type numeric; parsed numeric 138.9; category laboratory.
+
+Observation entry 62541 on 2023-11-16: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.8 mmol/L; type numeric; parsed numeric 3.8; category laboratory.
+
+Observation entry 62542 on 2023-11-16: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 102.3 mmol/L; type numeric; parsed numeric 102.3; category laboratory.
+
+Observation entry 62543 on 2023-11-16: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 23.6 mmol/L; type numeric; parsed numeric 23.6; category laboratory.
+
+Observation entry 62544 on 2023-11-16: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 62545 on 2023-11-16: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 62546 on 2023-11-16: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = No; type text; category survey.
+
+Observation entry 62547 on 2023-11-16: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 62548 on 2023-11-16: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 62549 on 2023-11-16: Stress level (LOINC 93038-8) = Very much; type text; category survey.
+
+Observation entry 62550 on 2023-11-16: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 62551 on 2023-11-16: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 62552 on 2023-11-16: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 62553 on 2023-11-16: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 119356 /a; type text; category survey.
+
+Observation entry 62555 on 2023-11-16: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 62556 on 2023-11-16: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 62557 on 2023-11-16: Address (LOINC 56799-0) = 665 Nitzsche Gardens; type text; category survey.
+
+Observation entry 62558 on 2023-11-16: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 62559 on 2023-11-16: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 62560 on 2023-11-16: How many people are living or staying at this address [#] (LOINC 63512-8) = 8.0 {#}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 62561 on 2023-11-16: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 62562 on 2023-11-16: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 62563 on 2023-11-16: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 62564 on 2023-11-16: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 62565 on 2023-11-16: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 62566 on 2023-11-16: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Observation entry 62567 on 2023-11-16: Total score [AUDIT-C] (LOINC 75626-2) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Immunizations
+
+Immunization entry 1911 on 2023-11-16: Influenza split virus trivalent PF (CVX 140).

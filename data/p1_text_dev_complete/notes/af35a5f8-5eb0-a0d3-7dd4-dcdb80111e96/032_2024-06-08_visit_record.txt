@@ -1,0 +1,117 @@
+ENCOUNTER RECORD
+
+Patient af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96. Date of birth: 2006-04-15. Sex: F. Race: asian. Ethnicity: nonhispanic. Marital status: not recorded.
+
+Encounter af35a5f8-5eb0-a0d3-c3b9-214ac2a5198e began 2024-06-08T12:27:48Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2024-06-08T13:23:29Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3235: Received higher education (finding) (SNOMED 224299000); onset 2024-06-08; no end recorded by assessment date.
+
+Diagnosis entry 3236: Full-time employment (finding) (SNOMED 160903007); onset 2024-06-08; 2026-06-20.
+
+Diagnosis entry 3237: Refugee (person) (SNOMED 446654005); onset 2024-06-08; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 2788: tramadol hydrochloride 50 MG Oral Tablet (RxNorm 835603); started 2024-06-08T12:27:48Z; 2025-06-14T12:27:48Z.
+
+Procedures
+
+Procedure entry 12589: Medication reconciliation (procedure) (SNOMED 430193006); began 2024-06-08T12:27:48Z; ended 2024-06-08T12:42:48Z.
+
+Procedure entry 12590: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2024-06-08T12:27:48Z; ended 2024-06-08T13:23:29Z.
+
+Procedure entry 12591: Assessment of anxiety (procedure) (SNOMED 710841007); began 2024-06-08T13:23:29Z; ended 2024-06-08T13:41:10Z.
+
+Procedure entry 12592: Screening for domestic abuse (procedure) (SNOMED 866148006); began 2024-06-08T13:41:10Z; ended 2024-06-08T14:24:11Z.
+
+Procedure entry 12593: Depression screening (procedure) (SNOMED 171207006); began 2024-06-08T14:24:11Z; ended 2024-06-08T14:35:37Z.
+
+Procedure entry 12594: Depression screening (procedure) (SNOMED 171207006); began 2024-06-08T14:35:37Z; ended 2024-06-08T14:59:07Z.
+
+Procedure entry 12595: Depression screening using Patient Health Questionnaire Nine Item score (procedure) (SNOMED 715252007); began 2024-06-08T14:59:07Z; ended 2024-06-08T15:28:36Z.
+
+Procedure entry 12596: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2024-06-08T15:28:36Z; ended 2024-06-08T15:41:55Z.
+
+Procedure entry 12597: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2024-06-08T15:41:55Z; ended 2024-06-08T16:11:50Z.
+
+Procedure entry 12598: Patient referral for dental care (procedure) (SNOMED 103697008); began 2024-06-08T16:11:50Z; ended 2024-06-08T16:30:44Z.
+
+Observations and measurements
+
+Observation entry 51536 on 2024-06-08: Body Height (LOINC 8302-2) = 156.7 cm; type numeric; parsed numeric 156.7; category vital-signs.
+
+Observation entry 51537 on 2024-06-08: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 51538 on 2024-06-08: Body Weight (LOINC 29463-7) = 59.2 kg; type numeric; parsed numeric 59.2; category vital-signs.
+
+Observation entry 51539 on 2024-06-08: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 24.1 kg/m2; type numeric; parsed numeric 24.1; category vital-signs.
+
+Observation entry 51540 on 2024-06-08: Body mass index (BMI) [Percentile] Per age and sex (LOINC 59576-9) = 76.9 %; type numeric; parsed numeric 76.9; category vital-signs.
+
+Observation entry 51541 on 2024-06-08: Diastolic Blood Pressure (LOINC 8462-4) = 83.0 mm[Hg]; type numeric; parsed numeric 83.0; category vital-signs.
+
+Observation entry 51542 on 2024-06-08: Systolic Blood Pressure (LOINC 8480-6) = 103.0 mm[Hg]; type numeric; parsed numeric 103.0; category vital-signs.
+
+Observation entry 51543 on 2024-06-08: Heart rate (LOINC 8867-4) = 71.0 /min; type numeric; parsed numeric 71.0; category vital-signs.
+
+Observation entry 51544 on 2024-06-08: Respiratory rate (LOINC 9279-1) = 12.0 /min; type numeric; parsed numeric 12.0; category vital-signs.
+
+Observation entry 51545 on 2024-06-08: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 51546 on 2024-06-08: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 51547 on 2024-06-08: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 51548 on 2024-06-08: Are you a refugee (LOINC 93027-1) = Yes; type text; category survey.
+
+Observation entry 51549 on 2024-06-08: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 51550 on 2024-06-08: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 51551 on 2024-06-08: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 3 to 5 times a week; type text; category survey.
+
+Observation entry 51552 on 2024-06-08: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 51553 on 2024-06-08: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 51554 on 2024-06-08: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 40643 /a; type text; category survey.
+
+Observation entry 51556 on 2024-06-08: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 51557 on 2024-06-08: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 51558 on 2024-06-08: Address (LOINC 56799-0) = 190 Steuber Grove Suite 97; type text; category survey.
+
+Observation entry 51559 on 2024-06-08: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 51560 on 2024-06-08: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 51561 on 2024-06-08: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 51562 on 2024-06-08: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 51564 on 2024-06-08: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 51567 on 2024-06-08: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 51568 on 2024-06-08: Race (LOINC 32624-9) = Asian; type text; category survey.
+
+Observation entry 51570 on 2024-06-08: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 51645 on 2024-06-08: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 51649 on 2024-06-08: Total score [HARK] (LOINC 76504-0) = 0.0 {score}; type numeric; parsed numeric 0.0; category survey.
+
+Observation entry 51651 on 2024-06-08: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 3.0 {score}; type numeric; parsed numeric 3.0; category survey.
+
+Observation entry 51653 on 2024-06-08: Patient Health Questionnaire 9 item (PHQ-9) total score [Reported] (LOINC 44261-6) = 7.0 {score}; type numeric; parsed numeric 7.0; category survey.
+
+Observation entry 51654 on 2024-06-08: Total score [AUDIT-C] (LOINC 75626-2) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1670 on 2024-06-08: Influenza split virus trivalent PF (CVX 140).

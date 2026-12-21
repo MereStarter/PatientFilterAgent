@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-a19d-40887fc6a196 began 2022-08-29T18:15:03Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2022-08-29T18:58:42Z.
+
+Recorded reason: Screening for malignant neoplasm of colon (procedure) (code 275978004).
+
+Procedures
+
+Procedure entry 10004: Colonoscopy (procedure) (SNOMED 73761001); began 2022-08-29T18:15:03Z; ended 2022-08-29T18:58:42Z.

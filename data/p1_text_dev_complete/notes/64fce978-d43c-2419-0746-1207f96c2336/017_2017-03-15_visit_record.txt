@@ -1,0 +1,45 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-9551-ebb62239599d began 2017-03-15T09:49:34Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2017-03-15T17:07:47Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3383: Gingival disease (disorder) (SNOMED 18718003); onset 2017-03-15; 2017-03-15.
+
+Diagnosis entry 3384: Primary dental caries (disorder) (SNOMED 109570002); onset 2017-03-15; 2017-03-16.
+
+Medication orders
+
+Medication order 2903: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2017-03-15T16:07:26Z; 2017-03-15T16:07:26Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 13009: Dental consultation and report (procedure) (SNOMED 34043003); began 2017-03-15T09:49:34Z; ended 2017-03-15T10:25:41Z.
+
+Procedure entry 13010: Dental care (regime/therapy) (SNOMED 225362009); began 2017-03-15T10:25:41Z; ended 2017-03-15T10:53:57Z.
+
+Procedure entry 13011: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2017-03-15T10:53:57Z; ended 2017-03-15T11:24:25Z.
+
+Procedure entry 13012: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2017-03-15T11:24:25Z; ended 2017-03-15T12:09:32Z.
+
+Procedure entry 13013: Examination of gingivae (procedure) (SNOMED 274788003); began 2017-03-15T12:09:32Z; ended 2017-03-15T12:51:02Z.
+
+Procedure entry 13014: Dental surgical procedure (procedure) (SNOMED 81733005); began 2017-03-15T12:51:02Z; ended 2017-03-15T13:05:02Z.
+
+Procedure entry 13015: Dental application of desensitizing medicament (procedure) (SNOMED 3802001); began 2017-03-15T13:05:02Z; ended 2017-03-15T14:05:36Z.
+
+Procedure entry 13016: Gingivectomy or gingivoplasty per tooth (procedure) (SNOMED 64544008); began 2017-03-15T14:05:36Z; ended 2017-03-15T14:38:50Z.
+
+Procedure entry 13017: Postoperative care for dental procedure (regime/therapy) (SNOMED 456191000124101); began 2017-03-15T14:38:50Z; ended 2017-03-15T15:40:17Z.
+
+Procedure entry 13018: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2017-03-15T15:40:17Z; ended 2017-03-15T16:07:26Z.
+
+Procedure entry 13019: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2017-03-15T16:07:26Z; ended 2017-03-15T16:51:55Z.
+
+Procedure entry 13020: Oral health education (procedure) (SNOMED 243085009); began 2017-03-15T16:51:55Z; ended 2017-03-15T17:07:47Z.

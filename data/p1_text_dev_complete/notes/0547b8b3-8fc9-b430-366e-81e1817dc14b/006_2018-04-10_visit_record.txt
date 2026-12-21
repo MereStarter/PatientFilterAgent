@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 0547b8b3-8fc9-b430-366e-81e1817dc14b. Date of birth: 1981-12-15. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter 0547b8b3-8fc9-b430-7865-dde90fb08cce began 2018-04-10T05:26:50Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2018-04-10T05:41:50Z.
+
+Recorded reason: Viral sinusitis (disorder) (code 444814009).
+
+Recorded diagnoses
+
+Diagnosis entry 4745: Viral sinusitis (disorder) (SNOMED 444814009); onset 2018-04-10; 2018-04-17.

@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient ff4e0397-7911-6919-5932-4075a1e87759. Date of birth: 1994-12-30. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter ff4e0397-7911-6919-224c-c3735041f490 began 1998-02-09T09:11:55Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 1998-02-09T09:49:44Z.
+
+Recorded reason: Allergic disposition (finding) (code 609328004).
+
+Medication orders
+
+Medication order 3926: NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector (RxNorm 1870230); started 1998-02-09T09:49:44Z; no end recorded by assessment date.

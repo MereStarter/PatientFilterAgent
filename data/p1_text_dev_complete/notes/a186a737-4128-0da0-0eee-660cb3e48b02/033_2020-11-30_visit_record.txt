@@ -1,0 +1,49 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-6d27-be480997d518 began 2020-11-30T13:51:07Z; class: ambulatory; recorded as Encounter for symptom (procedure) (SNOMED code 185345009).
+
+Encounter ended 2020-11-30T15:13:44Z.
+
+Recorded reason: Suspected disease caused by Severe acute respiratory coronavirus 2 (situation) (code 840544004).
+
+Recorded diagnoses
+
+Diagnosis entry 3427: Cough (finding) (SNOMED 49727002); onset 2020-11-30; 2020-12-17.
+
+Diagnosis entry 3428: Nausea (finding) (SNOMED 422587007); onset 2020-11-30; 2020-12-17.
+
+Diagnosis entry 3429: Vomiting symptom (finding) (SNOMED 249497008); onset 2020-11-30; 2020-12-17.
+
+Diagnosis entry 3430: Fever (finding) (SNOMED 386661006); onset 2020-11-30; 2020-12-17.
+
+Diagnosis entry 3431: Loss of taste (finding) (SNOMED 36955009); onset 2020-11-30; 2020-12-17.
+
+Diagnosis entry 3432: Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder) (SNOMED 840539006); onset 2020-11-30; 2020-12-17.
+
+Procedures
+
+Procedure entry 13201: Face mask (physical object) (SNOMED 261352009); began 2020-11-30T13:51:07Z; ended 2020-11-30T14:04:13Z.
+
+Observations and measurements
+
+Observation entry 54197 on 2020-11-30: Body temperature (LOINC 8310-5) = 38.8 Cel; type numeric; parsed numeric 38.8; category vital-signs.
+
+Observation entry 54198 on 2020-11-30: Respiratory rate (LOINC 9279-1) = 20.2 /min; type numeric; parsed numeric 20.2; category vital-signs.
+
+Observation entry 54199 on 2020-11-30: Heart rate (LOINC 8867-4) = 65.7 /min; type numeric; parsed numeric 65.7; category vital-signs.
+
+Observation entry 54200 on 2020-11-30: Oxygen saturation in Arterial blood (LOINC 2708-6) = 88.9 %; type numeric; parsed numeric 88.9; category vital-signs.
+
+Observation entry 54201 on 2020-11-30: Diastolic Blood Pressure (LOINC 8462-4) = 78.0 mm[Hg]; type numeric; parsed numeric 78.0; category vital-signs.
+
+Observation entry 54202 on 2020-11-30: Systolic Blood Pressure (LOINC 8480-6) = 133.0 mm[Hg]; type numeric; parsed numeric 133.0; category vital-signs.
+
+Observation entry 54203 on 2020-11-30: Body Weight (LOINC 29463-7) = 108.8 kg; type numeric; parsed numeric 108.8; category vital-signs.
+
+Observation entry 54204 on 2020-11-30: Influenza virus A Ag [Presence] in Upper respiratory specimen by Rapid immunoassay (LOINC 80382-5) = Not detected (qualifier value); type text; category laboratory.
+
+Observation entry 54205 on 2020-11-30: Influenza virus B Ag [Presence] in Upper respiratory specimen by Rapid immunoassay (LOINC 80383-3) = Not detected (qualifier value); type text; category laboratory.
+
+Observation entry 54206 on 2020-11-30: SARS-CoV-2 (COVID-19) RNA panel - Respiratory system specimen by NAA with probe detection (LOINC 94531-1) = Detected (qualifier value); type text; category laboratory.

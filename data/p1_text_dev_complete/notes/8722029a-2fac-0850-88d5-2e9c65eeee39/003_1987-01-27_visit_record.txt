@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-89b0-a5c69454c564 began 1987-01-27T13:18:42Z; class: ambulatory; recorded as Prenatal visit (regime/therapy) (SNOMED code 424619006).
+
+Encounter ended 1987-01-27T13:33:42Z.
+
+Recorded reason: Complete miscarriage (disorder) (code 156073000).
+
+Recorded diagnoses
+
+Diagnosis entry 883: Past pregnancy history of miscarriage (situation) (SNOMED 161744009); onset 1987-01-27; no end recorded by assessment date.

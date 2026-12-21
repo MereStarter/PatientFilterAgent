@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-b292-30b851ce1ff3 began 2022-01-05T04:43:21Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2022-01-05T06:03:41Z.
+
+Recorded reason: Loss of teeth (disorder) (code 37320007).
+
+Procedures
+
+Procedure entry 12529: Dental consultation and report (procedure) (SNOMED 34043003); began 2022-01-05T04:43:21Z; ended 2022-01-05T05:04:17Z.
+
+Procedure entry 12530: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2022-01-05T05:04:17Z; ended 2022-01-05T05:34:17Z.
+
+Procedure entry 12531: Take oral or dental impression (procedure) (SNOMED 234745004); began 2022-01-05T05:04:17Z; ended 2022-01-05T06:03:41Z.

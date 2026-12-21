@@ -1,0 +1,169 @@
+ENCOUNTER RECORD
+
+Patient 64fce978-d43c-2419-0746-1207f96c2336. Date of birth: 1949-11-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 64fce978-d43c-2419-e793-105871a73cf0 began 2023-01-18T09:49:34Z; class: outpatient; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2023-01-18T10:34:35Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3755: Social isolation (finding) (SNOMED 422650009); onset 2023-01-18; 2023-03-29.
+
+Medication orders
+
+Medication order 3328: insulin isophane human 70 UNT/ML / insulin regular human 30 UNT/ML Injectable Suspension [Humulin] (RxNorm 106892); started 2023-01-18T09:49:34Z; 2023-03-29T09:49:34Z; reason Prediabetes (finding) (code 714628002).
+
+Medication order 3329: Hydrochlorothiazide 25 MG Oral Tablet (RxNorm 310798); started 2023-01-18T09:49:34Z; 2023-03-29T09:49:34Z; reason Essential hypertension (disorder) (code 59621000).
+
+Medication order 3330: Alendronic acid 10 MG Oral Tablet (RxNorm 904419); started 2023-01-18T09:49:34Z; 2023-03-29T09:49:34Z; reason Osteoporosis (disorder) (code 64859006).
+
+Procedures
+
+Procedure entry 14790: Medication reconciliation (procedure) (SNOMED 430193006); began 2023-01-18T09:49:34Z; ended 2023-01-18T10:04:34Z.
+
+Procedure entry 14791: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2023-01-18T09:49:34Z; ended 2023-01-18T10:34:35Z.
+
+Procedure entry 14792: Assessment using Morse Fall Scale (procedure) (SNOMED 762993000); began 2023-01-18T10:34:35Z; ended 2023-01-18T11:03:42Z.
+
+Procedure entry 14793: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2023-01-18T11:03:42Z; ended 2023-01-18T11:15:16Z.
+
+Procedure entry 14794: Screening for drug abuse (procedure) (SNOMED 713106006); began 2023-01-18T11:15:16Z; ended 2023-01-18T11:39:17Z.
+
+Observations and measurements
+
+Observation entry 61056 on 2023-01-18: Glucose [Mass/volume] in Serum or Plasma (LOINC 2345-7) = 88.6 mg/dL; type numeric; parsed numeric 88.6; category laboratory.
+
+Observation entry 61057 on 2023-01-18: Urea nitrogen [Mass/volume] in Serum or Plasma (LOINC 3094-0) = 19.9 mg/dL; type numeric; parsed numeric 19.9; category laboratory.
+
+Observation entry 61058 on 2023-01-18: Creatinine [Mass/volume] in Serum or Plasma (LOINC 2160-0) = 2.0 mg/dL; type numeric; parsed numeric 2.0; category laboratory.
+
+Observation entry 61059 on 2023-01-18: Calcium [Mass/volume] in Serum or Plasma (LOINC 17861-6) = 8.6 mg/dL; type numeric; parsed numeric 8.6; category laboratory.
+
+Observation entry 61060 on 2023-01-18: Sodium [Moles/volume] in Serum or Plasma (LOINC 2951-2) = 143.1 mmol/L; type numeric; parsed numeric 143.1; category laboratory.
+
+Observation entry 61061 on 2023-01-18: Potassium [Moles/volume] in Serum or Plasma (LOINC 2823-3) = 3.9 mmol/L; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 61062 on 2023-01-18: Chloride [Moles/volume] in Serum or Plasma (LOINC 2075-0) = 109.8 mmol/L; type numeric; parsed numeric 109.8; category laboratory.
+
+Observation entry 61063 on 2023-01-18: Carbon dioxide total [Moles/volume] in Serum or Plasma (LOINC 2028-9) = 25.7 mmol/L; type numeric; parsed numeric 25.7; category laboratory.
+
+Observation entry 61064 on 2023-01-18: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 62.5 mL/min/{1.73_m2}; type numeric; parsed numeric 62.5; category laboratory.
+
+Observation entry 61065 on 2023-01-18: Appearance of Urine (LOINC 5767-9) = Cloudy urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61066 on 2023-01-18: Odor of Urine (LOINC 34533-0) = Urine smell ammoniacal (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61067 on 2023-01-18: Clarity of Urine (LOINC 32167-9) = Translucent (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 61068 on 2023-01-18: Color of Urine (LOINC 5778-6) = Brown color (qualifier value) {nominal}; type text; category laboratory.
+
+Observation entry 61069 on 2023-01-18: Glucose [Mass/volume] in Urine by Test strip (LOINC 5792-7) = 1.0 mg/dL; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 61070 on 2023-01-18: Glucose [Presence] in Urine by Test strip (LOINC 25428-4) = Urine glucose test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61071 on 2023-01-18: Bilirubin.total [Mass/volume] in Urine by Test strip (LOINC 20505-4) = 0.9 mg/dL; type numeric; parsed numeric 0.9; category laboratory.
+
+Observation entry 61072 on 2023-01-18: Bilirubin.total [Presence] in Urine by Test strip (LOINC 5770-3) = Finding of bilirubin in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61073 on 2023-01-18: Ketones [Mass/volume] in Urine by Test strip (LOINC 5797-6) = 2.9 mg/dL; type numeric; parsed numeric 2.9; category laboratory.
+
+Observation entry 61074 on 2023-01-18: Ketones [Presence] in Urine by Test strip (LOINC 2514-8) = Urine ketone test = + (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61075 on 2023-01-18: Specific gravity of Urine by Test strip (LOINC 5811-5) = 1.0 {nominal}; type numeric; parsed numeric 1.0; category laboratory.
+
+Observation entry 61076 on 2023-01-18: pH of Urine by Test strip (LOINC 5803-2) = 6.9 pH; type numeric; parsed numeric 6.9; category laboratory.
+
+Observation entry 61077 on 2023-01-18: Protein [Mass/volume] in Urine by Test strip (LOINC 5804-0) = 178.2 mg/dL; type numeric; parsed numeric 178.2; category laboratory.
+
+Observation entry 61078 on 2023-01-18: Protein [Presence] in Urine by Test strip (LOINC 20454-5) = Urine protein test = ++ (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61079 on 2023-01-18: Nitrite [Presence] in Urine by Test strip (LOINC 5802-4) = Nitrite not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61080 on 2023-01-18: Hemoglobin [Presence] in Urine by Test strip (LOINC 5794-3) = Blood not detected in urine (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61081 on 2023-01-18: Leukocyte esterase [Presence] in Urine by Test strip (LOINC 5799-2) = Urine leukocytes not detected (finding) {nominal}; type text; category laboratory.
+
+Observation entry 61082 on 2023-01-18: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 3.0 %; type numeric; parsed numeric 3.0; category laboratory.
+
+Observation entry 61083 on 2023-01-18: Body Height (LOINC 8302-2) = 164.5 cm; type numeric; parsed numeric 164.5; category vital-signs.
+
+Observation entry 61084 on 2023-01-18: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 1.0 {score}; type numeric; parsed numeric 1.0; category vital-signs.
+
+Observation entry 61085 on 2023-01-18: Body Weight (LOINC 29463-7) = 74.4 kg; type numeric; parsed numeric 74.4; category vital-signs.
+
+Observation entry 61086 on 2023-01-18: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 27.5 kg/m2; type numeric; parsed numeric 27.5; category vital-signs.
+
+Observation entry 61087 on 2023-01-18: Diastolic Blood Pressure (LOINC 8462-4) = 97.0 mm[Hg]; type numeric; parsed numeric 97.0; category vital-signs.
+
+Observation entry 61088 on 2023-01-18: Systolic Blood Pressure (LOINC 8480-6) = 100.0 mm[Hg]; type numeric; parsed numeric 100.0; category vital-signs.
+
+Observation entry 61089 on 2023-01-18: Heart rate (LOINC 8867-4) = 98.0 /min; type numeric; parsed numeric 98.0; category vital-signs.
+
+Observation entry 61090 on 2023-01-18: Respiratory rate (LOINC 9279-1) = 13.0 /min; type numeric; parsed numeric 13.0; category vital-signs.
+
+Observation entry 61091 on 2023-01-18: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 88.6 mg/dL; type numeric; parsed numeric 88.6; category laboratory.
+
+Observation entry 61092 on 2023-01-18: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 19.9 mg/dL; type numeric; parsed numeric 19.9; category laboratory.
+
+Observation entry 61093 on 2023-01-18: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 1.1 mg/dL; type numeric; parsed numeric 1.1; category laboratory.
+
+Observation entry 61094 on 2023-01-18: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 8.6 mg/dL; type numeric; parsed numeric 8.6; category laboratory.
+
+Observation entry 61095 on 2023-01-18: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 143.1 mmol/L; type numeric; parsed numeric 143.1; category laboratory.
+
+Observation entry 61097 on 2023-01-18: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 3.9 mmol/L; type numeric; parsed numeric 3.9; category laboratory.
+
+Observation entry 61098 on 2023-01-18: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 109.8 mmol/L; type numeric; parsed numeric 109.8; category laboratory.
+
+Observation entry 61099 on 2023-01-18: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 25.7 mmol/L; type numeric; parsed numeric 25.7; category laboratory.
+
+Observation entry 61179 on 2023-01-18: Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M (LOINC 33914-3) = 55.4 mL/min/{1.73_m2}; type numeric; parsed numeric 55.4; category laboratory.
+
+Observation entry 61180 on 2023-01-18: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 61181 on 2023-01-18: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 61182 on 2023-01-18: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 61183 on 2023-01-18: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 61184 on 2023-01-18: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 61185 on 2023-01-18: Stress level (LOINC 93038-8) = Not at all; type text; category survey.
+
+Observation entry 61186 on 2023-01-18: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 61187 on 2023-01-18: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 61188 on 2023-01-18: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = Other; type text; category survey.
+
+Observation entry 61189 on 2023-01-18: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 10563 /a; type text; category survey.
+
+Observation entry 61191 on 2023-01-18: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 61192 on 2023-01-18: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 61193 on 2023-01-18: Address (LOINC 56799-0) = 492 Bode Lock; type text; category survey.
+
+Observation entry 61194 on 2023-01-18: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 61195 on 2023-01-18: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 61196 on 2023-01-18: How many people are living or staying at this address [#] (LOINC 63512-8) = 4.0 {#}; type numeric; parsed numeric 4.0; category survey.
+
+Observation entry 61197 on 2023-01-18: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 61198 on 2023-01-18: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 61199 on 2023-01-18: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 61200 on 2023-01-18: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 61201 on 2023-01-18: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 61202 on 2023-01-18: Fall risk total [Morse Fall Scale] (LOINC 59460-6) = 13.0 {#}; type numeric; parsed numeric 13.0; category survey.
+
+Observation entry 61203 on 2023-01-18: Fall risk level [Morse Fall Scale] (LOINC 59461-4) = Low Risk (MFS Score 0 - 24); type text; category survey.
+
+Observation entry 61204 on 2023-01-18: Total score [DAST-10] (LOINC 82667-7) = 2.0 {score}; type numeric; parsed numeric 2.0; category survey.

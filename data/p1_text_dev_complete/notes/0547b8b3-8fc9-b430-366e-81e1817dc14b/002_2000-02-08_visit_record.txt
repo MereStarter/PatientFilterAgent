@@ -1,0 +1,17 @@
+ENCOUNTER RECORD
+
+Patient 0547b8b3-8fc9-b430-366e-81e1817dc14b. Date of birth: 1981-12-15. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: S.
+
+Encounter 0547b8b3-8fc9-b430-0019-659eda5b100f began 2000-02-08T04:26:50Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2000-02-08T05:22:26Z.
+
+Recorded diagnoses
+
+Diagnosis entry 4738: Serving in military service (finding) (SNOMED 1187604002); onset 2000-02-08; no end recorded by assessment date.
+
+Diagnosis entry 4739: Housing unsatisfactory (finding) (SNOMED 105531004); onset 2000-02-08; no end recorded by assessment date.
+
+Diagnosis entry 4740: Received higher education (finding) (SNOMED 224299000); onset 2000-02-08; no end recorded by assessment date.
+
+Diagnosis entry 4741: Has a criminal record (finding) (SNOMED 266948004); onset 2000-02-08; no end recorded by assessment date.

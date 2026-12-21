@@ -1,0 +1,21 @@
+ENCOUNTER RECORD
+
+Patient 48944f7e-1645-8030-c569-b83507a951d2. Date of birth: 1961-05-06. Sex: F. Race: black. Ethnicity: hispanic. Marital status: D.
+
+Encounter 48944f7e-1645-8030-904c-cde0a35a78d9 began 2006-09-22T16:24:03Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2006-09-22T17:09:52Z.
+
+Recorded diagnoses
+
+Diagnosis entry 2573: Ischemic heart disease (disorder) (SNOMED 414545008); onset 2006-09-23; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 2132: Clopidogrel 75 MG Oral Tablet (RxNorm 309362); started 2006-09-29T16:24:03Z; no end recorded by assessment date.
+
+Medication order 2133: Simvastatin 20 MG Oral Tablet (RxNorm 312961); started 2006-09-29T16:24:03Z; no end recorded by assessment date.
+
+Medication order 2134: 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet (RxNorm 866412); started 2006-09-29T16:24:03Z; no end recorded by assessment date.
+
+Medication order 2135: Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray (RxNorm 705129); started 2006-09-29T16:24:03Z; no end recorded by assessment date.

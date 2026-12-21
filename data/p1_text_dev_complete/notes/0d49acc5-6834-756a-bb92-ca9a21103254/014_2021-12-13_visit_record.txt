@@ -1,0 +1,21 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-18c5-86c47752844a began 2021-12-13T19:54:26Z; class: ambulatory; recorded as Encounter for problem (procedure) (SNOMED code 185347001).
+
+Encounter ended 2021-12-13T20:09:26Z.
+
+Recorded reason: Osteoarthritis of knee (disorder) (code 239873007).
+
+Recorded diagnoses
+
+Diagnosis entry 1563: Osteoarthritis of knee (disorder) (SNOMED 239873007); onset 2021-12-14; no end recorded by assessment date.
+
+Medication orders
+
+Medication order 915: Naproxen sodium 220 MG Oral Tablet (RxNorm 849574); started 2021-12-13T19:54:26Z; no end recorded by assessment date; reason Osteoarthritis of knee (disorder) (code 239873007).
+
+Observations and measurements
+
+Observation entry 20672 on 2021-12-13: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 7.0 {score}; type numeric; parsed numeric 7.0; category vital-signs.

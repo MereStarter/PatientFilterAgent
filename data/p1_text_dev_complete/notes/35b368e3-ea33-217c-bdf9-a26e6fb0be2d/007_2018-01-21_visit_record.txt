@@ -1,0 +1,31 @@
+ENCOUNTER RECORD
+
+Patient 35b368e3-ea33-217c-bdf9-a26e6fb0be2d. Date of birth: 1980-10-19. Sex: M. Race: white. Ethnicity: hispanic. Marital status: S.
+
+Encounter 35b368e3-ea33-217c-6c76-eb88f03bbb8c began 2018-01-21T11:12:35Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2018-01-21T14:59:02Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3293: Fractured dental filling (finding) (SNOMED 278588009); onset 2018-01-21; 2018-01-21.
+
+Procedures
+
+Procedure entry 12656: Dental consultation and report (procedure) (SNOMED 34043003); began 2018-01-21T11:12:35Z; ended 2018-01-21T11:41:32Z.
+
+Procedure entry 12657: Dental care (regime/therapy) (SNOMED 225362009); began 2018-01-21T11:41:32Z; ended 2018-01-21T12:19:47Z.
+
+Procedure entry 12660: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2018-01-21T12:19:47Z; ended 2018-01-21T12:51:46Z.
+
+Procedure entry 12662: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2018-01-21T12:51:46Z; ended 2018-01-21T13:32:32Z.
+
+Procedure entry 12663: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2018-01-21T13:32:32Z; ended 2018-01-21T14:02:32Z.
+
+Procedure entry 12664: Examination of gingivae (procedure) (SNOMED 274788003); began 2018-01-21T13:32:32Z; ended 2018-01-21T14:14:30Z.
+
+Procedure entry 12666: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2018-01-21T14:14:30Z; ended 2018-01-21T14:38:32Z.
+
+Procedure entry 12667: Oral health education (procedure) (SNOMED 243085009); began 2018-01-21T14:38:32Z; ended 2018-01-21T14:59:02Z.

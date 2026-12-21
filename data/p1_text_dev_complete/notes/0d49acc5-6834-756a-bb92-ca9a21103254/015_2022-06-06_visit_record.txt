@@ -1,0 +1,93 @@
+ENCOUNTER RECORD
+
+Patient 0d49acc5-6834-756a-bb92-ca9a21103254. Date of birth: 1978-02-28. Sex: M. Race: black. Ethnicity: hispanic. Marital status: M.
+
+Encounter 0d49acc5-6834-756a-2130-12c207e6beb0 began 2022-06-06T19:54:26Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2022-06-06T20:45:54Z.
+
+Recorded diagnoses
+
+Diagnosis entry 1569: Not in labor force (finding) (SNOMED 741062008); onset 2022-06-07; 2022-07-05.
+
+Diagnosis entry 1570: Refugee (person) (SNOMED 446654005); onset 2022-06-07; no end recorded by assessment date.
+
+Diagnosis entry 1571: Gingivitis (disorder) (SNOMED 66383009); onset 2022-06-07; 2022-06-21.
+
+Procedures
+
+Procedure entry 5861: Medication reconciliation (procedure) (SNOMED 430193006); began 2022-06-06T19:54:26Z; ended 2022-06-06T20:09:26Z.
+
+Procedure entry 5862: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2022-06-06T19:54:26Z; ended 2022-06-06T20:45:54Z.
+
+Procedure entry 5863: Depression screening (procedure) (SNOMED 171207006); began 2022-06-06T20:45:54Z; ended 2022-06-06T20:56:37Z.
+
+Procedure entry 5864: Depression screening (procedure) (SNOMED 171207006); began 2022-06-06T20:56:37Z; ended 2022-06-06T21:19:25Z.
+
+Procedure entry 5865: Patient referral for dental care (procedure) (SNOMED 103697008); began 2022-06-06T21:19:25Z; ended 2022-06-06T21:31:43Z.
+
+Observations and measurements
+
+Observation entry 20805 on 2022-06-06: Body Height (LOINC 8302-2) = 187.9 cm; type numeric; parsed numeric 187.9; category vital-signs.
+
+Observation entry 20806 on 2022-06-06: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 3.0 {score}; type numeric; parsed numeric 3.0; category vital-signs.
+
+Observation entry 20807 on 2022-06-06: Body Weight (LOINC 29463-7) = 107.1 kg; type numeric; parsed numeric 107.1; category vital-signs.
+
+Observation entry 20808 on 2022-06-06: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 30.3 kg/m2; type numeric; parsed numeric 30.3; category vital-signs.
+
+Observation entry 20809 on 2022-06-06: Diastolic Blood Pressure (LOINC 8462-4) = 77.0 mm[Hg]; type numeric; parsed numeric 77.0; category vital-signs.
+
+Observation entry 20810 on 2022-06-06: Systolic Blood Pressure (LOINC 8480-6) = 102.0 mm[Hg]; type numeric; parsed numeric 102.0; category vital-signs.
+
+Observation entry 20811 on 2022-06-06: Heart rate (LOINC 8867-4) = 91.0 /min; type numeric; parsed numeric 91.0; category vital-signs.
+
+Observation entry 20812 on 2022-06-06: Respiratory rate (LOINC 9279-1) = 16.0 /min; type numeric; parsed numeric 16.0; category vital-signs.
+
+Observation entry 20813 on 2022-06-06: Tobacco smoking status (LOINC 72166-2) = Ex-smoker (finding); type text; category social-history.
+
+Observation entry 20814 on 2022-06-06: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 20815 on 2022-06-06: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 20816 on 2022-06-06: Are you a refugee (LOINC 93027-1) = Yes; type text; category survey.
+
+Observation entry 20817 on 2022-06-06: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 20818 on 2022-06-06: Stress level (LOINC 93038-8) = A little bit; type text; category survey.
+
+Observation entry 20819 on 2022-06-06: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = 5 or more times a week; type text; category survey.
+
+Observation entry 20820 on 2022-06-06: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 20821 on 2022-06-06: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 20822 on 2022-06-06: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 43013 /a; type text; category survey.
+
+Observation entry 20824 on 2022-06-06: Employment status - current (LOINC 67875-5) = Otherwise unemployed but not seeking work (ex: student retired disabled unpaid primary care giver); type text; category survey.
+
+Observation entry 20825 on 2022-06-06: Highest level of education (LOINC 82589-3) = More than high school; type text; category survey.
+
+Observation entry 20826 on 2022-06-06: Address (LOINC 56799-0) = 273 Mayer Crossing; type text; category survey.
+
+Observation entry 20827 on 2022-06-06: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 20828 on 2022-06-06: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 20829 on 2022-06-06: How many people are living or staying at this address [#] (LOINC 63512-8) = 2.0 {#}; type numeric; parsed numeric 2.0; category survey.
+
+Observation entry 20830 on 2022-06-06: Preferred language (LOINC 54899-0) = Language other than English; type text; category survey.
+
+Observation entry 20831 on 2022-06-06: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 20832 on 2022-06-06: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 20833 on 2022-06-06: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 20834 on 2022-06-06: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 20835 on 2022-06-06: Patient Health Questionnaire 2 item (PHQ-2) total score [Reported] (LOINC 55758-7) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 990 on 2022-06-06: Influenza split virus trivalent PF (CVX 140).

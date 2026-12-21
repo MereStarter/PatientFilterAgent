@@ -1,0 +1,27 @@
+ENCOUNTER RECORD
+
+Patient d4191980-538c-82bd-1162-396bfc2178bf. Date of birth: 1996-11-23. Sex: M. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter d4191980-538c-82bd-bf1e-f84aff61736b began 2023-01-16T10:50:05Z; class: ambulatory; recorded as Domiciliary or rest home patient evaluation and management (procedure) (SNOMED code 210098006).
+
+Encounter ended 2023-01-16T11:05:05Z.
+
+Recorded reason: Homeless (finding) (code 32911000).
+
+Procedures
+
+Procedure entry 6803: Information gathering (procedure) (SNOMED 311791003); began 2023-01-16T10:50:05Z; ended 2023-01-16T11:05:05Z.
+
+Observations and measurements
+
+Observation entry 24771 on 2023-01-16: Sexual orientation (LOINC 76690-7) = Heterosexual (finding); type text; category social-history.
+
+Observation entry 24772 on 2023-01-16: HIV status (LOINC 55277-8) = not HIV positive {nominal}; type text; category survey.
+
+Observation entry 24774 on 2023-01-16: Abuse Status [OMAHA] (LOINC 28245-9) = Severe signs/symptoms {nominal}; type text; category survey.
+
+Observation entry 24775 on 2023-01-16: Housing status (LOINC 71802-3) = Patient is homeless {nominal}; type text; category survey.
+
+Observation entry 24777 on 2023-01-16: Are you covered by health insurance or some other kind of health care plan [PhenX] (LOINC 63513-6) = No {nominal}; type text; category survey.
+
+Observation entry 24778 on 2023-01-16: History of Hospitalizations+Outpatient visits Narrative (LOINC 46240-8) = 3.0 {count}; type numeric; parsed numeric 3.0; category survey.

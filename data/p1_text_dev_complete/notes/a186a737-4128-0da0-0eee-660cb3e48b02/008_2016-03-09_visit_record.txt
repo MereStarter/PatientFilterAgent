@@ -1,0 +1,13 @@
+ENCOUNTER RECORD
+
+Patient a186a737-4128-0da0-0eee-660cb3e48b02. Date of birth: 1995-04-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter a186a737-4128-0da0-955e-96e9df92a63d began 2016-03-09T13:51:07Z; class: outpatient; recorded as Consultation for treatment (procedure) (SNOMED code 698314001).
+
+Encounter ended 2016-03-09T14:06:07Z.
+
+Recorded reason: Contraception care (regime/therapy) (code 389095005).
+
+Medication orders
+
+Medication order 2783: {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Errin 28 Day] (RxNorm 831533); started 2016-03-09T13:51:07Z; 2017-03-04T13:51:07Z.

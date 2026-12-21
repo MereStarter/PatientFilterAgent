@@ -1,0 +1,115 @@
+ENCOUNTER RECORD
+
+Patient 281509f7-d367-59e6-50e6-43663b51fbab. Date of birth: 1971-09-09. Sex: F. Race: black. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 281509f7-d367-59e6-2034-67169a253097 began 2024-11-21T05:22:25Z; class: wellness; recorded as General examination of patient (procedure) (SNOMED code 162673000).
+
+Encounter ended 2024-11-21T06:00:43Z.
+
+Recorded diagnoses
+
+Diagnosis entry 3870: Medication review due (situation) (SNOMED 314529007); onset 2024-11-21; 2024-11-21.
+
+Diagnosis entry 3871: Social isolation (finding) (SNOMED 422650009); onset 2024-11-21; 2025-11-27.
+
+Medication orders
+
+Medication order 3406: Acetaminophen 325 MG Oral Tablet [Tylenol] (RxNorm 209387); started 2024-11-21T05:22:25Z; 2025-11-27T05:22:25Z.
+
+Procedures
+
+Procedure entry 15188: Medication reconciliation (procedure) (SNOMED 430193006); began 2024-11-21T05:22:25Z; ended 2024-11-21T05:37:25Z.
+
+Procedure entry 15189: Assessment of health and social care needs (procedure) (SNOMED 710824005); began 2024-11-21T05:22:25Z; ended 2024-11-21T06:00:43Z.
+
+Procedure entry 15190: Assessment of anxiety (procedure) (SNOMED 710841007); began 2024-11-21T06:00:43Z; ended 2024-11-21T06:27:40Z.
+
+Procedure entry 15191: Assessment of substance use (procedure) (SNOMED 428211000124100); began 2024-11-21T06:27:40Z; ended 2024-11-21T06:41:00Z.
+
+Procedure entry 15192: Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure) (SNOMED 763302001); began 2024-11-21T06:41:00Z; ended 2024-11-21T07:09:15Z.
+
+Observations and measurements
+
+Observation entry 62881 on 2024-11-21: Hemoglobin A1c/Hemoglobin.total in Blood (LOINC 4548-4) = 5.9 %; type numeric; parsed numeric 5.9; category laboratory.
+
+Observation entry 62882 on 2024-11-21: Body Height (LOINC 8302-2) = 150.0 cm; type numeric; parsed numeric 150.0; category vital-signs.
+
+Observation entry 62883 on 2024-11-21: Pain severity - 0-10 verbal numeric rating [Score] - Reported (LOINC 72514-3) = 2.0 {score}; type numeric; parsed numeric 2.0; category vital-signs.
+
+Observation entry 62884 on 2024-11-21: Body Weight (LOINC 29463-7) = 63.4 kg; type numeric; parsed numeric 63.4; category vital-signs.
+
+Observation entry 62885 on 2024-11-21: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 28.2 kg/m2; type numeric; parsed numeric 28.2; category vital-signs.
+
+Observation entry 62886 on 2024-11-21: Diastolic Blood Pressure (LOINC 8462-4) = 82.0 mm[Hg]; type numeric; parsed numeric 82.0; category vital-signs.
+
+Observation entry 62887 on 2024-11-21: Systolic Blood Pressure (LOINC 8480-6) = 123.0 mm[Hg]; type numeric; parsed numeric 123.0; category vital-signs.
+
+Observation entry 62888 on 2024-11-21: Heart rate (LOINC 8867-4) = 72.0 /min; type numeric; parsed numeric 72.0; category vital-signs.
+
+Observation entry 62889 on 2024-11-21: Respiratory rate (LOINC 9279-1) = 14.0 /min; type numeric; parsed numeric 14.0; category vital-signs.
+
+Observation entry 62890 on 2024-11-21: Glucose [Mass/volume] in Blood (LOINC 2339-0) = 75.1 mg/dL; type numeric; parsed numeric 75.1; category laboratory.
+
+Observation entry 62891 on 2024-11-21: Urea nitrogen [Mass/volume] in Blood (LOINC 6299-2) = 16.6 mg/dL; type numeric; parsed numeric 16.6; category laboratory.
+
+Observation entry 62892 on 2024-11-21: Creatinine [Mass/volume] in Blood (LOINC 38483-4) = 0.7 mg/dL; type numeric; parsed numeric 0.7; category laboratory.
+
+Observation entry 62893 on 2024-11-21: Calcium [Mass/volume] in Blood (LOINC 49765-1) = 9.0 mg/dL; type numeric; parsed numeric 9.0; category laboratory.
+
+Observation entry 62894 on 2024-11-21: Sodium [Moles/volume] in Blood (LOINC 2947-0) = 136.4 mmol/L; type numeric; parsed numeric 136.4; category laboratory.
+
+Observation entry 62895 on 2024-11-21: Potassium [Moles/volume] in Blood (LOINC 6298-4) = 4.9 mmol/L; type numeric; parsed numeric 4.9; category laboratory.
+
+Observation entry 62896 on 2024-11-21: Chloride [Moles/volume] in Blood (LOINC 2069-3) = 105.9 mmol/L; type numeric; parsed numeric 105.9; category laboratory.
+
+Observation entry 62897 on 2024-11-21: Carbon dioxide total [Moles/volume] in Blood (LOINC 20565-8) = 23.8 mmol/L; type numeric; parsed numeric 23.8; category laboratory.
+
+Observation entry 62898 on 2024-11-21: Tobacco smoking status (LOINC 72166-2) = Never smoked tobacco (finding); type text; category social-history.
+
+Observation entry 62899 on 2024-11-21: Within the last year have you been afraid of your partner or ex-partner (LOINC 76501-6) = No; type text; category survey.
+
+Observation entry 62900 on 2024-11-21: Do you feel physically and emotionally safe where you currently live [PRAPARE] (LOINC 93026-3) = Yes; type text; category survey.
+
+Observation entry 62901 on 2024-11-21: Are you a refugee (LOINC 93027-1) = No; type text; category survey.
+
+Observation entry 62902 on 2024-11-21: Have you spent more than 2 nights in a row in a jail prison detention center or juvenile correctional facility in past 1 year [PRAPARE] (LOINC 93028-9) = No; type text; category survey.
+
+Observation entry 62903 on 2024-11-21: Stress level (LOINC 93038-8) = Very much; type text; category survey.
+
+Observation entry 62904 on 2024-11-21: How often do you see or talk to people that you care about and feel close to [PRAPARE] (LOINC 93029-7) = Less than once a week; type text; category survey.
+
+Observation entry 62905 on 2024-11-21: Has lack of transportation kept you from medical appointments meetings work or from getting things needed for daily living (LOINC 93030-5) = No; type text; category survey.
+
+Observation entry 62906 on 2024-11-21: Have you or any family members you live with been unable to get any of the following when it was really needed in past 1 year [PRAPARE] (LOINC 93031-3) = I choose not to answer this question; type text; category survey.
+
+Observation entry 62907 on 2024-11-21: What was your best estimate of the total income of all family members from all sources before taxes in last year [PhenX] (LOINC 63586-2) = 119356 /a; type text; category survey.
+
+Observation entry 62909 on 2024-11-21: Employment status - current (LOINC 67875-5) = Full-time work; type text; category survey.
+
+Observation entry 62910 on 2024-11-21: Highest level of education (LOINC 82589-3) = High school diploma or GED; type text; category survey.
+
+Observation entry 62911 on 2024-11-21: Address (LOINC 56799-0) = 665 Nitzsche Gardens; type text; category survey.
+
+Observation entry 62912 on 2024-11-21: Are you worried about losing your housing [PRAPARE] (LOINC 93033-9) = No; type text; category survey.
+
+Observation entry 62913 on 2024-11-21: Housing status (LOINC 71802-3) = I have housing; type text; category survey.
+
+Observation entry 62914 on 2024-11-21: How many people are living or staying at this address [#] (LOINC 63512-8) = 8.0 {#}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 62915 on 2024-11-21: Preferred language (LOINC 54899-0) = English; type text; category survey.
+
+Observation entry 62916 on 2024-11-21: Discharged from the U.S. Armed Forces (LOINC 93034-7) = No; type text; category survey.
+
+Observation entry 62917 on 2024-11-21: Has season or migrant farm work been your or your family's main source of income at any point in past 2 years [PRAPARE] (LOINC 93035-4) = No; type text; category survey.
+
+Observation entry 62918 on 2024-11-21: Race (LOINC 32624-9) = Black/African American; type text; category survey.
+
+Observation entry 62919 on 2024-11-21: Hispanic or Latino (LOINC 56051-6) = No; type text; category survey.
+
+Observation entry 62920 on 2024-11-21: Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ] (LOINC 70274-6) = 8.0 {score}; type numeric; parsed numeric 8.0; category survey.
+
+Observation entry 62921 on 2024-11-21: Total score [AUDIT-C] (LOINC 75626-2) = 1.0 {score}; type numeric; parsed numeric 1.0; category survey.
+
+Immunizations
+
+Immunization entry 1918 on 2024-11-21: Influenza split virus trivalent PF (CVX 140).

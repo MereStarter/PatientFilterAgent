@@ -1,0 +1,35 @@
+ENCOUNTER RECORD
+
+Patient 8722029a-2fac-0850-88d5-2e9c65eeee39. Date of birth: 1944-11-10. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: D.
+
+Encounter 8722029a-2fac-0850-cf87-85e5a25302d5 began 2018-04-06T13:18:42Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2018-04-06T17:37:15Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 907: Primary dental caries (disorder) (SNOMED 109570002); onset 2018-04-07; 2018-04-07.
+
+Medication orders
+
+Medication order 455: sodium fluoride 0.0272 MG/MG Oral Gel (RxNorm 1535362); started 2018-04-06T17:02:04Z; 2018-04-06T17:02:04Z; reason Gingivitis (disorder) (code 66383009).
+
+Procedures
+
+Procedure entry 3194: Dental consultation and report (procedure) (SNOMED 34043003); began 2018-04-06T13:18:42Z; ended 2018-04-06T13:46:13Z.
+
+Procedure entry 3195: Dental care (regime/therapy) (SNOMED 225362009); began 2018-04-06T13:46:13Z; ended 2018-04-06T14:23:29Z.
+
+Procedure entry 3196: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2018-04-06T14:23:29Z; ended 2018-04-06T15:00:42Z.
+
+Procedure entry 3197: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2018-04-06T15:00:42Z; ended 2018-04-06T15:39:04Z.
+
+Procedure entry 3198: Examination of gingivae (procedure) (SNOMED 274788003); began 2018-04-06T15:39:04Z; ended 2018-04-06T16:35:16Z.
+
+Procedure entry 3199: Restoration of tooth with coverage of all cusps using dental filling material (procedure) (SNOMED 1256042007); began 2018-04-06T16:35:16Z; ended 2018-04-06T17:02:04Z.
+
+Procedure entry 3200: Dental fluoride treatment (procedure) (SNOMED 68071007); began 2018-04-06T17:02:04Z; ended 2018-04-06T17:29:19Z.
+
+Procedure entry 3201: Oral health education (procedure) (SNOMED 243085009); began 2018-04-06T17:29:19Z; ended 2018-04-06T17:37:15Z.

@@ -1,0 +1,31 @@
+ENCOUNTER RECORD
+
+Patient 998b314f-01a8-2687-8f92-b22b636185f9. Date of birth: 1953-01-16. Sex: F. Race: white. Ethnicity: nonhispanic. Marital status: M.
+
+Encounter 998b314f-01a8-2687-8fd3-318df982870b began 2024-08-01T23:46:26Z; class: ambulatory; recorded as Encounter for check up (procedure) (SNOMED code 185349003).
+
+Encounter ended 2024-08-02T03:06:59Z.
+
+Recorded reason: Gingivitis (disorder) (code 66383009).
+
+Recorded diagnoses
+
+Diagnosis entry 3938: Primary dental caries (disorder) (SNOMED 109570002); onset 2024-08-02; 2024-08-02.
+
+Procedures
+
+Procedure entry 15526: Dental consultation and report (procedure) (SNOMED 34043003); began 2024-08-01T23:46:26Z; ended 2024-08-02T00:05:34Z.
+
+Procedure entry 15528: Dental care (regime/therapy) (SNOMED 225362009); began 2024-08-02T00:05:34Z; ended 2024-08-02T00:36:04Z.
+
+Procedure entry 15536: Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260009003); began 2024-08-02T00:36:04Z; ended 2024-08-02T01:19:09Z.
+
+Procedure entry 15539: Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure) (SNOMED 1260010008); began 2024-08-02T01:19:09Z; ended 2024-08-02T01:46:14Z.
+
+Procedure entry 15540: Dental plain X-ray bitewing (procedure) (SNOMED 241046008); began 2024-08-02T01:46:14Z; ended 2024-08-02T02:16:14Z.
+
+Procedure entry 15541: Examination of gingivae (procedure) (SNOMED 274788003); began 2024-08-02T01:46:14Z; ended 2024-08-02T02:35:39Z.
+
+Procedure entry 15542: Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure) (SNOMED 1259293006); began 2024-08-02T02:35:39Z; ended 2024-08-02T02:50:37Z.
+
+Procedure entry 15543: Oral health education (procedure) (SNOMED 243085009); began 2024-08-02T02:50:37Z; ended 2024-08-02T03:06:59Z.
