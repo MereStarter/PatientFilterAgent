@@ -1,0 +1,453 @@
+{
+  "protocol_id": "PROTO-MEDICARE-IBT-R1",
+  "model": "qwen3.8-flash",
+  "mode": "notes",
+  "build_seconds": 8.94,
+  "build_calls": 3,
+  "build_usage": {
+    "prompt": 7326,
+    "completion": 988
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "筛选时年龄至少 18 周岁。",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "age>=18",
+          "category": "demographic",
+          "table": "patients",
+          "search_terms": [],
+          "code_system": null,
+          "time_window": null,
+          "units": null,
+          "aggregate": null,
+          "numeric_only": false,
+          "predicate": {
+            "field": "age",
+            "op": ">=",
+            "value": 18,
+            "unit": "year"
+          },
+          "leaf_id": "INC-01"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "age>=18",
+        "category": "demographic",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "units": null,
+        "aggregate": null,
+        "numeric_only": false,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "leaf_id": "INC-01"
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-01",
+          "criterion_id": "INC-01",
+          "criterion": {
+            "criterion_id": "INC-01",
+            "kind": "inclusion",
+            "category": "demographic",
+            "text": "age>=18",
+            "time_window": null,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 18,
+              "unit": "year"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-01",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": null,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 18,
+              "unit": "year"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-01",
+            "term": "",
+            "codes": []
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近一次有日期的 BMI 至少为 30 kg/m²。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30.0,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "body mass index",
+          "BMI"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30.0,
+          "unit": "kg/m2"
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "BMI >= 30 kg/m2",
+          "category": "observation",
+          "table": "observations",
+          "search_terms": [
+            "body mass index",
+            "BMI"
+          ],
+          "code_system": "LOINC",
+          "predicate": {
+            "field": "value_numeric",
+            "op": ">=",
+            "value": 30.0,
+            "unit": "kg/m2"
+          },
+          "time_window": {
+            "start": "2025-12-15",
+            "end": "2026-12-15"
+          },
+          "units": "kg/m2",
+          "aggregate": "latest",
+          "numeric_only": true,
+          "leaf_id": "INC-02"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "body mass index; BMI",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "BMI >= 30 kg/m2",
+        "category": "observation",
+        "table": "observations",
+        "search_terms": [
+          "body mass index",
+          "BMI"
+        ],
+        "code_system": "LOINC",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 30.0,
+          "unit": "kg/m2"
+        },
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "units": "kg/m2",
+        "aggregate": "latest",
+        "numeric_only": true,
+        "leaf_id": "INC-02"
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-02",
+          "criterion_id": "INC-02",
+          "criterion": {
+            "criterion_id": "INC-02",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "BMI >= 30 kg/m2",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 30.0,
+              "unit": "kg/m2"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-02",
+            "table": "observations",
+            "search_terms": [
+              "body mass index",
+              "BMI"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "kg/m2",
+            "numeric_only": true,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 30.0,
+              "unit": "kg/m2"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-02",
+            "term": "body mass index; BMI",
+            "codes": [
+              [
+                "39156-5",
+                "LOINC"
+              ],
+              [
+                "59576-9",
+                "LOINC"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近一次主要保险调查中患者自报 Medicare；该回答只作为待核验的线索，不代表已确认 Part B 权益。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "primary insurance"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": "=",
+          "value": "Medicare",
+          "unit": null
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "主要保险=Medicare",
+          "category": "observation",
+          "table": "observations",
+          "search_terms": [
+            "primary insurance"
+          ],
+          "code_system": "LOINC",
+          "predicate": {
+            "field": "value",
+            "op": "=",
+            "value": "Medicare"
+          },
+          "time_window": {
+            "start": "2025-12-15",
+            "end": "2026-12-15"
+          },
+          "units": null,
+          "aggregate": "latest",
+          "numeric_only": false,
+          "leaf_id": "INC-03"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "primary insurance",
+        "codes": [
+          [
+            "76437-3",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "主要保险=Medicare",
+        "category": "observation",
+        "table": "observations",
+        "search_terms": [
+          "primary insurance"
+        ],
+        "code_system": "LOINC",
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        },
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "units": null,
+        "aggregate": "latest",
+        "numeric_only": false,
+        "leaf_id": "INC-03"
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-03",
+          "criterion_id": "INC-03",
+          "criterion": {
+            "criterion_id": "INC-03",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "主要保险=Medicare",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "value",
+              "op": "=",
+              "value": "Medicare"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-03",
+            "table": "observations",
+            "search_terms": [
+              "primary insurance"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "value",
+              "op": "=",
+              "value": "Medicare"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-03",
+            "term": "primary insurance",
+            "codes": [
+              [
+                "76437-3",
+                "LOINC"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "p1": {
+    "case_pairs": 424,
+    "cases_with_supplement": 34,
+    "criteria_with_supplement": 40,
+    "leaves_with_supplement": 45,
+    "decision_changes": 0,
+    "criterion_status_changes": 0
+  },
+  "p1_hard": {
+    "case_pairs": 318,
+    "cases_with_supplement": 18,
+    "criteria_with_supplement": 20,
+    "leaves_with_supplement": 23,
+    "decision_changes": 0,
+    "criterion_status_changes": 0
+  },
+  "total": {
+    "case_pairs": 742,
+    "cases_with_supplement": 52,
+    "criteria_with_supplement": 60,
+    "leaves_with_supplement": 68,
+    "decision_changes": 0,
+    "criterion_status_changes": 0
+  }
+}

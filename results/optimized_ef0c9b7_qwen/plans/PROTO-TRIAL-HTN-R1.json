@@ -1,0 +1,942 @@
+{
+  "protocol_id": "PROTO-TRIAL-HTN-R1",
+  "model": "qwen3.8-flash",
+  "mode": "notes",
+  "build_seconds": 15.53,
+  "build_calls": 5,
+  "build_usage": {
+    "prompt": 12690,
+    "completion": 1866
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "筛选时年龄为 18 至 80 周岁（含两端）。",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "logic": {
+          "op": "AND",
+          "children": [
+            {
+              "type": "leaf",
+              "label": "age>=18",
+              "category": "demographic",
+              "table": "patients",
+              "search_terms": [],
+              "code_system": null,
+              "time_window": null,
+              "units": null,
+              "aggregate": null,
+              "numeric_only": false,
+              "predicate": {
+                "field": "age",
+                "op": ">=",
+                "value": 18,
+                "unit": "year"
+              },
+              "leaf_id": "INC-01.L1"
+            },
+            {
+              "type": "leaf",
+              "label": "age<=80",
+              "category": "demographic",
+              "table": "patients",
+              "search_terms": [],
+              "code_system": null,
+              "time_window": null,
+              "units": null,
+              "aggregate": null,
+              "numeric_only": false,
+              "predicate": {
+                "field": "age",
+                "op": "<=",
+                "value": 80,
+                "unit": "year"
+              },
+              "leaf_id": "INC-01.L2"
+            }
+          ]
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "",
+      "logic": {
+        "op": "AND",
+        "children": [
+          {
+            "type": "leaf",
+            "label": "age>=18",
+            "category": "demographic",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "units": null,
+            "aggregate": null,
+            "numeric_only": false,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 18,
+              "unit": "year"
+            },
+            "leaf_id": "INC-01.L1"
+          },
+          {
+            "type": "leaf",
+            "label": "age<=80",
+            "category": "demographic",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "units": null,
+            "aggregate": null,
+            "numeric_only": false,
+            "predicate": {
+              "field": "age",
+              "op": "<=",
+              "value": 80,
+              "unit": "year"
+            },
+            "leaf_id": "INC-01.L2"
+          }
+        ]
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-01.L1",
+          "criterion_id": "INC-01",
+          "criterion": {
+            "criterion_id": "INC-01.L1",
+            "kind": "inclusion",
+            "category": "demographic",
+            "text": "age>=18",
+            "time_window": null,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 18,
+              "unit": "year"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-01.L1",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": null,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 18,
+              "unit": "year"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-01.L1",
+            "term": "",
+            "codes": []
+          }
+        },
+        {
+          "leaf_id": "INC-01.L2",
+          "criterion_id": "INC-01",
+          "criterion": {
+            "criterion_id": "INC-01.L2",
+            "kind": "inclusion",
+            "category": "demographic",
+            "text": "age<=80",
+            "time_window": null,
+            "predicate": {
+              "field": "age",
+              "op": "<=",
+              "value": 80,
+              "unit": "year"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-01.L2",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": null,
+            "predicate": {
+              "field": "age",
+              "op": "<=",
+              "value": 80,
+              "unit": "year"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-01.L2",
+            "term": "",
+            "codes": []
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "condition",
+        "text": "筛选时病历有明确记录、且尚未标记结束的原发性高血压诊断；仅既往病史摘录、家族史或待排诊断不足以满足本条。",
+        "time_window": null,
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "conditions",
+        "search_terms": [
+          "essential hypertension",
+          "hypertension"
+        ],
+        "code_system": "SNOMED-CT",
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "condition_active"
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "筛选时病历有明确记录、且尚未标记结束的原发性高血压诊断；仅既往病史摘录、家族史或待排诊断不足以满足本条。",
+          "category": "condition",
+          "table": "conditions",
+          "search_terms": [
+            "essential hypertension",
+            "hypertension"
+          ],
+          "code_system": "SNOMED-CT",
+          "predicate": {
+            "field": "condition_active"
+          },
+          "time_window": null,
+          "units": null,
+          "aggregate": "latest",
+          "numeric_only": false,
+          "leaf_id": "INC-02"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "essential hypertension; hypertension",
+        "codes": [
+          [
+            "59621000",
+            "SNOMED-CT"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "筛选时病历有明确记录、且尚未标记结束的原发性高血压诊断；仅既往病史摘录、家族史或待排诊断不足以满足本条。",
+        "category": "condition",
+        "table": "conditions",
+        "search_terms": [
+          "essential hypertension",
+          "hypertension"
+        ],
+        "code_system": "SNOMED-CT",
+        "predicate": {
+          "field": "condition_active"
+        },
+        "time_window": null,
+        "units": null,
+        "aggregate": "latest",
+        "numeric_only": false,
+        "leaf_id": "INC-02"
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-02",
+          "criterion_id": "INC-02",
+          "criterion": {
+            "criterion_id": "INC-02",
+            "kind": "inclusion",
+            "category": "condition",
+            "text": "筛选时病历有明确记录、且尚未标记结束的原发性高血压诊断；仅既往病史摘录、家族史或待排诊断不足以满足本条。",
+            "time_window": null,
+            "predicate": {
+              "field": "condition_active"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-02",
+            "table": "conditions",
+            "search_terms": [
+              "essential hypertension",
+              "hypertension"
+            ],
+            "code_system": "SNOMED-CT",
+            "time_window": null,
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "condition_active"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-02",
+            "term": "essential hypertension; hypertension",
+            "codes": [
+              [
+                "59621000",
+                "SNOMED-CT"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近两次有日期的收缩压记录，其平均值至少 130 且低于 180 mmHg。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "last_two_mean",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "all",
+        "predicate": {
+          "field": "last_two_mean",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        },
+        "logic": {
+          "op": "AND",
+          "children": [
+            {
+              "type": "leaf",
+              "label": "SBP >= 130 mm[Hg]",
+              "category": "observation",
+              "table": "observations",
+              "search_terms": [
+                "systolic blood pressure"
+              ],
+              "code_system": "LOINC",
+              "predicate": {
+                "field": "last_two_mean",
+                "op": ">=",
+                "value": 130.0,
+                "unit": "mm[Hg]"
+              },
+              "time_window": {
+                "start": "2025-12-15",
+                "end": "2026-12-15"
+              },
+              "units": "mm[Hg]",
+              "aggregate": "all",
+              "numeric_only": true,
+              "leaf_id": "INC-03.L1"
+            },
+            {
+              "type": "leaf",
+              "label": "SBP < 180 mm[Hg]",
+              "category": "observation",
+              "table": "observations",
+              "search_terms": [
+                "systolic blood pressure"
+              ],
+              "code_system": "LOINC",
+              "predicate": {
+                "field": "last_two_mean",
+                "op": "<",
+                "value": 180.0,
+                "unit": "mm[Hg]"
+              },
+              "time_window": {
+                "start": "2025-12-15",
+                "end": "2026-12-15"
+              },
+              "units": "mm[Hg]",
+              "aggregate": "all",
+              "numeric_only": true,
+              "leaf_id": "INC-03.L2"
+            }
+          ]
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "op": "AND",
+        "children": [
+          {
+            "type": "leaf",
+            "label": "SBP >= 130 mm[Hg]",
+            "category": "observation",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "predicate": {
+              "field": "last_two_mean",
+              "op": ">=",
+              "value": 130.0,
+              "unit": "mm[Hg]"
+            },
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "units": "mm[Hg]",
+            "aggregate": "all",
+            "numeric_only": true,
+            "leaf_id": "INC-03.L1"
+          },
+          {
+            "type": "leaf",
+            "label": "SBP < 180 mm[Hg]",
+            "category": "observation",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "predicate": {
+              "field": "last_two_mean",
+              "op": "<",
+              "value": 180.0,
+              "unit": "mm[Hg]"
+            },
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "units": "mm[Hg]",
+            "aggregate": "all",
+            "numeric_only": true,
+            "leaf_id": "INC-03.L2"
+          }
+        ]
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-03.L1",
+          "criterion_id": "INC-03",
+          "criterion": {
+            "criterion_id": "INC-03.L1",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "SBP >= 130 mm[Hg]",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "last_two_mean",
+              "op": ">=",
+              "value": 130.0,
+              "unit": "mm[Hg]"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-03.L1",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "mm[Hg]",
+            "numeric_only": true,
+            "aggregate": "all",
+            "predicate": {
+              "field": "last_two_mean",
+              "op": ">=",
+              "value": 130.0,
+              "unit": "mm[Hg]"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-03.L1",
+            "term": "systolic blood pressure",
+            "codes": [
+              [
+                "8480-6",
+                "LOINC"
+              ]
+            ]
+          }
+        },
+        {
+          "leaf_id": "INC-03.L2",
+          "criterion_id": "INC-03",
+          "criterion": {
+            "criterion_id": "INC-03.L2",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "SBP < 180 mm[Hg]",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "last_two_mean",
+              "op": "<",
+              "value": 180.0,
+              "unit": "mm[Hg]"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-03.L2",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "mm[Hg]",
+            "numeric_only": true,
+            "aggregate": "all",
+            "predicate": {
+              "field": "last_two_mean",
+              "op": "<",
+              "value": 180.0,
+              "unit": "mm[Hg]"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-03.L2",
+            "term": "systolic blood pressure",
+            "codes": [
+              [
+                "8480-6",
+                "LOINC"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-04",
+        "kind": "inclusion",
+        "category": "medication",
+        "text": "筛选前至少 4 周已有 lisinopril 处方，且记录中的用药覆盖到筛选日；仅有更早的停用处方不满足。",
+        "time_window": {
+          "start": "2026-11-17",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-04",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril"
+        ],
+        "code_system": "RxNorm",
+        "time_window": {
+          "start": "2026-11-17",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "medication_stable",
+          "min_weeks": 4,
+          "must_cover_as_of": true
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "筛选前至少 4 周已有 lisinopril 处方，且记录中的用药覆盖到筛选日；仅有更早的停用处方不满足。",
+          "category": "medication",
+          "table": "medications",
+          "search_terms": [
+            "lisinopril"
+          ],
+          "code_system": "RxNorm",
+          "predicate": {
+            "field": "medication_stable",
+            "min_weeks": 4,
+            "must_cover_as_of": true
+          },
+          "time_window": {
+            "start": "2026-11-17",
+            "end": "2026-12-15"
+          },
+          "units": null,
+          "aggregate": "latest",
+          "numeric_only": false,
+          "leaf_id": "INC-04"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-04",
+        "term": "lisinopril",
+        "codes": [
+          [
+            "197884",
+            "RxNorm"
+          ],
+          [
+            "197886",
+            "RxNorm"
+          ],
+          [
+            "311354",
+            "RxNorm"
+          ],
+          [
+            "314076",
+            "RxNorm"
+          ],
+          [
+            "314077",
+            "RxNorm"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "筛选前至少 4 周已有 lisinopril 处方，且记录中的用药覆盖到筛选日；仅有更早的停用处方不满足。",
+        "category": "medication",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril"
+        ],
+        "code_system": "RxNorm",
+        "predicate": {
+          "field": "medication_stable",
+          "min_weeks": 4,
+          "must_cover_as_of": true
+        },
+        "time_window": {
+          "start": "2026-11-17",
+          "end": "2026-12-15"
+        },
+        "units": null,
+        "aggregate": "latest",
+        "numeric_only": false,
+        "leaf_id": "INC-04"
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-04",
+          "criterion_id": "INC-04",
+          "criterion": {
+            "criterion_id": "INC-04",
+            "kind": "inclusion",
+            "category": "medication",
+            "text": "筛选前至少 4 周已有 lisinopril 处方，且记录中的用药覆盖到筛选日；仅有更早的停用处方不满足。",
+            "time_window": {
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "medication_stable",
+              "min_weeks": 4,
+              "must_cover_as_of": true
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-04",
+            "table": "medications",
+            "search_terms": [
+              "lisinopril"
+            ],
+            "code_system": "RxNorm",
+            "time_window": {
+              "start": "2026-11-17",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "medication_stable",
+              "min_weeks": 4,
+              "must_cover_as_of": true
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-04",
+            "term": "lisinopril",
+            "codes": [
+              [
+                "197884",
+                "RxNorm"
+              ],
+              [
+                "197886",
+                "RxNorm"
+              ],
+              [
+                "311354",
+                "RxNorm"
+              ],
+              [
+                "314076",
+                "RxNorm"
+              ],
+              [
+                "314077",
+                "RxNorm"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近一次收缩压达到或超过 180 mmHg。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180.0,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180.0,
+          "unit": "mm[Hg]"
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "SBP >= 180 mm[Hg]",
+          "category": "observation",
+          "table": "observations",
+          "search_terms": [
+            "systolic blood pressure"
+          ],
+          "code_system": "LOINC",
+          "predicate": {
+            "field": "value_numeric",
+            "op": ">=",
+            "value": 180.0,
+            "unit": "mm[Hg]"
+          },
+          "time_window": {
+            "start": "2025-12-15",
+            "end": "2026-12-15"
+          },
+          "units": "mm[Hg]",
+          "aggregate": "latest",
+          "numeric_only": true,
+          "leaf_id": "EXC-01"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "SBP >= 180 mm[Hg]",
+        "category": "observation",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180.0,
+          "unit": "mm[Hg]"
+        },
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "units": "mm[Hg]",
+        "aggregate": "latest",
+        "numeric_only": true,
+        "leaf_id": "EXC-01"
+      },
+      "leaves": [
+        {
+          "leaf_id": "EXC-01",
+          "criterion_id": "EXC-01",
+          "criterion": {
+            "criterion_id": "EXC-01",
+            "kind": "exclusion",
+            "category": "observation",
+            "text": "SBP >= 180 mm[Hg]",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 180.0,
+              "unit": "mm[Hg]"
+            }
+          },
+          "intent": {
+            "criterion_id": "EXC-01",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "mm[Hg]",
+            "numeric_only": true,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 180.0,
+              "unit": "mm[Hg]"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "EXC-01",
+            "term": "systolic blood pressure",
+            "codes": [
+              [
+                "8480-6",
+                "LOINC"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

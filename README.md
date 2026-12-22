@@ -79,8 +79,9 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
 - [x] 真实千问患者级 P1 正式实验：S/C/D 三组测试集各 424 条；三项指标持平，覆盖门在自然样本中未触发；见 `docs/P1_EXPERIMENT_STATUS.md`
 - [x] P1 困难集独立复测：3 份合成协议、S/C/D 各 318 条；平均血压条款暴露模型裁决错误，覆盖门仍未自然触发；见 `docs/P1_HARD_EXPERIMENT.md`
-- [x] P2 CAB 工具级固定子集：查询/计算/拒答各 20 题，真实千问运行与独立评分已完成；当前代码复跑 45/60（原交付 46/60），见 `docs/P2_CAB_DELIVERY.md`
+- [x] P2 CAB 工具级固定子集：查询、计算、拒答各 20 题。优化后千问复跑为 54/60，见 [本轮实验报告](results/optimized_ef0c9b7_qwen/REPORT.md#p2-cab)。
 - [x] 真实风格条款 v2：7 份独立版本协议；自由文书 P1/困难集 S/C/D 各 742 条，CAB P2 同轮复跑 45/60；见 `results/realistic_main_70567a3/REPORT.md`
+- [x] 真实风格条款 v2 优化后复跑：P1 常规集和困难集的 S/C/D 裁决均与冻结真值一致。见 [评分与覆盖门配对结果](results/optimized_ef0c9b7_qwen/REPORT.md)。
 - [ ] 课程书面报告与演示
 
 ## 医保费用申报审查补充包

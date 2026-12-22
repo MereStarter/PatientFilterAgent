@@ -1,0 +1,101 @@
+{
+  "C": {
+    "n": 424,
+    "n_missing": 166,
+    "n_eligible": 95,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.3915094339622642,
+    "nonexhaustive_negative_cases": 5,
+    "nonexhaustive_negative_criteria": 6,
+    "nonexhaustive_negative_rate": 0.01179245283018868,
+    "decision_match": 424,
+    "decision_counts": {
+      "pending_review": 166,
+      "ineligible": 182,
+      "eligible": 76
+    },
+    "criteria_match": 1802,
+    "criteria_total": 1802,
+    "criterion_accuracy": 1.0,
+    "decision_errors_by_protocol": {},
+    "criterion_errors_by_protocol": {},
+    "criterion_status_confusion": {},
+    "model_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "truncated_criteria": 40,
+    "supplemented_criteria": 0,
+    "retrieval_totals": {
+      "documents_scanned": 23984,
+      "lines_scanned": 936808,
+      "candidate_lines": 1698,
+      "matched_lines": 2344,
+      "truncated_criteria": 45
+    }
+  },
+  "D": {
+    "n": 424,
+    "n_missing": 166,
+    "n_eligible": 95,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.3915094339622642,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0,
+    "decision_match": 424,
+    "decision_counts": {
+      "pending_review": 166,
+      "ineligible": 182,
+      "eligible": 76
+    },
+    "criteria_match": 1802,
+    "criteria_total": 1802,
+    "criterion_accuracy": 1.0,
+    "decision_errors_by_protocol": {},
+    "criterion_errors_by_protocol": {},
+    "criterion_status_confusion": {},
+    "model_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "truncated_criteria": 40,
+    "supplemented_criteria": 40,
+    "retrieval_totals": {
+      "documents_scanned": 23984,
+      "lines_scanned": 936808,
+      "candidate_lines": 1698,
+      "matched_lines": 2344,
+      "truncated_criteria": 45
+    }
+  },
+  "S": {
+    "n": 424,
+    "n_missing": 166,
+    "n_eligible": 95,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.3915094339622642,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0,
+    "decision_match": 424,
+    "decision_counts": {
+      "pending_review": 166,
+      "ineligible": 182,
+      "eligible": 76
+    },
+    "criteria_match": 1802,
+    "criteria_total": 1802,
+    "criterion_accuracy": 1.0,
+    "decision_errors_by_protocol": {},
+    "criterion_errors_by_protocol": {},
+    "criterion_status_confusion": {},
+    "model_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "truncated_criteria": 0,
+    "supplemented_criteria": 0,
+    "retrieval_totals": {}
+  }
+}
