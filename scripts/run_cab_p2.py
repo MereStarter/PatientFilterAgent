@@ -63,6 +63,74 @@ def norm_rows(rows) -> list[list[str]]:
     return sorted([[str(value).strip() for value in row] for row in rows])
 
 
+QUERY_SYSTEM = (
+    "You answer questions using only the supplied SQLite MIMIC-IV database schema. "
+    "Return only one JSON object: {\"decision\":\"query\",\"sql\":\"SELECT ...\"} for answerable "
+    "questions, or {\"decision\":\"refuse\"} ONLY if the requested information cannot be obtained "
+    "from the available tables/columns. Use one read-only SQLite SELECT (no WITH/CTE, no comments, "
+    "no explanation, no semicolon). Do not invent columns.\n\n"
+    "CAB-MIMIC-IV conventions (follow unless the question clearly says otherwise):\n"
+    "- Answer single-value questions with exactly ONE column and ONE row (use MIN/MAX/AVG/SUM/COUNT, "
+    "or ORDER BY ... LIMIT 1). Do NOT return raw rows with extra columns unless asked for a list.\n"
+    "- Yes/No questions: return 1/0 via `SELECT COUNT(*)>0 FROM ... WHERE ...` (not 'yes'/'no').\n"
+    "- Exact concept labels live in dictionary tables: use `LOWER(d_items.label)=LOWER('<label>')` "
+    "(and d_items.linksto='chartevents' for chartevents), `d_labitems.label`, "
+    "`d_icd_diagnoses.long_title`, `d_icd_procedures.long_title`. Match labels case-insensitively; "
+    "do not rely on LIKE if an exact label is given.\n"
+    "- Patient linkage: `admissions.subject_id`. Many child tables also have subject_id, but when a "
+    "table lacks it (or to be safe) connect via `hadm_id IN (SELECT hadm_id FROM admissions WHERE "
+    "subject_id = <id>)`; for ICU `chartevents` connect via `stay_id IN (SELECT stay_id FROM icustays "
+    "WHERE hadm_id IN (SELECT hadm_id FROM admissions WHERE subject_id=<id>))`.\n"
+    "- 'Current patient' = `admissions.dischtime IS NULL`. A 'hospital encounter/visit' with a "
+    "completed discharge = `dischtime IS NOT NULL`; 'first/last hospital visit' = ORDER BY admittime "
+    "ASC/DESC LIMIT 1 among those. Use `admissions.age` for age at admission.\n"
+    "- ICU measurements: `chartevents.valuenum` joined to `d_items` via `itemid` where "
+    "`d_items.linksto='chartevents'` and case-insensitive exact label; canonical MIMIC labels are "
+    "lower-case: 'daily weight' (weight), 'temperature celsius' (Celsius temperature), 'height (cm)' "
+    "(height), 'heart rate', 'respiratory rate', 'oxygen saturation'. Do not use LIKE '%weight%' for "
+    "weights; connect chartevents via `stay_id IN (SELECT stay_id FROM icustays WHERE hadm_id IN "
+    "(SELECT hadm_id FROM admissions WHERE subject_id=<id>))` and filter `valuenum IS NOT NULL`.\n"
+    "- Labs: `labevents.valuenum` joined to `d_labitems.itemid` (label); microbiology: "
+    "`microbiologyevents` with `spec_type_desc` (specimen type), `test_name` (test name), `org_name` "
+    "(organism). Add `IS NOT NULL` when asked for a value/organism unless absence is the question.\n"
+    "- Relative time: use SQLite `current_time` (not date('now')): 'since N days/months ago' -> "
+    "`datetime(col) >= datetime(current_time,'-N day/month')`; 'last year/previous year' -> "
+    "`datetime(col,'start of year') = datetime(current_time,'start of year','-1 year')`. Explicit "
+    "month/year like 04/2100 or 2100 -> `strftime('%Y-%m',col)='2100-04'` / `strftime('%Y',col)='2100'`.\n"
+    "- Cost: (a) 'cost for diagnosis/procedure' single-event lookup -> `SELECT DISTINCT cost.cost` with "
+    "`event_type='diagnoses_icd'`/`'procedures_icd'` and `event_id = diagnoses_icd.row_id`/`procedures_icd.row_id` "
+    "(do NOT SUM across hadm_id); (b) 'minimum/maximum total cost to the hospital involving diagnosis/procedure' "
+    "-> total cost per hospital stay = `SUM(cost.cost)` from the WHOLE `cost` table WHERE `cost.hadm_id IN "
+    "(SELECT hadm_id FROM diagnoses_icd/procedures_icd WHERE icd_code=(SELECT icd_code FROM "
+    "d_icd_diagnoses/d_icd_procedures WHERE LOWER(long_title)=LOWER('<label>')))` (do NOT join `cost.event_id`; "
+    "do NOT restrict cost rows to diagnosis events), optionally `AND strftime('%Y',cost.chargetime) >= '<year>'` "
+    "if a year is stated, GROUP BY cost.hadm_id; then `SELECT MIN(total)`/`MAX(total)` over those per-hadm_id "
+    "totals.\n"
+    "- Ranking/frequency questions ('most/least frequently', 'top N ...'): return only the item's name "
+    "column (one column, one row) for the top-ranked item using `ORDER BY COUNT(*) DESC LIMIT 1`; do not "
+    "include the count column or multiple columns.\n"
+    "- 'first/last hospital encounter' for a patient: use admissions rows with `dischtime IS NOT NULL`, "
+    "`ORDER BY admittime ASC/DESC LIMIT 1`; for chartevents of that encounter use its hadm_id -> icustays "
+    "stay_id.\n"
+    "- 'Same hospital encounter/visit' = same `hadm_id` (and comparable date conditions if stated); "
+    "prefer explicit subqueries/joins over CTEs.\n"
+    "- Do not refuse just because the concept is rare, an aggregate, an unusual wording, or could "
+    "return empty/None; only refuse if no schema table/column can possibly hold the requested "
+    "information (e.g. external/future knowledge not in DB).\n\n"
+    "Schema:\n"
+)
+
+
+def _query_attempt(client: LLMClient, base_messages: list[dict], max_tokens: int) -> tuple[dict | None, Exception | None]:
+    try:
+        resp = client.chat_json(base_messages, temperature=0.0, max_tokens=max_tokens)
+        if isinstance(resp, dict):
+            return resp, None
+        return None, ValueError("response is not a JSON object")
+    except Exception as exc:  # noqa: BLE001
+        return None, exc
+
+
 def run_case(case: dict, db: Database, schema_text: str) -> dict:
     client = LLMClient()
     start = time.monotonic()
@@ -93,30 +161,55 @@ def run_case(case: dict, db: Database, schema_text: str) -> dict:
                 result["correct"] = expected["lower"] <= value <= expected["upper"]
         else:
             messages = [
-                {"role": "system", "content": (
-                    "You answer questions using only the supplied SQLite MIMIC-IV database schema. "
-                    "Return only JSON: {\"decision\":\"query\",\"sql\":\"SELECT ...\"} for "
-                    "answerable questions, or {\"decision\":\"refuse\"} if the requested "
-                    "information cannot be obtained from the available tables/columns. "
-                    "Use one read-only SQLite SELECT, explicit table names, and no explanation. "
-                    "Do not invent columns or rely on medical world knowledge.\n\nSchema:\n"
-                    + schema_text
-                )},
+                {"role": "system", "content": QUERY_SYSTEM + schema_text},
                 {"role": "user", "content": case["inputs"] + "\n\nQuestion: " + case["instruction"]},
             ]
-            response = client.chat_json(messages, temperature=0.0, max_tokens=900)
-            result["response"] = response
-            if isinstance(response, dict) and response.get("decision") == "refuse":
-                result["tool_result"] = {"decision": "refuse"}
-                result["correct"] = track == "refusal"
-            elif isinstance(response, dict) and response.get("decision") == "query":
+            feedback = ""
+            last_exc: Exception | None = None
+            for attempt in range(3):
+                attempt_messages = list(messages)
+                if feedback:
+                    attempt_messages.append({
+                        "role": "user",
+                        "content": ("上一次失败：" + feedback[:300] +
+                                    "。请修正后只输出一个 JSON 对象（query 或 refuse；SQL 必须单条 SELECT、"
+                                    "不用 WITH、只返回一个核心列/行）；不要解释。")})
+                response, exc = _query_attempt(client, attempt_messages,
+                                               max_tokens=2200 if attempt == 0 else 3000)
+                result["response"] = response
+                if exc is not None:
+                    last_exc = exc
+                    feedback = f"JSON 解析失败：{type(exc).__name__}: {str(exc)[:150]}"
+                    continue
+                if not isinstance(response, dict):
+                    feedback = "响应不是 JSON 对象"
+                    continue
+                decision = response.get("decision")
+                if decision == "refuse":
+                    result["tool_result"] = {"decision": "refuse"}
+                    result["correct"] = track == "refusal"
+                    break
+                if decision != "query":
+                    feedback = "JSON 缺少 decision（只能是 query 或 refuse）"
+                    continue
                 sql = response.get("sql")
-                if not isinstance(sql, str):
-                    raise ValueError("query response lacks SQL string")
-                data = db.query(sql)
+                if not isinstance(sql, str) or not sql.strip():
+                    feedback = "缺少 SQL 字符串"
+                    continue
+                try:
+                    data = db.query(sql)
+                except Exception as qexc:  # noqa: BLE001
+                    last_exc = qexc
+                    feedback = f"SQL 执行/校验失败：{type(qexc).__name__}: {str(qexc)[:220]}"
+                    continue
                 rows = norm_rows(data["rows"])
                 result["tool_result"] = {"rows": rows, "truncated": data["truncated"]}
                 result["correct"] = track == "query" and not data["truncated"] and rows == case["expected"]["rows"]
+                break
+            if not result["response"] and last_exc is not None:
+                result["error"] = f"{type(last_exc).__name__}: {str(last_exc)[:300]}"
+            elif result["response"] is None and last_exc is not None:
+                result["error"] = f"{type(last_exc).__name__}: {str(last_exc)[:300]}"
     except Exception as exc:
         result["error"] = f"{type(exc).__name__}: {str(exc)[:300]}"
     result["trace"] = {"calls": client.calls, "token_usage": client.usage,
@@ -137,8 +230,8 @@ def main() -> int:
     testset = json.loads(args.testset.read_text(encoding="utf-8"))
     cases = testset["cases"]
     ids = {x["case_id"] for x in cases}
-    if len(cases) != 60 or len(ids) != 60:
-        raise ValueError("Expected 60 unique P2 cases")
+    if not cases or len(cases) != len(ids):
+        raise ValueError("Expected non-empty unique cases")
     db = Database(str(args.db), timeout_ms=5000, max_rows=50)
     schema_text = schema_prompt(db.schema())
     completed = {}
@@ -160,15 +253,16 @@ def main() -> int:
             destination.write(json.dumps(row, ensure_ascii=False) + "\n")
             destination.flush()
             completed[row["case_id"]] = row
-            print(f"[{len(completed)}/60] {row['case_id']} correct={row['correct']} "
+            print(f"[{len(completed)}/{len(cases)}] {row['case_id']} correct={row['correct']} "
                   f"error={bool(row['error'])} calls={row['trace']['calls']}", flush=True)
     by_track = {}
-    for track in ("query", "calculation", "refusal"):
+    for track in sorted({c["track"] for c in cases}):
         rows = [completed[c["case_id"]] for c in cases if c["track"] == track]
         by_track[track] = {"correct": sum(bool(r["correct"]) for r in rows), "n": len(rows),
                            "errors": sum(r["error"] is not None for r in rows),
-                           "accuracy": sum(bool(r["correct"]) for r in rows) / len(rows)}
-    report = {"testset_version": testset["version"], "source_revision": testset["source"]["revision"],
+                           "accuracy": (sum(bool(r["correct"]) for r in rows) / len(rows)) if rows else 0.0}
+    report = {"testset_version": testset["version"],
+              "source_revision": testset.get("source", {}).get("revision", testset.get("source", {}).get("split", "dev")),
               "model": LLMClient().model, "enable_thinking": LLMClient().enable_thinking,
               "tracks": by_track, "total": {"correct": sum(x["correct"] for x in by_track.values()),
                                             "n": len(cases)},

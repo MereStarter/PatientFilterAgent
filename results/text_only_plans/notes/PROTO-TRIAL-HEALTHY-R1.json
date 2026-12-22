@@ -1,0 +1,1073 @@
+{
+  "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+  "model": "deepseek-flash",
+  "mode": "notes",
+  "build_seconds": 11.72,
+  "build_calls": 5,
+  "build_usage": {
+    "prompt": 12695,
+    "completion": 2775
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "筛选时年龄为 25 至 75 周岁（含两端）。",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 25,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 25,
+          "unit": "year"
+        },
+        "logic": {
+          "op": "AND",
+          "children": [
+            {
+              "type": "leaf",
+              "label": "age>=25",
+              "category": "demographic",
+              "table": "patients",
+              "search_terms": [],
+              "code_system": null,
+              "time_window": null,
+              "units": null,
+              "aggregate": null,
+              "numeric_only": false,
+              "predicate": {
+                "field": "age",
+                "op": ">=",
+                "value": 25,
+                "unit": "year"
+              },
+              "leaf_id": "INC-01.L1"
+            },
+            {
+              "type": "leaf",
+              "label": "age<=75",
+              "category": "demographic",
+              "table": "patients",
+              "search_terms": [],
+              "code_system": null,
+              "time_window": null,
+              "units": null,
+              "aggregate": null,
+              "numeric_only": false,
+              "predicate": {
+                "field": "age",
+                "op": "<=",
+                "value": 75,
+                "unit": "year"
+              },
+              "leaf_id": "INC-01.L2"
+            }
+          ]
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": "",
+      "logic": {
+        "op": "AND",
+        "children": [
+          {
+            "type": "leaf",
+            "label": "age>=25",
+            "category": "demographic",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "units": null,
+            "aggregate": null,
+            "numeric_only": false,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 25,
+              "unit": "year"
+            },
+            "leaf_id": "INC-01.L1"
+          },
+          {
+            "type": "leaf",
+            "label": "age<=75",
+            "category": "demographic",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "units": null,
+            "aggregate": null,
+            "numeric_only": false,
+            "predicate": {
+              "field": "age",
+              "op": "<=",
+              "value": 75,
+              "unit": "year"
+            },
+            "leaf_id": "INC-01.L2"
+          }
+        ]
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-01.L1",
+          "criterion_id": "INC-01",
+          "criterion": {
+            "criterion_id": "INC-01.L1",
+            "kind": "inclusion",
+            "category": "demographic",
+            "text": "age>=25",
+            "time_window": null,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 25,
+              "unit": "year"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-01.L1",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": null,
+            "predicate": {
+              "field": "age",
+              "op": ">=",
+              "value": 25,
+              "unit": "year"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-01.L1",
+            "term": "",
+            "codes": []
+          }
+        },
+        {
+          "leaf_id": "INC-01.L2",
+          "criterion_id": "INC-01",
+          "criterion": {
+            "criterion_id": "INC-01.L2",
+            "kind": "inclusion",
+            "category": "demographic",
+            "text": "age<=75",
+            "time_window": null,
+            "predicate": {
+              "field": "age",
+              "op": "<=",
+              "value": 75,
+              "unit": "year"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-01.L2",
+            "table": "patients",
+            "search_terms": [],
+            "code_system": null,
+            "time_window": null,
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": null,
+            "predicate": {
+              "field": "age",
+              "op": "<=",
+              "value": 75,
+              "unit": "year"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-01.L2",
+            "term": "",
+            "codes": []
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内有可核对日期的血压测量；最近一次收缩压至少 90 且低于 140 mmHg。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric_any",
+          "op": ">=",
+          "value": 0,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "blood pressure",
+          "systolic blood pressure",
+          "diastolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "any",
+        "predicate": {
+          "field": "value_numeric_any",
+          "op": ">=",
+          "value": 0,
+          "unit": "mm[Hg]"
+        },
+        "logic": {
+          "op": "AND",
+          "children": [
+            {
+              "type": "leaf",
+              "label": "SBP >= 90 mm[Hg]",
+              "category": "observation",
+              "table": "observations",
+              "search_terms": [
+                "systolic blood pressure"
+              ],
+              "code_system": "LOINC",
+              "predicate": {
+                "field": "value_numeric",
+                "op": ">=",
+                "value": 90.0,
+                "unit": "mm[Hg]"
+              },
+              "time_window": {
+                "start": "2025-12-15",
+                "end": "2026-12-15"
+              },
+              "units": "mm[Hg]",
+              "aggregate": "latest",
+              "numeric_only": true,
+              "leaf_id": "INC-02.L1"
+            },
+            {
+              "type": "leaf",
+              "label": "SBP < 140 mm[Hg]",
+              "category": "observation",
+              "table": "observations",
+              "search_terms": [
+                "systolic blood pressure"
+              ],
+              "code_system": "LOINC",
+              "predicate": {
+                "field": "value_numeric",
+                "op": "<",
+                "value": 140.0,
+                "unit": "mm[Hg]"
+              },
+              "time_window": {
+                "start": "2025-12-15",
+                "end": "2026-12-15"
+              },
+              "units": "mm[Hg]",
+              "aggregate": "latest",
+              "numeric_only": true,
+              "leaf_id": "INC-02.L2"
+            }
+          ]
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "blood pressure; systolic blood pressure; diastolic blood pressure",
+        "codes": [
+          [
+            "8478-0",
+            "LOINC"
+          ],
+          [
+            "8480-6",
+            "LOINC"
+          ],
+          [
+            "8462-4",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "op": "AND",
+        "children": [
+          {
+            "type": "leaf",
+            "label": "SBP >= 90 mm[Hg]",
+            "category": "observation",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 90.0,
+              "unit": "mm[Hg]"
+            },
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "units": "mm[Hg]",
+            "aggregate": "latest",
+            "numeric_only": true,
+            "leaf_id": "INC-02.L1"
+          },
+          {
+            "type": "leaf",
+            "label": "SBP < 140 mm[Hg]",
+            "category": "observation",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "predicate": {
+              "field": "value_numeric",
+              "op": "<",
+              "value": 140.0,
+              "unit": "mm[Hg]"
+            },
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "units": "mm[Hg]",
+            "aggregate": "latest",
+            "numeric_only": true,
+            "leaf_id": "INC-02.L2"
+          }
+        ]
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-02.L1",
+          "criterion_id": "INC-02",
+          "criterion": {
+            "criterion_id": "INC-02.L1",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "SBP >= 90 mm[Hg]",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 90.0,
+              "unit": "mm[Hg]"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-02.L1",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "mm[Hg]",
+            "numeric_only": true,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 90.0,
+              "unit": "mm[Hg]"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-02.L1",
+            "term": "systolic blood pressure",
+            "codes": [
+              [
+                "8480-6",
+                "LOINC"
+              ]
+            ]
+          }
+        },
+        {
+          "leaf_id": "INC-02.L2",
+          "criterion_id": "INC-02",
+          "criterion": {
+            "criterion_id": "INC-02.L2",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "SBP < 140 mm[Hg]",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "value_numeric",
+              "op": "<",
+              "value": 140.0,
+              "unit": "mm[Hg]"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-02.L2",
+            "table": "observations",
+            "search_terms": [
+              "systolic blood pressure"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "mm[Hg]",
+            "numeric_only": true,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "value_numeric",
+              "op": "<",
+              "value": 140.0,
+              "unit": "mm[Hg]"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-02.L2",
+            "term": "systolic blood pressure",
+            "codes": [
+              [
+                "8480-6",
+                "LOINC"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-03",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内有记录的最近一次 BMI 为 18.5 至 35 kg/m²（含两端）。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 18.5,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-03",
+        "table": "observations",
+        "search_terms": [
+          "body mass index",
+          "BMI"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 18.5,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 18.5,
+          "unit": "kg/m2"
+        },
+        "logic": {
+          "op": "AND",
+          "children": [
+            {
+              "type": "leaf",
+              "label": "BMI >= 18.5 kg/m2",
+              "category": "observation",
+              "table": "observations",
+              "search_terms": [
+                "body mass index",
+                "BMI"
+              ],
+              "code_system": "LOINC",
+              "predicate": {
+                "field": "value_numeric",
+                "op": ">=",
+                "value": 18.5,
+                "unit": "kg/m2"
+              },
+              "time_window": {
+                "start": "2025-12-15",
+                "end": "2026-12-15"
+              },
+              "units": "kg/m2",
+              "aggregate": "latest",
+              "numeric_only": true,
+              "leaf_id": "INC-03.L1"
+            },
+            {
+              "type": "leaf",
+              "label": "BMI <= 35 kg/m2",
+              "category": "observation",
+              "table": "observations",
+              "search_terms": [
+                "body mass index",
+                "BMI"
+              ],
+              "code_system": "LOINC",
+              "predicate": {
+                "field": "value_numeric",
+                "op": "<=",
+                "value": 35.0,
+                "unit": "kg/m2"
+              },
+              "time_window": {
+                "start": "2025-12-15",
+                "end": "2026-12-15"
+              },
+              "units": "kg/m2",
+              "aggregate": "latest",
+              "numeric_only": true,
+              "leaf_id": "INC-03.L2"
+            }
+          ]
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-03",
+        "term": "body mass index; BMI",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "op": "AND",
+        "children": [
+          {
+            "type": "leaf",
+            "label": "BMI >= 18.5 kg/m2",
+            "category": "observation",
+            "table": "observations",
+            "search_terms": [
+              "body mass index",
+              "BMI"
+            ],
+            "code_system": "LOINC",
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 18.5,
+              "unit": "kg/m2"
+            },
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "units": "kg/m2",
+            "aggregate": "latest",
+            "numeric_only": true,
+            "leaf_id": "INC-03.L1"
+          },
+          {
+            "type": "leaf",
+            "label": "BMI <= 35 kg/m2",
+            "category": "observation",
+            "table": "observations",
+            "search_terms": [
+              "body mass index",
+              "BMI"
+            ],
+            "code_system": "LOINC",
+            "predicate": {
+              "field": "value_numeric",
+              "op": "<=",
+              "value": 35.0,
+              "unit": "kg/m2"
+            },
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "units": "kg/m2",
+            "aggregate": "latest",
+            "numeric_only": true,
+            "leaf_id": "INC-03.L2"
+          }
+        ]
+      },
+      "leaves": [
+        {
+          "leaf_id": "INC-03.L1",
+          "criterion_id": "INC-03",
+          "criterion": {
+            "criterion_id": "INC-03.L1",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "BMI >= 18.5 kg/m2",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 18.5,
+              "unit": "kg/m2"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-03.L1",
+            "table": "observations",
+            "search_terms": [
+              "body mass index",
+              "BMI"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "kg/m2",
+            "numeric_only": true,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "value_numeric",
+              "op": ">=",
+              "value": 18.5,
+              "unit": "kg/m2"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-03.L1",
+            "term": "body mass index; BMI",
+            "codes": [
+              [
+                "39156-5",
+                "LOINC"
+              ],
+              [
+                "59576-9",
+                "LOINC"
+              ]
+            ]
+          }
+        },
+        {
+          "leaf_id": "INC-03.L2",
+          "criterion_id": "INC-03",
+          "criterion": {
+            "criterion_id": "INC-03.L2",
+            "kind": "inclusion",
+            "category": "observation",
+            "text": "BMI <= 35 kg/m2",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "value_numeric",
+              "op": "<=",
+              "value": 35.0,
+              "unit": "kg/m2"
+            }
+          },
+          "intent": {
+            "criterion_id": "INC-03.L2",
+            "table": "observations",
+            "search_terms": [
+              "body mass index",
+              "BMI"
+            ],
+            "code_system": "LOINC",
+            "time_window": {
+              "start": "2025-12-15",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": "kg/m2",
+            "numeric_only": true,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "value_numeric",
+              "op": "<=",
+              "value": 35.0,
+              "unit": "kg/m2"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "INC-03.L2",
+            "term": "body mass index; BMI",
+            "codes": [
+              [
+                "39156-5",
+                "LOINC"
+              ],
+              [
+                "59576-9",
+                "LOINC"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "condition",
+        "text": "病历中有任何既往或目前的高血压诊断记录；已结束的诊断仍计入病史，单纯家族史或疑似诊断不计。",
+        "time_window": null,
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "conditions",
+        "search_terms": [
+          "essential hypertension",
+          "hypertension"
+        ],
+        "code_system": "SNOMED-CT",
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "condition_any"
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "病历中有任何既往或目前的高血压诊断记录；已结束的诊断仍计入病史，单纯家族史或疑似诊断不计。",
+          "category": "condition",
+          "table": "conditions",
+          "search_terms": [
+            "essential hypertension",
+            "hypertension"
+          ],
+          "code_system": "SNOMED-CT",
+          "predicate": {
+            "field": "condition_any"
+          },
+          "time_window": null,
+          "units": null,
+          "aggregate": "latest",
+          "numeric_only": false,
+          "leaf_id": "EXC-01"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "essential hypertension; hypertension",
+        "codes": [
+          [
+            "59621000",
+            "SNOMED-CT"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "病历中有任何既往或目前的高血压诊断记录；已结束的诊断仍计入病史，单纯家族史或疑似诊断不计。",
+        "category": "condition",
+        "table": "conditions",
+        "search_terms": [
+          "essential hypertension",
+          "hypertension"
+        ],
+        "code_system": "SNOMED-CT",
+        "predicate": {
+          "field": "condition_any"
+        },
+        "time_window": null,
+        "units": null,
+        "aggregate": "latest",
+        "numeric_only": false,
+        "leaf_id": "EXC-01"
+      },
+      "leaves": [
+        {
+          "leaf_id": "EXC-01",
+          "criterion_id": "EXC-01",
+          "criterion": {
+            "criterion_id": "EXC-01",
+            "kind": "exclusion",
+            "category": "condition",
+            "text": "病历中有任何既往或目前的高血压诊断记录；已结束的诊断仍计入病史，单纯家族史或疑似诊断不计。",
+            "time_window": null,
+            "predicate": {
+              "field": "condition_any"
+            }
+          },
+          "intent": {
+            "criterion_id": "EXC-01",
+            "table": "conditions",
+            "search_terms": [
+              "essential hypertension",
+              "hypertension"
+            ],
+            "code_system": "SNOMED-CT",
+            "time_window": null,
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "condition_any"
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "EXC-01",
+            "term": "essential hypertension; hypertension",
+            "codes": [
+              [
+                "59621000",
+                "SNOMED-CT"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "medication",
+        "text": "筛选前 8 周内仍使用或曾新开具 lisinopril；若已停用，停药至筛选日不足 8 周也命中本排除条件。",
+        "time_window": {
+          "start": "2026-10-20",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril"
+        ],
+        "code_system": "RxNorm",
+        "time_window": {
+          "start": "2026-10-20",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "medication_washout",
+          "weeks": 8
+        },
+        "logic": {
+          "type": "leaf",
+          "label": "筛选前 8 周内仍使用或曾新开具 lisinopril；若已停用，停药至筛选日不足 8 周也命中本排除条件。",
+          "category": "medication",
+          "table": "medications",
+          "search_terms": [
+            "lisinopril"
+          ],
+          "code_system": "RxNorm",
+          "predicate": {
+            "field": "medication_washout",
+            "weeks": 8
+          },
+          "time_window": {
+            "start": "2026-10-20",
+            "end": "2026-12-15"
+          },
+          "units": null,
+          "aggregate": "latest",
+          "numeric_only": false,
+          "leaf_id": "EXC-02"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "lisinopril",
+        "codes": [
+          [
+            "197884",
+            "RxNorm"
+          ],
+          [
+            "197886",
+            "RxNorm"
+          ],
+          [
+            "311354",
+            "RxNorm"
+          ],
+          [
+            "314076",
+            "RxNorm"
+          ],
+          [
+            "314077",
+            "RxNorm"
+          ]
+        ]
+      },
+      "sql": "",
+      "logic": {
+        "type": "leaf",
+        "label": "筛选前 8 周内仍使用或曾新开具 lisinopril；若已停用，停药至筛选日不足 8 周也命中本排除条件。",
+        "category": "medication",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril"
+        ],
+        "code_system": "RxNorm",
+        "predicate": {
+          "field": "medication_washout",
+          "weeks": 8
+        },
+        "time_window": {
+          "start": "2026-10-20",
+          "end": "2026-12-15"
+        },
+        "units": null,
+        "aggregate": "latest",
+        "numeric_only": false,
+        "leaf_id": "EXC-02"
+      },
+      "leaves": [
+        {
+          "leaf_id": "EXC-02",
+          "criterion_id": "EXC-02",
+          "criterion": {
+            "criterion_id": "EXC-02",
+            "kind": "exclusion",
+            "category": "medication",
+            "text": "筛选前 8 周内仍使用或曾新开具 lisinopril；若已停用，停药至筛选日不足 8 周也命中本排除条件。",
+            "time_window": {
+              "start": "2026-10-20",
+              "end": "2026-12-15"
+            },
+            "predicate": {
+              "field": "medication_washout",
+              "weeks": 8
+            }
+          },
+          "intent": {
+            "criterion_id": "EXC-02",
+            "table": "medications",
+            "search_terms": [
+              "lisinopril"
+            ],
+            "code_system": "RxNorm",
+            "time_window": {
+              "start": "2026-10-20",
+              "end": "2026-12-15"
+            },
+            "value_filter": null,
+            "units": null,
+            "numeric_only": false,
+            "aggregate": "latest",
+            "predicate": {
+              "field": "medication_washout",
+              "weeks": 8
+            },
+            "logic": null
+          },
+          "concept": {
+            "criterion_id": "EXC-02",
+            "term": "lisinopril",
+            "codes": [
+              [
+                "197884",
+                "RxNorm"
+              ],
+              [
+                "197886",
+                "RxNorm"
+              ],
+              [
+                "311354",
+                "RxNorm"
+              ],
+              [
+                "314076",
+                "RxNorm"
+              ],
+              [
+                "314077",
+                "RxNorm"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

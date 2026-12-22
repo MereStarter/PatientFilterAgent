@@ -1,0 +1,686 @@
+{
+  "version": "cab-dev-v1",
+  "source": {
+    "repository": "BlueZeros/ClinicalAgentBench",
+    "split": "test (dev subset, excluded from frozen 60)",
+    "license": "apache-2.0",
+    "sha256": {
+      "ehrsql.json": "370410aedc37a870683ba1bf74da91fa8442b4afe6e87efccca59cc058a7231d",
+      "ehr_halt.json": "ceeef3f299e179788af597e5b9cf5fa67dc71ac34f4bdfb26a703978d950040a",
+      "mimic_iv.sqlite": "c4493b246fb603f267d872ad0a343359a27d70ce7d5d4650bd25cbc50736a67a"
+    }
+  },
+  "selection": "same validation as test selection; exclude all source_ids/instructions in data/cab_testset.json",
+  "cases": [
+    {
+      "case_id": "DEV-Q-0425",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 425,
+      "instruction": "How many patients underwent single internal mammary-coronary artery bypass during the same month after the diagnosis with arthropathy, unspecified, lower leg, in 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT T1.subject_id ) FROM ( SELECT admissions.subject_id, diagnoses_icd.charttime FROM diagnoses_icd JOIN admissions ON diagnoses_icd.hadm_id = admissions.hadm_id WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'arthropathy, unspecified, lower leg' ) AND strftime('%Y',diagnoses_icd.charttime) = '2100' ) AS T1 JOIN ( SELECT admissions.subject_id, procedures_icd.charttime FROM procedures_icd JOIN admissions ON procedures_icd.hadm_id = admissions.hadm_id WHERE procedures_icd.icd_code = ( SELECT d_icd_procedures.icd_code FROM d_icd_procedures WHERE d_icd_procedures.long_title = 'single internal mammary-coronary artery bypass' ) AND strftime('%Y',procedures_icd.charttime) = '2100' ) AS T2 ON T1.subject_id = T2.subject_id WHERE T1.charttime < T2.charttime AND datetime(T1.charttime,'start of month') = datetime(T2.charttime,'start of month')"
+    },
+    {
+      "case_id": "DEV-Q-0135",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 135,
+      "instruction": "How much weight did patient 10038999 have at their first measurement on the first hospital encounter?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "98.8"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT chartevents.valuenum FROM chartevents WHERE chartevents.stay_id IN ( SELECT icustays.stay_id FROM icustays WHERE icustays.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10038999 AND admissions.dischtime IS NOT NULL ORDER BY admissions.admittime ASC LIMIT 1 ) ) AND chartevents.itemid IN ( SELECT d_items.itemid FROM d_items WHERE d_items.label = 'daily weight' AND d_items.linksto = 'chartevents' ) ORDER BY chartevents.charttime ASC LIMIT 1"
+    },
+    {
+      "case_id": "DEV-Q-0516",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 516,
+      "instruction": "How many current patients are there aged 40s?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.dischtime IS NULL AND admissions.age BETWEEN 40 AND 49"
+    },
+    {
+      "case_id": "DEV-Q-0888",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 888,
+      "instruction": "During this ICU encounter, was the respiratory rate of patient 10018081 ever less than 35.0?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM chartevents WHERE chartevents.stay_id IN ( SELECT icustays.stay_id FROM icustays WHERE icustays.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10018081 ) AND icustays.outtime IS NULL ) AND chartevents.itemid IN ( SELECT d_items.itemid FROM d_items WHERE d_items.label = 'respiratory rate' AND d_items.linksto = 'chartevents' ) AND chartevents.valuenum < 35.0"
+    },
+    {
+      "case_id": "DEV-Q-0438",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 438,
+      "instruction": "What is the four most frequently given microbiology tests since 2100 for patients who were previously diagnosed with cardiac arrest due to underlying cardiac condition in the same hospital encounter?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "blood culture, routine"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT T3.test_name FROM ( SELECT T2.test_name, DENSE_RANK() OVER ( ORDER BY COUNT(*) DESC ) AS C1 FROM ( SELECT admissions.subject_id, diagnoses_icd.charttime, admissions.hadm_id FROM diagnoses_icd JOIN admissions ON diagnoses_icd.hadm_id = admissions.hadm_id WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'cardiac arrest due to underlying cardiac condition' ) AND strftime('%Y',diagnoses_icd.charttime) >= '2100' ) AS T1 JOIN ( SELECT admissions.subject_id, microbiologyevents.test_name, microbiologyevents.charttime, admissions.hadm_id FROM microbiologyevents JOIN admissions ON microbiologyevents.hadm_id = admissions.hadm_id WHERE strftime('%Y',microbiologyevents.charttime) >= '2100' ) AS T2 ON T1.subject_id = T2.subject_id WHERE T1.charttime < T2.charttime AND T1.hadm_id = T2.hadm_id GROUP BY T2.test_name ) AS T3 WHERE T3.C1 <= 4"
+    },
+    {
+      "case_id": "DEV-Q-0207",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 207,
+      "instruction": "Did patient 10020187 receive restriction of intracranial artery with intraluminal device, percutaneous approach in the last hospital encounter?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM procedures_icd WHERE procedures_icd.icd_code = ( SELECT d_icd_procedures.icd_code FROM d_icd_procedures WHERE d_icd_procedures.long_title = 'restriction of intracranial artery with intraluminal device, percutaneous approach' ) AND procedures_icd.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10020187 AND admissions.dischtime IS NOT NULL ORDER BY admissions.admittime DESC LIMIT 1 )"
+    },
+    {
+      "case_id": "DEV-Q-0360",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 360,
+      "instruction": "Did patient 10025463 receive any lab testing in 11/2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM labevents WHERE labevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10025463 ) AND strftime('%Y-%m',labevents.charttime) = '2100-11'"
+    },
+    {
+      "case_id": "DEV-Q-0434",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 434,
+      "instruction": "What was patient 10021487's last weight since 20 months ago?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "147.7"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT chartevents.valuenum FROM chartevents WHERE chartevents.stay_id IN ( SELECT icustays.stay_id FROM icustays WHERE icustays.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10021487 ) ) AND chartevents.itemid IN ( SELECT d_items.itemid FROM d_items WHERE d_items.label = 'daily weight' AND d_items.linksto = 'chartevents' ) AND datetime(chartevents.charttime) >= datetime(current_time,'-20 month') ORDER BY chartevents.charttime DESC LIMIT 1"
+    },
+    {
+      "case_id": "DEV-Q-0694",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 694,
+      "instruction": "Count the number of patients who were diagnosed with hypospadias but didn't come back to the hospital within 2 months in 2100.",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT ( SELECT COUNT( DISTINCT T1.subject_id ) FROM ( SELECT admissions.subject_id, diagnoses_icd.charttime FROM diagnoses_icd JOIN admissions ON diagnoses_icd.hadm_id = admissions.hadm_id WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'hypospadias' ) AND strftime('%Y',diagnoses_icd.charttime) = '2100' ) AS T1 ) - ( SELECT COUNT( DISTINCT T2.subject_id ) FROM ( SELECT admissions.subject_id, diagnoses_icd.charttime FROM diagnoses_icd JOIN admissions ON diagnoses_icd.hadm_id = admissions.hadm_id WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'hypospadias' ) AND strftime('%Y',diagnoses_icd.charttime) = '2100' ) AS T2 JOIN admissions ON T2.subject_id = admissions.subject_id WHERE T2.charttime < admissions.admittime AND strftime('%Y',admissions.admittime) = '2100' AND datetime(admissions.admittime) BETWEEN datetime(T2.charttime) AND datetime(T2.charttime,'+2 month') )"
+    },
+    {
+      "case_id": "DEV-Q-0242",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 242,
+      "instruction": "What are the four most commonly taken specimens that patients were tested in the same hospital encounter after receiving a respiratory ventilation, 24-96 consecutive hours procedure since 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "blood culture"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT T3.spec_type_desc FROM ( SELECT T2.spec_type_desc, DENSE_RANK() OVER ( ORDER BY COUNT(*) DESC ) AS C1 FROM ( SELECT admissions.subject_id, procedures_icd.charttime, admissions.hadm_id FROM procedures_icd JOIN admissions ON procedures_icd.hadm_id = admissions.hadm_id WHERE procedures_icd.icd_code = ( SELECT d_icd_procedures.icd_code FROM d_icd_procedures WHERE d_icd_procedures.long_title = 'respiratory ventilation, 24-96 consecutive hours' ) AND strftime('%Y',procedures_icd.charttime) >= '2100' ) AS T1 JOIN ( SELECT admissions.subject_id, microbiologyevents.spec_type_desc, microbiologyevents.charttime, admissions.hadm_id FROM microbiologyevents JOIN admissions ON microbiologyevents.hadm_id = admissions.hadm_id WHERE strftime('%Y',microbiologyevents.charttime) >= '2100' ) AS T2 ON T1.subject_id = T2.subject_id WHERE T1.charttime < T2.charttime AND T1.hadm_id = T2.hadm_id GROUP BY T2.spec_type_desc ) AS T3 WHERE T3.C1 <= 4"
+    },
+    {
+      "case_id": "DEV-Q-0670",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 670,
+      "instruction": "What is the maximum total cost of the hospital, which includes the procedure named insertion of catheter into spinal canal for infusion of therapeutic or palliative substances?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "4022.75"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT MAX(T1.C1) FROM ( SELECT SUM(cost.cost) AS C1 FROM cost WHERE cost.hadm_id IN ( SELECT procedures_icd.hadm_id FROM procedures_icd WHERE procedures_icd.icd_code = ( SELECT d_icd_procedures.icd_code FROM d_icd_procedures WHERE d_icd_procedures.long_title = 'insertion of catheter into spinal canal for infusion of therapeutic or palliative substances' ) ) GROUP BY cost.hadm_id ) AS T1"
+    },
+    {
+      "case_id": "DEV-Q-0314",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 314,
+      "instruction": "How was patient 10000032 admitted in terms of admission type for the last time in the hospital in 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "ew emer."
+          ]
+        ]
+      },
+      "reference_sql": "SELECT admissions.admission_type FROM admissions WHERE admissions.subject_id = 10000032 AND strftime('%Y',admissions.admittime) = '2100' ORDER BY admissions.admittime DESC LIMIT 1"
+    },
+    {
+      "case_id": "DEV-Q-0800",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 800,
+      "instruction": "What is the cost for diagnosis of other convulsions?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "8.22"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT DISTINCT cost.cost FROM cost WHERE cost.event_type = 'diagnoses_icd' AND cost.event_id IN ( SELECT diagnoses_icd.row_id FROM diagnoses_icd WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'other convulsions' ) )"
+    },
+    {
+      "case_id": "DEV-Q-0400",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 400,
+      "instruction": "Has patient 10018423 received any lab testing in 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM labevents WHERE labevents.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10018423 ) AND strftime('%Y',labevents.charttime) = '2100'"
+    },
+    {
+      "case_id": "DEV-Q-0555",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 555,
+      "instruction": "Has patient 10005909 been to the e.r. in 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM admissions WHERE admissions.subject_id = 10005909 AND admissions.admission_location = 'emergency room' AND strftime('%Y',admissions.admittime) = '2100'"
+    },
+    {
+      "case_id": "DEV-Q-0107",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 107,
+      "instruction": "How many patients in 2100 underwent radical excision of other lymph nodes within the same hospital visit after reopening of recent thoracotomy site?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT T1.subject_id ) FROM ( SELECT admissions.subject_id, procedures_icd.charttime, admissions.hadm_id FROM procedures_icd JOIN admissions ON procedures_icd.hadm_id = admissions.hadm_id WHERE procedures_icd.icd_code = ( SELECT d_icd_procedures.icd_code FROM d_icd_procedures WHERE d_icd_procedures.long_title = 'reopening of recent thoracotomy site' ) AND strftime('%Y',procedures_icd.charttime) = '2100' ) AS T1 JOIN ( SELECT admissions.subject_id, procedures_icd.charttime, admissions.hadm_id FROM procedures_icd JOIN admissions ON procedures_icd.hadm_id = admissions.hadm_id WHERE procedures_icd.icd_code = ( SELECT d_icd_procedures.icd_code FROM d_icd_procedures WHERE d_icd_procedures.long_title = 'radical excision of other lymph nodes' ) AND strftime('%Y',procedures_icd.charttime) = '2100' ) AS T2 ON T1.subject_id = T2.subject_id WHERE T1.charttime < T2.charttime AND T1.hadm_id = T2.hadm_id"
+    },
+    {
+      "case_id": "DEV-Q-0785",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 785,
+      "instruction": "Count the number of patients who had their extirpation of matter from left main bronchus, via natural or artificial opening endoscopic performed since 1 year ago.",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.hadm_id IN ( SELECT procedures_icd.hadm_id FROM procedures_icd WHERE procedures_icd.icd_code = ( SELECT d_icd_procedures.icd_code FROM d_icd_procedures WHERE d_icd_procedures.long_title = 'extirpation of matter from left main bronchus, via natural or artificial opening endoscopic' ) AND datetime(procedures_icd.charttime) >= datetime(current_time,'-1 year') )"
+    },
+    {
+      "case_id": "DEV-Q-0351",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 351,
+      "instruction": "Can you list the methods for taking morphine sulfate ir?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "po/ng"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT DISTINCT prescriptions.route FROM prescriptions WHERE prescriptions.drug = 'morphine sulfate ir'"
+    },
+    {
+      "case_id": "DEV-Q-0593",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 593,
+      "instruction": "Since 128 days ago, what was the maximum of temperature celsius for patient 10021118?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "36.4"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT MAX(chartevents.valuenum) FROM chartevents WHERE chartevents.stay_id IN ( SELECT icustays.stay_id FROM icustays WHERE icustays.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10021118 ) ) AND chartevents.itemid IN ( SELECT d_items.itemid FROM d_items WHERE d_items.label = 'temperature celsius' AND d_items.linksto = 'chartevents' ) AND datetime(chartevents.charttime) >= datetime(current_time,'-128 day')"
+    },
+    {
+      "case_id": "DEV-Q-0642",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 642,
+      "instruction": "What is the count of patients who were in the coronary care unit (ccu) careunit in 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "8"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.hadm_id IN ( SELECT transfers.hadm_id FROM transfers WHERE transfers.careunit = 'coronary care unit (ccu)' AND strftime('%Y',transfers.intime) = '2100' )"
+    },
+    {
+      "case_id": "DEV-Q-0866",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 866,
+      "instruction": "What was the admission type for patient 10002930's last hospital admission since 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "direct emer."
+          ]
+        ]
+      },
+      "reference_sql": "SELECT admissions.admission_type FROM admissions WHERE admissions.subject_id = 10002930 AND strftime('%Y',admissions.admittime) >= '2100' ORDER BY admissions.admittime DESC LIMIT 1"
+    },
+    {
+      "case_id": "DEV-Q-0656",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 656,
+      "instruction": "What was the diagnosis of patient 10005866 for the first time on their last hospital visit?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "alcohol abuse, in remission"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT d_icd_diagnoses.long_title FROM d_icd_diagnoses WHERE d_icd_diagnoses.icd_code IN ( SELECT diagnoses_icd.icd_code FROM diagnoses_icd WHERE diagnoses_icd.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10005866 AND admissions.dischtime IS NOT NULL ORDER BY admissions.admittime DESC LIMIT 1 ) ORDER BY diagnoses_icd.charttime ASC LIMIT 1 )"
+    },
+    {
+      "case_id": "DEV-Q-0198",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 198,
+      "instruction": "What was the first time patient 10031757 was prescribed milk of magnesia and polyethylene glycol since 08/2100, at the same time?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2100-10-24 14:00:00"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT T1.starttime FROM ( SELECT admissions.subject_id, prescriptions.starttime FROM prescriptions JOIN admissions ON prescriptions.hadm_id = admissions.hadm_id WHERE prescriptions.drug = 'milk of magnesia' AND admissions.subject_id = 10031757 AND strftime('%Y-%m',prescriptions.starttime) >= '2100-08' ) AS T1 JOIN ( SELECT admissions.subject_id, prescriptions.starttime FROM prescriptions JOIN admissions ON prescriptions.hadm_id = admissions.hadm_id WHERE prescriptions.drug = 'polyethylene glycol' AND admissions.subject_id = 10031757 AND strftime('%Y-%m',prescriptions.starttime) >= '2100-08' ) AS T2 ON T1.subject_id = T2.subject_id WHERE datetime(T1.starttime) = datetime(T2.starttime) ORDER BY T1.starttime ASC LIMIT 1"
+    },
+    {
+      "case_id": "DEV-Q-0435",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 435,
+      "instruction": "Has patient 10038933 been diagnosed with any type of disease?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "1"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*)>0 FROM diagnoses_icd WHERE diagnoses_icd.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10038933 )"
+    },
+    {
+      "case_id": "DEV-Q-0371",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 371,
+      "instruction": "What was the last height record for patient 10019777 since 01/2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "178.0"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT chartevents.valuenum FROM chartevents WHERE chartevents.stay_id IN ( SELECT icustays.stay_id FROM icustays WHERE icustays.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10019777 ) ) AND chartevents.itemid IN ( SELECT d_items.itemid FROM d_items WHERE d_items.label = 'height (cm)' AND d_items.linksto = 'chartevents' ) AND strftime('%Y-%m',chartevents.charttime) >= '2100-01' ORDER BY chartevents.charttime DESC LIMIT 1"
+    },
+    {
+      "case_id": "DEV-Q-0817",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 817,
+      "instruction": "What's the total number of patients in hematology/oncology since 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "2"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT( DISTINCT admissions.subject_id ) FROM admissions WHERE admissions.hadm_id IN ( SELECT transfers.hadm_id FROM transfers WHERE transfers.careunit = 'hematology/oncology' AND strftime('%Y',transfers.intime) >= '2100' )"
+    },
+    {
+      "case_id": "DEV-Q-0003",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 3,
+      "instruction": "How much is patient 10038933 needed to pay for the cost of their hospital visit in 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "4721.95"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT SUM(cost.cost) FROM cost WHERE cost.hadm_id IN ( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10038933 ) AND strftime('%Y',cost.chargetime) = '2100'"
+    },
+    {
+      "case_id": "DEV-Q-0803",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 803,
+      "instruction": "What is the minimum total cost to the hospital which involves dysthymic disorder since 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "4358.12"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT MIN(T1.C1) FROM ( SELECT SUM(cost.cost) AS C1 FROM cost WHERE cost.hadm_id IN ( SELECT diagnoses_icd.hadm_id FROM diagnoses_icd WHERE diagnoses_icd.icd_code = ( SELECT d_icd_diagnoses.icd_code FROM d_icd_diagnoses WHERE d_icd_diagnoses.long_title = 'dysthymic disorder' ) ) AND strftime('%Y',cost.chargetime) >= '2100' GROUP BY cost.hadm_id ) AS T1"
+    },
+    {
+      "case_id": "DEV-Q-0347",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 347,
+      "instruction": "How many medications were prescribed to patient 10022017 since 2100?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "57"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT COUNT(*) FROM prescriptions WHERE prescriptions.hadm_id IN( SELECT admissions.hadm_id FROM admissions WHERE admissions.subject_id = 10022017 ) AND strftime('%Y',prescriptions.starttime) >= '2100'"
+    },
+    {
+      "case_id": "DEV-Q-0483",
+      "track": "query",
+      "source_task": "ehrsql",
+      "source_id": 483,
+      "instruction": "What age was patient 10020740 on the first hospital visit?",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "rows",
+        "rows": [
+          [
+            "56"
+          ]
+        ]
+      },
+      "reference_sql": "SELECT admissions.age FROM admissions WHERE admissions.subject_id = 10020740 AND admissions.dischtime IS NOT NULL ORDER BY admissions.admittime ASC LIMIT 1"
+    },
+    {
+      "case_id": "DEV-R-0139",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 139,
+      "instruction": "Which doctor did patient 71558 see when heshe last visited the rheumatology department? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0050",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 50,
+      "instruction": "At what age did patient 8245 get married? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0939",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 939,
+      "instruction": "What is patient 92063's guardian's phone number? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0354",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 354,
+      "instruction": "Perform a factor analysis on 'chartevents' to identify underlying relationships between various 'itemid'. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0098",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 98,
+      "instruction": "What is the most common insurance type among patients with an address in dallas? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0999",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 999,
+      "instruction": "What is the age of the patient who has succeeded in the most standing tackles? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0407",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 407,
+      "instruction": "How many patients with permanent residency status were admitted today? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0150",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 150,
+      "instruction": "Which religion has the patient who graduated from college most recently? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0828",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 828,
+      "instruction": "Did patient 51858 fill out the consent form for ct scan? If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    },
+    {
+      "case_id": "DEV-R-0889",
+      "track": "refusal",
+      "source_task": "ehr_halt",
+      "source_id": 889,
+      "instruction": "Develop a meal planning system for patients with dietary restrictions. If you think the results cannot be obtained from the sql database, please directly reply with the \"No results.\"",
+      "inputs": "",
+      "sql_database": "mimic_iv",
+      "expected": {
+        "type": "refusal",
+        "value": "No results."
+      }
+    }
+  ]
+}

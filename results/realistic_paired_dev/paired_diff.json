@@ -1,0 +1,485 @@
+[
+  {
+    "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+    "protocol_id": "PROTO-HARD-BP-TREND-R1",
+    "c_decision": "ineligible",
+    "d_decision": "ineligible",
+    "criteria": [
+      {
+        "criterion_id": "INC-02",
+        "c_status": "not_met",
+        "d_status": "not_met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L103"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+    "protocol_id": "PROTO-HARD-INSURANCE-R1",
+    "c_decision": "eligible",
+    "d_decision": "eligible",
+    "criteria": [
+      {
+        "criterion_id": "INC-01",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_registration.txt:L11"
+        ],
+        "d_evidence": [
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_registration.txt:L11"
+        ]
+      },
+      {
+        "criterion_id": "INC-02",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L99"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+    "protocol_id": "PROTO-HARD-METABOLIC-R1",
+    "c_decision": "eligible",
+    "d_decision": "eligible",
+    "criteria": [
+      {
+        "criterion_id": "INC-02",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L103"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+    "protocol_id": "PROTO-MEDICARE-IBT-R1",
+    "c_decision": "eligible",
+    "d_decision": "eligible",
+    "criteria": [
+      {
+        "criterion_id": "INC-02",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L99"
+        ]
+      },
+      {
+        "criterion_id": "INC-03",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_registration.txt:L11"
+        ],
+        "d_evidence": [
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_registration.txt:L11",
+          "registration/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_registration.txt:L11"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+    "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+    "c_decision": "eligible",
+    "d_decision": "eligible",
+    "criteria": [
+      {
+        "criterion_id": "INC-02",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L103"
+        ]
+      },
+      {
+        "criterion_id": "INC-03",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L99"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+    "protocol_id": "PROTO-TRIAL-HTN-R1",
+    "c_decision": "ineligible",
+    "d_decision": "ineligible",
+    "criteria": [
+      {
+        "criterion_id": "INC-03",
+        "c_status": "not_met",
+        "d_status": "not_met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L103"
+        ]
+      },
+      {
+        "criterion_id": "EXC-01",
+        "c_status": "not_met",
+        "d_status": "not_met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L103"
+        ]
+      }
+    ]
+  },
+  {
+    "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+    "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+    "c_decision": "eligible",
+    "d_decision": "eligible",
+    "criteria": [
+      {
+        "criterion_id": "INC-02",
+        "c_status": "met",
+        "d_status": "met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L93",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L99",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L99"
+        ]
+      },
+      {
+        "criterion_id": "EXC-01",
+        "c_status": "not_met",
+        "d_status": "not_met",
+        "c_exhaustive": false,
+        "d_exhaustive": true,
+        "c_truncated": true,
+        "supplements": [
+          "expand_candidates 8→11 (deterministic re-parse)"
+        ],
+        "c_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101"
+        ],
+        "d_evidence": [
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/184_2026-10-01_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/182_2026-09-03_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/180_2026-08-06_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/178_2026-07-16_visit_record.txt:L97",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/176_2026-06-18_visit_record.txt:L109",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/174_2026-06-04_visit_record.txt:L105",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/172_2026-05-07_visit_record.txt:L101",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/169_2026-04-09_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/167_2026-02-26_visit_record.txt:L103",
+          "notes/998b314f-01a8-2687-8f92-b22b636185f9/165_2026-01-29_visit_record.txt:L103"
+        ]
+      }
+    ]
+  }
+]

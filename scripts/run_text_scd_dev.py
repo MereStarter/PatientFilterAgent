@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT))
 
 from src.agent.fixed_text import run_fixed_text_patient
 from src.agent.llm import LLMClient
-from src.agent.loop import CriterionPlan, PlanResult, build_semantic_plan
+from src.agent.loop import CriterionPlan, LeafPlan, PlanResult, build_semantic_plan
 from src.agent.notes import run_text_patient
 from src.agent.protocol import load_protocol
 from src.agent.state import Concept, Criterion, Intent
@@ -49,9 +49,21 @@ def get_plan(path: Path, protocol: dict, terminology: Terminology,
             for item in data["plans"]:
                 concept = dict(item["concept"])
                 concept["codes"] = [tuple(c) for c in concept["codes"]]
-                plans.append(CriterionPlan(Criterion(**item["criterion"]),
-                                           Intent(**item["intent"]),
-                                           Concept(**concept), ""))
+                crit = Criterion(**item["criterion"])
+                intent = Intent(**item["intent"])
+                leaves = []
+                for lf in item.get("leaves") or []:
+                    lc = dict(lf["concept"])
+                    lc["codes"] = [tuple(c) for c in lc["codes"]]
+                    leaves.append(LeafPlan(
+                        leaf_id=lf["leaf_id"], criterion_id=lf["criterion_id"],
+                        criterion=Criterion(**lf["criterion"]),
+                        intent=Intent(**lf["intent"]), concept=Concept(**lc)))
+                if not leaves:
+                    leaves = [LeafPlan(crit.criterion_id, crit.criterion_id, crit, intent,
+                                       Concept(**concept))]
+                plans.append(CriterionPlan(crit, intent, Concept(**concept), "",
+                                           item.get("logic"), leaves))
             return PlanResult(plans=plans)
     start = time.monotonic()
     plan = build_semantic_plan(protocol, terminology, client)
@@ -60,7 +72,11 @@ def get_plan(path: Path, protocol: dict, terminology: Terminology,
         "build_seconds": round(time.monotonic() - start, 2),
         "build_calls": client.calls, "build_usage": client.usage,
         "plans": [{"criterion": asdict(p.criterion), "intent": asdict(p.intent),
-                   "concept": asdict(p.concept), "sql": ""} for p in plan.plans],
+                   "concept": asdict(p.concept), "sql": "", "logic": p.logic,
+                   "leaves": [{"leaf_id": lf.leaf_id, "criterion_id": lf.criterion_id,
+                               "criterion": asdict(lf.criterion), "intent": asdict(lf.intent),
+                               "concept": asdict(lf.concept)} for lf in p.leaves]}
+                  for p in plan.plans],
     }
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

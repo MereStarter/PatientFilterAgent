@@ -15,9 +15,9 @@ from typing import Any, Optional
 
 from .adjudicate import adjudicate_criterion
 from .coverage import build_coverage, compute_decision, gate_ok, missing_docs
-from .decompose import decompose_protocol
+from .decompose import decompose_protocol, logic_leaves
 from .deterministic import deterministic_adjudicate
-from .ground import ground_protocol
+from .ground import ground_intent, ground_protocol
 from .llm import LLMClient
 from .retrieve import (
     codes_in_sql, generate_sql, rows_to_evidence, run_sql,
@@ -38,11 +38,23 @@ class ArmConfig:
 
 
 @dataclass
+class LeafPlan:
+    """一条复合条款逻辑树的叶节点计划（独立检索/证据/覆盖/裁决单元）。"""
+    leaf_id: str
+    criterion_id: str
+    criterion: Criterion
+    intent: Intent
+    concept: Concept
+
+
+@dataclass
 class CriterionPlan:
     criterion: Criterion
     intent: Intent
     concept: Concept
     sql: str
+    logic: Optional[dict] = None
+    leaves: list[LeafPlan] = field(default_factory=list)
 
 
 @dataclass
@@ -97,16 +109,64 @@ def _decompose_and_ground(protocol: dict, terminology: Terminology, llm: LLMClie
     return criteria, intents, concepts, intent_by_id, concept_by_id
 
 
+def build_leaf_plans(crit: Criterion, intent: Intent, primary_concept: Concept,
+                     terminology: Terminology) -> tuple[Optional[dict], list[LeafPlan]]:
+    """把 intent.logic 展开为 LeafPlan 列表（单叶逻辑也统一成叶节点）。"""
+    logic = intent.logic
+    if not logic:
+        leaf_id = crit.criterion_id
+        leaf_crit = Criterion(criterion_id=leaf_id, kind=crit.kind,
+                              category=crit.category, text=crit.text,
+                              time_window=crit.time_window, predicate=crit.predicate)
+        leaf_intent = Intent(**{**intent.__dict__, "criterion_id": leaf_id})
+        leaf_concept = Concept(criterion_id=leaf_id, term=primary_concept.term,
+                               codes=list(primary_concept.codes))
+        return None, [LeafPlan(leaf_id, crit.criterion_id, leaf_crit, leaf_intent, leaf_concept)]
+
+    leaves: list[LeafPlan] = []
+    raw_leaves = logic_leaves(logic)
+    single = len(raw_leaves) == 1 and logic.get("type") == "leaf"
+    for raw in raw_leaves:
+        leaf_id = raw.get("leaf_id") or f"{crit.criterion_id}.L{len(leaves) + 1}"
+        raw["leaf_id"] = leaf_id
+        leaf_cat = raw.get("category") or crit.category
+        leaf_crit = Criterion(
+            criterion_id=leaf_id, kind=crit.kind, category=leaf_cat,
+            text=raw.get("label") or crit.text[:100],
+            time_window=raw.get("time_window"), predicate=raw.get("predicate"),
+        )
+        leaf_intent = Intent(
+            criterion_id=leaf_id, table=raw.get("table") or "observations",
+            search_terms=list(raw.get("search_terms") or []),
+            code_system=raw.get("code_system"),
+            time_window=raw.get("time_window"),
+            units=raw.get("units"),
+            numeric_only=bool(raw.get("numeric_only", False)),
+            aggregate=raw.get("aggregate"),
+            predicate=raw.get("predicate"),
+            logic=None,
+        )
+        leaf_concept = ground_intent(leaf_intent, terminology)
+        if single:
+            # 单叶协议（含旧版明示编码条款）：沿用主概念落地的编码集合
+            leaf_concept.codes = list(dict.fromkeys(
+                list(leaf_concept.codes) + list(primary_concept.codes)))
+        leaves.append(LeafPlan(leaf_id, crit.criterion_id, leaf_crit, leaf_intent, leaf_concept))
+    return logic, leaves
+
+
 def build_semantic_plan(protocol: dict, terminology: Terminology,
                         llm: LLMClient) -> PlanResult:
     """text-only 协议 / 文本病历模式：只做 ① 拆条 + ② 概念落地（不生成 SQL）。"""
     criteria, intents, concepts, intent_by_id, concept_by_id = _decompose_and_ground(
         protocol, terminology, llm)
-    plans = [
-        CriterionPlan(criterion=crit, intent=intent_by_id[crit.criterion_id],
-                      concept=concept_by_id[crit.criterion_id], sql="")
-        for crit in criteria
-    ]
+    plans = []
+    for crit in criteria:
+        intent = intent_by_id[crit.criterion_id]
+        concept = concept_by_id[crit.criterion_id]
+        logic, leaves = build_leaf_plans(crit, intent, concept, terminology)
+        plans.append(CriterionPlan(criterion=crit, intent=intent, concept=concept,
+                                   sql="", logic=logic, leaves=leaves))
     return PlanResult(plans=plans)
 
 

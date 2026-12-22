@@ -1,0 +1,34 @@
+{
+  "C": {
+    "n": 140,
+    "n_missing": 47,
+    "n_eligible": 30,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.3357142857142857,
+    "nonexhaustive_negative_cases": 3,
+    "nonexhaustive_negative_criteria": 4,
+    "nonexhaustive_negative_rate": 0.02142857142857143
+  },
+  "D": {
+    "n": 140,
+    "n_missing": 47,
+    "n_eligible": 30,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.3357142857142857,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0
+  },
+  "paired": {
+    "cases": 140,
+    "cases_with_any_supplement": 12,
+    "criteria_with_supplement": 12,
+    "decision_changed": 0,
+    "criterion_status_changed": 0,
+    "diff_cases": 7,
+    "shared_initial": true,
+    "model_calls": 0
+  }
+}
