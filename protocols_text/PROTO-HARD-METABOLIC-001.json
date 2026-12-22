@@ -1,0 +1,41 @@
+{
+  "protocol_id": "PROTO-HARD-METABOLIC-001",
+  "title": "代谢风险与多编码用药研究预筛（合成挑战）（text-only 变体）",
+  "version": "1.0-P1-hard-text",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "source_url": "https://github.com/synthetichealth/synthea",
+  "scope_note": "text-only 变体：条款只有自然语言 text，无 predicate/time_window 结构化字段、无显式编码；其余与同 protocol_id 的结构化协议一致。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 18 岁"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间最新一次数值型 BMI 不低于 27 kg/m2"
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间最新一次数值型收缩压低于 150 mmHg"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "condition",
+      "text": "截至 2026-12-15，病历中曾记录过原发性高血压的诊断"
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "medication",
+      "text": "2024-01-01 至 2026-12-15 期间开具过 lisinopril 的处方记录（任一剂型或规格）"
+    }
+  ]
+}

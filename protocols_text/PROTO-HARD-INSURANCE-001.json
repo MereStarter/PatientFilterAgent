@@ -1,0 +1,35 @@
+{
+  "protocol_id": "PROTO-HARD-INSURANCE-001",
+  "title": "Medicare 自报保险与 BMI 变化患者预筛（合成挑战）（text-only 变体）",
+  "version": "1.0-P1-hard-text",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=353&ver=1",
+  "scope_note": "text-only 变体：条款只有自然语言 text，无 predicate/time_window 结构化字段、无显式编码；其余与同 protocol_id 的结构化协议一致。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间最近一次主要保险调查的回答为 Medicare（患者自报）"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间最新一次数值型 BMI 不低于 30 kg/m2"
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间至少有两次数值型 BMI 记录（kg/m2）；按日期、记录编号从新到旧取最近两次，最近一次不低于前一次"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "temporal",
+      "text": "2024-12-15 至 2026-12-15 期间有至少一次住院就诊记录（就诊类型 encounter_class 为 inpatient）"
+    }
+  ]
+}

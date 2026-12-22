@@ -187,3 +187,73 @@ prompt 的做法不可行，且 README 也提示需检查请求长度与覆盖�
 - 文本测试集与独立标注仍未提供；上述仅为 dev 20 人 × 4 协议的验证（模型 qwen 重跑仍需实验侧）。
 - 「最新」类候选只保留窗内最新 8 条：对 P1 四协议（最新值/存在性）充分；若未来有
   「最近两次均值」「任意阈值」类条款需扩展候选窗口（`MAX_LATEST_CANDIDATES` / `MAX_OTHER_CANDIDATES`）。
+
+---
+
+# 回应队友反馈：自由文本 S/C/D 三臂 + 真实检索覆盖门 + 就诊类型修复（2026-12-22）
+
+队友反馈的三点经核对**都成立**，已修复并验证（commit 见仓库历史）：
+
+## 1. 自由文本 S/C/D 三臂（`src/agent/fixed_text.py` / `run.py` / `notes.py`）
+
+之前 `--notes-dir` 一律跑 T 臂（无 C/D 区分）。现在：
+- `--notes-dir` + `--arm S|C|D`（`T` 兼容映射为 `D`），同一批文书 + 同一份自然语言协议
+  (`protocols_text/*.json`，新增 3 份 hard 协议 text-only 变体)；
+- **S**：`fixed_text.py` 固定规则基线（无 LLM、不读 SQLite 患者表，只读 `.txt`；正则解析
+  Observation/Diagnosis/Medication/Encounter 行，阈值/编码/时间窗硬编码；覆盖 4 份 P1 + 3 份 hard 协议）；
+- **C**：同一 Agent 流程，无覆盖门；
+- **D**：同一 Agent 流程，启用文本覆盖门。
+
+## 2. 文本覆盖账本与覆盖门（不再固定 `exhaustive=true`）
+
+- `Coverage` 新增 `search_scope`（与 `coverage` 同块输出）：`documents_total / documents_searched /
+  lines_scanned / window / matched_lines / candidate_lines / truncated / supplements /
+  scope_note`；`scope_note` 明确「覆盖穷尽仅指对已提供文书的检索，不代表患者病历本身完整」。
+- `retrieve_candidates` 现在同时返回**完整命中集**与**截断候选集**、`truncated` 标记；
+  初始覆盖 `exhaustive = not truncated`。
+- **D 臂覆盖门**：对 `truncated` 条款执行补查（确定性地重新解析全部命中行；若仍需 LLM 则把候选展开到
+  全部命中行再抽取），补查后 `exhaustive=true` 并记录 `supplements`；仍不充分则转待复核。
+- **C 臂**：不做补查，`exhaustive` 如实为 `false`（记入 harness 诊断指标
+  `nonexhaustive_negative_cases / criteria / rate`，不再让 harness 因 C 臂违规中断）。
+- 覆盖门（`gate_ok`）规则仍按 CONTRACT：`not_met/expired/insufficient` 需要 `exhaustive=true`。
+
+## 3. 就诊类型（`encounter_class`）文本模式修复
+
+- 候选检索：对 `encounter_class` 条款按 `class: <value>` 匹配 Encounter 行，并应用条款时间窗
+  （窗外急诊/住院不进入候选）；
+- 结构化解析：`Encounter <id> began DATE; class: X` → Evidence `table="encounters"`、
+  `extra.encounter_class=X`、date=began 日期；
+- LLM 兜底校验也支持从 quote 提取 `class:`；
+- `deterministic._encounter_class` 增加时间窗过滤（SQL 硬回归 0 变化，132 tests 通过）。
+
+## Dev 结果（20 患者 × 7 协议 = 140 例；完整文本 `data/p1_text_dev_complete`）
+
+协议：4 份 P1 + 3 份 P1-hard；真值 `dev_truth_140.json`（P1 四协议来自 provenance 重算文本可见真值，
+hard 三协议取 `data/p1_hard/ground_truth.json` development 20 人）。运行
+`python scripts/run_text_scd_dev.py --workers 4`（`deepseek-flash` 仅用于协议拆条计划，
+逐患者 LLM 抽取 0 次）。
+
+| 臂 | 决策一致 | 条款一致 | unsupported | false excl | review | truncated 条款 | 补查条款 | coverage 违规（例/条款） | coverage 穷尽率 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| S 固定规则 | 140/140 | 640/640 | 0/20 | 0/38 | 20/140 | 0 | 0 | 0 / 0 | 1.000 |
+| C 无覆盖门 | 140/140 | 640/640 | 0/20 | 0/38 | 20/140 | 17 | 0 | **3 / 5** | 0.9734 |
+| D 带覆盖门 | 140/140 | 640/640 | 0/20 | 0/38 | 20/140 | 17 | 17 | **0 / 0** | 1.000 |
+
+- 17 个 truncated 条款全部来自 `998b314f`（272 份文书、窗内 35 次 SBP/BMI/保险 > 候选上限 8）；
+  C 臂在 5 个负向结论上出现 `exhaustive=false`（违规），D 臂补查（`expand_candidates 8→35`，
+  确定性重解析全部命中行）后全部 `exhaustive=true` 且结论不变。
+- 硬随机抽检：三臂均 140/140 决策、640/640 条款（含 3 份 hard 协议「最近两次均值 / 前后差 /
+  急诊·住院 encounter_class」全部正确）。
+
+## 冻结 106 例 hard 测试集快速验证（本地生成临时完整文本，未入库）
+
+用队友的数据侧构建器（`scripts/build_p1_text_dev_complete.py` 同逻辑，断言 20 人处临时放宽）
+对可见库 106 位 test 患者生成完整文本（5,996 份文书、58,136 条观察），仅作回归验证、不入仓：
+- `S / C / D` 均 **318/318 决策、1378/1378 条款**；unsupported 0/60、false exclusion 0/82、
+  review 60/318 (18.87%)；
+- C：`truncated` 25 条款（17 例），coverage 违规 **7 例 / 10 条款**，coverage 穷尽率 0.9819；
+- D：25 个 truncated 条款全部补查，coverage 违规 **0**，穷尽率 1.000；
+- 先前报告的「27 个急诊条款、8 个住院条款状态错误、6 个错纳入」在本版修复后均为 0 错误
+  （`encounter_class` 条款全部与真值一致）。
+
+正式 106 例文本测试仍由数据/评估侧用封存文本与独立真值重跑（本侧只做了本地可见库转写验证）。

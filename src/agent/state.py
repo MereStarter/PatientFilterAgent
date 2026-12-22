@@ -79,15 +79,19 @@ class Coverage:        # 覆盖账本一行
     codes_searched: set[tuple[str, str]] = field(default_factory=set)
     tables_queried: set[str] = field(default_factory=set)
     gap_note: str = ""
+    search_scope: Optional[dict] = None   # 文本模式：实际搜索范围/时间窗/截断/补查记录
 
     def to_output(self) -> dict[str, Any]:
         """CONTRACT §4 coverage block（codes_searched 为代码字符串列表）。"""
-        return {
+        out = {
             "codes_searched": sorted({c for c, _ in self.codes_searched}),
             "tables_queried": sorted(self.tables_queried),
             "exhaustive": self.exhaustive,
             "gap_note": self.gap_note,
         }
+        if self.search_scope is not None:
+            out["search_scope"] = self.search_scope
+        return out
 
 
 @dataclass

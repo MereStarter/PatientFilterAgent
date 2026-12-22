@@ -80,6 +80,7 @@ text: {text}
   * “最新一次某数值指标”与阈值比较 → field="value_numeric"
   * “最近两次测量的平均值” → field="last_two_mean"； “最近一次与前一次的差” → field="latest_vs_previous"
   * “最新一次文本回答为某字符串”（如主要保险回答为 Medicare）→ field="value", op="=", value="Medicare", unit=null（并令 aggregate="latest"）
+  * 就诊类型（急诊/住院等 encounter_class）→ field="encounter_class", op="=", value="emergency"/"inpatient", unit=null；table="encounters"，search_terms=[]，code_system=null，aggregate="any"
   * 仅判断“是否存在某诊断/处方/操作记录” → predicate=null
   * 单位按数据库写法："mm[Hg]"、"kg/m2"、"%"
 
@@ -94,6 +95,10 @@ text: {text}
 -> {{"table":"observations","search_terms":["primary insurance"],"code_system":"LOINC","time_window":{{"start":"2025-01-01","end":"2025-12-31"}},"value_filter":null,"units":null,"numeric_only":false,"aggregate":"latest","predicate":{{"field":"value","op":"=","value":"Medicare","unit":null}}}}
 条款 "确诊 2 型糖尿病"
 -> {{"table":"conditions","search_terms":["diabetes mellitus type 2"],"code_system":"SNOMED-CT","time_window":null,"value_filter":null,"units":null,"numeric_only":false,"aggregate":"any","predicate":null}}
+条款 "2023-12-15 至 2026-12-15 至少两次数值型收缩压（mmHg），按日期、记录编号从新到旧取最近两次，平均值不低于 130 mmHg"
+-> {{"table":"observations","search_terms":["systolic blood pressure"],"code_system":"LOINC","time_window":{{"start":"2023-12-15","end":"2026-12-15"}},"value_filter":{{"op":">=","value":130,"unit":"mm[Hg]"}},"units":"mm[Hg]","numeric_only":true,"aggregate":"all","predicate":{{"field":"last_two_mean","op":">=","value":130,"unit":"mm[Hg]"}}}}
+条款 "2024-12-15 至 2026-12-15 有至少一次急诊就诊记录（就诊类型 encounter_class 为 emergency）"
+-> {{"table":"encounters","search_terms":[],"code_system":null,"time_window":{{"start":"2024-12-15","end":"2026-12-15"}},"value_filter":null,"units":null,"numeric_only":false,"aggregate":"any","predicate":{{"field":"encounter_class","op":"=","value":"emergency","unit":null}}}}
 """
 
 

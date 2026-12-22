@@ -25,7 +25,7 @@ from datetime import date, timedelta
 from pathlib import Path
 from typing import Any, Optional
 
-from .coverage import compute_decision, missing_docs
+from .coverage import compute_decision, gate_ok, missing_docs
 from .deterministic import deterministic_adjudicate
 from .llm import LLMClient
 from .loop import CriterionPlan, PlanResult
@@ -209,7 +209,7 @@ def extract_notes_evidence(plans: list[CriterionPlan], docs: list[NoteDoc],
                            candidates_by_cid: Optional[dict[str, list]] = None) -> dict[str, list[dict]]:
     """LLM 一次抽取全部条款的候选证据（仅看确定性检索得到的候选行）；解析失败重试一次。"""
     if candidates_by_cid is None:
-        candidates_by_cid = retrieve_candidates(plans, docs, as_of, terminology)[0]
+        candidates_by_cid = shown_map(retrieve_candidates(plans, docs, as_of, terminology)[0])
     prompt = build_extract_prompt(plans, docs, as_of, terminology, candidates_by_cid)
     messages = [
         {"role": "system", "content": _SYSTEM},
@@ -265,6 +265,10 @@ def _concept_keywords(plan: CriterionPlan, terminology) -> set[str]:
     - 通用词（blood / body / pressure / primary ...）会命中 Blood 生化、Body Height 等无关行；
     - 复方药描述（如 hydrochlorothiazide/lisinopril 复方）会把另一个成分名带进来。
     """
+    pred = plan.criterion.predicate or {}
+    if pred.get("field") == "encounter_class" and isinstance(pred.get("value"), str):
+        want = pred["value"].strip().lower()
+        return {want, f"class: {want}", f"encounter_class={want}"}
     kws: set[str] = set()
     has_ascii = False
     for term in plan.intent.search_terms:
@@ -319,18 +323,34 @@ def _has_marker(line: str, markers: tuple[str, ...]) -> bool:
     return any(mk in low for mk in markers)
 
 
-def retrieve_candidates(plans: list[CriterionPlan], docs: list[NoteDoc], as_of: str,
-                        terminology=None) -> tuple[dict[str, list], dict[str, int]]:
-    """确定性逐行扫描全部文书，为每条条款收集候选证据行。
+@dataclass
+class CriterionRetrieval:
+    """一条条款的文本检索结果（记录真实搜索过程，供覆盖账本/覆盖门使用）。"""
+    criterion_id: str
+    shown: list            # 截断后的候选行：[(doc, line_no, text, line_date)]
+    matched: list          # 完整命中集合（记录类型过滤 + 未来日期过滤 + 适用时间窗过滤后）
+    truncated: bool        # len(matched) > len(shown)
+    window: Optional[dict]
+    documents_total: int
+    lines_scanned: int
 
-    返回 (candidates_by_cid, stats)。候选元素为 (doc, line_no, text, line_date)。
+
+def shown_map(retr: dict[str, CriterionRetrieval]) -> dict[str, list]:
+    return {cid: r.shown for cid, r in retr.items()}
+
+
+def retrieve_candidates(plans: list[CriterionPlan], docs: list[NoteDoc], as_of: str,
+                        terminology=None) -> tuple[dict[str, CriterionRetrieval], dict[str, int]]:
+    """确定性逐行扫描全部文书，为每条条款收集候选证据行（含完整命中集与截断信息）。
+
     - 命中规则：行内含概念编码（如 LOINC 8480-6）或概念关键词（如 systolic / sbp）；
+      encounter_class 条款按 `class: <value>` 匹配；
     - 若条款类别对应记录类型前缀存在，则只保留该类型行（如诊断只留 Diagnosis entry，
       排除药物行里 `reason ...` 的提及）；
     - 丢弃行日期 > as_of 的行；
-    - “最新”类条款只保留时间窗内、按日期从新到旧的至多 8 条候选行；
-      其余按类别截断（存在性 15 条 / 其他 30 条）。
-    扫描覆盖全部文书与全部行号 → 覆盖账本 exhaustive=true 的依据。
+    - 对“最新/最近两次/文本最新/就诊类型”类条款按条款时间窗过滤；
+    - 候选截断：最新类最多 8 条、存在性 15 条、其他 30 条；`matched` 保留完整集合，
+      `truncated` 标记截断（D 臂覆盖门据此补查，C 臂原样保留非穷尽状态）。
     """
     all_lines: list[tuple[NoteDoc, int, str, str]] = []
     for doc in docs:
@@ -340,40 +360,53 @@ def retrieve_candidates(plans: list[CriterionPlan], docs: list[NoteDoc], as_of: 
                 continue
             all_lines.append((doc, i, line, d))
 
-    out: dict[str, list] = {}
+    out: dict[str, CriterionRetrieval] = {}
     for p in plans:
         cid = p.criterion.criterion_id
         category = p.criterion.category
-        codes = [code for code, _ in p.concept.codes]
-        keywords = _concept_keywords(p, terminology)
-        matched = [
-            row for row in all_lines
-            if (any(code in row[2] for code in codes)
-                or any(k in row[2].lower() for k in keywords))
-        ]
-        markers = _RECORD_MARKERS.get(category, ())
-        if markers:
-            typed = [row for row in matched if _has_marker(row[2], markers)]
-            if typed:
-                matched = typed
-        matched.sort(key=lambda r: (r[3], r[0].path, r[1]), reverse=True)
         pred = p.criterion.predicate or {}
         field = pred.get("field")
         tw = p.criterion.time_window or p.intent.time_window
-        is_latest = (p.intent.aggregate == "latest"
-                     or field in ("value_numeric", "value", "last_two_mean", "latest_vs_previous"))
-        if is_latest and tw:
-            matched = [row for row in matched if _in_window(row[3], tw)]
-        if is_latest:
-            matched = matched[:MAX_LATEST_CANDIDATES]
-        elif category in ("condition", "procedure"):
-            matched = matched[:MAX_EXISTENCE_CANDIDATES]
+        if field == "encounter_class" and isinstance(pred.get("value"), str):
+            want = pred["value"].strip().lower()
+            pat = re.compile(rf"\bclass\s*:\s*{re.escape(want)}\b", re.IGNORECASE)
+            matched = [row for row in all_lines
+                       if pat.search(row[2]) or f"encounter_class={want}" in row[2].lower()]
         else:
-            matched = matched[:MAX_OTHER_CANDIDATES]
-        out[cid] = matched
+            codes = [code for code, _ in p.concept.codes]
+            keywords = _concept_keywords(p, terminology)
+            matched = [
+                row for row in all_lines
+                if (any(code in row[2] for code in codes)
+                    or any(k in row[2].lower() for k in keywords))
+            ]
+            markers = _RECORD_MARKERS.get(category, ())
+            if markers:
+                typed = [row for row in matched if _has_marker(row[2], markers)]
+                if typed:
+                    matched = typed
+        matched.sort(key=lambda r: (r[3], r[0].path, r[1]), reverse=True)
+        if tw and field in ("value_numeric", "value", "last_two_mean",
+                            "latest_vs_previous", "encounter_class"):
+            matched = [row for row in matched if _in_window(row[3], tw)]
+        if field in ("value_numeric", "value", "last_two_mean", "latest_vs_previous") \
+                or p.intent.aggregate == "latest":
+            cap = MAX_LATEST_CANDIDATES
+        elif field == "encounter_class" or category in ("condition", "procedure"):
+            cap = MAX_EXISTENCE_CANDIDATES
+        else:
+            cap = MAX_OTHER_CANDIDATES
+        shown = matched[:cap]
+        out[cid] = CriterionRetrieval(
+            criterion_id=cid, shown=shown, matched=matched,
+            truncated=len(matched) > len(shown), window=tw,
+            documents_total=len(docs), lines_scanned=len(all_lines),
+        )
     stats = {"documents_scanned": len(docs),
              "lines_scanned": len(all_lines),
-             "candidate_lines": sum(len(v) for v in out.values())}
+             "candidate_lines": sum(len(r.shown) for r in out.values()),
+             "matched_lines": sum(len(r.matched) for r in out.values()),
+             "truncated_criteria": sum(1 for r in out.values() if r.truncated)}
     return out, stats
 
 
@@ -459,6 +492,29 @@ def verify_evidence(plan: CriterionPlan, raw_items: list[dict],
 
         units = normalize_unit(raw.get("units"))
 
+        extra = {
+            "file": doc.path,
+            "line": line,
+            "quote": raw_quote,
+            "date": d,
+            "note_date": doc.date,
+            "value": value_str,
+            "value_numeric": float(num) if num is not None else None,
+            "units": units,
+            "record_type": rtype or criterion.category,
+            "observation_id": idx,
+        }
+        if field == "encounter_class":
+            cls = raw.get("encounter_class") or raw.get("value")
+            if not (isinstance(cls, str) and cls.strip()):
+                m = re.search(r"\bclass\s*:\s*([A-Za-z0-9_-]+)", raw_quote, re.IGNORECASE)
+                cls = m.group(1) if m else None
+            if not cls:
+                continue
+            extra["encounter_class"] = str(cls).strip()
+            value_str = extra["encounter_class"]
+            table = "encounters"
+
         key = (doc.path, line, _norm_ws(raw_quote), value_str, None if num is None else float(num))
         if key in seen:
             continue
@@ -475,18 +531,7 @@ def verify_evidence(plan: CriterionPlan, raw_items: list[dict],
             value_numeric=float(num) if num is not None else None,
             units=units,
             date=d,
-            extra={
-                "file": doc.path,
-                "line": line,
-                "quote": raw_quote,
-                "date": d,
-                "note_date": doc.date,
-                "value": value_str,
-                "value_numeric": float(num) if num is not None else None,
-                "units": units,
-                "record_type": rtype or criterion.category,
-                "observation_id": idx,
-            },
+            extra=extra,
         ))
     return out
 
@@ -516,10 +561,26 @@ def _structured_evidence(plan: CriterionPlan, doc: NoteDoc, line_no: int,
     category = plan.criterion.category
     cid = plan.criterion.criterion_id
     table = CATEGORY_TABLE.get(category)
+    m_entry = re.match(r"[A-Za-z ]+? entry (\d+)", line)
+    entry_id = int(m_entry.group(1)) if m_entry else line_no
     base = {
         "file": doc.path, "line": line_no, "quote": line,
-        "note_date": doc.date, "observation_id": line_no,
+        "note_date": doc.date, "observation_id": entry_id,
     }
+    pred = plan.criterion.predicate or {}
+    if category == "temporal" or pred.get("field") == "encounter_class":
+        if not re.match(r"Encounter\b", line, re.IGNORECASE):
+            return None
+        m = re.search(r"\bclass\s*:\s*([A-Za-z0-9_-]+)", line, re.IGNORECASE)
+        if not m:
+            return None
+        cls = m.group(1)
+        d = _record_date(line, line_date)
+        b2 = dict(base)
+        b2["encounter_class"] = cls
+        return _make_evidence(cid, "encounters", f"Encounter class {cls}",
+                              doc.path, line_no, line, d, value=cls,
+                              value_numeric=None, units=None, base=b2)
     if category == "observation":
         m = re.search(r"=\s*(-?\d+(?:\.\d+)?)\s*([^;]*);\s*type\s+numeric", line)
         if m:
@@ -699,14 +760,28 @@ def age_evidence_and_status(criterion: Criterion, plan: CriterionPlan,
 # 判定
 # ---------------------------------------------------------------------------
 
-def _coverage_for(plan: CriterionPlan, docs: list[NoteDoc]) -> Coverage:
+def _text_coverage(plan: CriterionPlan, docs: list[NoteDoc],
+                   retr: CriterionRetrieval, *, exhaustive: bool,
+                   supplemented: list[str], gap_note: str = "") -> Coverage:
     tables = {"notes"} | ({d.kind for d in docs} & {"notes", "registration"})
+    scope = {
+        "scope_note": "覆盖穷尽指对已提供文书的检索；不代表患者病历本身完整",
+        "documents_total": len(docs),
+        "documents_searched": len(docs),
+        "lines_scanned": retr.lines_scanned,
+        "window": retr.window,
+        "matched_lines": len(retr.matched),
+        "candidate_lines": len(retr.shown),
+        "truncated": bool(retr.truncated),
+        "supplements": list(supplemented),
+    }
     return Coverage(
         criterion_id=plan.criterion.criterion_id,
-        exhaustive=True,  # 文本模式：该患者全部文书都被读入并抽取
+        exhaustive=exhaustive,
         codes_searched=set(plan.concept.codes),
         tables_queried=tables,
-        gap_note="",
+        gap_note=gap_note,
+        search_scope=scope,
     )
 
 
@@ -723,25 +798,29 @@ def _in_window(value_date: Optional[str], tw: Optional[dict]) -> bool:
 
 
 def adjudicate_text_criterion(plan: CriterionPlan, evidence: list[Evidence],
-                              docs: list[NoteDoc], as_of: str) -> tuple[Adjudication, Coverage]:
+                              docs: list[NoteDoc], as_of: str,
+                              cov: Optional[Coverage] = None) -> Adjudication:
     criterion = plan.criterion
-    cov = _coverage_for(plan, docs)
+    if cov is None:
+        cov = Coverage(criterion_id=criterion.criterion_id, exhaustive=True,
+                       codes_searched=set(plan.concept.codes),
+                       tables_queried={"notes"})
     pred = criterion.predicate or {}
     field = pred.get("field")
 
     if field == "age":
         _, adj = age_evidence_and_status(criterion, plan, docs, as_of)
-        return adj, cov
+        return adj
 
     if field in ("value_numeric", "last_two_mean", "latest_vs_previous", "value", "encounter_class"):
         adj = deterministic_adjudicate(criterion, plan.intent, plan.concept, evidence, cov)
         if adj is not None:
-            return adj, cov
+            return adj
 
     if criterion.predicate is None and criterion.category in ("condition", "procedure"):
         adj = deterministic_adjudicate(criterion, plan.intent, plan.concept, evidence, cov)
         if adj is not None:
-            return adj, cov
+            return adj
 
     # 用药：有窗内证据 → met；只有窗前证据 → expired；穷尽且无 → not_met
     if criterion.predicate is None and criterion.category == "medication" and plan.concept.codes:
@@ -749,78 +828,152 @@ def adjudicate_text_criterion(plan: CriterionPlan, evidence: list[Evidence],
         in_win = [e for e in evidence if _in_window(e.date, tw)]
         if in_win:
             return Adjudication(criterion.criterion_id, "met",
-                                f"文书检索到 {len(in_win)} 条相关用药记录（如 {in_win[0].date}）"), cov
+                                f"文书检索到 {len(in_win)} 条相关用药记录（如 {in_win[0].date}）")
         before = [e for e in evidence if e.date and tw.get("start") and e.date < tw["start"]]
         if before:
             return Adjudication(criterion.criterion_id, "expired",
-                                "仅找到时间窗之前的相关用药记录"), cov
+                                "仅找到时间窗之前的相关用药记录")
         return Adjudication(criterion.criterion_id, "not_met",
-                            "已通读全部病历文书，未记录时间窗内相关用药"), cov
+                            "已检索全部已提供文书，未记录时间窗内相关用药")
 
-    return Adjudication(criterion.criterion_id, "insufficient",
-                        "文书证据不足，无法判定"), cov
+    return Adjudication(criterion.criterion_id, "insufficient", "文书证据不足，无法判定")
 
 
 # ---------------------------------------------------------------------------
-# 患者级入口
+# 患者级入口（文本模式 S/C/D 三臂：S 固定规则见 fixed_text.py；此处 D/C）
 # ---------------------------------------------------------------------------
 
 def run_text_patient(patient_id: str, protocol_id: str, plan_res: PlanResult,
                      notes_dir: str | Path, llm: LLMClient, as_of: str = "2026-12-15",
-                     arm: str = "T", terminology=None) -> dict[str, Any]:
+                     arm: str = "D", terminology=None,
+                     use_gate: Optional[bool] = None) -> dict[str, Any]:
+    """自由文本 Agent 流程。arm="D" 启用覆盖门；arm="C" 同流程无覆盖门。
+
+    覆盖账本记录：实际搜索文书范围、时间窗、命中/候选截断、补查过程；
+    D 臂对候选截断的条款先确定性补查（展开到全部命中行），仍不充分则转待复核。
+    """
+    if use_gate is None:
+        use_gate = (arm == "D")
     plans = plan_res.plans
     docs = load_patient_docs(notes_dir, patient_id)
     if not docs:
         raise ValueError(f"no note documents for patient {patient_id} under {notes_dir}")
 
-    candidates_by_cid, retr_stats = retrieve_candidates(plans, docs, as_of, terminology)
+    retr_map, retr_stats = retrieve_candidates(plans, docs, as_of, terminology)
     evidence_map: dict[str, list[Evidence]] = {}
+    supplements_log: dict[str, list[str]] = {p.criterion.criterion_id: [] for p in plans}
     llm_used = False
 
-    # 1) 年龄（DOB / "NN y/o"）与结构化转写行确定性解析（完整转写语料快路径，无需 LLM）
+    # 1) 年龄 + 结构化转写行确定性解析（仅看截断后的候选行）
+    pending: list[CriterionPlan] = []
     for p in plans:
         cid = p.criterion.criterion_id
+        retr = retr_map[cid]
         if (p.criterion.predicate or {}).get("field") == "age":
             ev, _ = age_evidence_and_status(p.criterion, p, docs, as_of)
             evidence_map[cid] = ev
             continue
-        det = parse_structured_candidates(p, candidates_by_cid.get(cid, []), as_of)
+        det = parse_structured_candidates(p, retr.shown, as_of)
         if det:
             evidence_map[cid] = det
+        elif retr.shown:
+            pending.append(p)
+        else:
+            evidence_map[cid] = []
 
-    # 2) 结构化解析不可用的候选行 → LLM 抽取（只就这些条款与它们的候选行提问）
-    def _extract_pending(subset: list[CriterionPlan]) -> None:
+    def _llm_extract(subset: list[CriterionPlan], cand_map: dict[str, list]) -> dict[str, list[Evidence]]:
         nonlocal llm_used
         if not subset:
-            return
+            return {}
         llm_used = True
         raw = extract_notes_evidence(subset, docs, llm, as_of, terminology=terminology,
-                                     candidates_by_cid=candidates_by_cid)
+                                     candidates_by_cid=cand_map)
+        out: dict[str, list[Evidence]] = {}
         for p in subset:
             cid = p.criterion.criterion_id
-            ev = verify_evidence(p, raw.get(cid, []), docs, terminology, as_of)
-            if ev:
-                evidence_map[cid] = ev
+            out[cid] = verify_evidence(p, raw.get(cid, []), docs, terminology, as_of)
+        return out
 
-    pending = [p for p in plans if p.criterion.criterion_id not in evidence_map
-               and candidates_by_cid.get(p.criterion.criterion_id)]
-    _extract_pending(pending)
-    # 3) 仍有候选行但 LLM 漏抽的条款：再聚焦重试一次（如只抽某一条）
-    still = [p for p in plans if p.criterion.criterion_id not in evidence_map
-             and candidates_by_cid.get(p.criterion.criterion_id)]
-    _extract_pending(still)
+    # 2) 候选行不可结构化解析 → LLM 抽取（只就这些条款提问）；漏抽再聚焦一次
+    if pending:
+        cand = {p.criterion.criterion_id: retr_map[p.criterion.criterion_id].shown for p in pending}
+        evs = _llm_extract(pending, cand)
+        for p in pending:
+            cid = p.criterion.criterion_id
+            evidence_map[cid] = evs.get(cid, [])
+    still = [p for p in plans
+             if not evidence_map.get(p.criterion.criterion_id)
+             and retr_map[p.criterion.criterion_id].shown
+             and (p.criterion.predicate or {}).get("field") != "age"]
+    if still:
+        cand = {p.criterion.criterion_id: retr_map[p.criterion.criterion_id].shown for p in still}
+        evs = _llm_extract(still, cand)
+        for p in still:
+            cid = p.criterion.criterion_id
+            if evs.get(cid):
+                evidence_map[cid] = evs[cid]
     for p in plans:
         evidence_map.setdefault(p.criterion.criterion_id, [])
 
-    n_raw = sum(len(v) for v in evidence_map.values())
+    # 3) 初始覆盖账本 + 判定
     adjudications: dict[str, Adjudication] = {}
     coverage_map: dict[str, Coverage] = {}
     for p in plans:
         cid = p.criterion.criterion_id
-        ev = evidence_map[cid]
-        adj, cov = adjudicate_text_criterion(p, ev, docs, as_of)
-        adjudications[cid] = adj
+        retr = retr_map[cid]
+        field = (p.criterion.predicate or {}).get("field")
+        if field == "age":
+            cov = _text_coverage(p, docs, retr, exhaustive=True,
+                                 supplemented=supplements_log[cid])
+        else:
+            truncated = retr.truncated
+            gap = (f"候选行截断：matched={len(retr.matched)} > shown={len(retr.shown)}"
+                   if truncated else "")
+            cov = _text_coverage(p, docs, retr, exhaustive=not truncated,
+                                 supplemented=supplements_log[cid], gap_note=gap)
         coverage_map[cid] = cov
+        adjudications[cid] = adjudicate_text_criterion(p, evidence_map[cid], docs, as_of, cov)
+
+    # 4) 覆盖门（D 臂）：对候选截断的条款补查（展开到全部命中行）→ 仍不充分则转待复核
+    if use_gate:
+        to_supplement = [p for p in plans if retr_map[p.criterion.criterion_id].truncated]
+        if to_supplement:
+            need_llm: list[CriterionPlan] = []
+            for p in to_supplement:
+                cid = p.criterion.criterion_id
+                retr = retr_map[cid]
+                det = parse_structured_candidates(p, retr.matched, as_of)
+                if det:
+                    evidence_map[cid] = det
+                    supplements_log[cid].append(
+                        f"expand_candidates {len(retr.shown)}→{len(retr.matched)} (deterministic re-parse)")
+                else:
+                    need_llm.append(p)
+            if need_llm:
+                cand = {p.criterion.criterion_id: retr_map[p.criterion.criterion_id].matched
+                        for p in need_llm}
+                evs = _llm_extract(need_llm, cand)
+                for p in need_llm:
+                    cid = p.criterion.criterion_id
+                    retr = retr_map[cid]
+                    evidence_map[cid] = evs.get(cid, [])
+                    supplements_log[cid].append(
+                        f"expand_candidates {len(retr.shown)}→{len(retr.matched)} (LLM re-extract)")
+            for p in to_supplement:
+                cid = p.criterion.criterion_id
+                cov = _text_coverage(p, docs, retr_map[cid], exhaustive=True,
+                                     supplemented=supplements_log[cid])
+                coverage_map[cid] = cov
+                adjudications[cid] = adjudicate_text_criterion(
+                    p, evidence_map[cid], docs, as_of, cov)
+        for p in plans:
+            cid = p.criterion.criterion_id
+            cov = coverage_map[cid]
+            adj = adjudications[cid]
+            if not gate_ok(adj.status, cov) and not cov.exhaustive:
+                cov.gap_note = (cov.gap_note + "；" if cov.gap_note else "") + "覆盖未充分完成，转待复核"
+                adjudications[cid] = Adjudication(
+                    cid, "insufficient", "覆盖未充分完成，转待复核：" + adj.reason)
 
     criteria = [p.criterion for p in plans]
     adj_list = [adjudications[p.criterion.criterion_id] for p in plans]
@@ -839,17 +992,22 @@ def run_text_patient(patient_id: str, protocol_id: str, plan_res: PlanResult,
         })
 
     n_ev = sum(len(v) for v in evidence_map.values())
+    n_trunc = sum(1 for r in retr_map.values() if r.truncated)
+    n_supp = sum(1 for v in supplements_log.values() if v)
+    n_nonexh = sum(1 for c in coverage_map.values() if not c.exhaustive)
     steps = [
         {"step": 1, "name": "decompose", "summary": f"拆解 {len(plans)} 条 text-only 条款（LLM 解析）"},
         {"step": 2, "name": "ground", "summary": "; ".join(
             f"{p.criterion.criterion_id}->{[c for c, _ in p.concept.codes]}" for p in plans)},
         {"step": 3, "name": "retrieve_notes",
-         "summary": (f"逐行扫描 {len(docs)} 份文书 / {retr_stats['lines_scanned']} 行，"
-                     f"候选行 {retr_stats['candidate_lines']} 条；结构化转写行确定性解析"
-                     f"（LLM 兜底={'是' if llm_used else '否'}），最终证据 {n_raw} 条")},
+         "summary": (f"逐行扫描 {len(docs)} 份文书 / {retr_stats['lines_scanned']} 行；"
+                     f"命中 {retr_stats['matched_lines']} 行、候选 {retr_stats['candidate_lines']} 行、"
+                     f"截断条款 {n_trunc}；最终证据 {n_ev} 条（LLM 兜底={'是' if llm_used else '否'}）")},
         {"step": 5, "name": "adjudicate", "summary": "; ".join(
             f"{cid}={a.status}" for cid, a in adjudications.items())},
-        {"step": 6, "name": "coverage", "summary": "文本病例：全部文书逐行扫描已覆盖，覆盖穷尽（exhaustive=true）"},
+        {"step": 6, "name": "coverage",
+         "summary": (f"覆盖门={'开' if use_gate else '关'}；补查条款 {n_supp}；"
+                     f"未穷尽条款 {n_nonexh}；覆盖穷尽仅指已提供文书")},
     ]
     return {
         "patient_id": patient_id,
@@ -864,6 +1022,8 @@ def run_text_patient(patient_id: str, protocol_id: str, plan_res: PlanResult,
             "steps": steps,
             "documents_count": len(docs),
             "retrieval": retr_stats,
+            "gate": use_gate,
+            "supplements": {cid: v for cid, v in supplements_log.items() if v},
             "llm_extraction": llm_used,
             "token_usage": {"prompt": llm.usage.get("prompt", 0),
                             "completion": llm.usage.get("completion", 0)},

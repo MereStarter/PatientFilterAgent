@@ -20,6 +20,9 @@ SOURCES = [
     "PROTO-TRIAL-OBESITY-001.json",
     "PROTO-TRIAL-HTN-001.json",
     "PROTO-MEDICARE-IBT-001.json",
+    "PROTO-HARD-BP-TREND-001.json",
+    "PROTO-HARD-METABOLIC-001.json",
+    "PROTO-HARD-INSURANCE-001.json",
 ]
 
 TEXT = {
@@ -46,6 +49,22 @@ TEXT = {
     ("PROTO-MEDICARE-IBT-001", "INC-01"): "截至 2026-12-15 年龄至少 18 岁",
     ("PROTO-MEDICARE-IBT-001", "INC-02"): "2023-12-15 至 2026-12-15 期间最近一次主要保险调查的回答为 Medicare（患者自报）",
     ("PROTO-MEDICARE-IBT-001", "INC-03"): "2023-12-15 至 2026-12-15 期间有记录的最新一次 BMI 不低于 30 kg/m2",
+    # --- HARD-BP-TREND ---
+    ("PROTO-HARD-BP-TREND-001", "INC-01"): "截至 2026-12-15 年龄至少 40 岁",
+    ("PROTO-HARD-BP-TREND-001", "INC-02"): "2023-12-15 至 2026-12-15 期间至少有两次数值型收缩压记录（mmHg）；按日期、记录编号从新到旧取最近两次，其算术平均值不低于 130 mmHg",
+    ("PROTO-HARD-BP-TREND-001", "EXC-01"): "2023-12-15 至 2026-12-15 期间最新一次数值型收缩压不低于 180 mmHg",
+    ("PROTO-HARD-BP-TREND-001", "EXC-02"): "2024-12-15 至 2026-12-15 期间有至少一次急诊就诊记录（就诊类型 encounter_class 为 emergency）",
+    # --- HARD-METABOLIC ---
+    ("PROTO-HARD-METABOLIC-001", "INC-01"): "截至 2026-12-15 年龄至少 18 岁",
+    ("PROTO-HARD-METABOLIC-001", "INC-02"): "2023-12-15 至 2026-12-15 期间最新一次数值型 BMI 不低于 27 kg/m2",
+    ("PROTO-HARD-METABOLIC-001", "INC-03"): "2023-12-15 至 2026-12-15 期间最新一次数值型收缩压低于 150 mmHg",
+    ("PROTO-HARD-METABOLIC-001", "EXC-01"): "截至 2026-12-15，病历中曾记录过原发性高血压的诊断",
+    ("PROTO-HARD-METABOLIC-001", "EXC-02"): "2024-01-01 至 2026-12-15 期间开具过 lisinopril 的处方记录（任一剂型或规格）",
+    # --- HARD-INSURANCE ---
+    ("PROTO-HARD-INSURANCE-001", "INC-01"): "2023-12-15 至 2026-12-15 期间最近一次主要保险调查的回答为 Medicare（患者自报）",
+    ("PROTO-HARD-INSURANCE-001", "INC-02"): "2023-12-15 至 2026-12-15 期间最新一次数值型 BMI 不低于 30 kg/m2",
+    ("PROTO-HARD-INSURANCE-001", "INC-03"): "2023-12-15 至 2026-12-15 期间至少有两次数值型 BMI 记录（kg/m2）；按日期、记录编号从新到旧取最近两次，最近一次不低于前一次",
+    ("PROTO-HARD-INSURANCE-001", "EXC-01"): "2024-12-15 至 2026-12-15 期间有至少一次住院就诊记录（就诊类型 encounter_class 为 inpatient）",
 }
 
 

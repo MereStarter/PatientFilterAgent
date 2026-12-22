@@ -1,0 +1,35 @@
+{
+  "protocol_id": "PROTO-HARD-BP-TREND-001",
+  "title": "重复血压与急诊史研究预筛（合成挑战）（text-only 变体）",
+  "version": "1.0-P1-hard-text",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "source_url": "https://github.com/synthetichealth/synthea",
+  "scope_note": "text-only 变体：条款只有自然语言 text，无 predicate/time_window 结构化字段、无显式编码；其余与同 protocol_id 的结构化协议一致。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "截至 2026-12-15 年龄至少 40 岁"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间至少有两次数值型收缩压记录（mmHg）；按日期、记录编号从新到旧取最近两次，其算术平均值不低于 130 mmHg"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "observation",
+      "text": "2023-12-15 至 2026-12-15 期间最新一次数值型收缩压不低于 180 mmHg"
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "temporal",
+      "text": "2024-12-15 至 2026-12-15 期间有至少一次急诊就诊记录（就诊类型 encounter_class 为 emergency）"
+    }
+  ]
+}

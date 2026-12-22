@@ -4,14 +4,16 @@ import os
 import re
 import tempfile
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 
 from src.agent.decompose import norm_predicate, predicate_from_value_filter
+from src.agent.fixed_text import run_fixed_text_patient
 from src.agent.loop import CriterionPlan, PlanResult, build_semantic_plan
 from src.agent.notes import (MAX_LATEST_CANDIDATES, age_evidence_and_status,
                              list_note_patients, load_patient_docs,
-                             retrieve_candidates, run_text_patient,
-                             verify_evidence, _locate_quote)
+                             parse_structured_candidates, retrieve_candidates,
+                             run_text_patient, verify_evidence, _locate_quote)
 from src.agent.protocol import load_protocol
 from src.agent.retrieve import validate_generated_sql
 from src.agent.state import Concept, Criterion, Evidence, Intent
@@ -181,7 +183,7 @@ class TestUnitsAndPredicates(unittest.TestCase):
 class TestTextOnlyProtocols(unittest.TestCase):
     def test_protocol_files_are_structure_free(self):
         files = sorted((ROOT / "protocols_text").glob("PROTO-*.json"))
-        self.assertEqual(len(files), 4)
+        self.assertGreaterEqual(len(files), 7)
         for path in files:
             proto = json.loads(path.read_text(encoding="utf-8"))
             self.assertTrue(proto.get("text_only"))
@@ -258,7 +260,7 @@ class TestTextNotesMode(unittest.TestCase):
     def test_run_text_patient_end_to_end(self):
         out = run_text_patient("P1", TEXT_PROTOCOL["protocol_id"], self.plan,
                                self.notes_dir, FakeTextLLM(), as_of="2026-12-15",
-                               arm="T", terminology=self.term)
+                               arm="D", terminology=self.term)
         status = {c["criterion_id"]: c["status"] for c in out["criteria"]}
         self.assertEqual(status, {"C-AGE": "met", "C-BMI": "not_met",
                                   "C-SBP": "not_met", "C-HTN": "met"})
@@ -308,8 +310,7 @@ class TestTextNotesMode(unittest.TestCase):
         self.assertIn("文本取值", validate_generated_sql(bad, intent, crit))
 
 
-if __name__ == "__main__":
-    unittest.main()
+
 
 
 V2_NOTE1 = """ENCOUNTER RECORD
@@ -392,14 +393,14 @@ class TestCompleteCorpusSupport(unittest.TestCase):
         cands, stats = retrieve_candidates(self.plan.plans, self.docs, "2026-12-15", self.term)
         self.assertEqual(stats["documents_scanned"], 2)
         # 最新数值条款：只要时间窗内候选（2022 的 170 被剔除；只剩 2024-05-01 的 120）
-        sbp = cands["C-SBP"]
+        sbp = cands["C-SBP"].shown
         self.assertEqual([c[3] for c in sbp], ["2024-05-01"])
         self.assertIn("120.0", sbp[0][2])
-        bmi = cands["C-BMI"]
+        bmi = cands["C-BMI"].shown
         self.assertEqual([c[3] for c in bmi], ["2024-05-01"])
         self.assertIn("33.0", bmi[0][2])
         # 诊断条款：只留 Diagnosis entry，不含药物行 reason 的提及
-        htn = cands["C-HTN"]
+        htn = cands["C-HTN"].shown
         self.assertEqual(len(htn), 1)
         self.assertIn("Diagnosis entry 7", htn[0][2])
         self.assertNotIn("Medication order", htn[0][2])
@@ -431,7 +432,7 @@ class TestCompleteCorpusSupport(unittest.TestCase):
             root = Path(tmp)
             (root / "notes/P10").mkdir(parents=True)
             for i in range(1, 41):
-                d = f"2023-{2 + i // 12:02d}-{1 + i % 28:02d}" if i < 13 else                     f"{2023 + (i // 12)}-{1 + i % 12:02d}-{1 + i % 28:02d}"
+                d = (date(2024, 1, 1) + timedelta(days=i * 20)).isoformat()
                 text = (f"ENCOUNTER RECORD\n\nPatient P10. Date of birth: 1970-01-01.\n\n"
                         f"Observation entry {i} on {d}: Systolic Blood Pressure (LOINC 8480-6) "
                         f"= {100 + i}.0 mm[Hg]; type numeric; parsed numeric {100 + i}.0.\n")
@@ -439,11 +440,200 @@ class TestCompleteCorpusSupport(unittest.TestCase):
             docs = load_patient_docs(root, "P10")
             cands, stats = retrieve_candidates(self.plan.plans, docs, "2026-12-15", self.term)
             self.assertEqual(stats["documents_scanned"], 40)
-            sbp = cands["C-SBP"]
+            sbp = cands["C-SBP"].shown
             self.assertLessEqual(len(sbp), MAX_LATEST_CANDIDATES)
+            self.assertTrue(cands["C-SBP"].truncated)
+            self.assertEqual(len(cands["C-SBP"].matched), 40)
             dates = [c[3] for c in sbp]
             self.assertEqual(dates, sorted(dates, reverse=True))  # 从新到旧
             self.assertIn("140.0", sbp[0][2])  # 最新一条是 i=40 → 140.0
+
+
+
+
+
+class NoLLM:
+    model = "no-llm"
+    usage = {"prompt": 0, "completion": 0}
+    calls = 0
+
+    def chat_json(self, *a, **k):
+        raise AssertionError("deterministic text path should not call LLM")
+
+
+ENC_NOTE = """ENCOUNTER RECORD
+
+Patient P2. Date of birth: 1980-01-01. Age at encounter: 45 y/o. Sex: F.
+
+Encounter e1 began 2025-06-01T10:00:00Z; class: emergency; recorded as Emergency visit.
+
+Encounter e3 began 2025-07-01T10:00:00Z; class: wellness; recorded as General examination.
+
+Encounter e2 began 2022-01-01T10:00:00Z; class: emergency; recorded as old Emergency visit.
+"""
+
+
+def _enc_plan(proto_id="PROTO-ENC-TEST"):
+    tw = {"start": "2024-12-15", "end": "2026-12-15"}
+    pred = {"field": "encounter_class", "op": "=", "value": "emergency"}
+    crit = Criterion("C-ENC", "exclusion", "temporal",
+                     "2024-12-15 至 2026-12-15 有至少一次急诊就诊记录", time_window=tw, predicate=pred)
+    intent = Intent("C-ENC", "encounters", time_window=tw, predicate=pred)
+    return PlanResult([CriterionPlan(crit, intent, Concept("C-ENC", "", []), "")])
+
+
+class TestEncounterClassText(unittest.TestCase):
+    def test_retrieve_parse_and_adjudicate_encounter_class(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "notes/P2").mkdir(parents=True)
+            (root / "notes/P2/001_2025-06-01_visit_record.txt").write_text(ENC_NOTE, encoding="utf-8")
+            docs = load_patient_docs(root, "P2")
+            plan = _enc_plan()
+            retr, stats = retrieve_candidates(plan.plans, docs, "2026-12-15", None)
+            r = retr["C-ENC"]
+            self.assertEqual(len(r.matched), 1)          # 窗外 2022 的 emergency 被过滤
+            self.assertIn("2025-06-01", r.matched[0][2])
+            ev = parse_structured_candidates(plan.plans[0], r.shown, "2026-12-15")
+            self.assertEqual(len(ev), 1)
+            self.assertEqual(ev[0].extra["encounter_class"], "emergency")
+            self.assertEqual(ev[0].date, "2025-06-01")
+            self.assertEqual(ev[0].table, "encounters")
+            out = run_text_patient("P2", "PROTO-ENC-TEST", plan, root, NoLLM(),
+                                   as_of="2026-12-15", arm="D")
+            self.assertEqual(out["criteria"][0]["status"], "met")
+            self.assertEqual(out["decision"], "ineligible")
+            self.assertTrue(out["criteria"][0]["coverage"]["exhaustive"])
+
+    def test_encounter_class_not_met_when_only_out_of_window(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "notes/P2").mkdir(parents=True)
+            (root / "notes/P2/001_2022-01-01_visit_record.txt").write_text(
+                "ENCOUNTER RECORD\n\nPatient P2. Date of birth: 1980-01-01.\n\n"
+                "Encounter e2 began 2022-01-01T10:00:00Z; class: emergency; recorded as old.\n",
+                encoding="utf-8")
+            out = run_text_patient("P2", "PROTO-ENC-TEST", _enc_plan(), root, NoLLM(),
+                                   as_of="2026-12-15", arm="D")
+            self.assertEqual(out["criteria"][0]["status"], "not_met")
+            self.assertTrue(out["criteria"][0]["coverage"]["exhaustive"])
+
+
+FP_NOTE = """ENCOUNTER RECORD
+
+Patient P9. Date of birth: 1980-01-01. Age at encounter: 46 y/o. Sex: F.
+
+Encounter e1 began 2026-01-01T10:00:00Z; class: emergency; recorded as visit.
+
+Encounter e2 began 2025-05-01T10:00:00Z; class: wellness; recorded as visit.
+
+Diagnosis entry 7: Essential hypertension (disorder) (SNOMED 59621000); onset 2023-01-01; no end recorded.
+
+Medication order 9: lisinopril 10 MG Oral Tablet (RxNorm 314076); started 2025-04-01T00:00:00Z; no end recorded.
+
+Observations and measurements
+
+Observation entry 1 on 2026-01-01: Systolic Blood Pressure (LOINC 8480-6) = 135.0 mm[Hg]; type numeric; parsed numeric 135.0.
+
+Observation entry 2 on 2025-01-01: Systolic Blood Pressure (LOINC 8480-6) = 125.0 mm[Hg]; type numeric; parsed numeric 125.0.
+
+Observation entry 3 on 2026-01-01: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 31.0 kg/m2; type numeric; parsed numeric 31.0.
+
+Observation entry 4 on 2025-01-01: Body mass index (BMI) [Ratio] (LOINC 39156-5) = 30.0 kg/m2; type numeric; parsed numeric 30.0.
+
+Observation entry 5 on 2026-01-01: Primary insurance (LOINC 76437-3) = Medicare; type text; category survey.
+"""
+
+
+class TestFixedTextBaseline(unittest.TestCase):
+    def test_fixed_text_bp_trend_and_insurance(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "notes/P9").mkdir(parents=True)
+            (root / "notes/P9/001_2026-01-01_visit_record.txt").write_text(FP_NOTE, encoding="utf-8")
+            bp = load_protocol(ROOT / "protocols_text/PROTO-HARD-BP-TREND-001.json")
+            out = run_fixed_text_patient("P9", bp, root)
+            st = {c["criterion_id"]: c["status"] for c in out["criteria"]}
+            # 年龄 46>=40 met；最近两次 SBP (135+125)/2=130 >=130 met；最新 135<180 not_met；
+            # 窗内 emergency -> met（排除命中）→ ineligible
+            self.assertEqual(st, {"INC-01": "met", "INC-02": "met",
+                                  "EXC-01": "not_met", "EXC-02": "met"})
+            self.assertEqual(out["decision"], "ineligible")
+            self.assertEqual(out["arm"], "S")
+            self.assertTrue(all(c["coverage"]["exhaustive"] for c in out["criteria"]))
+            for c in out["criteria"]:
+                self.assertTrue(all(e.get("extra", {}).get("quote") for e in c["evidence"]))
+            ins = load_protocol(ROOT / "protocols_text/PROTO-HARD-INSURANCE-001.json")
+            out2 = run_fixed_text_patient("P9", ins, root)
+            st2 = {c["criterion_id"]: c["status"] for c in out2["criteria"]}
+            self.assertEqual(st2, {"INC-01": "met", "INC-02": "met",
+                                   "INC-03": "met", "EXC-01": "not_met"})
+            self.assertEqual(out2["decision"], "eligible")  # 无住院记录
+
+
+class TestTextCoverageGate(unittest.TestCase):
+    @staticmethod
+    def _plan():
+        tw = {"start": "2023-12-15", "end": "2026-12-15"}
+        pred = {"field": "value_numeric", "op": ">=", "value": 140, "unit": "mm[Hg]"}
+        crit = Criterion("C-SBP", "exclusion", "observation",
+                         "2023-12-15 至 2026-12-15 最新收缩压 ≥140 mmHg",
+                         time_window=tw, predicate=pred)
+        intent = Intent("C-SBP", "observations", search_terms=["systolic blood pressure"],
+                        code_system="LOINC", time_window=tw, predicate=pred,
+                        aggregate="latest", units="mm[Hg]")
+        return PlanResult([CriterionPlan(crit, intent,
+                                         Concept("C-SBP", "systolic blood pressure",
+                                                 [("8480-6", "LOINC")]), "")])
+
+    def test_c_nonexhaustive_vs_d_supplements(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "notes/P11").mkdir(parents=True)
+            for i in range(10):
+                d = (date(2025, 1, 1) + timedelta(days=i * 20)).isoformat()
+                text = ("ENCOUNTER RECORD\n\nPatient P11. Date of birth: 1980-01-01.\n\n"
+                        f"Observation entry {i + 1} on {d}: Systolic Blood Pressure (LOINC 8480-6) "
+                        "= 100.0 mm[Hg]; type numeric; parsed numeric 100.0.\n")
+                (root / f"notes/P11/{i + 1:03d}_{d}_visit_record.txt").write_text(text, encoding="utf-8")
+            plan = self._plan()
+            retr, _ = retrieve_candidates(plan.plans, load_patient_docs(root, "P11"),
+                                          "2026-12-15", None)
+            self.assertTrue(retr["C-SBP"].truncated)
+            self.assertEqual(len(retr["C-SBP"].matched), 10)
+            # C：无覆盖门，候选截断 → coverage.exhaustive=false（负向结论为覆盖违规）
+            c_out = run_text_patient("P11", "PROTO-GATE", plan, root, NoLLM(),
+                                     as_of="2026-12-15", arm="C")
+            c_cov = c_out["criteria"][0]["coverage"]
+            self.assertEqual(c_out["criteria"][0]["status"], "not_met")
+            self.assertFalse(c_cov["exhaustive"])
+            self.assertTrue(c_cov["search_scope"]["truncated"])
+            self.assertEqual(c_cov["search_scope"]["supplements"], [])
+            # D：覆盖门补查（展开到全部命中行）→ exhaustive=true 且记录补查过程
+            d_out = run_text_patient("P11", "PROTO-GATE", plan, root, NoLLM(),
+                                     as_of="2026-12-15", arm="D")
+            d_cov = d_out["criteria"][0]["coverage"]
+            self.assertEqual(d_out["criteria"][0]["status"], "not_met")
+            self.assertTrue(d_cov["exhaustive"])
+            self.assertTrue(d_cov["search_scope"]["supplements"])
+            self.assertIn("expand_candidates", d_cov["search_scope"]["supplements"][0])
+            self.assertTrue(d_out["trace"]["gate"])
+
+    def test_coverage_scope_records_docs_and_window(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "notes/P12").mkdir(parents=True)
+            (root / "notes/P12/001_2025-01-01_visit_record.txt").write_text(
+                "ENCOUNTER RECORD\n\nPatient P12. Date of birth: 1980-01-01.\n\n"
+                "Observation entry 1 on 2025-01-01: Systolic Blood Pressure (LOINC 8480-6) "
+                "= 120.0 mm[Hg]; type numeric; parsed numeric 120.0.\n", encoding="utf-8")
+            out = run_text_patient("P12", "PROTO-GATE", self._plan(), root, NoLLM(),
+                                   as_of="2026-12-15", arm="D")
+            scope = out["criteria"][0]["coverage"]["search_scope"]
+            self.assertEqual(scope["documents_total"], 1)
+            self.assertEqual(scope["documents_searched"], 1)
+            self.assertEqual(scope["window"], {"start": "2023-12-15", "end": "2026-12-15"})
+            self.assertIn("不代表患者病历本身完整", scope["scope_note"])
 
 
 if __name__ == "__main__":

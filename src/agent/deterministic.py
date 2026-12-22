@@ -215,7 +215,9 @@ def _encounter_class(criterion: Criterion, intent: Intent,
     want = (criterion.predicate or {}).get("value")
     if not isinstance(want, str):
         return None
-    hits = [e for e in evidence if (e.extra or {}).get("encounter_class") == want]
+    tw = criterion.time_window or intent.time_window
+    hits = [e for e in evidence
+            if (e.extra or {}).get("encounter_class") == want and _in_window(e.date, tw)]
     if hits:
         e = hits[0]
         return Adjudication(criterion.criterion_id, "met",

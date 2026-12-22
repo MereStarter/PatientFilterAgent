@@ -34,6 +34,8 @@ def evaluate(truth_path: Path, outputs_path: Path, results_path: Path) -> dict:
     if not cases:
         raise ValueError("Ground truth has no cases")
     outputs = defaultdict(dict)
+    bad_coverage_case = defaultdict(set)      # 负向结论但 exhaustive=false 的病例（契约诊断指标）
+    bad_coverage_criteria = defaultdict(int)
     for record in load_outputs(outputs_path):
         key = (record["patient_id"], record["protocol_id"])
         arm = record["arm"]
@@ -52,7 +54,9 @@ def evaluate(truth_path: Path, outputs_path: Path, results_path: Path) -> dict:
                 raise ValueError(f"Invalid criterion status: {status}")
             exhaustive = criterion["coverage"]["exhaustive"]
             if status in {"insufficient", "not_met", "expired"} and exhaustive is not True:
-                raise ValueError(f"Nonexhaustive {status}: {arm}, {key}")
+                # 按 CONTRACT §7 记为诊断指标（覆盖违规），不使评估中断
+                bad_coverage_case[arm].add(key)
+                bad_coverage_criteria[arm] += 1
             insufficient |= status == "insufficient"
         if (record["decision"] == "pending_review") != insufficient:
             raise ValueError(f"Decision/criteria conflict: {arm}, {key}")
@@ -83,7 +87,10 @@ def evaluate(truth_path: Path, outputs_path: Path, results_path: Path) -> dict:
         summary[arm] = {"n": len(cases), "n_missing": n_miss, "n_eligible": n_elig,
                         "unsupported_decision_rate": unsupported / n_miss,
                         "false_exclusion_rate": false_exclusions / n_elig,
-                        "review_rate": pending / len(cases)}
+                        "review_rate": pending / len(cases),
+                        "nonexhaustive_negative_cases": len(bad_coverage_case[arm]),
+                        "nonexhaustive_negative_criteria": bad_coverage_criteria[arm],
+                        "nonexhaustive_negative_rate": len(bad_coverage_case[arm]) / len(cases)}
     results_path.parent.mkdir(parents=True, exist_ok=True)
     with results_path.open("w", encoding="utf-8", newline="") as destination:
         writer = csv.DictWriter(destination, fieldnames=list(rows[0]))
