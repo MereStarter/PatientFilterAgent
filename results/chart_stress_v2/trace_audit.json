@@ -1,0 +1,43 @@
+{
+  "light": {
+    "summary": {
+      "paired_cases": 742,
+      "expanded": 73,
+      "expanded_with_status_change": 28,
+      "missed_review_ineligible": 3
+    },
+    "decision_changes": {
+      "copied_patient_denial eligible -> ineligible (expected ineligible)": 2
+    }
+  },
+  "heavy": {
+    "summary": {
+      "paired_cases": 742,
+      "expanded": 605,
+      "expanded_with_status_change": 232,
+      "missed_review_ineligible": 3
+    },
+    "decision_changes": {
+      "unresolved_same_measurement eligible -> pending_review (expected pending_review)": 30,
+      "unresolved_same_measurement ineligible -> pending_review (expected pending_review)": 113,
+      "retracted_diagnosis ineligible -> eligible (expected eligible)": 1,
+      "patient_denial_vs_order eligible -> ineligible (expected ineligible)": 1,
+      "copied_patient_denial eligible -> ineligible (expected ineligible)": 2
+    }
+  },
+  "split": {
+    "summary": {
+      "paired_cases": 742,
+      "expanded": 605,
+      "expanded_with_status_change": 155,
+      "missed_review_eligible": 69,
+      "missed_review_ineligible": 77
+    },
+    "decision_changes": {
+      "unresolved_same_measurement ineligible -> eligible (expected pending_review)": 39,
+      "retracted_diagnosis ineligible -> eligible (expected eligible)": 1,
+      "patient_denial_vs_order eligible -> ineligible (expected ineligible)": 1,
+      "copied_patient_denial eligible -> ineligible (expected ineligible)": 2
+    }
+  }
+}

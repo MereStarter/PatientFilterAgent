@@ -1,0 +1,40 @@
+{
+  "cached_plan_model": "qwen3.8-flash",
+  "summary": {
+    "pairs": 1,
+    "truncated": 1,
+    "source_order_initial": 0,
+    "source_order_full": 1,
+    "offline_pairs": 1,
+    "C_criterion_correct": 1,
+    "C_source_order_cited": 0,
+    "D_criterion_correct": 1,
+    "D_source_order_cited": 1,
+    "decision_changes": 0,
+    "criterion_changes": 0
+  },
+  "cases": [
+    {
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 34,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    }
+  ]
+}

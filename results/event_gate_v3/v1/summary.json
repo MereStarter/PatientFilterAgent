@@ -1,0 +1,157 @@
+{
+  "scores": {
+    "C+": {
+      "n": 742,
+      "n_missing": 483,
+      "n_eligible": 142,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.6509433962264151,
+      "nonexhaustive_negative_cases": 33,
+      "nonexhaustive_negative_criteria": 35,
+      "nonexhaustive_negative_rate": 0.0444743935309973,
+      "correct": 740,
+      "criteria_correct": 2940,
+      "criteria_total": 2968,
+      "unnecessary_reviews": 0,
+      "unsupported": 0,
+      "sufficient_correct": 257,
+      "p1_correct": 423,
+      "hard_correct": 317,
+      "trace_counts": {
+        "duplicates": 0,
+        "cross_file_links": 0,
+        "unresolved": 0,
+        "supplemented": 0
+      }
+    },
+    "C++": {
+      "n": 742,
+      "n_missing": 483,
+      "n_eligible": 142,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.6509433962264151,
+      "nonexhaustive_negative_cases": 33,
+      "nonexhaustive_negative_criteria": 35,
+      "nonexhaustive_negative_rate": 0.0444743935309973,
+      "correct": 740,
+      "criteria_correct": 2940,
+      "criteria_total": 2968,
+      "unnecessary_reviews": 0,
+      "unsupported": 0,
+      "sufficient_correct": 257,
+      "p1_correct": 423,
+      "hard_correct": 317,
+      "trace_counts": {
+        "duplicates": 210,
+        "cross_file_links": 0,
+        "unresolved": 0,
+        "supplemented": 0
+      }
+    },
+    "D+": {
+      "n": 742,
+      "n_missing": 483,
+      "n_eligible": 142,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.6509433962264151,
+      "nonexhaustive_negative_cases": 0,
+      "nonexhaustive_negative_criteria": 0,
+      "nonexhaustive_negative_rate": 0.0,
+      "correct": 742,
+      "criteria_correct": 2968,
+      "criteria_total": 2968,
+      "unnecessary_reviews": 0,
+      "unsupported": 0,
+      "sufficient_correct": 259,
+      "p1_correct": 424,
+      "hard_correct": 318,
+      "trace_counts": {
+        "duplicates": 0,
+        "cross_file_links": 0,
+        "unresolved": 0,
+        "supplemented": 61
+      }
+    },
+    "D++": {
+      "n": 742,
+      "n_missing": 483,
+      "n_eligible": 142,
+      "unsupported_decision_rate": 0.0,
+      "false_exclusion_rate": 0.0,
+      "review_rate": 0.6509433962264151,
+      "nonexhaustive_negative_cases": 0,
+      "nonexhaustive_negative_criteria": 0,
+      "nonexhaustive_negative_rate": 0.0,
+      "correct": 742,
+      "criteria_correct": 2968,
+      "criteria_total": 2968,
+      "unnecessary_reviews": 0,
+      "unsupported": 0,
+      "sufficient_correct": 259,
+      "p1_correct": 424,
+      "hard_correct": 318,
+      "trace_counts": {
+        "duplicates": 930,
+        "cross_file_links": 0,
+        "unresolved": 0,
+        "supplemented": 61
+      }
+    }
+  },
+  "paired": {
+    "C+->C++": {
+      "changed": 0,
+      "fixed": 0,
+      "regressed": 0,
+      "patients_fixed": 0,
+      "criteria_changed": 0
+    },
+    "D+->D++": {
+      "changed": 0,
+      "fixed": 0,
+      "regressed": 0,
+      "patients_fixed": 0,
+      "criteria_changed": 0
+    },
+    "C++->D++": {
+      "changed": 2,
+      "fixed": 2,
+      "regressed": 0,
+      "patients_fixed": 1,
+      "criteria_changed": 28
+    },
+    "C+->D+": {
+      "changed": 2,
+      "fixed": 2,
+      "regressed": 0,
+      "patients_fixed": 1,
+      "criteria_changed": 28
+    }
+  },
+  "archived_decisions_and_statuses_match": true,
+  "hashes": {
+    "src\\agent\\notes.py": "bde5f25a3fa67cbbb6c8cf90ea44f7f5a3f78294459fb5f3732c1506c6e43c7b",
+    "src\\agent\\conflict_gate.py": "e033e97ac8722d78e7ae0e658a331c636e03d69c3374cb12b0bfa74d02149917",
+    "src\\agent\\logic_eval.py": "31eeb7612e78c8e0cf0648be305f0adc098afe6953e96b31c46f8d52e5747167",
+    "src\\agent\\coverage.py": "f32eaddd050c1dfa7b26e6088f333d7b643836e68b4ce6306d6eaa32a2dd6d15",
+    "results\\optimized_ef0c9b7_qwen\\plans\\PROTO-HARD-BP-TREND-R1.json": "60d69123aac47593a2359665f036b61c763aff1f4eee41e7cdb5e2340032b205",
+    "results\\optimized_ef0c9b7_qwen\\plans\\PROTO-HARD-INSURANCE-R1.json": "fd29ada3136db35193c4c0a4b590ad354a5dae3f35df1ffc0a4c6c078bd1f497",
+    "results\\optimized_ef0c9b7_qwen\\plans\\PROTO-HARD-METABOLIC-R1.json": "b9cf15985f7a5ab505f82d7697161459b3300e8b1d4f25c7a74dab9675b094ea",
+    "results\\optimized_ef0c9b7_qwen\\plans\\PROTO-MEDICARE-IBT-R1.json": "a69ca0b0bd6eb6f4e375f5e06870f5e9b1a8ab5e296d96ee9f9f83b8bd922b73",
+    "results\\optimized_ef0c9b7_qwen\\plans\\PROTO-TRIAL-HEALTHY-R1.json": "254b88c167210ad0193ac3597270954359cbd3c500c2f5b2231a6ac846b1476f",
+    "results\\optimized_ef0c9b7_qwen\\plans\\PROTO-TRIAL-HTN-R1.json": "f06c4c485af128c838a94d5d413af98466fcbd62f762ecd7bc84c77c8dfa27f7",
+    "results\\optimized_ef0c9b7_qwen\\plans\\PROTO-TRIAL-OBESITY-R1.json": "7b21e71d2c7d0a7153f376cf34c6065260053397054dc5317cfc0026cc2dab00",
+    "data\\p1_realistic\\test_truth.json": "40791afdd3814db3eecec26eb7d6a8ddd6d9528b03007ff7c40bb497dafa6652",
+    "results\\p1_conflict_v1\\test\\ground_truth.json": "86066c9029835804ee484d375bad00fedace971d9ef17f9212d3d9299183462b",
+    "data\\synonyms.json": "cd90c25b52b7682d193619b065f97a03674ab3789641e468142ada2bf51c3063",
+    "scripts\\run_conflict_gate_test.py": "2f7338707378b605c8b7b1c807df9d8c35d379a4aa432aac8618854c378eea20",
+    "src\\agent\\event_gate.py": "8c3e7056eb74e2a999929a8b20875dc66ae0ce33dc95485a3dfc08561b93084c",
+    "scripts\\run_event_gate.py": "3bdc0d6ff2394e16011d417261f8ed784bb3af2f8f934f165b83de89871aeb87"
+  },
+  "patients": 106,
+  "model_calls": 0,
+  "documents": 5996
+}

@@ -1,0 +1,22 @@
+{
+  "version": "P1-R1-conflict-v1",
+  "split": "test",
+  "patients": 106,
+  "documents": 5996,
+  "documents_by_kind": {
+    "visit_record": 5035,
+    "registration": 961
+  },
+  "scenario_counts": {
+    "copied_patient_denial": 10,
+    "unresolved_same_measurement": 40,
+    "patient_denial_vs_order": 16,
+    "retracted_diagnosis": 40
+  },
+  "modified_documents": 146,
+  "added_assertions": 506,
+  "truth_records": 742,
+  "protocol_cases_with_changed_criteria": 157,
+  "additional_pending_cases": 146,
+  "criterion_changes": 160
+}

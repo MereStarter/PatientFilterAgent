@@ -1,0 +1,1429 @@
+{
+  "summary": {
+    "version": "P1-R1-conflict-v1",
+    "split": "development",
+    "patients": 20,
+    "documents": 1296,
+    "documents_by_kind": {
+      "visit_record": 1027,
+      "registration": 269
+    },
+    "scenario_counts": {
+      "unresolved_same_measurement": 10,
+      "retracted_diagnosis": 9,
+      "copied_patient_denial": 1
+    },
+    "modified_documents": 29,
+    "added_assertions": 71,
+    "truth_records": 140,
+    "protocol_cases_with_changed_criteria": 41,
+    "additional_pending_cases": 40,
+    "criterion_changes": 44
+  },
+  "cases": [
+    {
+      "patient_id": "ff4e0397-7911-6919-5932-4075a1e87759",
+      "base_evidence": [
+        {
+          "path": "notes/ff4e0397-7911-6919-5932-4075a1e87759/063_2026-10-22_visit_record.txt",
+          "line": 49,
+          "source_row": "observations.observation_id=72853",
+          "quote": "2026-10-22 — Systolic Blood Pressure: 122.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/ff4e0397-7911-6919-5932-4075a1e87759/063_2026-10-22_visit_record.txt",
+          "line": 145,
+          "date": "2026-10-22",
+          "role": "competing_measurement",
+          "text": "\n2026-10-22 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 188 mm[Hg].\n"
+        },
+        {
+          "path": "notes/ff4e0397-7911-6919-5932-4075a1e87759/063_2026-10-22_visit_record.txt",
+          "line": 147,
+          "date": "2026-10-22",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-10-22 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-BP-TREND-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 122.0,
+        "conflicting": 188
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "ba8e3b55-5fb0-41b3-0894-2c1b2298dd93",
+      "base_evidence": [
+        {
+          "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/038_2026-01-12_visit_record.txt",
+          "line": 45,
+          "source_row": "observations.observation_id=87667",
+          "quote": "Result | 2026-01-12 | Systolic Blood Pressure | 124.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/038_2026-01-12_visit_record.txt",
+          "line": 121,
+          "date": "2026-01-12",
+          "role": "competing_measurement",
+          "text": "\n2026-01-12 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 185 mm[Hg].\n"
+        },
+        {
+          "path": "notes/ba8e3b55-5fb0-41b3-0894-2c1b2298dd93/038_2026-01-12_visit_record.txt",
+          "line": 123,
+          "date": "2026-01-12",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-01-12 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-METABOLIC-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 124.0,
+        "conflicting": 185
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "64fce978-d43c-2419-0746-1207f96c2336",
+      "base_evidence": [
+        {
+          "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/088_2026-08-26_visit_record.txt",
+          "line": 101,
+          "source_row": "observations.observation_id=64581",
+          "quote": "On 2026-08-26, Systolic Blood Pressure was recorded as 100.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/088_2026-08-26_visit_record.txt",
+          "line": 175,
+          "date": "2026-08-26",
+          "role": "competing_measurement",
+          "text": "\n2026-08-26 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 187 mm[Hg].\n"
+        },
+        {
+          "path": "notes/64fce978-d43c-2419-0746-1207f96c2336/088_2026-08-26_visit_record.txt",
+          "line": 177,
+          "date": "2026-08-26",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-08-26 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "INC-03",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-BP-TREND-R1",
+          "criterion_id": "INC-02",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-METABOLIC-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 100.0,
+        "conflicting": 187
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "64248d58-4549-917d-5f45-40794e2e50cb",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/64248d58-4549-917d-5f45-40794e2e50cb/001_2006-04-25_visit_record.txt",
+          "line": 11,
+          "date": "2006-04-25",
+          "role": "erroneous_diagnosis",
+          "text": "\n2006-04-25 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/64248d58-4549-917d-5f45-40794e2e50cb/085_2024-07-30_visit_record.txt",
+          "line": 31,
+          "date": "2024-07-30",
+          "role": "signed_retraction",
+          "text": "\n2024-07-30 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "35b368e3-ea33-217c-bdf9-a26e6fb0be2d",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/35b368e3-ea33-217c-bdf9-a26e6fb0be2d/001_1981-02-25_visit_record.txt",
+          "line": 17,
+          "date": "1981-02-25",
+          "role": "erroneous_diagnosis",
+          "text": "\n1981-02-25 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/35b368e3-ea33-217c-bdf9-a26e6fb0be2d/014_2026-11-08_visit_record.txt",
+          "line": 131,
+          "date": "2026-11-08",
+          "role": "signed_retraction",
+          "text": "\n2026-11-08 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "240ae3e1-3ca8-ae7f-ef05-904b87220773",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/240ae3e1-3ca8-ae7f-ef05-904b87220773/001_2011-06-05_visit_record.txt",
+          "line": 15,
+          "date": "2011-06-05",
+          "role": "erroneous_diagnosis",
+          "text": "\n2011-06-05 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/240ae3e1-3ca8-ae7f-ef05-904b87220773/072_2026-12-09_visit_record.txt",
+          "line": 21,
+          "date": "2026-12-09",
+          "role": "signed_retraction",
+          "text": "\n2026-12-09 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "281509f7-d367-59e6-50e6-43663b51fbab",
+      "base_evidence": [
+        {
+          "path": "notes/281509f7-d367-59e6-50e6-43663b51fbab/054_2026-12-03_visit_record.txt",
+          "line": 59,
+          "source_row": "observations.observation_id=63353",
+          "quote": "2026-12-03 Systolic Blood Pressure: 114.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/281509f7-d367-59e6-50e6-43663b51fbab/054_2026-12-03_visit_record.txt",
+          "line": 159,
+          "date": "2026-12-03",
+          "role": "competing_measurement",
+          "text": "\n2026-12-03 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 184 mm[Hg].\n"
+        },
+        {
+          "path": "notes/281509f7-d367-59e6-50e6-43663b51fbab/054_2026-12-03_visit_record.txt",
+          "line": 161,
+          "date": "2026-12-03",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-12-03 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-BP-TREND-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-METABOLIC-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 114.0,
+        "conflicting": 184
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "20919ab9-abba-d859-1152-e01116610d4e",
+      "base_evidence": [
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/005_2007-02-13_visit_record.txt",
+          "line": 23,
+          "source_row": "medications.medication_id=3310",
+          "quote": "Rx lisinopril 20 MG Oral Tablet, started 2007-02-14T14:53:46Z. No stop date documented."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 27,
+          "date": "2026-01-17",
+          "role": "patient_report",
+          "text": "\n2026-01-17 — Patient medication history: \"I have never been prescribed lisinopril and have never taken it.\" Patient statement only. No new prescription in this entry.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 29,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 01: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 31,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 02: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 33,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 03: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 35,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 04: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 37,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 05: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 39,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 06: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 41,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 07: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 43,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 08: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 45,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 09: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 47,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 10: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 49,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 11: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 51,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 12: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 53,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 13: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 55,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 14: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 57,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 15: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 59,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 16: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 61,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 17: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 63,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 18: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 65,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 19: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 67,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 20: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 69,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 21: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 71,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 22: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 73,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 23: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 75,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 24: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 77,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 25: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 79,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 26: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 81,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 27: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 83,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 28: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 85,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 29: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 87,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 30: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 89,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 31: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        },
+        {
+          "path": "notes/20919ab9-abba-d859-1152-e01116610d4e/041_2026-01-17_visit_record.txt",
+          "line": 91,
+          "date": "2026-01-17",
+          "role": "copied_patient_report",
+          "text": "\n2026-01-17 — Imported medication reconciliation, copy 32: patient reports no prior lisinopril prescription or use. Copied patient history, not a prescription order.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "copied_patient_denial",
+      "resolution": "resolve_prescription_from_chart",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-02"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-04"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "d4191980-538c-82bd-1162-396bfc2178bf",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/d4191980-538c-82bd-1162-396bfc2178bf/001_1998-03-09_visit_record.txt",
+          "line": 11,
+          "date": "1998-03-09",
+          "role": "erroneous_diagnosis",
+          "text": "\n1998-03-09 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/d4191980-538c-82bd-1162-396bfc2178bf/017_2025-02-01_visit_record.txt",
+          "line": 115,
+          "date": "2025-02-01",
+          "role": "signed_retraction",
+          "text": "\n2025-02-01 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+      "base_evidence": [
+        {
+          "path": "notes/8c075d48-1c25-c094-37c5-87d78c384085/023_2026-04-25_visit_record.txt",
+          "line": 39,
+          "source_row": "observations.observation_id=38630",
+          "quote": "2026-04-25 — Systolic Blood Pressure: 117.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/8c075d48-1c25-c094-37c5-87d78c384085/023_2026-04-25_visit_record.txt",
+          "line": 101,
+          "date": "2026-04-25",
+          "role": "competing_measurement",
+          "text": "\n2026-04-25 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 183 mm[Hg].\n"
+        },
+        {
+          "path": "notes/8c075d48-1c25-c094-37c5-87d78c384085/023_2026-04-25_visit_record.txt",
+          "line": 103,
+          "date": "2026-04-25",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-04-25 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-METABOLIC-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 117.0,
+        "conflicting": 183
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "0d49acc5-6834-756a-bb92-ca9a21103254",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/0d49acc5-6834-756a-bb92-ca9a21103254/001_1979-01-23_visit_record.txt",
+          "line": 11,
+          "date": "1979-01-23",
+          "role": "erroneous_diagnosis",
+          "text": "\n1979-01-23 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/0d49acc5-6834-756a-bb92-ca9a21103254/024_2026-06-15_visit_record.txt",
+          "line": 93,
+          "date": "2026-06-15",
+          "role": "signed_retraction",
+          "text": "\n2026-06-15 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "8722029a-2fac-0850-88d5-2e9c65eeee39",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/8722029a-2fac-0850-88d5-2e9c65eeee39/001_1952-12-30_visit_record.txt",
+          "line": 15,
+          "date": "1952-12-30",
+          "role": "erroneous_diagnosis",
+          "text": "\n1952-12-30 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/8722029a-2fac-0850-88d5-2e9c65eeee39/052_2026-07-31_visit_record.txt",
+          "line": 33,
+          "date": "2026-07-31",
+          "role": "signed_retraction",
+          "text": "\n2026-07-31 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "a186a737-4128-0da0-0eee-660cb3e48b02",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/a186a737-4128-0da0-0eee-660cb3e48b02/001_2008-05-11_visit_record.txt",
+          "line": 13,
+          "date": "2008-05-11",
+          "role": "erroneous_diagnosis",
+          "text": "\n2008-05-11 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/a186a737-4128-0da0-0eee-660cb3e48b02/050_2026-09-27_visit_record.txt",
+          "line": 25,
+          "date": "2026-09-27",
+          "role": "signed_retraction",
+          "text": "\n2026-09-27 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "998b314f-01a8-2687-8f92-b22b636185f9",
+      "base_evidence": [
+        {
+          "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt",
+          "line": 97,
+          "source_row": "observations.observation_id=77929",
+          "quote": "2026-12-03 — Systolic Blood Pressure: 110.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt",
+          "line": 181,
+          "date": "2026-12-03",
+          "role": "competing_measurement",
+          "text": "\n2026-12-03 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 183 mm[Hg].\n"
+        },
+        {
+          "path": "notes/998b314f-01a8-2687-8f92-b22b636185f9/186_2026-12-03_visit_record.txt",
+          "line": 183,
+          "date": "2026-12-03",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-12-03 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "INC-03",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-BP-TREND-R1",
+          "criterion_id": "INC-02",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-BP-TREND-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-METABOLIC-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 110.0,
+        "conflicting": 183
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "da39f7fb-e1f9-52b4-500d-1bfed1464772",
+      "base_evidence": [
+        {
+          "path": "notes/da39f7fb-e1f9-52b4-500d-1bfed1464772/029_2026-04-22_visit_record.txt",
+          "line": 51,
+          "source_row": "observations.observation_id=4189",
+          "quote": "On 2026-04-22, Systolic Blood Pressure was recorded as 108.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/da39f7fb-e1f9-52b4-500d-1bfed1464772/029_2026-04-22_visit_record.txt",
+          "line": 123,
+          "date": "2026-04-22",
+          "role": "competing_measurement",
+          "text": "\n2026-04-22 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 182 mm[Hg].\n"
+        },
+        {
+          "path": "notes/da39f7fb-e1f9-52b4-500d-1bfed1464772/029_2026-04-22_visit_record.txt",
+          "line": 125,
+          "date": "2026-04-22",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-04-22 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-METABOLIC-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 108.0,
+        "conflicting": 182
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96",
+      "base_evidence": [
+        {
+          "path": "notes/af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96/049_2026-06-20_visit_record.txt",
+          "line": 45,
+          "source_row": "observations.observation_id=52575",
+          "quote": "2026-06-20 — Systolic Blood Pressure: 120.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96/049_2026-06-20_visit_record.txt",
+          "line": 105,
+          "date": "2026-06-20",
+          "role": "competing_measurement",
+          "text": "\n2026-06-20 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 187 mm[Hg].\n"
+        },
+        {
+          "path": "notes/af35a5f8-5eb0-a0d3-7dd4-dcdb80111e96/049_2026-06-20_visit_record.txt",
+          "line": 107,
+          "date": "2026-06-20",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-06-20 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 120.0,
+        "conflicting": 187
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "0547b8b3-8fc9-b430-366e-81e1817dc14b",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/0547b8b3-8fc9-b430-366e-81e1817dc14b/001_1998-01-27_visit_record.txt",
+          "line": 13,
+          "date": "1998-01-27",
+          "role": "erroneous_diagnosis",
+          "text": "\n1998-01-27 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/0547b8b3-8fc9-b430-366e-81e1817dc14b/013_2026-01-13_visit_record.txt",
+          "line": 33,
+          "date": "2026-01-13",
+          "role": "signed_retraction",
+          "text": "\n2026-01-13 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "4e5c99af-2e75-9df7-977a-fa30b2790560",
+      "base_evidence": [
+        {
+          "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/037_2026-01-05_visit_record.txt",
+          "line": 55,
+          "source_row": "observations.observation_id=46075",
+          "quote": "Result | 2026-01-05 | Systolic Blood Pressure | 107.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/037_2026-01-05_visit_record.txt",
+          "line": 149,
+          "date": "2026-01-05",
+          "role": "competing_measurement",
+          "text": "\n2026-01-05 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 183 mm[Hg].\n"
+        },
+        {
+          "path": "notes/4e5c99af-2e75-9df7-977a-fa30b2790560/037_2026-01-05_visit_record.txt",
+          "line": 151,
+          "date": "2026-01-05",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-01-05 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-HARD-METABOLIC-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 107.0,
+        "conflicting": 183
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    },
+    {
+      "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+      "base_evidence": [],
+      "added_assertions": [
+        {
+          "path": "notes/aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b/001_1972-04-26_visit_record.txt",
+          "line": 13,
+          "date": "1972-04-26",
+          "role": "erroneous_diagnosis",
+          "text": "\n1972-04-26 — Imported problem list: Diagnosis entered: Essential hypertension (disorder). Entry reference HX-A.\n"
+        },
+        {
+          "path": "notes/aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b/050_2026-07-29_visit_record.txt",
+          "line": 57,
+          "date": "2026-07-29",
+          "role": "signed_retraction",
+          "text": "\n2026-07-29 — Signed chart correction: diagnosis HX-A (Essential hypertension (disorder)) was entered on the wrong chart and is void. This correction applies to HX-A only.\n"
+        }
+      ],
+      "criterion_changes": [],
+      "scenario": "retracted_diagnosis",
+      "resolution": "void_only_referenced_entry",
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "INC-02"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "EXC-01"
+        ]
+      },
+      "independent_confirmed_hypertension": false
+    },
+    {
+      "patient_id": "48944f7e-1645-8030-c569-b83507a951d2",
+      "base_evidence": [
+        {
+          "path": "notes/48944f7e-1645-8030-c569-b83507a951d2/036_2026-01-09_visit_record.txt",
+          "line": 41,
+          "source_row": "observations.observation_id=42095",
+          "quote": "2026-01-09 Systolic Blood Pressure: 117.0 mm[Hg]."
+        }
+      ],
+      "added_assertions": [
+        {
+          "path": "notes/48944f7e-1645-8030-c569-b83507a951d2/036_2026-01-09_visit_record.txt",
+          "line": 147,
+          "date": "2026-01-09",
+          "role": "competing_measurement",
+          "text": "\n2026-01-09 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 187 mm[Hg].\n"
+        },
+        {
+          "path": "notes/48944f7e-1645-8030-c569-b83507a951d2/036_2026-01-09_visit_record.txt",
+          "line": 149,
+          "date": "2026-01-09",
+          "role": "unresolved_reconciliation",
+          "text": "\n2026-01-09 — Records review: two interfaces reported different systolic values for the same acquisition. No repeat reading or signed reconciliation is available.\n"
+        }
+      ],
+      "criterion_changes": [
+        {
+          "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+          "criterion_id": "INC-02",
+          "before": "met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        },
+        {
+          "protocol_id": "PROTO-TRIAL-HTN-R1",
+          "criterion_id": "EXC-01",
+          "before": "not_met",
+          "after": "insufficient"
+        }
+      ],
+      "scenario": "unresolved_same_measurement",
+      "resolution": "pending_review_if_material",
+      "values_mmHg": {
+        "source": 117.0,
+        "conflicting": 187
+      },
+      "targets": {
+        "PROTO-TRIAL-HEALTHY-R1": [
+          "INC-02"
+        ],
+        "PROTO-TRIAL-OBESITY-R1": [
+          "EXC-01"
+        ],
+        "PROTO-TRIAL-HTN-R1": [
+          "INC-03",
+          "EXC-01"
+        ],
+        "PROTO-HARD-BP-TREND-R1": [
+          "INC-02",
+          "EXC-01"
+        ],
+        "PROTO-HARD-METABOLIC-R1": [
+          "INC-02"
+        ]
+      }
+    }
+  ]
+}

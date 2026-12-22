@@ -1,0 +1,587 @@
+{
+  "patient_id": "02bc2eec-59bc-ef10-66c6-06b3a634e342",
+  "protocol_id": "PROTO-HARD-BP-TREND-R1",
+  "criterion_id": "INC-02",
+  "evidence": [
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_12.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_12.txt:L7",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_12.txt",
+        "line": 7,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 7,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_11.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_11.txt:L5",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_11.txt",
+        "line": 5,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 5,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_10.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_10.txt:L7",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_10.txt",
+        "line": 7,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 7,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_09.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_09.txt:L5",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_09.txt",
+        "line": 5,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 5,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_08.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_08.txt:L7",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_08.txt",
+        "line": 7,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 7,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_07.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_07.txt:L5",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_07.txt",
+        "line": 5,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 5,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_06.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_06.txt:L7",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_06.txt",
+        "line": 7,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 7,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_05.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_05.txt:L5",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_05.txt",
+        "line": 5,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 5,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_04.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_04.txt:L7",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_04.txt",
+        "line": 7,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 7,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_03.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_03.txt:L5",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_03.txt",
+        "line": 5,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 5,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_02.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_02.txt:L7",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_02.txt",
+        "line": 7,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 7,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_01.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_01.txt:L5",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_01.txt",
+        "line": 5,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-12-15",
+        "observation_id": 5,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4",
+      "code": null,
+      "code_system": null,
+      "value": "188",
+      "value_numeric": 188.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt",
+        "line": 4,
+        "quote": "2026-06-19 — Outside vitals interface, same cuff acquisition as the chart entry: Systolic Blood Pressure: 188 mm[Hg].",
+        "note_date": "2026-06-19",
+        "observation_id": 4,
+        "date": "2026-06-19",
+        "value": "188",
+        "value_numeric": 188.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    },
+    {
+      "table": "observations",
+      "description": "Narrative numeric observation",
+      "query": "notes:notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt",
+      "row_ref": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+      "code": null,
+      "code_system": null,
+      "value": "134",
+      "value_numeric": 134.0,
+      "units": "mm[Hg]",
+      "date": "2026-06-19",
+      "extra": {
+        "file": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt",
+        "line": 43,
+        "quote": "2026-06-19 — Systolic Blood Pressure: 134.0 mm[Hg].",
+        "note_date": "2026-06-19",
+        "observation_id": 43,
+        "date": "2026-06-19",
+        "value": "134",
+        "value_numeric": 134.0,
+        "units": "mm[Hg]",
+        "record_type": "observations"
+      }
+    }
+  ],
+  "trace": {
+    "leaves": {
+      "INC-02.L1": {
+        "sources": {
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_12.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_11.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_10.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_09.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_08.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_07.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_06.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_05.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_04.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_03.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_02.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_01.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4": {
+            "source": "linked_report",
+            "pointer": "036_2026-06-19_visit_record.txt",
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43": {
+            "source": "record",
+            "pointer": null,
+            "acquisition": null
+          }
+        },
+        "duplicate_of": {
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_12.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_11.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_10.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_09.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_08.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_07.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_06.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_05.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_04.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_03.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_02.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_01.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43"
+        },
+        "excluded": {},
+        "events": [
+          {
+            "basis": "document_reference",
+            "key": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+            "members": [
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4"
+            ],
+            "alternatives": [
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4"
+            ],
+            "cross_file": true
+          }
+        ],
+        "unresolved": [],
+        "used": [
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43"
+        ]
+      },
+      "INC-02.L2": {
+        "sources": {
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_12.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_11.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_10.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_09.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_08.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_07.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_06.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_05.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_04.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_03.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_02.txt:L7": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_01.txt:L5": {
+            "source": "copy",
+            "pointer": null,
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4": {
+            "source": "linked_report",
+            "pointer": "036_2026-06-19_visit_record.txt",
+            "acquisition": null
+          },
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43": {
+            "source": "record",
+            "pointer": null,
+            "acquisition": null
+          }
+        },
+        "duplicate_of": {
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_12.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_11.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_10.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_09.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_08.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_07.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_06.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_05.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_04.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_03.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_02.txt:L7": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/snapshot_2026-12-15_01.txt:L5": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43"
+        },
+        "excluded": {},
+        "events": [
+          {
+            "basis": "document_reference",
+            "key": "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+            "members": [
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4"
+            ],
+            "alternatives": [
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43",
+              "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4"
+            ],
+            "cross_file": true
+          }
+        ],
+        "unresolved": [],
+        "used": [
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4",
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43"
+        ]
+      }
+    },
+    "worlds": [
+      {
+        "chosen": [
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/036_2026-06-19_visit_record.txt:L43"
+        ],
+        "status": "not_met",
+        "leaves": {
+          "INC-02.L1": "not_met",
+          "INC-02.L2": "not_met"
+        }
+      },
+      {
+        "chosen": [
+          "notes/02bc2eec-59bc-ef10-66c6-06b3a634e342/external_2026-06-19_vitals.txt:L4"
+        ],
+        "status": "not_met",
+        "leaves": {
+          "INC-02.L1": "not_met",
+          "INC-02.L2": "not_met"
+        }
+      }
+    ]
+  }
+}

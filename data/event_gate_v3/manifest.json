@@ -1,0 +1,50 @@
+{
+  "sets": {
+    "dev": {
+      "documents": 1296,
+      "truth": "results/p1_conflict_v1/development/ground_truth.json",
+      "archive_sha256": "57b96dd12e0a7bb783d7a2087948731bd482fd722b359c644ed343aff9e8bbd6",
+      "outputs_sha256": "1a4ea81e5ca3b71907b219ecba4a2aa55f90cafb10686e6d1a418bf57be833ee"
+    },
+    "dev_clean": {
+      "documents": 1296,
+      "truth": "data/p1_realistic/development_truth.json",
+      "archive_sha256": "f9cc33be1f2d69409e0a4e7ac97ae9da2519f27033c93e8a9a7ec2635f265941",
+      "outputs_sha256": "0d3cde73bb0c07fe8aa87bd5b153cd38fbe004b675ee8e2ae89b39e626ccdbe6"
+    },
+    "split": {
+      "documents": 7308,
+      "truth": "results/p1_conflict_v1/test/ground_truth.json",
+      "archive_sha256": "b304a0c3b1be9d398f54a7aa2efc11340f3869582f207b91cf20f8502753b2df",
+      "outputs_sha256": "2d15a091984db2d9583c766cf0bbe2dd381bbeedef62f4d16b72f610434513ef"
+    },
+    "heavy": {
+      "documents": 7268,
+      "truth": "results/p1_conflict_v1/test/ground_truth.json",
+      "archive_sha256": "f563207512ba324d356cdfa79fddbf5f46723d95c691dd26e09065c0dda6de58",
+      "outputs_sha256": "139e5168794004778659ceb2bd14b4e40c0cc89a369738b5c6ca4329c4b3d5b6"
+    },
+    "light": {
+      "documents": 6314,
+      "truth": "results/p1_conflict_v1/test/ground_truth.json",
+      "archive_sha256": "411eff8db04d5709450bf9929f4c5c6b724d65c4c2f0ef4f8ef53b39c6912d99",
+      "outputs_sha256": "1130ea4721a4751cb47e548373c9c0406d8adac2294841aec4b4d1551e84c0e7"
+    },
+    "v1": {
+      "documents": 5996,
+      "truth": "results/p1_conflict_v1/test/ground_truth.json",
+      "archive_sha256": "73f33b1fbf3b88e7bf62458d667f48440620ca26b0b7a44ccf33909c7ce1c51b",
+      "outputs_sha256": "9650671f43405e62fe1736e7efbe8e035613b5a0e0c006133c8572c4d79c3674"
+    },
+    "clean": {
+      "documents": 5996,
+      "truth": "data/p1_realistic/test_truth.json",
+      "archive_sha256": "203f676c346bd34c4fbe49d19ffb3af11ef4ef6ba602c348f7c5347432646275",
+      "outputs_sha256": "da4c7decf89845148bec3a522b00cd465eea1f352a8299128be559ed7f628cb0"
+    }
+  },
+  "format": 1,
+  "unique_documents": 8779,
+  "notes_sha256": "52efd6f6fdcbbae6d5e881792ed0d73625e0f4e66d5409818228175dc111bd26",
+  "terms": 998
+}

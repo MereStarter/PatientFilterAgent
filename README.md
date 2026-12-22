@@ -6,6 +6,8 @@ BME1322 人工智能（2026 秋）期末项目。计划书见 [`proposal.md`](pr
 
 ## 文档导航
 
+自由文书覆盖门实验 v3 提供[结果与局限](results/event_gate_v3/REPORT.md)、[合成文书与离线复跑说明](data/event_gate_v3/README.md)及[四臂指标](results/event_gate_v3/summary.csv)。
+
 | 文档 | 给谁 | 内容 |
 |---|---|---|
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | 全员 | 系统架构、7 步闭环、三态判定、四臂消融 |

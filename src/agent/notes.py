@@ -1225,7 +1225,8 @@ def _supplement_state(state: dict[str, Any]) -> None:
 
 
 def _finalize(state: dict[str, Any], patient_id: str, protocol_id: str,
-              arm: str, use_gate: bool) -> dict[str, Any]:
+              arm: str, use_gate: bool, *,
+              scenario_results: Optional[dict[str, Adjudication]] = None) -> dict[str, Any]:
     plans = state["plans"]
     docs = state["docs"]
     leaf_by_id = state["leaf_by_id"]
@@ -1269,6 +1270,10 @@ def _finalize(state: dict[str, Any], patient_id: str, protocol_id: str,
             status, reason = adj.status, adj.reason
             lf = leaf_by_id[lid]
             logic_obj = logic_out({"type": "leaf", "leaf_id": lid})
+        # 同一测量可能同时影响多个叶子。仅实验分支传入按整棵树重算的结果。
+        if scenario_results and cid in scenario_results:
+            resolved = scenario_results[cid]
+            status, reason = resolved.status, resolved.reason
         # 聚合覆盖账本（叶节点粒度）
         leaf_covs = [coverage_map[lid] for lid in lids]
         exhaust = all(c.exhaustive for c in leaf_covs)

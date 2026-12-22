@@ -1,0 +1,238 @@
+{
+  "cached_plan_model": "qwen3.8-flash",
+  "summary": {
+    "pairs": 10,
+    "truncated": 10,
+    "source_order_initial": 0,
+    "source_order_full": 10,
+    "offline_pairs": 10,
+    "C_criterion_correct": 10,
+    "C_source_order_cited": 0,
+    "D_criterion_correct": 10,
+    "D_source_order_cited": 10,
+    "decision_changes": 0,
+    "criterion_changes": 0
+  },
+  "cases": [
+    {
+      "patient_id": "15bda93e-8fe4-d6bb-2e2c-063f97e232f2",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 86,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "3ad96a89-1134-496e-ee11-ae6871265136",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 42,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "pending_review",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "pending_review",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "9f2dc584-227d-6402-f4fe-e4eba6e7ebfe",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 34,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "5befa787-d9f4-ff56-ebc4-f2dd8034e6e7",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 44,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "bb10e4b4-a286-49da-817a-d4ce5029811b",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 47,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 195,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 55,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 44,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "c6ed71cf-3be0-6171-2cb2-b2ba601b3d2f",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 48,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "pending_review",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "pending_review",
+        "source_order_cited": true
+      }
+    },
+    {
+      "patient_id": "786ca073-cc46-eb30-a8e9-d395fc5e8ba2",
+      "protocol_id": "PROTO-HARD-METABOLIC-R1",
+      "criterion_id": "EXC-02",
+      "gold_status": "met",
+      "truncated": true,
+      "initial_candidates": 8,
+      "full_candidates": 35,
+      "source_order_initial": false,
+      "source_order_full": true,
+      "model_required": false,
+      "C": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": false
+      },
+      "D": {
+        "criterion_status": "met",
+        "decision": "ineligible",
+        "source_order_cited": true
+      }
+    }
+  ]
+}
