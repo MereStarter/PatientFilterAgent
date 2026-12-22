@@ -1,0 +1,30 @@
+{
+  "protocol_id": "PROTO-HARD-INSURANCE-R1",
+  "title": "Medicare 保险证据与 BMI 趋势预审",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=353&ver=1",
+  "scope_note": "仅 BMI≥30 条款借鉴 CMS NCD 210.12；BMI 趋势和住院排除是项目合成压力测试，保险自报不证明权益，不作报销判定。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近一次主要保险调查中患者自报 Medicare；该回答只作为待核验线索，不代表已确认保险权益。"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内至少两次不同日期的 BMI 测量，最近一次至少 30 kg/m²，且较前一次未下降。"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "temporal",
+      "text": "筛选前 12 个月内有住院就诊记录；仅转述过去住院史而无日期不足以判定在窗口内。"
+    }
+  ],
+  "version": "2.0-realistic-style",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "screening_date_rule": "预筛以 as_of 为筛选日；Medicare 服务日需由申报材料另行提供"
+}

@@ -85,6 +85,8 @@ def _run_case(arm: str, patient_id: str, protocol: dict, plan: PlanResult | None
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--notes-dir", type=Path, default=DEFAULT_NOTES_DIR)
+    ap.add_argument("--db", type=Path, default=ROOT / "data/p1/ehr.sqlite",
+                    help="text mode terminology database (patient tables not required)")
     ap.add_argument("--truth", type=Path, default=DEFAULT_TRUTH)
     ap.add_argument("--tag", default="_complete")
     ap.add_argument("--arms", nargs="*", default=["S", "C", "D"])
@@ -103,7 +105,7 @@ def main() -> int:
     for pid in protocol_ids:
         protocols[pid] = load_protocol(args.protocols_dir / f"{pid}.json")
 
-    db = Database(str(ROOT / "data/p1/ehr.sqlite"))
+    db = Database(str(args.db))
     terminology = Terminology(db, synonyms=load_synonyms(str(ROOT / "data/synonyms.json")))
     plans: dict[str, PlanResult] = {}
     if any(a != "S" for a in args.arms):

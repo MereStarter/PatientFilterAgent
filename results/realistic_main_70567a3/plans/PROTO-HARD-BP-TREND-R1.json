@@ -1,0 +1,203 @@
+{
+  "protocol_id": "PROTO-HARD-BP-TREND-R1",
+  "model": "qwen3.8-flash",
+  "mode": "notes",
+  "build_seconds": 7.27,
+  "build_calls": 4,
+  "build_usage": {
+    "prompt": 7856,
+    "completion": 628
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "筛选时年龄为 40 至 75 周岁（含两端）。",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 40,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 40,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 40,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内至少有两次不同日期的收缩压测量；最近两次的平均值至少为 130 且低于 160 mmHg。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "last_two_mean",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "all",
+        "predicate": {
+          "field": "last_two_mean",
+          "op": ">=",
+          "value": 130,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "observation",
+        "text": "筛选前 90 天内任一次有记录的收缩压达到或超过 180 mmHg。",
+        "time_window": {
+          "start": "2026-09-16",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2026-09-16",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "any",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 180,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "temporal",
+        "text": "筛选前 6 个月内有急诊就诊记录；仅在病史中提及既往急诊而无相应就诊日期，不计为近期事件。",
+        "time_window": {
+          "start": "2026-06-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "encounter_class",
+          "op": "=",
+          "value": "emergency"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "encounters",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": {
+          "start": "2026-06-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": {
+          "field": "encounter_class",
+          "op": "=",
+          "value": "emergency"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    }
+  ]
+}

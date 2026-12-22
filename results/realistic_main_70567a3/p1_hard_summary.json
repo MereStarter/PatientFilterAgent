@@ -1,0 +1,129 @@
+{
+  "C": {
+    "n": 318,
+    "n_missing": 171,
+    "n_eligible": 47,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.7389937106918238,
+    "nonexhaustive_negative_cases": 99,
+    "nonexhaustive_negative_criteria": 101,
+    "nonexhaustive_negative_rate": 0.3113207547169811,
+    "decision_match": 251,
+    "decision_counts": {
+      "pending_review": 235,
+      "ineligible": 78,
+      "eligible": 5
+    },
+    "criteria_match": 1041,
+    "criteria_total": 1166,
+    "criterion_accuracy": 0.8927958833619211,
+    "decision_errors_by_protocol": {
+      "PROTO-HARD-BP-TREND-R1": 1,
+      "PROTO-HARD-INSURANCE-R1": 5,
+      "PROTO-HARD-METABOLIC-R1": 61
+    },
+    "criterion_errors_by_protocol": {
+      "PROTO-HARD-BP-TREND-R1": 23,
+      "PROTO-HARD-INSURANCE-R1": 19,
+      "PROTO-HARD-METABOLIC-R1": 83
+    },
+    "criterion_status_confusion": {
+      "met->not_met": 18,
+      "not_met->met": 20,
+      "not_met->insufficient": 15,
+      "met->insufficient": 52,
+      "met->expired": 20
+    },
+    "model_calls": 297,
+    "prompt_tokens": 560527,
+    "completion_tokens": 94489,
+    "truncated_criteria": 119,
+    "supplemented_criteria": 0,
+    "retrieval_totals": {
+      "documents_scanned": 17988,
+      "lines_scanned": 702606,
+      "candidate_lines": 1801,
+      "matched_lines": 4124,
+      "truncated_criteria": 119
+    }
+  },
+  "D": {
+    "n": 318,
+    "n_missing": 171,
+    "n_eligible": 47,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.7421383647798742,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0,
+    "decision_match": 251,
+    "decision_counts": {
+      "pending_review": 236,
+      "ineligible": 78,
+      "eligible": 4
+    },
+    "criteria_match": 1039,
+    "criteria_total": 1166,
+    "criterion_accuracy": 0.8910806174957119,
+    "decision_errors_by_protocol": {
+      "PROTO-HARD-BP-TREND-R1": 1,
+      "PROTO-HARD-INSURANCE-R1": 5,
+      "PROTO-HARD-METABOLIC-R1": 61
+    },
+    "criterion_errors_by_protocol": {
+      "PROTO-HARD-BP-TREND-R1": 24,
+      "PROTO-HARD-INSURANCE-R1": 19,
+      "PROTO-HARD-METABOLIC-R1": 84
+    },
+    "criterion_status_confusion": {
+      "met->not_met": 19,
+      "not_met->met": 20,
+      "not_met->insufficient": 16,
+      "met->insufficient": 51,
+      "met->expired": 21
+    },
+    "model_calls": 404,
+    "prompt_tokens": 1095947,
+    "completion_tokens": 133754,
+    "truncated_criteria": 119,
+    "supplemented_criteria": 119,
+    "retrieval_totals": {
+      "documents_scanned": 17988,
+      "lines_scanned": 702606,
+      "candidate_lines": 1801,
+      "matched_lines": 4124,
+      "truncated_criteria": 119
+    }
+  },
+  "S": {
+    "n": 318,
+    "n_missing": 171,
+    "n_eligible": 47,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.5377358490566038,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0,
+    "decision_match": 318,
+    "decision_counts": {
+      "pending_review": 171,
+      "ineligible": 113,
+      "eligible": 34
+    },
+    "criteria_match": 1166,
+    "criteria_total": 1166,
+    "criterion_accuracy": 1.0,
+    "decision_errors_by_protocol": {},
+    "criterion_errors_by_protocol": {},
+    "criterion_status_confusion": {},
+    "model_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "truncated_criteria": 0,
+    "supplemented_criteria": 0,
+    "retrieval_totals": {}
+  }
+}

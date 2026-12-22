@@ -1,0 +1,36 @@
+{
+  "protocol_id": "PROTO-HARD-METABOLIC-R1",
+  "title": "代谢风险与 ACE 抑制剂洗脱期预筛",
+  "source_url": "https://clinicaltrials.gov/study/NCT00455403",
+  "scope_note": "参考公开代谢综合征研究的复合风险与稳定用药/洗脱写法；本项目以 lisinopril 作为可观察的 ACE 抑制剂示例，不是源研究原文。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "筛选时年龄至少 18 周岁。"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近一次有日期的 BMI 至少 27 kg/m²，且最近一次收缩压低于 150 mmHg；两项均须满足。"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "condition",
+      "text": "筛选时有明确记录且尚未结束的原发性高血压诊断；仅远期已结束病史不计为当前活动诊断。"
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "medication",
+      "text": "筛选时仍有 lisinopril 处方，或最近一次停用距筛选日不足 8 周；完成至少 8 周洗脱者不命中本排除条件。"
+    }
+  ],
+  "version": "2.0-realistic-style",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "screening_date_rule": "预筛以 as_of 为筛选日；Medicare 服务日需由申报材料另行提供"
+}

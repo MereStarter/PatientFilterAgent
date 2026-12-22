@@ -1,0 +1,30 @@
+{
+  "protocol_id": "PROTO-MEDICARE-IBT-R1",
+  "title": "Medicare 肥胖行为干预患者条件预筛",
+  "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=353&ver=1",
+  "scope_note": "仅参考 CMS NCD 210.12 的 BMI 条件；保险自报仅为患者级线索。不核验受益人资格、服务、医师或场所，不作实际理赔结论。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "筛选时年龄至少 18 周岁。"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近一次有日期的 BMI 至少为 30 kg/m²。"
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近一次主要保险调查中患者自报 Medicare；该回答只作为待核验的线索，不代表已确认 Part B 权益。"
+    }
+  ],
+  "version": "2.0-realistic-style",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "screening_date_rule": "预筛以 as_of 为筛选日；Medicare 服务日需由申报材料另行提供"
+}

@@ -1,0 +1,133 @@
+{
+  "C": {
+    "n": 424,
+    "n_missing": 166,
+    "n_eligible": 95,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.5731132075471698,
+    "nonexhaustive_negative_cases": 11,
+    "nonexhaustive_negative_criteria": 11,
+    "nonexhaustive_negative_rate": 0.025943396226415096,
+    "decision_match": 337,
+    "decision_counts": {
+      "pending_review": 243,
+      "ineligible": 134,
+      "eligible": 47
+    },
+    "criteria_match": 1571,
+    "criteria_total": 1802,
+    "criterion_accuracy": 0.8718091009988901,
+    "decision_errors_by_protocol": {
+      "PROTO-MEDICARE-IBT-R1": 12,
+      "PROTO-TRIAL-HEALTHY-R1": 12,
+      "PROTO-TRIAL-HTN-R1": 2,
+      "PROTO-TRIAL-OBESITY-R1": 61
+    },
+    "criterion_errors_by_protocol": {
+      "PROTO-MEDICARE-IBT-R1": 14,
+      "PROTO-TRIAL-HEALTHY-R1": 58,
+      "PROTO-TRIAL-HTN-R1": 35,
+      "PROTO-TRIAL-OBESITY-R1": 124
+    },
+    "criterion_status_confusion": {
+      "not_met->insufficient": 120,
+      "met->insufficient": 17,
+      "met->expired": 35,
+      "not_met->met": 45,
+      "met->not_met": 14
+    },
+    "model_calls": 403,
+    "prompt_tokens": 836395,
+    "completion_tokens": 136658,
+    "truncated_criteria": 42,
+    "supplemented_criteria": 0,
+    "retrieval_totals": {
+      "documents_scanned": 23984,
+      "lines_scanned": 936808,
+      "candidate_lines": 2068,
+      "matched_lines": 3678,
+      "truncated_criteria": 42
+    }
+  },
+  "D": {
+    "n": 424,
+    "n_missing": 166,
+    "n_eligible": 95,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.5825471698113207,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0,
+    "decision_match": 334,
+    "decision_counts": {
+      "pending_review": 247,
+      "ineligible": 131,
+      "eligible": 46
+    },
+    "criteria_match": 1570,
+    "criteria_total": 1802,
+    "criterion_accuracy": 0.8712541620421753,
+    "decision_errors_by_protocol": {
+      "PROTO-MEDICARE-IBT-R1": 12,
+      "PROTO-TRIAL-HEALTHY-R1": 15,
+      "PROTO-TRIAL-HTN-R1": 2,
+      "PROTO-TRIAL-OBESITY-R1": 61
+    },
+    "criterion_errors_by_protocol": {
+      "PROTO-MEDICARE-IBT-R1": 16,
+      "PROTO-TRIAL-HEALTHY-R1": 58,
+      "PROTO-TRIAL-HTN-R1": 34,
+      "PROTO-TRIAL-OBESITY-R1": 124
+    },
+    "criterion_status_confusion": {
+      "not_met->insufficient": 124,
+      "met->expired": 35,
+      "not_met->met": 45,
+      "met->insufficient": 14,
+      "met->not_met": 14
+    },
+    "model_calls": 425,
+    "prompt_tokens": 1127038,
+    "completion_tokens": 141630,
+    "truncated_criteria": 42,
+    "supplemented_criteria": 42,
+    "retrieval_totals": {
+      "documents_scanned": 23984,
+      "lines_scanned": 936808,
+      "candidate_lines": 2068,
+      "matched_lines": 3678,
+      "truncated_criteria": 42
+    }
+  },
+  "S": {
+    "n": 424,
+    "n_missing": 166,
+    "n_eligible": 95,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.3915094339622642,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0,
+    "decision_match": 424,
+    "decision_counts": {
+      "pending_review": 166,
+      "ineligible": 182,
+      "eligible": 76
+    },
+    "criteria_match": 1802,
+    "criteria_total": 1802,
+    "criterion_accuracy": 1.0,
+    "decision_errors_by_protocol": {},
+    "criterion_errors_by_protocol": {},
+    "criterion_status_confusion": {},
+    "model_calls": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "truncated_criteria": 0,
+    "supplemented_criteria": 0,
+    "retrieval_totals": {}
+  }
+}

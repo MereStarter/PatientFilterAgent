@@ -1,0 +1,163 @@
+{
+  "protocol_id": "PROTO-HARD-INSURANCE-R1",
+  "model": "qwen3.8-flash",
+  "mode": "notes",
+  "build_seconds": 5.22,
+  "build_calls": 3,
+  "build_usage": {
+    "prompt": 5808,
+    "completion": 480
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近一次主要保险调查中患者自报 Medicare；该回答只作为待核验线索，不代表已确认保险权益。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "observations",
+        "search_terms": [
+          "primary insurance"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value",
+          "op": "=",
+          "value": "Medicare"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "primary insurance",
+        "codes": [
+          [
+            "76437-3",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内至少两次不同日期的 BMI 测量，最近一次至少 30 kg/m²，且较前一次未下降。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "latest_vs_previous",
+          "op": ">=",
+          "value": 0,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "body mass index"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 30,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "all",
+        "predicate": {
+          "field": "latest_vs_previous",
+          "op": ">=",
+          "value": 0,
+          "unit": "kg/m2"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "body mass index",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "temporal",
+        "text": "筛选前 12 个月内有住院就诊记录；仅转述过去住院史而无日期不足以判定在窗口内。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "encounter_class",
+          "op": "=",
+          "value": "inpatient"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "encounters",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": {
+          "field": "encounter_class",
+          "op": "=",
+          "value": "inpatient"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    }
+  ]
+}

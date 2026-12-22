@@ -1,0 +1,1069 @@
+{
+  "S": [],
+  "C": [
+    {
+      "patient_id": "0d6c5443-4780-f473-a3da-33677edd3cda",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "3ad96a89-1134-496e-ee11-ae6871265136",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "513f085f-f8b0-7027-35cc-b91d21752be7",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "581e9a63-ae75-4481-748b-d9972ef72f4a",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "5bb79ded-0f51-a65d-f469-0aed4d79fdc3",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "711cfe7d-13ce-bd42-ccf3-36a83bb4f1d4",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "9ac59f76-c129-df9c-b483-c875d356426e",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a9c3a5a0-cb78-cbe0-4c59-52b8543ddf1a",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "d6c7249c-8e1a-4c44-fd29-8aebc51aa452",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "3fa95c3e-682a-f8ad-0407-da81cfcf38ca",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "7c7db1a7-eb8a-8f80-1817-8338673dfc65",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "85f1de54-2301-55b5-9211-e9383bc8ddc1",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "8402c5bd-d3d0-4711-4065-d418e3f1c8d2",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "88ac99c3-40fe-263b-9316-69bdecd7ea8f",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "786ca073-cc46-eb30-a8e9-d395fc5e8ba2",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "9f2dc584-227d-6402-f4fe-e4eba6e7ebfe",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "d2689fa7-25a8-5587-e0b7-9c194a23ff67",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ff848486-dfa2-5911-60a6-7150f19fc8aa",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "protocol_id": "PROTO-TRIAL-HTN-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+      "protocol_id": "PROTO-TRIAL-HTN-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "0d6c5443-4780-f473-a3da-33677edd3cda",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "02bc2eec-59bc-ef10-66c6-06b3a634e342",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "157e30a4-9804-6240-8c85-91b87d7dc9a0",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "15bda93e-8fe4-d6bb-2e2c-063f97e232f2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "160b25b2-f0af-7815-fc04-6c36150b3fd5",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "18418013-51a8-dc1f-a17c-cbbcb0b61e5e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1dfb7751-5c2c-5a8a-bb82-4812c57904ca",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "27eaef0b-5660-2a5a-d7fe-3a2be186c6ca",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "2b709f6d-6010-0b59-bb35-07c32df0dc66",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "2bdb173c-1493-fe48-98ce-db68a807efec",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "2e02512e-9464-3af4-577f-cbf92715bac9",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "39ec722c-d4ec-6030-5df8-cce249f89d80",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "3fa95c3e-682a-f8ad-0407-da81cfcf38ca",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "4a0abff9-9bb6-e274-47d9-bbf8594450e9",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "50a75a10-091b-afd3-28ca-ffa5a6787db2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "513f085f-f8b0-7027-35cc-b91d21752be7",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "582500c7-4dd3-4949-916f-186d73dfa740",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "5a4e94d5-293a-106e-0275-a8bf8bd81a92",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "5bb79ded-0f51-a65d-f469-0aed4d79fdc3",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "5befa787-d9f4-ff56-ebc4-f2dd8034e6e7",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6a7d6457-47e5-526f-055b-15d3a1ae876f",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6b1c6957-65f4-df4a-237d-b539123a107d",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6d0410b9-df1a-0a93-d17e-bfcb7507f244",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6d31dc2d-bb15-84d0-b11d-d5f647b8a030",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6fe2aad3-bdb3-bd02-604b-351ae01651b5",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "711cfe7d-13ce-bd42-ccf3-36a83bb4f1d4",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "786ca073-cc46-eb30-a8e9-d395fc5e8ba2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "8402c5bd-d3d0-4711-4065-d418e3f1c8d2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "7c7db1a7-eb8a-8f80-1817-8338673dfc65",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "85f1de54-2301-55b5-9211-e9383bc8ddc1",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "88ac99c3-40fe-263b-9316-69bdecd7ea8f",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "88f08e83-1be4-a032-5b0b-b466aeca266d",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "8a7b20cd-c4cf-43bb-01c5-20db28d49843",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "8d5841ad-fd8c-eb24-9984-0994fc233a08",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "931faa0a-c8c7-ddfa-0795-76eb0137f99b",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "96affed3-633f-8fa7-5291-6f260ca0f97e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "9ac59f76-c129-df9c-b483-c875d356426e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "9f2dc584-227d-6402-f4fe-e4eba6e7ebfe",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a6fc855e-6139-81a1-4963-03b4b8effab1",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a8297328-398e-35df-a3ab-9e6dcafe5ebd",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a9c3a5a0-cb78-cbe0-4c59-52b8543ddf1a",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "b440c7ed-1255-4832-36e6-38be2e5c83e2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "bb10e4b4-a286-49da-817a-d4ce5029811b",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "c00a4722-0abd-2f11-3cca-0b100978d45f",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "c1b9ea81-2340-a5e2-b4d7-a32d14fa1e07",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "c7478099-e045-3ae2-6e29-53b6a12d12e2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "d2689fa7-25a8-5587-e0b7-9c194a23ff67",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "d5027dc5-f62e-cb54-cf40-3c5c8bcf7843",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "da98a7b4-e5d6-fae8-0f85-b3e3f6da6c46",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "dbc6240a-e3e1-1640-6bc2-ddad4557ee8a",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "e69f3f3b-4aab-54c3-89b3-b402c71152d9",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "e430b27f-ea10-a1e7-0479-3d3a222e7e7c",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "e728f289-7e9b-4c10-9424-bf61e4c01ea8",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "f81b688a-fe13-770f-8495-20af6c71be5d",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ff848486-dfa2-5911-60a6-7150f19fc8aa",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    }
+  ],
+  "D": [
+    {
+      "patient_id": "0d6c5443-4780-f473-a3da-33677edd3cda",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "3ad96a89-1134-496e-ee11-ae6871265136",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "50a75a10-091b-afd3-28ca-ffa5a6787db2",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "513f085f-f8b0-7027-35cc-b91d21752be7",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "581e9a63-ae75-4481-748b-d9972ef72f4a",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "711cfe7d-13ce-bd42-ccf3-36a83bb4f1d4",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "96affed3-633f-8fa7-5291-6f260ca0f97e",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a9c3a5a0-cb78-cbe0-4c59-52b8543ddf1a",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "d6c7249c-8e1a-4c44-fd29-8aebc51aa452",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-MEDICARE-IBT-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "3fa95c3e-682a-f8ad-0407-da81cfcf38ca",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "27eaef0b-5660-2a5a-d7fe-3a2be186c6ca",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "7c7db1a7-eb8a-8f80-1817-8338673dfc65",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "85f1de54-2301-55b5-9211-e9383bc8ddc1",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "8402c5bd-d3d0-4711-4065-d418e3f1c8d2",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "88ac99c3-40fe-263b-9316-69bdecd7ea8f",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "6b1c6957-65f4-df4a-237d-b539123a107d",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "9f2dc584-227d-6402-f4fe-e4eba6e7ebfe",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "bb10e4b4-a286-49da-817a-d4ce5029811b",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "d2689fa7-25a8-5587-e0b7-9c194a23ff67",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "e69f3f3b-4aab-54c3-89b3-b402c71152d9",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ff848486-dfa2-5911-60a6-7150f19fc8aa",
+      "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "protocol_id": "PROTO-TRIAL-HTN-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+      "protocol_id": "PROTO-TRIAL-HTN-R1",
+      "expected": "ineligible",
+      "decision": "eligible"
+    },
+    {
+      "patient_id": "0d6c5443-4780-f473-a3da-33677edd3cda",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "02bc2eec-59bc-ef10-66c6-06b3a634e342",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "157e30a4-9804-6240-8c85-91b87d7dc9a0",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "18418013-51a8-dc1f-a17c-cbbcb0b61e5e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "15bda93e-8fe4-d6bb-2e2c-063f97e232f2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "160b25b2-f0af-7815-fc04-6c36150b3fd5",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1935fd01-ba7f-8b0d-6819-3d7d1b0b7ff8",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "27eaef0b-5660-2a5a-d7fe-3a2be186c6ca",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "2b709f6d-6010-0b59-bb35-07c32df0dc66",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "1dfb7751-5c2c-5a8a-bb82-4812c57904ca",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "2bdb173c-1493-fe48-98ce-db68a807efec",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "39ec722c-d4ec-6030-5df8-cce249f89d80",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "2e02512e-9464-3af4-577f-cbf92715bac9",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "3fa95c3e-682a-f8ad-0407-da81cfcf38ca",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "4a0abff9-9bb6-e274-47d9-bbf8594450e9",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "50a75a10-091b-afd3-28ca-ffa5a6787db2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "513f085f-f8b0-7027-35cc-b91d21752be7",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "516ebeee-9106-2d97-c80b-e95b1f1bea3e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "582500c7-4dd3-4949-916f-186d73dfa740",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "5a4e94d5-293a-106e-0275-a8bf8bd81a92",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "51aee3ef-82f6-7147-fe1a-46e00dfb06fb",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "5bb79ded-0f51-a65d-f469-0aed4d79fdc3",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "5befa787-d9f4-ff56-ebc4-f2dd8034e6e7",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6d0410b9-df1a-0a93-d17e-bfcb7507f244",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6b1c6957-65f4-df4a-237d-b539123a107d",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6a7d6457-47e5-526f-055b-15d3a1ae876f",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6d31dc2d-bb15-84d0-b11d-d5f647b8a030",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "711cfe7d-13ce-bd42-ccf3-36a83bb4f1d4",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "6fe2aad3-bdb3-bd02-604b-351ae01651b5",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "786ca073-cc46-eb30-a8e9-d395fc5e8ba2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "7c7db1a7-eb8a-8f80-1817-8338673dfc65",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "85f1de54-2301-55b5-9211-e9383bc8ddc1",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "8402c5bd-d3d0-4711-4065-d418e3f1c8d2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "88ac99c3-40fe-263b-9316-69bdecd7ea8f",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "8a7b20cd-c4cf-43bb-01c5-20db28d49843",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "88f08e83-1be4-a032-5b0b-b466aeca266d",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "8d5841ad-fd8c-eb24-9984-0994fc233a08",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "931faa0a-c8c7-ddfa-0795-76eb0137f99b",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "96affed3-633f-8fa7-5291-6f260ca0f97e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "991ab2bc-8d35-3d12-21fe-4853c67964b5",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "9ac59f76-c129-df9c-b483-c875d356426e",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "9f2dc584-227d-6402-f4fe-e4eba6e7ebfe",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a5bffd0e-4b6b-3f1a-8d73-fbc73e53239c",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a6fc855e-6139-81a1-4963-03b4b8effab1",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a8297328-398e-35df-a3ab-9e6dcafe5ebd",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "a9c3a5a0-cb78-cbe0-4c59-52b8543ddf1a",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "b440c7ed-1255-4832-36e6-38be2e5c83e2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "c00a4722-0abd-2f11-3cca-0b100978d45f",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "bb10e4b4-a286-49da-817a-d4ce5029811b",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "c1b9ea81-2340-a5e2-b4d7-a32d14fa1e07",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "c7478099-e045-3ae2-6e29-53b6a12d12e2",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "d5027dc5-f62e-cb54-cf40-3c5c8bcf7843",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "d2689fa7-25a8-5587-e0b7-9c194a23ff67",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "da98a7b4-e5d6-fae8-0f85-b3e3f6da6c46",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "dbc6240a-e3e1-1640-6bc2-ddad4557ee8a",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "e430b27f-ea10-a1e7-0479-3d3a222e7e7c",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "e69f3f3b-4aab-54c3-89b3-b402c71152d9",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "e728f289-7e9b-4c10-9424-bf61e4c01ea8",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ec0f6093-9ca8-7d91-4ff7-277d921b36e1",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "f81b688a-fe13-770f-8495-20af6c71be5d",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "ineligible",
+      "decision": "pending_review"
+    },
+    {
+      "patient_id": "ff848486-dfa2-5911-60a6-7150f19fc8aa",
+      "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+      "expected": "eligible",
+      "decision": "pending_review"
+    }
+  ]
+}

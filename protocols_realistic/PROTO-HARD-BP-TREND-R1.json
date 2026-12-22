@@ -1,0 +1,36 @@
+{
+  "protocol_id": "PROTO-HARD-BP-TREND-R1",
+  "title": "重复血压与近期急诊史预筛",
+  "source_url": "https://clinicaltrials.gov/study/NCT00455403",
+  "scope_note": "借鉴公开代谢综合征研究的血压范围、近期治疗与病史写法；重复测量和急诊排除是项目设计的挑战条件。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "筛选时年龄为 40 至 75 周岁（含两端）。"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内至少有两次不同日期的收缩压测量；最近两次的平均值至少为 130 且低于 160 mmHg。"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "observation",
+      "text": "筛选前 90 天内任一次有记录的收缩压达到或超过 180 mmHg。"
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "temporal",
+      "text": "筛选前 6 个月内有急诊就诊记录；仅在病史中提及既往急诊而无相应就诊日期，不计为近期事件。"
+    }
+  ],
+  "version": "2.0-realistic-style",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "screening_date_rule": "预筛以 as_of 为筛选日；Medicare 服务日需由申报材料另行提供"
+}

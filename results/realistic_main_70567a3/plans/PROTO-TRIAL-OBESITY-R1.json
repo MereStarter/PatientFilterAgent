@@ -1,0 +1,206 @@
+{
+  "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+  "model": "qwen3.8-flash",
+  "mode": "notes",
+  "build_seconds": 6.52,
+  "build_calls": 4,
+  "build_usage": {
+    "prompt": 7928,
+    "completion": 519
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "筛选时年龄至少 18 周岁。",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近一次有日期的 BMI 达到 30 kg/m²；或者 BMI 达到 27 但低于 30 kg/m²，且病历中有已记录的高血压诊断。两种情况满足其一即可。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 27,
+          "unit": "kg/m2"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "body mass index"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 27,
+          "unit": "kg/m2"
+        },
+        "units": "kg/m2",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 27,
+          "unit": "kg/m2"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "body mass index",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近一次收缩压达到或超过 160 mmHg。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 160,
+          "unit": "mm[Hg]"
+        }
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "observations",
+        "search_terms": [
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": {
+          "op": ">=",
+          "value": 160,
+          "unit": "mm[Hg]"
+        },
+        "units": "mm[Hg]",
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": {
+          "field": "value_numeric",
+          "op": ">=",
+          "value": 160,
+          "unit": "mm[Hg]"
+        }
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "systolic blood pressure",
+        "codes": [
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "medication",
+        "text": "筛选前 12 周内使用过处方减重药物（如 phentermine 或 orlistat），或停药至筛选日尚不足 12 周。",
+        "time_window": {
+          "start": "2026-09-21",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "medications",
+        "search_terms": [
+          "phentermine",
+          "orlistat"
+        ],
+        "code_system": "RxNorm",
+        "time_window": {
+          "start": "2026-09-21",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "phentermine; orlistat",
+        "codes": []
+      },
+      "sql": ""
+    }
+  ]
+}

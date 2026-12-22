@@ -1,0 +1,192 @@
+{
+  "protocol_id": "PROTO-HARD-METABOLIC-R1",
+  "model": "qwen3.8-flash",
+  "mode": "notes",
+  "build_seconds": 5.12,
+  "build_calls": 4,
+  "build_usage": {
+    "prompt": 7880,
+    "completion": 403
+  },
+  "plans": [
+    {
+      "criterion": {
+        "criterion_id": "INC-01",
+        "kind": "inclusion",
+        "category": "demographic",
+        "text": "筛选时年龄至少 18 周岁。",
+        "time_window": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "intent": {
+        "criterion_id": "INC-01",
+        "table": "patients",
+        "search_terms": [],
+        "code_system": null,
+        "time_window": null,
+        "value_filter": {
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        },
+        "units": null,
+        "numeric_only": false,
+        "aggregate": null,
+        "predicate": {
+          "field": "age",
+          "op": ">=",
+          "value": 18,
+          "unit": "year"
+        }
+      },
+      "concept": {
+        "criterion_id": "INC-01",
+        "term": "",
+        "codes": []
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "INC-02",
+        "kind": "inclusion",
+        "category": "observation",
+        "text": "筛选前 12 个月内最近一次有日期的 BMI 至少 27 kg/m²，且最近一次收缩压低于 150 mmHg；两项均须满足。",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "INC-02",
+        "table": "observations",
+        "search_terms": [
+          "body mass index",
+          "systolic blood pressure"
+        ],
+        "code_system": "LOINC",
+        "time_window": {
+          "start": "2025-12-15",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": true,
+        "aggregate": "latest",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "INC-02",
+        "term": "body mass index; systolic blood pressure",
+        "codes": [
+          [
+            "39156-5",
+            "LOINC"
+          ],
+          [
+            "59576-9",
+            "LOINC"
+          ],
+          [
+            "8480-6",
+            "LOINC"
+          ]
+        ]
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-01",
+        "kind": "exclusion",
+        "category": "condition",
+        "text": "筛选时有明确记录且尚未结束的原发性高血压诊断；仅远期已结束病史不计为当前活动诊断。",
+        "time_window": null,
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-01",
+        "table": "conditions",
+        "search_terms": [
+          "primary hypertension"
+        ],
+        "code_system": "SNOMED-CT",
+        "time_window": null,
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "EXC-01",
+        "term": "primary hypertension",
+        "codes": []
+      },
+      "sql": ""
+    },
+    {
+      "criterion": {
+        "criterion_id": "EXC-02",
+        "kind": "exclusion",
+        "category": "medication",
+        "text": "筛选时仍有 lisinopril 处方，或最近一次停用距筛选日不足 8 周；完成至少 8 周洗脱者不命中本排除条件。",
+        "time_window": {
+          "start": "2026-10-20",
+          "end": "2026-12-15"
+        },
+        "predicate": null
+      },
+      "intent": {
+        "criterion_id": "EXC-02",
+        "table": "medications",
+        "search_terms": [
+          "lisinopril"
+        ],
+        "code_system": "RxNorm",
+        "time_window": {
+          "start": "2026-10-20",
+          "end": "2026-12-15"
+        },
+        "value_filter": null,
+        "units": null,
+        "numeric_only": false,
+        "aggregate": "any",
+        "predicate": null
+      },
+      "concept": {
+        "criterion_id": "EXC-02",
+        "term": "lisinopril",
+        "codes": [
+          [
+            "197884",
+            "RxNorm"
+          ],
+          [
+            "197886",
+            "RxNorm"
+          ],
+          [
+            "311354",
+            "RxNorm"
+          ],
+          [
+            "314076",
+            "RxNorm"
+          ],
+          [
+            "314077",
+            "RxNorm"
+          ]
+        ]
+      },
+      "sql": ""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+  "title": "健康志愿者预筛：血压与高血压病史",
+  "source_url": "https://clinicaltrials.gov/study/NCT03029806",
+  "scope_note": "参考公开健康志愿者方案的年龄、血压和既往病史写法；阈值与附加条款经本项目改编，不是该研究原始入组决定。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "筛选时年龄为 25 至 75 周岁（含两端）。"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内有可核对日期的血压测量；最近一次收缩压至少 90 且低于 140 mmHg。"
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内有记录的最近一次 BMI 为 18.5 至 35 kg/m²（含两端）。"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "condition",
+      "text": "病历中有任何既往或目前的高血压诊断记录；已结束的诊断仍计入病史，单纯家族史或疑似诊断不计。"
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "medication",
+      "text": "筛选前 8 周内仍使用或曾新开具 lisinopril；若已停用，停药至筛选日不足 8 周也命中本排除条件。"
+    }
+  ],
+  "version": "2.0-realistic-style",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "screening_date_rule": "预筛以 as_of 为筛选日；Medicare 服务日需由申报材料另行提供"
+}

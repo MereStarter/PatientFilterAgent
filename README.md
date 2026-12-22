@@ -16,6 +16,8 @@ BME1322 人工智能（2026 秋）期末项目。计划书见 [`proposal.md`](pr
 | [`docs/AGENT_OPTIMIZATION_UPDATE.md`](docs/AGENT_OPTIMIZATION_UPDATE.md) | 全员 | 回应优化 brief：确定性数值裁决器、查询校验、回归结果 |
 | [`docs/TEXT_ONLY_MODE.md`](docs/TEXT_ONLY_MODE.md) | 全员 | Text-only 模式：自然语言条款 + 自由文本病历（`protocols_text/`、`notes.py`、dev 结果） |
 | [`docs/REALISM_LITERATURE_REVIEW.md`](docs/REALISM_LITERATURE_REVIEW.md) | 全员 | 真实纵向病例/文书生成文献调研与任务真实性改进建议 |
+| [`docs/REALISTIC_PROTOCOLS_V2.md`](docs/REALISTIC_PROTOCOLS_V2.md) | 数据/评估方 | 真实风格文本条款 v2、来源、真值与可见性边界 |
+| [`docs/REALISTIC_AGENT_IMPROVEMENT_BRIEF.md`](docs/REALISTIC_AGENT_IMPROVEMENT_BRIEF.md) | Agent 方 | v2 实验错例、修复优先级和开发集验收要求 |
 | [`data.md`](data.md) | 数据方 | 数据来源/版本/split/seed（课程要求） |
 | [`docs/P2_CAB_DELIVERY.md`](docs/P2_CAB_DELIVERY.md) | 数据/评估方 | CAB 工具级 60 题的来源、评分、结果与复现 |
 | [`docs/P1_HARD_EXPERIMENT.md`](docs/P1_HARD_EXPERIMENT.md) | 数据/评估方 | 独立 P1 困难集、S/C/D 复测与误差分析 |
@@ -76,7 +78,8 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
 - [x] 真实千问患者级 P1 正式实验：S/C/D 三组测试集各 424 条；三项指标持平，覆盖门在自然样本中未触发；见 `docs/P1_EXPERIMENT_STATUS.md`
 - [x] P1 困难集独立复测：3 份合成协议、S/C/D 各 318 条；平均血压条款暴露模型裁决错误，覆盖门仍未自然触发；见 `docs/P1_HARD_EXPERIMENT.md`
-- [x] P2 CAB 工具级固定子集：查询/计算/拒答各 20 题，真实千问运行与独立评分已完成；见 `docs/P2_CAB_DELIVERY.md`
+- [x] P2 CAB 工具级固定子集：查询/计算/拒答各 20 题，真实千问运行与独立评分已完成；当前代码复跑 45/60（原交付 46/60），见 `docs/P2_CAB_DELIVERY.md`
+- [x] 真实风格条款 v2：7 份独立版本协议；自由文书 P1/困难集 S/C/D 各 742 条，CAB P2 同轮复跑 45/60；见 `results/realistic_main_70567a3/REPORT.md`
 - [ ] 课程书面报告与演示
 
 ## 医保费用申报审查补充包

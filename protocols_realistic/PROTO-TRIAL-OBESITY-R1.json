@@ -1,0 +1,36 @@
+{
+  "protocol_id": "PROTO-TRIAL-OBESITY-R1",
+  "title": "肥胖干预研究预筛：体重与合并症",
+  "source_url": "https://clinicaltrials.gov/study/NCT04184622",
+  "scope_note": "参考公开肥胖研究的 BMI 或合并症复合条件；药物洗脱条款参考 NCT03720574，并按可用病历字段改编。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "筛选时年龄至少 18 周岁。"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近一次有日期的 BMI 达到 30 kg/m²；或者 BMI 达到 27 但低于 30 kg/m²，且病历中有已记录的高血压诊断。两种情况满足其一即可。"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近一次收缩压达到或超过 160 mmHg。"
+    },
+    {
+      "criterion_id": "EXC-02",
+      "kind": "exclusion",
+      "category": "medication",
+      "text": "筛选前 12 周内使用过处方减重药物（如 phentermine 或 orlistat），或停药至筛选日尚不足 12 周。"
+    }
+  ],
+  "version": "2.0-realistic-style",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "screening_date_rule": "预筛以 as_of 为筛选日；Medicare 服务日需由申报材料另行提供"
+}

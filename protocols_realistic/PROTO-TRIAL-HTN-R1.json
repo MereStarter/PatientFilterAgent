@@ -1,0 +1,42 @@
+{
+  "protocol_id": "PROTO-TRIAL-HTN-R1",
+  "title": "高血压研究预筛：明确诊断与稳定用药",
+  "source_url": "https://clinicaltrials.gov/study/NCT02649426",
+  "scope_note": "参考公开高血压研究的诊断、筛选血压及稳定用药写法；本项目只检验可见处方时间，不能据此证明剂量稳定或实际服药。",
+  "criteria": [
+    {
+      "criterion_id": "INC-01",
+      "kind": "inclusion",
+      "category": "demographic",
+      "text": "筛选时年龄为 18 至 80 周岁（含两端）。"
+    },
+    {
+      "criterion_id": "INC-02",
+      "kind": "inclusion",
+      "category": "condition",
+      "text": "筛选时病历有明确记录、且尚未标记结束的原发性高血压诊断；仅既往病史摘录、家族史或待排诊断不足以满足本条。"
+    },
+    {
+      "criterion_id": "INC-03",
+      "kind": "inclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近两次有日期的收缩压记录，其平均值至少 130 且低于 180 mmHg。"
+    },
+    {
+      "criterion_id": "INC-04",
+      "kind": "inclusion",
+      "category": "medication",
+      "text": "筛选前至少 4 周已有 lisinopril 处方，且记录中的用药覆盖到筛选日；仅有更早的停用处方不满足。"
+    },
+    {
+      "criterion_id": "EXC-01",
+      "kind": "exclusion",
+      "category": "observation",
+      "text": "筛选前 12 个月内最近一次收缩压达到或超过 180 mmHg。"
+    }
+  ],
+  "version": "2.0-realistic-style",
+  "as_of": "2026-12-15",
+  "text_only": true,
+  "screening_date_rule": "预筛以 as_of 为筛选日；Medicare 服务日需由申报材料另行提供"
+}
