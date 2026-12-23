@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1104" height="902" viewBox="0 0 1104 902" role="img" aria-labelledby="flow-title flow-desc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
-  <title id="flow-title">医疗资格预筛 Agent — 自由文本病历筛查（D++）</title>
-  <desc id="flow-desc">沿用七步闭环和三张清单。加载协议计划和可见病历，逐行检索并提取证据。首轮候选截断时展开全部命中行并重新判定，再做跨文书事件关联、去重与冲突核验。患者级输出按待复核、不符合、符合的顺序判断。</desc>
+  <title id="flow-title">医疗资格预筛智能体的七步筛查流程</title>
+  <desc id="flow-desc">沿用七步闭环和三张清单。加载协议计划和可见病历，逐行检索并提取证据。首轮候选截断时展开全部命中行并重新判定，再做跨材料事件关联、去重与冲突核验。患者级输出按待复核、不符合、符合的顺序判断。</desc>
   <defs>
     <marker id="flow-next" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#374151"/></marker>
     <marker id="flow-retry" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#d97706"/></marker>
@@ -8,8 +8,8 @@
     <marker id="flow-input" viewBox="0 0 10 10" markerWidth="9" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 1 L10 5 L0 9Z" fill="#1a56db"/></marker>
   </defs>
   <rect width="1104" height="902" fill="#fff"/>
-  <text x="552" y="38" font-size="25" font-weight="bold" text-anchor="middle" fill="#111827">医疗资格预筛 Agent — 自由文本病历筛查（D++）</text>
-  <text x="552" y="66" font-size="15" text-anchor="middle" fill="#4b5563">每次按一份协议筛查一名患者，保留条款判定、原文出处和补查轨迹</text>
+  <text x="552" y="38" font-size="25" font-weight="bold" text-anchor="middle" fill="#111827">医疗资格预筛智能体的七步筛查流程</text>
+  <text x="552" y="66" font-size="15" text-anchor="middle" fill="#4b5563">覆盖门检查检索范围，证据关联与去重用于核实同一次医疗事件</text>
 
   <!-- Seven steps in the frozen notes pathway. The loop expands rows already matched. -->
   <g font-size="18" font-weight="bold" text-anchor="middle">
@@ -31,15 +31,15 @@
     <text x="54" y="304">③ 逐行检索</text>
     <text x="54" y="380">④ 抽取与初判</text>
     <text x="54" y="456" fill="#a04709">⑤ 覆盖门补查</text>
-    <text x="54" y="532">⑥ 跨文书核验</text>
+    <text x="54" y="532">⑥ 证据关联与去重</text>
     <text x="54" y="608" fill="#6d28d9">⑦ 汇总与输出</text>
   </g>
   <g fill="#29384d" font-size="14">
     <text x="212" y="141">读取条款逻辑树与子条件</text>
     <text x="212" y="161">确定术语、时间窗与阈值</text>
-    <text x="212" y="217">按患者 ID 读取临床文书和登记记录</text>
+    <text x="212" y="217">按患者 ID 读取就诊记录与登记材料</text>
     <text x="212" y="237">保留文件路径与日期</text>
-    <text x="212" y="293">按子条件扫描全部可见文书</text>
+    <text x="212" y="293">按子条件扫描全部可见材料</text>
     <text x="212" y="313">记录命中行，限量选取首轮候选</text>
     <text x="212" y="369">定位原文，提取日期、数值和单位</text>
     <text x="212" y="389">逐个判断子条件，更新覆盖账本</text>
@@ -58,7 +58,7 @@
   <g id="checklist-links" fill="none" stroke="#059669" stroke-width="1.7" stroke-dasharray="4 4">
     <path d="M481 357 L649 154"><title>④ 抽取与初判 → 证据表</title></path>
     <path d="M481 467 C646 467 565 285 649 238"><title>⑤ 覆盖门补查 → 覆盖账本</title></path>
-    <path d="M481 526 C579 526 595 374 649 322"><title>⑥ 跨文书核验 → 裁决表</title></path>
+    <path d="M481 526 C579 526 595 374 649 322"><title>⑥ 证据关联与去重 → 裁决表</title></path>
   </g>
   <g fill="#059669">
     <circle cx="481" cy="357" r="3"/><circle cx="649" cy="154" r="3"/>
@@ -135,7 +135,7 @@
     <text x="669" y="709">检索与判定工具</text>
   </g>
   <g font-size="14" fill="#374151">
-    <text x="212" y="709">notes/　就诊文书</text>
+    <text x="212" y="709">notes/　就诊记录</text>
     <text x="212" y="732">registration/　保险登记记录</text>
     <text x="212" y="787">R1 协议、冻结的 qwen3.8-flash 计划</text>
     <text x="212" y="810">术语表与同义词表</text>
@@ -155,5 +155,5 @@
     <text x="1004" y="812">输出裁决</text>
   </g>
   <path d="M36 844 H1068" stroke="#d1d5db"/>
-  <text x="552" y="878" font-size="16" font-weight="bold" fill="#374151" text-anchor="middle">检索穷尽仅指已提供的文书。病历仍可能缺少关键证据。</text>
+  <text x="552" y="878" font-size="16" font-weight="bold" fill="#374151" text-anchor="middle">关闭覆盖门时跳过第⑤步，保留第⑥步的证据关联与去重。检索范围限于已提供的材料。</text>
 </svg>
