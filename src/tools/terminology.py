@@ -29,11 +29,15 @@ def load_synonyms(path: str) -> dict[str, list[Code]]:
 
 
 class Terminology:
-    def __init__(self, db: Database, synonyms: Optional[dict[str, list[Code]]] = None):
+    def __init__(self, db: Optional[Database] = None, synonyms: Optional[dict[str, list[Code]]] = None,
+                 *, rows: Optional[list] = None):
+        if (db is None) == (rows is None):
+            raise ValueError("Provide exactly one terminology source: db or rows")
         self._db = db
-        res = db.fetch_all("SELECT code, description, code_system FROM terminology")
+        if db is not None:
+            rows = db.fetch_all("SELECT code, description, code_system FROM terminology")["rows"]
         self._rows: list[tuple[str, str, str]] = [
-            (r[0], r[1], r[2]) for r in res["rows"] if r[0] is not None
+            (r[0], r[1], r[2]) for r in rows if r[0] is not None
         ]
         self._by_code: dict[Code, str] = {
             (c, cs): d for c, d, cs in self._rows

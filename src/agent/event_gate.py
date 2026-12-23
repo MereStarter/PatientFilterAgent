@@ -1,4 +1,4 @@
-"""Optional event-level checks for the paired notes experiment.
+"""Event-level checks for the notes CLI and paired experiments.
 
 A patient is the scope of an index. Only retrieved quotes and the headers
 of their own documents are used. Source pointers never load another file.
@@ -15,7 +15,7 @@ import re
 from .conflict_gate import (_MAX_WORLDS, _SAME, _NEGATED, _SIGNED, _REPORT,
                             _quote, _sources, _consensus, apply_consistency)
 from .logic_eval import adjudicate_leaf, combine_logic
-from .notes import _initial_state, _supplement_state, _finalize
+from .notes import _initial_state, _supplement_state, _finalize, load_patient_docs
 from .state import Adjudication
 from .units import normalize_unit
 
@@ -187,6 +187,31 @@ def apply_event_gate(state, *, use_gate):
     return decisions, trace
 
 
+def _checked_output(state, patient_id, protocol_id, arm, gate, check):
+    # Each checker replaces adjudications only. Raw evidence is immutable.
+    variant = dict(state, adjud_map=state["adjud_map"].copy())
+    decisions, audit = check(variant, use_gate=gate)
+    out = _finalize(variant, patient_id, protocol_id, arm, gate, scenario_results=decisions)
+    out["trace"]["consistency_check"] = True
+    out["trace"]["event_audit" if check is apply_event_gate else "consistency_audit"] = audit
+    return out
+
+
+def run_event_patient(patient_id, protocol_id, plan, notes_dir, llm, *,
+                      arm="D", terminology=None, as_of="2026-12-15"):
+    """Run one requested arm. C++ never expands the initial candidates."""
+    if arm not in ("C", "D"):
+        raise ValueError("Expected C or D for event screening")
+    docs = load_patient_docs(notes_dir, patient_id)
+    if not docs:
+        raise ValueError(f"no note documents for patient {patient_id} under {notes_dir}")
+    state = _initial_state(plan.plans, docs, llm, as_of, terminology)
+    gate = arm == "D"
+    if gate:
+        _supplement_state(state)
+    return _checked_output(state, patient_id, protocol_id, arm + "++", gate, apply_event_gate)
+
+
 def run_event_paired(patient_id, protocol_id, plan, docs, llm, terminology, as_of="2026-12-15"):
     """Compare previous and new checks on identical pre- and post-supplement evidence."""
     if not docs:
@@ -196,11 +221,7 @@ def run_event_paired(patient_id, protocol_id, plan, docs, llm, terminology, as_o
         if gate:
             _supplement_state(state)
         for suffix, check in (("+",apply_consistency),("++",apply_event_gate)):
-            # Each checker replaces adjudications only. Raw evidence is immutable.
-            variant = dict(state, adjud_map=state["adjud_map"].copy())
-            decisions, audit = check(variant, use_gate=gate)
             arm = ("D" if gate else "C") + suffix
-            out = _finalize(variant,patient_id,protocol_id,arm,gate,scenario_results=decisions)
-            out["trace"].update(paired_shared_initial=True,consistency_check=True)
-            out["trace"]["event_audit" if suffix=="++" else "consistency_audit"] = audit
+            out = _checked_output(state, patient_id, protocol_id, arm, gate, check)
+            out["trace"]["paired_shared_initial"] = True
             yield out

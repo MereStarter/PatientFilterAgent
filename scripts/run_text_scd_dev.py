@@ -26,10 +26,10 @@ sys.path.insert(0, str(ROOT))
 
 from src.agent.fixed_text import run_fixed_text_patient
 from src.agent.llm import LLMClient
-from src.agent.loop import CriterionPlan, LeafPlan, PlanResult, build_semantic_plan
+from src.agent.loop import PlanResult, build_semantic_plan
+from src.agent.note_cache import decode_plan
 from src.agent.notes import run_text_patient
 from src.agent.protocol import load_protocol
-from src.agent.state import Concept, Criterion, Intent
 from src.eval.harness import evaluate
 from src.tools.db import Database
 from src.tools.terminology import Terminology, load_synonyms
@@ -45,26 +45,7 @@ def get_plan(path: Path, protocol: dict, terminology: Terminology,
         data = json.loads(path.read_text(encoding="utf-8"))
         if (data["protocol_id"] == protocol["protocol_id"]
                 and data["model"] == client.model and data.get("mode") == "notes"):
-            plans = []
-            for item in data["plans"]:
-                concept = dict(item["concept"])
-                concept["codes"] = [tuple(c) for c in concept["codes"]]
-                crit = Criterion(**item["criterion"])
-                intent = Intent(**item["intent"])
-                leaves = []
-                for lf in item.get("leaves") or []:
-                    lc = dict(lf["concept"])
-                    lc["codes"] = [tuple(c) for c in lc["codes"]]
-                    leaves.append(LeafPlan(
-                        leaf_id=lf["leaf_id"], criterion_id=lf["criterion_id"],
-                        criterion=Criterion(**lf["criterion"]),
-                        intent=Intent(**lf["intent"]), concept=Concept(**lc)))
-                if not leaves:
-                    leaves = [LeafPlan(crit.criterion_id, crit.criterion_id, crit, intent,
-                                       Concept(**concept))]
-                plans.append(CriterionPlan(crit, intent, Concept(**concept), "",
-                                           item.get("logic"), leaves))
-            return PlanResult(plans=plans)
+            return decode_plan(data)
     start = time.monotonic()
     plan = build_semantic_plan(protocol, terminology, client)
     payload = {

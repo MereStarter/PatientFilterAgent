@@ -1,6 +1,6 @@
 # PatientFilterAgent — 医疗资格预筛 Agent
 
-临床研究入组预筛：给定**方案条款** + **患者可见病历库(SQLite)**，agent 逐条拆解、映射术语、检索证据、逐条裁决，并在**覆盖未穷尽时禁止说「不存在」**，最终输出三态——**入组 / 排除 / 待复核（资料不足·需补件）**，每条裁决附来源与时间。
+给定筛查协议和可见病历（自由文书或 SQLite），Agent 逐条检索证据，输出符合、排除或待复核，附来源与时间。主 CLI 在自由文书模式下默认运行新版 D++，先补查截断的候选，再关联同次采集的证据、合并转抄副本并核验冲突。
 
 BME1322 人工智能（2026 秋）期末项目。计划书见 [`proposal.md`](proposal.md)。
 
@@ -56,6 +56,33 @@ project/                # 本仓库即课程 project/ 目录
 
 ## 快速开始
 
+### 自由文书主 CLI
+
+在仓库根目录用 Python 3.12 运行。下面的命令使用仓库自带的 20 人开发文书与冻结计划，无需 API Key 或本地 SQLite。
+
+```bash
+python -m src.agent.run --protocol protocols_realistic/PROTO-HARD-BP-TREND-R1.json --notes-dir data/p1_text_dev_complete --offline --limit 1 --out results/tmp/default.jsonl
+```
+
+传入 `--notes-dir` 后可按下表切换。用不同的 `--out` 路径保存各臂，JSONL 的 `arm` 字段可区分新版与原版。
+
+| 参数 | 输出 arm | 事件关联、去重、来源追踪 | 截断补查 |
+|---|---|---|---|
+| 省略 `--arm` 或 `--arm D` | D++ | 开 | 开 |
+| `--arm C` | C++ | 开 | 关 |
+| `--arm D --legacy` | D | 关 | 开 |
+| `--arm C --legacy` | C | 关 | 关 |
+
+新版在 `trace.event_audit` 记录证据来源、重复关系和冲突取值。比较 C++ 与 D++ 可检验相同事件处理下补查的作用。`--legacy` 恢复最初的 C/D，历史中间版 C+/D+ 仍通过[配对实验入口](data/event_gate_v3/README.md)运行。
+
+- `--offline` 只适用于仓库中 7 份未修改的 `protocols_realistic/*-R1.json`，使用随附的术语表和千问缓存计划。需要模型抽取时会报错退出，不自动联网。去掉 `--offline` 可使用已配置的模型和 `--db` 指定的术语库。
+- 文书模式的 `--arm T` 兼容映射到 D。`--arm S` 仍使用支持的 `-001` 协议和固定规则，无需数据库或模型。S 及 SQLite 模式均不使用 `--legacy` 或 `--offline`。
+- 要复查跨文书压力组，先运行 `python scripts/replay_event_gate.py split --unpack-only`，把上例的 `--notes-dir` 换成输出工作目录下的 `charts/split`，去掉 `--limit 1` 即可处理全部 106 人。上述开发文书仅用于演示。正式结果和评测范围见[实验报告](results/event_gate_v3/REPORT.md)。
+
+### SQLite 主 CLI
+
+省略 `--notes-dir` 时仍执行原有 SQL 流程，默认 D。以下 P0 命令需要先准备本地病历库。
+
 ```bash
 # 依赖：仅用 Python 标准库，无需安装
 python scripts/build_toy_db.py          # 生成 data/toy_ehr.sqlite（自测用，不依赖真实数据）
@@ -75,7 +102,7 @@ python -m src.eval.harness --truth data/ground_truth.json \
 - [x] 架构 / 接口契约 / 数据需求 / agent 方案 已设计（2026-12-18）
 - [x] `src/tools/` 工具层实现（terminology / db / sql_guard + toy DB + 单测）
 - [x] `src/agent/` 七步闭环实现（decompose / ground / retrieve / adjudicate / coverage / loop / run）
-- [x] 消融臂开关：D（带覆盖门）/ C（无盖门）/ S（固定 SQL）；E = D + `--model`
+- [x] 自由文书主 CLI 默认 D++，支持 C++、原版 C/D 消融和 S 固定规则。SQLite 继续使用 D/C/S。
 - [x] 数据侧 P0 烟测包（53 人 Synthea 导入；28 例收缩压联调真值，非正式实验）
 - [x] 数据侧 P1 主实验包（126 位独立患者、4 个协议、40 位缺证据患者；见 `docs/P1_DATA_DELIVERY.md`）
 - [x] M1 联调：D 臂在 P0 28 例上 28/28 正确（unsupported=0，false_exclusion=0，review=2/28）；C 臂（无门）同流水线可跑；S 臂 28/28
