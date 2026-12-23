@@ -23,7 +23,7 @@
   },
   "paired": {
     "cases": 742,
-    "cases_with_any_supplement": 60,
+    "cases_with_any_supplement": 52,
     "criteria_with_supplement": 60,
     "decision_changed": 0,
     "criterion_status_changed": 0,

@@ -122,11 +122,15 @@ def main() -> int:
     summary: dict = {}
     if args.limit == 0:
         summary.update(evaluate(args.truth, combined, args.outdir / "results_paired.csv"))
+    paired_rows = [r for r in rows_c]
+    supp_cases = {
+        (r["patient_id"], r["protocol_id"]) for r in rows_d
+        if any((c["coverage"].get("search_scope") or {}).get("supplements")
+               for c in r["criteria"])
+    }
     summary["paired"] = {
-        "cases": len(rows_c),
-        "cases_with_any_supplement": sum(
-            1 for r in rows_d for c in r["criteria"]
-            if (c["coverage"].get("search_scope") or {}).get("supplements")),
+        "cases": len(paired_rows),
+        "cases_with_any_supplement": len(supp_cases),
         "criteria_with_supplement": sum(
             1 for r in rows_d for c in r["criteria"]
             if (c["coverage"].get("search_scope") or {}).get("supplements")),
