@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
-  <title id="title">自然自由文书的覆盖门核查结果</title>
+  <title id="title">基础病历的覆盖门核查结果</title>
   <desc id="desc">742个患者协议组合中，无覆盖门C有6个覆盖违规病例，有覆盖门D为0；D补查52个病例、60条条款、68个叶节点；两臂最终裁决和条款状态变化均为0。</desc>
   <rect width="960" height="430" fill="#ffffff"/>
-  <text x="48" y="46" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#172033">自然自由文书的覆盖门核查结果</text>
+  <text x="48" y="46" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#172033">基础病历的覆盖门核查结果</text>
   <text x="48" y="75" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#596579">同一批 106 名合成患者、7 份协议，共 742 个患者×协议组合</text>
 
   <rect x="48" y="105" width="416" height="245" rx="8" fill="#f6f8fb" stroke="#d8e1eb"/>
@@ -21,7 +21,7 @@
   <text x="70" y="326" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#687386">诊断指标：负向结论对应的覆盖账本未穷尽病例</text>
 
   <rect x="492" y="105" width="420" height="245" rx="8" fill="#f6f8fb" stroke="#d8e1eb"/>
-  <text x="514" y="139" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#26384e">补查确实发生，但自然样本未改判</text>
+  <text x="514" y="139" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#26384e">补查后，基础病历的裁决保持不变</text>
   <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
     <text x="514" y="182" font-size="13" fill="#526277">D 补查病例</text>
     <text x="833" y="182" font-size="17" font-weight="700" text-anchor="end" fill="#174a80">52 / 742</text>
@@ -37,5 +37,5 @@
   </g>
 
   <rect x="48" y="373" width="864" height="34" rx="5" fill="#edf2f7"/>
-  <text x="64" y="395" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#3e4d61">解释：覆盖门修复了检索证据完整性，但没有在自然样本上改变最终裁决，因此不能把裁决正确率提升归因于覆盖门。</text>
+  <text x="64" y="395" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#3e4d61">在基础病历上，补查消除了覆盖违规，最终裁决与条款状态均未变化。</text>
 </svg>

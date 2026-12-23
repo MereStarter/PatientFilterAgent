@@ -1,0 +1,37 @@
+{
+  "decision": "ineligible",
+  "criteria": {
+    "INC-01": {
+      "status": "met",
+      "refs": [
+        "D48"
+      ]
+    },
+    "INC-02": {
+      "status": "not_met",
+      "refs": [
+        "D48"
+      ]
+    },
+    "INC-03": {
+      "status": "not_met",
+      "refs": [
+        "D60"
+      ]
+    }
+  },
+  "bad_refs": 0,
+  "logic_error": false,
+  "status": "ok",
+  "raw": "{\n  \"criteria\": {\n    \"INC-01\": {\n      \"status\": \"met\",\n      \"refs\": [\n        \"D48\"\n      ]\n    },\n    \"INC-02\": {\n      \"status\": \"not_met\",\n      \"refs\": [\n        \"D48\"\n      ]\n    },\n    \"INC-03\": {\n      \"status\": \"not_met\",\n      \"refs\": [\n        \"D60\"\n      ]\n    }\n  },\n  \"decision\": \"ineligible\"\n}",
+  "model": "qwen3.8-flash",
+  "prompt": 35305,
+  "completion": 132,
+  "cached": 0,
+  "seconds": 4.607,
+  "finish": "stop",
+  "patient_id": "aea7f3a0-b4f8-42fd-7abd-fc93eded1d0b",
+  "protocol_id": "PROTO-MEDICARE-IBT-R1",
+  "chars": 79782,
+  "input_sha": "5b94a97f9debb11a80be07555e80fbd20ae88257a119ad95206f3859ab66a6c7"
+}

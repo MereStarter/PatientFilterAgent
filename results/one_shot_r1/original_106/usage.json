@@ -1,0 +1,15 @@
+{
+  "cases": 3710,
+  "unique": 3248,
+  "status": {
+    "ok": 3248
+  },
+  "model": {
+    "qwen3.8-flash": 3248
+  },
+  "prompt": 140883723,
+  "cached": 131233280,
+  "completion": 559255,
+  "median_seconds": 2.417,
+  "estimate_cny": 22.353671
+}

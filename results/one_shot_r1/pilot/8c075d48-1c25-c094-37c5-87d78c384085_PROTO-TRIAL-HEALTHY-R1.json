@@ -1,0 +1,45 @@
+{
+  "decision": "eligible",
+  "criteria": {
+    "INC-01": {
+      "status": "met",
+      "refs": [
+        "D23"
+      ]
+    },
+    "INC-02": {
+      "status": "met",
+      "refs": [
+        "D23"
+      ]
+    },
+    "INC-03": {
+      "status": "met",
+      "refs": [
+        "D23"
+      ]
+    },
+    "EXC-01": {
+      "status": "not_met",
+      "refs": []
+    },
+    "EXC-02": {
+      "status": "not_met",
+      "refs": []
+    }
+  },
+  "bad_refs": 0,
+  "logic_error": false,
+  "status": "ok",
+  "raw": "{\n  \"criteria\": {\n    \"INC-01\": {\n      \"status\": \"met\",\n      \"refs\": [\n        \"D23\"\n      ]\n    },\n    \"INC-02\": {\n      \"status\": \"met\",\n      \"refs\": [\n        \"D23\"\n      ]\n    },\n    \"INC-03\": {\n      \"status\": \"met\",\n      \"refs\": [\n        \"D23\"\n      ]\n    },\n    \"EXC-01\": {\n      \"status\": \"not_met\",\n      \"refs\": []\n    },\n    \"EXC-02\": {\n      \"status\": \"not_met\",\n      \"refs\": []\n    }\n  },\n  \"decision\": \"eligible\"\n}",
+  "model": "qwen3.8-flash",
+  "prompt": 25872,
+  "completion": 184,
+  "cached": 0,
+  "seconds": 9.754,
+  "finish": "stop",
+  "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+  "protocol_id": "PROTO-TRIAL-HEALTHY-R1",
+  "chars": 57918,
+  "input_sha": "4869e89b87f77b7365e69d50ce004d737ade9318866a7dae09432a982ac82d68"
+}

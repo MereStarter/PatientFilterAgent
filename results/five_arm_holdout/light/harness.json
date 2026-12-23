@@ -1,0 +1,57 @@
+{
+  "C": {
+    "n": 742,
+    "n_missing": 483,
+    "n_eligible": 142,
+    "unsupported_decision_rate": 0.3022774327122153,
+    "false_exclusion_rate": 0.5492957746478874,
+    "review_rate": 0.45417789757412397,
+    "nonexhaustive_negative_cases": 9,
+    "nonexhaustive_negative_criteria": 10,
+    "nonexhaustive_negative_rate": 0.012129380053908356
+  },
+  "C++": {
+    "n": 742,
+    "n_missing": 483,
+    "n_eligible": 142,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.6509433962264151,
+    "nonexhaustive_negative_cases": 35,
+    "nonexhaustive_negative_criteria": 37,
+    "nonexhaustive_negative_rate": 0.04716981132075472
+  },
+  "D": {
+    "n": 742,
+    "n_missing": 483,
+    "n_eligible": 142,
+    "unsupported_decision_rate": 0.3022774327122153,
+    "false_exclusion_rate": 0.5492957746478874,
+    "review_rate": 0.45417789757412397,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0
+  },
+  "D++": {
+    "n": 742,
+    "n_missing": 483,
+    "n_eligible": 142,
+    "unsupported_decision_rate": 0.0,
+    "false_exclusion_rate": 0.0,
+    "review_rate": 0.6509433962264151,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0
+  },
+  "S": {
+    "n": 742,
+    "n_missing": 483,
+    "n_eligible": 142,
+    "unsupported_decision_rate": 0.3022774327122153,
+    "false_exclusion_rate": 0.3380281690140845,
+    "review_rate": 0.45417789757412397,
+    "nonexhaustive_negative_cases": 0,
+    "nonexhaustive_negative_criteria": 0,
+    "nonexhaustive_negative_rate": 0.0
+  }
+}

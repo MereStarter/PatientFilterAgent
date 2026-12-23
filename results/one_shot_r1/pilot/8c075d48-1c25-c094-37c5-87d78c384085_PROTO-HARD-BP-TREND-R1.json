@@ -1,0 +1,41 @@
+{
+  "decision": "ineligible",
+  "criteria": {
+    "INC-01": {
+      "status": "not_met",
+      "refs": [
+        "D23"
+      ]
+    },
+    "INC-02": {
+      "status": "not_met",
+      "refs": [
+        "D23"
+      ]
+    },
+    "EXC-01": {
+      "status": "not_met",
+      "refs": [
+        "D23"
+      ]
+    },
+    "EXC-02": {
+      "status": "not_met",
+      "refs": []
+    }
+  },
+  "bad_refs": 0,
+  "logic_error": false,
+  "status": "ok",
+  "raw": "{\n  \"criteria\": {\n    \"INC-01\": {\n      \"status\": \"not_met\",\n      \"refs\": [\n        \"D23\"\n      ]\n    },\n    \"INC-02\": {\n      \"status\": \"not_met\",\n      \"refs\": [\n        \"D23\"\n      ]\n    },\n    \"EXC-01\": {\n      \"status\": \"not_met\",\n      \"refs\": [\n        \"D23\"\n      ]\n    },\n    \"EXC-02\": {\n      \"status\": \"not_met\",\n      \"refs\": []\n    }\n  },\n  \"decision\": \"ineligible\"\n}",
+  "model": "qwen3.8-flash",
+  "prompt": 25807,
+  "completion": 162,
+  "cached": 24576,
+  "seconds": 9.679,
+  "finish": "stop",
+  "patient_id": "8c075d48-1c25-c094-37c5-87d78c384085",
+  "protocol_id": "PROTO-HARD-BP-TREND-R1",
+  "chars": 57918,
+  "input_sha": "a4ef98af5ad76dc0761214b36956fafe0f9d5a605e60476319a17898c5dd73b8"
+}

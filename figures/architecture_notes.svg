@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="902" viewBox="0 0 1104 902" role="img" aria-labelledby="flow-title flow-desc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <title id="flow-title">医疗资格预筛 Agent — 自由文本病历筛查（D++）</title>
+  <desc id="flow-desc">沿用七步闭环和三张清单。加载协议计划和可见病历，逐行检索并提取证据。首轮候选截断时展开全部命中行并重新判定，再做跨文书事件关联、去重与冲突核验。患者级输出按待复核、不符合、符合的顺序判断。</desc>
+  <defs>
+    <marker id="flow-next" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#374151"/></marker>
+    <marker id="flow-retry" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#d97706"/></marker>
+    <marker id="flow-out" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7c3aed"/></marker>
+    <marker id="flow-input" viewBox="0 0 10 10" markerWidth="9" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 1 L10 5 L0 9Z" fill="#1a56db"/></marker>
+  </defs>
+  <rect width="1104" height="902" fill="#fff"/>
+  <text x="552" y="38" font-size="25" font-weight="bold" text-anchor="middle" fill="#111827">医疗资格预筛 Agent — 自由文本病历筛查（D++）</text>
+  <text x="552" y="66" font-size="15" text-anchor="middle" fill="#4b5563">每次按一份协议筛查一名患者，保留条款判定、原文出处和补查轨迹</text>
+
+  <!-- Seven steps in the frozen notes pathway. The loop expands rows already matched. -->
+  <g font-size="18" font-weight="bold" text-anchor="middle">
+    <text x="258" y="103" fill="#1a56db">七步筛查闭环</text>
+    <text x="859" y="103" fill="#047857">三张可追溯的清单</text>
+  </g>
+  <g fill="#e8f0fe" stroke="#1a56db" stroke-width="1.6">
+    <rect x="36" y="118" width="444" height="56" rx="9"/>
+    <rect x="36" y="194" width="444" height="56" rx="9"/>
+    <rect x="36" y="270" width="444" height="56" rx="9"/>
+    <rect x="36" y="346" width="444" height="56" rx="9"/>
+    <rect x="36" y="498" width="444" height="56" rx="9"/>
+  </g>
+  <rect x="36" y="422" width="444" height="56" rx="9" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="36" y="574" width="444" height="56" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+  <g fill="#1a56db" font-size="16" font-weight="bold">
+    <text x="54" y="152">① 读取协议计划</text>
+    <text x="54" y="228">② 加载患者病历</text>
+    <text x="54" y="304">③ 逐行检索</text>
+    <text x="54" y="380">④ 抽取与初判</text>
+    <text x="54" y="456" fill="#a04709">⑤ 覆盖门补查</text>
+    <text x="54" y="532">⑥ 跨文书核验</text>
+    <text x="54" y="608" fill="#6d28d9">⑦ 汇总与输出</text>
+  </g>
+  <g fill="#29384d" font-size="14">
+    <text x="212" y="141">读取条款逻辑树与子条件</text>
+    <text x="212" y="161">确定术语、时间窗与阈值</text>
+    <text x="212" y="217">按患者 ID 读取临床文书和登记记录</text>
+    <text x="212" y="237">保留文件路径与日期</text>
+    <text x="212" y="293">按子条件扫描全部可见文书</text>
+    <text x="212" y="313">记录命中行，限量选取首轮候选</text>
+    <text x="212" y="369">定位原文，提取日期、数值和单位</text>
+    <text x="212" y="389">逐个判断子条件，更新覆盖账本</text>
+    <text x="212" y="445" fill="#92400e">候选截断时展开全部命中行</text>
+    <text x="212" y="465" fill="#92400e">重新抽取证据并判定子条件</text>
+    <text x="212" y="521">追踪来源，关联同次测量并去重</text>
+    <text x="212" y="541">对冲突值分别重算条款</text>
+    <text x="212" y="597" fill="#5b21b6">按协议逻辑汇总条款，输出三态</text>
+    <text x="212" y="617" fill="#5b21b6">附证据引用、缺件清单及核验轨迹</text>
+  </g>
+  <g fill="none" stroke="#374151" stroke-width="1.8" marker-end="url(#flow-next)">
+    <path d="M258 175 V192"/><path d="M258 251 V268"/><path d="M258 327 V344"/>
+    <path d="M258 403 V420"/><path d="M258 479 V496"/><path d="M258 555 V572"/>
+  </g>
+  <!-- Green links identify the records updated by each step. -->
+  <g id="checklist-links" fill="none" stroke="#059669" stroke-width="1.7" stroke-dasharray="4 4">
+    <path d="M481 357 L649 154"><title>④ 抽取与初判 → 证据表</title></path>
+    <path d="M481 467 C646 467 565 285 649 238"><title>⑤ 覆盖门补查 → 覆盖账本</title></path>
+    <path d="M481 526 C579 526 595 374 649 322"><title>⑥ 跨文书核验 → 裁决表</title></path>
+  </g>
+  <g fill="#059669">
+    <circle cx="481" cy="357" r="3"/><circle cx="649" cy="154" r="3"/>
+    <circle cx="481" cy="467" r="3"/><circle cx="649" cy="238" r="3"/>
+    <circle cx="481" cy="526" r="3"/><circle cx="649" cy="322" r="3"/>
+  </g>
+  <!-- Nested return curves follow the original architecture diagram. -->
+  <g fill="none" stroke="#fff" stroke-width="6">
+    <path d="M481 715 C631 715 631 222 482 222"/>
+    <path d="M481 793 C676 793 676 146 482 146"/>
+  </g>
+  <g fill="none" stroke="#1a56db" stroke-width="1.65" stroke-dasharray="5 5" marker-end="url(#flow-input)">
+    <path d="M481 715 C631 715 631 222 482 222"/>
+    <path d="M481 793 C676 793 676 146 482 146"/>
+  </g>
+  <path d="M481 450 C588 450 588 374 482 374" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#flow-retry)"/>
+  <g fill="#a04709" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="519" y="407">若截断</text><text x="519" y="427">补查一次</text>
+  </g>
+  <g fill="none">
+    <path d="M482 602 C562 602 567 520 648 520" stroke="#fff" stroke-width="9"/>
+    <path d="M482 602 C562 602 567 520 648 520" stroke="#7c3aed" stroke-width="2" marker-end="url(#flow-out)"/>
+  </g>
+
+  <!-- Intermediate records are views of state, not sources of labels. -->
+  <g transform="translate(64 0)">
+  <g stroke-width="1.5">
+    <rect x="586" y="118" width="418" height="72" rx="9" fill="#ecfdf5" stroke="#059669"/>
+    <rect x="586" y="202" width="418" height="72" rx="9" fill="#fef3c7" stroke="#d97706"/>
+    <rect x="586" y="286" width="418" height="72" rx="9" fill="#ecfdf5" stroke="#059669"/>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#065f46">
+    <text x="605" y="146">证据表</text>
+    <text x="605" y="230" fill="#92400e">覆盖账本</text>
+    <text x="605" y="314">裁决表</text>
+  </g>
+  <g font-size="13" fill="#047857" text-anchor="end">
+    <text x="984" y="146">④ 抽取　⑥ 核验</text>
+    <text x="984" y="230" fill="#92400e">③ 检索　⑤ 补查</text>
+    <text x="984" y="314">⑥ 核验　⑦ 汇总</text>
+  </g>
+  <g font-size="14" fill="#065f46">
+    <text x="605" y="173">文件、行号、原文、日期、数值与单位</text>
+    <text x="605" y="257" fill="#92400e">检索范围、命中数、首轮候选数、截断与补查记录</text>
+    <text x="605" y="341">条款状态（满足、不满足、过期、证据不足）与理由</text>
+  </g>
+  <text x="795" y="394" font-size="18" font-weight="bold" text-anchor="middle" fill="#6d28d9">患者级三态（按顺序判定）</text>
+  <rect x="586" y="410" width="418" height="220" rx="10" fill="#fff" stroke="#c4b5fd" stroke-width="1.4"/>
+  <rect x="598" y="422" width="394" height="60" rx="7" fill="#fef3c7" stroke="#d97706"/>
+  <rect x="598" y="490" width="394" height="60" rx="7" fill="#fee2e2" stroke="#dc2626"/>
+  <rect x="598" y="558" width="394" height="60" rx="7" fill="#dcfce7" stroke="#16a34a"/>
+  <g font-size="16" font-weight="bold">
+    <text x="614" y="445" fill="#92400e">待复核　pending_review</text>
+    <text x="614" y="513" fill="#991b1b">不符合　ineligible</text>
+    <text x="614" y="581" fill="#166534">符合　eligible</text>
+  </g>
+  <g font-size="14">
+    <text x="614" y="469" fill="#92400e">任一条款证据不足，包括冲突值导致判定不同</text>
+    <text x="614" y="537" fill="#991b1b">证据充分，入组条件未满足或命中排除条件</text>
+    <text x="614" y="605" fill="#166534">证据充分，满足全部入组条件且未命中排除条件</text>
+  </g>
+
+  </g>
+  <!-- Inputs and tools correspond to the offline R1 run. -->
+  <text x="36" y="668" font-size="17" font-weight="bold" fill="#374151">本轮离线实验的输入与工具</text>
+  <g stroke="#64748b" stroke-width="1.3" fill="#f3f4f6">
+    <rect x="36" y="684" width="444" height="62" rx="9"/>
+    <rect x="36" y="762" width="444" height="62" rx="9"/>
+    <rect x="650" y="684" width="418" height="86" rx="9"/>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#1f2937">
+    <text x="54" y="721">自由文本病历</text>
+    <text x="54" y="799">协议计划与术语</text>
+    <text x="669" y="709">检索与判定工具</text>
+  </g>
+  <g font-size="14" fill="#374151">
+    <text x="212" y="709">notes/　就诊文书</text>
+    <text x="212" y="732">registration/　保险登记记录</text>
+    <text x="212" y="787">R1 协议、冻结的 qwen3.8-flash 计划</text>
+    <text x="212" y="810">术语表与同义词表</text>
+    <text x="669" y="735">逐行检索、时间窗与数值计算</text>
+    <text x="669" y="757">逻辑树求值、事件关联与来源追踪</text>
+  </g>
+  <g fill="none" stroke-width="1.7">
+    <path d="M651 807 H678" stroke="#1a56db" stroke-dasharray="5 5" marker-end="url(#flow-input)"/>
+    <path d="M757 807 H784" stroke="#d97706" stroke-dasharray="5 4" marker-end="url(#flow-retry)"/>
+    <path d="M863 807 H890" stroke="#059669" stroke-dasharray="4 4"/>
+    <path d="M969 807 H996" stroke="#7c3aed" marker-end="url(#flow-out)"/>
+  </g>
+  <g font-size="14" fill="#374151">
+    <text x="686" y="812">读取输入</text>
+    <text x="792" y="812">补查重判</text>
+    <text x="898" y="812">更新清单</text>
+    <text x="1004" y="812">输出裁决</text>
+  </g>
+  <path d="M36 844 H1068" stroke="#d1d5db"/>
+  <text x="552" y="878" font-size="16" font-weight="bold" fill="#374151" text-anchor="middle">检索穷尽仅指已提供的文书。病历仍可能缺少关键证据。</text>
+</svg>
