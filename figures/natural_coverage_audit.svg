@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+  <title id="title">自然自由文书的覆盖门核查结果</title>
+  <desc id="desc">742个患者协议组合中，无覆盖门C有6个覆盖违规病例，有覆盖门D为0；D补查52个病例、60条条款、68个叶节点；两臂最终裁决和条款状态变化均为0。</desc>
+  <rect width="960" height="430" fill="#ffffff"/>
+  <text x="48" y="46" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#172033">自然自由文书的覆盖门核查结果</text>
+  <text x="48" y="75" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#596579">同一批 106 名合成患者、7 份协议，共 742 个患者×协议组合</text>
+
+  <rect x="48" y="105" width="416" height="245" rx="8" fill="#f6f8fb" stroke="#d8e1eb"/>
+  <text x="70" y="139" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#26384e">覆盖违规病例</text>
+  <text x="70" y="165" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#687386">C：不补查　　D：开启覆盖门补查</text>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#354358">
+    <text x="70" y="220">C</text>
+    <text x="70" y="283">D</text>
+  </g>
+  <g>
+    <rect x="122" y="196" width="252" height="36" rx="5" fill="#8098af"/>
+    <rect x="122" y="259" width="2" height="36" rx="1" fill="#2f8f6b"/>
+  </g>
+  <text x="386" y="221" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#435b73">6</text>
+  <text x="136" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#21674d">0</text>
+  <text x="70" y="326" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#687386">诊断指标：负向结论对应的覆盖账本未穷尽病例</text>
+
+  <rect x="492" y="105" width="420" height="245" rx="8" fill="#f6f8fb" stroke="#d8e1eb"/>
+  <text x="514" y="139" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700" fill="#26384e">补查确实发生，但自然样本未改判</text>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="514" y="182" font-size="13" fill="#526277">D 补查病例</text>
+    <text x="833" y="182" font-size="17" font-weight="700" text-anchor="end" fill="#174a80">52 / 742</text>
+    <rect x="514" y="192" width="370" height="9" rx="4.5" fill="#dce6f0"/>
+    <rect x="514" y="192" width="26" height="9" rx="4.5" fill="#235c9b"/>
+
+    <text x="514" y="233" font-size="13" fill="#526277">D 补查条款 / 逻辑叶节点</text>
+    <text x="833" y="233" font-size="17" font-weight="700" text-anchor="end" fill="#174a80">60 / 68</text>
+
+    <text x="514" y="279" font-size="13" fill="#526277">C→D 最终裁决变化</text>
+    <text x="833" y="279" font-size="17" font-weight="700" text-anchor="end" fill="#21674d">0 / 742</text>
+    <text x="514" y="312" font-size="12" fill="#687386">条款状态变化 0 / 2,968；D++ 事件实验另有改善</text>
+  </g>
+
+  <rect x="48" y="373" width="864" height="34" rx="5" fill="#edf2f7"/>
+  <text x="64" y="395" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13" fill="#3e4d61">解释：覆盖门修复了检索证据完整性，但没有在自然样本上改变最终裁决，因此不能把裁决正确率提升归因于覆盖门。</text>
+</svg>

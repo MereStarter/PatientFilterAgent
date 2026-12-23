@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">CAB 固定子集工具级评测结果</title>
+  <desc id="desc">Qwen3.8-Flash关闭thinking时，查询16题、计算20题、拒答18题，合计54题正确，共60题。</desc>
+  <rect width="960" height="390" fill="#ffffff"/>
+  <text x="48" y="46" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#172033">CAB 固定子集工具级评测结果</text>
+  <text x="48" y="75" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#596579">模型：qwen3.8-flash；thinking=false；查询、计算、拒答各 20 题</text>
+
+  <g stroke="#dfe5ec" stroke-width="1">
+    <line x1="190" y1="108" x2="190" y2="292"/>
+    <line x1="392" y1="108" x2="392" y2="292"/>
+    <line x1="594" y1="108" x2="594" y2="292"/>
+    <line x1="796" y1="108" x2="796" y2="292"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#798497" text-anchor="middle">
+    <text x="190" y="313">0%</text>
+    <text x="392" y="313">33.3%</text>
+    <text x="594" y="313">66.7%</text>
+    <text x="796" y="313">100%</text>
+  </g>
+
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" fill="#334155">
+    <text x="48" y="133">查询</text>
+    <text x="48" y="193">计算</text>
+    <text x="48" y="253">拒答</text>
+  </g>
+  <g>
+    <rect x="190" y="113" width="485" height="34" rx="5" fill="#4e79a7"/>
+    <rect x="190" y="173" width="606" height="34" rx="5" fill="#2f8f6b"/>
+    <rect x="190" y="233" width="545" height="34" rx="5" fill="#d08a35"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="700">
+    <text x="685" y="137" fill="#315d88">16/20 · 80%</text>
+    <text x="806" y="197" fill="#21674d">20/20 · 100%</text>
+    <text x="745" y="257" fill="#9a611d">18/20 · 90%</text>
+  </g>
+
+  <rect x="48" y="340" width="864" height="32" rx="5" fill="#edf2f7"/>
+  <text x="64" y="361" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" fill="#27364b">合计：54/60（90%）</text>
+  <text x="300" y="361" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#5d6a7c">项目适配的固定能力子集，不是 CAB 官方 18 任务总榜成绩。</text>
+</svg>

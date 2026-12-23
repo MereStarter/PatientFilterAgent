@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">跨文书事件处理与覆盖门的配对结果</title>
+  <desc id="desc">同一批106名患者、742个组合。原始自由文本两组均为742；重度转抄下C++为592、D++为742；跨文书拆分下C++为592、D++为742。</desc>
+  <rect width="960" height="480" fill="#ffffff"/>
+  <text x="48" y="46" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#172033">跨文书事件处理与覆盖门的配对结果</text>
+  <text x="48" y="75" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#596579">同一批 106 名患者、742 个患者×协议组合；数值为最终三态裁决正确数</text>
+
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#3b4658">
+    <text x="48" y="118">原始自由文本</text>
+    <text x="48" y="205">重度转抄</text>
+    <text x="48" y="292">重度转抄 + 跨文书拆分</text>
+  </g>
+
+  <g stroke="#dfe5ec" stroke-width="1">
+    <line x1="205" y1="100" x2="205" y2="342"/>
+    <line x1="352" y1="100" x2="352" y2="342"/>
+    <line x1="499" y1="100" x2="499" y2="342"/>
+    <line x1="646" y1="100" x2="646" y2="342"/>
+    <line x1="793" y1="100" x2="793" y2="342"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#798497" text-anchor="middle">
+    <text x="205" y="363">0</text>
+    <text x="352" y="363">250</text>
+    <text x="499" y="363">500</text>
+    <text x="646" y="363">742</text>
+    <text x="793" y="363">1000</text>
+  </g>
+
+  <g>
+    <rect x="205" y="110" width="588" height="27" rx="4" fill="#7890a7"/>
+    <rect x="205" y="143" width="588" height="27" rx="4" fill="#235c9b"/>
+    <text x="803" y="129" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">742</text>
+    <text x="803" y="162" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#174a80">742</text>
+
+    <rect x="205" y="197" width="468" height="27" rx="4" fill="#7890a7"/>
+    <rect x="205" y="230" width="588" height="27" rx="4" fill="#235c9b"/>
+    <text x="683" y="216" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">592</text>
+    <text x="803" y="249" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#174a80">742</text>
+
+    <rect x="205" y="284" width="468" height="27" rx="4" fill="#7890a7"/>
+    <rect x="205" y="317" width="588" height="27" rx="4" fill="#235c9b"/>
+    <text x="683" y="303" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">592</text>
+    <text x="803" y="336" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#174a80">742</text>
+  </g>
+
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13">
+    <rect x="230" y="392" width="18" height="18" rx="3" fill="#7890a7"/>
+    <text x="258" y="406" fill="#334155">C++：事件关联与冲突核验，不补查</text>
+    <rect x="525" y="392" width="18" height="18" rx="3" fill="#235c9b"/>
+    <text x="553" y="406" fill="#174a80">D++：同时启用事件处理与覆盖门补查</text>
+  </g>
+  <text x="48" y="450" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" fill="#687386">注：压力集复用合成队列并针对已知冲突模板开发，仅用于机制验证，不代表独立真实病历成绩。</text>
+</svg>
